@@ -165,6 +165,9 @@ function updatePoolCount() {
   }
   els.availablePoolBadge.textContent = `Pool: ${total}`;
   els.selectedCatsCount.textContent = `${selections.length} selected`;
+
+  const dockLabel = document.getElementById("dock-pool-label");
+  if (dockLabel) dockLabel.textContent = `${total} questions`;
 }
 
 function readConfig() {

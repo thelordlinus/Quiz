@@ -3,533 +3,533 @@
  * Style: Bilingual English-Nepali mix with natural English historical/institutional terms.
  */
 export const questions = [
-  {
-    id: "fnd-001",
-    question: "Modern unified Nepal ko territorial foundation ra Gorkha expansion ko key architect ko maninchhan?",
-    options: [
-      "King Prithvi Narayan Shah",
-      "Juddha Shumsher Rana",
-      "King Mahendra",
-      "King Tribhuvan"
+ {
+    "id": "fnd-001",
+    "question": "आधुनिक एकीकृत नेपालको भौगोलिक जग र गोरखा विस्तारका मुख्य सूत्रधार (key architect) कसलाई मानिन्छ?",
+    "options": [
+      "जुद्ध शमशेर राणा",
+      "पृथ्वीनारायण शाह (King Prithvi Narayan Shah)",
+      "राजा महेन्द्र",
+      "राजा त्रिभुवन"
     ],
-    answerIndex: 0,
-    explanation: "King Prithvi Narayan Shah (reigned in Gorkha from 1743 and unified Nepal after conquering Kathmandu Valley in 1768–1769) laid the foundation of unified Nepal."
+    "answerIndex": 1,
+    "explanation": "पृथ्वीनारायण शाह (King Prithvi Narayan Shah) ले १७४३ मा गोरखाको गद्दी सम्हाली १७६८–१७६९ मा काठमाडौं उपत्यका जितेपछि एकीकृत नेपालको जग बसाले।"
   },
   {
-    id: "fnd-002",
-    question: "Rana regime (hereditary prime ministers ruling in the name of Shah monarchs) kasle 1846 ma Kot Massacre pachi establish gareka thiye?",
-    options: [
-      "Jung Bahadur Rana (Jung Bahadur Kunwar)",
-      "Bhimsen Thapa",
-      "Amar Singh Thapa",
-      "Kalu Pande"
+    "id": "fnd-002",
+    "question": "सन् १८४६ को कोत पर्वपछि शाह राजाको नाममा वंशानुगत प्रधानमन्त्री शासन (Rana regime) कसले स्थापित गरे?",
+    "options": [
+      "भीमसेन थापा",
+      "अमरसिंह थापा",
+      "जंगबहादुर राणा (Jung Bahadur Kunwar)",
+      "कालु पाँडे"
     ],
-    answerIndex: 0,
-    explanation: "Jung Bahadur Rana consolidated power after the 1846 Kot incident and established hereditary Rana prime ministerial rule."
+    "answerIndex": 2,
+    "explanation": "सन् १८४६ को कोत घटनापछि जंगबहादुर राणा (Jung Bahadur Rana) ले सत्ता सुदृढ गरी वंशानुगत राणा शासन सुरु गरे।"
   },
   {
-    id: "fnd-003",
-    question: "SAARC (South Asian Association for Regional Cooperation) ko formal establishment (December 1985) ma initial regional cooperation concept ko key proponent ma Bangladeshi leader ko name dherai charcha ma aauchha?",
-    options: [
-      "President Ziaur Rahman of Bangladesh (building on late-1970s regional outreach with South Asian leaders)",
-      "Simón Bolívar",
-      "Otto von Bismarck",
-      "Mahatma Gandhi"
+    "id": "fnd-003",
+    "question": "सार्क (SAARC) को औपचारिक स्थापना (डिसेम्बर १९८५) अघि क्षेत्रीय सहकार्यको अवधारणा अघि सार्ने बंगलादेशी नेता को थिए?",
+    "options": [
+      "राष्ट्रपति जियाउर रहमान (Ziaur Rahman)",
+      "सिमोन बोलिभार",
+      "ओटो भोन बिस्मार्क",
+      "महात्मा गान्धी"
     ],
-    answerIndex: 0,
-    explanation: "Bangladesh's President Ziaur Rahman formally proposed a South Asian regional framework in 1980, leading to SAARC's founding in December 1985 among seven member states."
+    "answerIndex": 0,
+    "explanation": "बंगलादेशका राष्ट्रपति जियाउर रहमान (Ziaur Rahman) ले १९८० को दशकमा दक्षिण एसियाली क्षेत्रीय ढाँचा प्रस्ताव गरे, जसले १९८५ को सार्क स्थापनामा मार्ग प्रशस्त गर्‍यो।"
   },
   {
-    id: "fnd-004",
-    question: "ASEAN (Association of Southeast Asian Nations) 1967 ma Bangkok Declaration through kun five founding countries le establish gareka thiye?",
-    options: [
-      "Indonesia, Malaysia, the Philippines, Singapore, and Thailand",
-      "Nepal, Bhutan, India, Sri Lanka, and Maldives",
-      "Brazil, Argentina, Chile, Peru, and Uruguay",
-      "Norway, Sweden, Finland, Denmark, and Iceland"
+    "id": "fnd-004",
+    "question": "सन् १९६७ को बैंकक घोषणापत्रमार्फत आसियान (ASEAN) स्थापना गर्ने पाँच संस्थापक राष्ट्र कुन-कुन हुन्?",
+    "options": [
+      "नेपाल, भुटान, भारत, श्रीलंका, माल्दिभ्स",
+      "ब्राजिल, अर्जेन्टिना, चिली, पेरु, उरुग्वे",
+      "नर्वे, स्वीडेन, फिनल्यान्ड, डेनमार्क, आइसल्यान्ड",
+      "इन्डोनेसिया, मलेसिया, फिलिपिन्स, सिंगापुर, थाइल्यान्ड"
     ],
-    answerIndex: 0,
-    explanation: "ASEAN was founded on August 8, 1967 by Indonesia, Malaysia, the Philippines, Singapore, and Thailand."
+    "answerIndex": 3,
+    "explanation": "अगस्ट ८, १९६७ मा इन्डोनेसिया, मलेसिया, फिलिपिन्स, सिंगापुर र थाइल्यान्ड (Indonesia, Malaysia, Philippines, Singapore, Thailand) मिलेर आसियान स्थापना गरे।"
   },
   {
-    id: "fnd-005",
-    question: "European Union (EU) ko institutional foundation ma 1951/1952 Treaty of Paris (ECSC) ra 1957 Treaty of Rome (EEC) pachi 1993 Maastricht Treaty le EU form garyo—key founding architects ma kun names famous chhan?",
-    options: [
-      "Early postwar integration figures like Jean Monnet and Robert Schuman, and later Maastricht architects like Helmut Kohl and François Mitterrand",
-      "Ghengis Khan and Kublai Khan",
-      "Alexander the Great and Cyrus the Great",
-      "Napoleon Bonaparte and Julius Caesar"
+    "id": "fnd-005",
+    "question": "युरोपेली संघ (European Union) को जग र १९९३ को मास्ट्रिच सन्धि (Maastricht Treaty) सँग जोडिएका प्रमुख नेताहरू को-को हुन्?",
+    "options": [
+      "गेन्गिस खान र कुब्लाइ खान",
+      "जीन मोनेट र रोबर्ट सुमन; पछि हेल्मुट कोल र फ्रँस्वाँ मितेराँ",
+      "अलेक्जेन्डर र साइरस महान",
+      "नेपोलियन बोनापार्ट र जुलियस सिजर"
     ],
-    answerIndex: 0,
-    explanation: "European integration grew from postwar coal/steel and economic communities (Schuman/Monnet era) into the formal European Union under the Maastricht Treaty (effective 1993)."
+    "answerIndex": 1,
+    "explanation": "युद्धपछिको आर्थिक एकीकरण (Jean Monnet, Robert Schuman) हुँदै मास्ट्रिच सन्धि (Helmut Kohl, François Mitterrand) मार्फत आधुनिक युरोपेली संघ गठन भयो।"
   },
   {
-    id: "fnd-006",
-    question: "United Nations (UN) 1945 ma League of Nations pachi post-WWII international peace & security organization ko rup ma kasle establish gare?",
-    options: [
-      "The 51 initial founding member states ratifying the UN Charter in 1945 (following Allied wartime planning from 1941–1945)",
-      "Only Switzerland and Vatican City in 1815",
-      "Only South Asian states in 1985",
-      "The Roman Senate in 44 BC"
+    "id": "fnd-006",
+    "question": "दोस्रो विश्वयुद्धपछि राष्ट्र संघ (League of Nations) को ठाउँमा सन् १९४५ मा संयुक्त राष्ट्रसंघ (United Nations) कसरी स्थापित भयो?",
+    "options": [
+      "स्विट्जरल्यान्ड र भ्याटिकन सिटी मात्र मिलेर",
+      "दक्षिण एसियाली राष्ट्रहरूले मात्र १९८५ मा",
+      "५१ प्रारम्भिक सदस्य राष्ट्रले बडापत्र अनुमोदन गरेर",
+      "रोमन सिनेटले ४४ ईसापूर्वमा"
     ],
-    answerIndex: 0,
-    explanation: "The United Nations officially came into existence in October 1945 with 51 founding member states signing/ratifying the UN Charter."
+    "answerIndex": 2,
+    "explanation": "अक्टोबर १९४५ मा ५१ संस्थापक सदस्य राष्ट्रले संयुक्त राष्ट्र बडापत्र (UN Charter) अनुमोदन गरेपछि संयुक्त राष्ट्रसंघ औपचारिक रूपमा अस्तित्वमा आयो।"
   },
   {
-    id: "fnd-007",
-    question: "Maurya Empire (ancient India) kasle Nanda dynasty lai replace garera establish gareka thiye (with strategic guidance from Chanakya / Kautilya)?",
-    options: [
-      "Chandragupta Maurya",
-      "Ashoka (who came later as Chandragupta's grandson)",
-      "Akbar",
-      "Babur"
+    "id": "fnd-007",
+    "question": "चाणक्य (Kautilya) को मार्गदर्शनमा नन्द वंशलाई विस्थापित गरी मौर्य साम्राज्य (Maurya Empire) कसले स्थापना गरे?",
+    "options": [
+      "चन्द्रगुप्त मौर्य (Chandragupta Maurya)",
+      "सम्राट अशोक",
+      "अकबर",
+      "बाबर"
     ],
-    answerIndex: 0,
-    explanation: "Chandragupta Maurya founded the Maurya Empire in the late 4th century BCE."
+    "answerIndex": 0,
+    "explanation": "ईसापूर्व चौथो शताब्दीको अन्त्यतिर चन्द्रगुप्त मौर्य (Chandragupta Maurya) ले मौर्य साम्राज्यको स्थापना गरे।"
   },
   {
-    id: "fnd-008",
-    question: "Gupta Empire ('Classical Age' in northern India) kasle establish gareka thiye?",
-    options: [
-      "Sri Gupta (with Chandragupta I later expanding major imperial authority)",
-      "Aurangzeb",
-      "Humayun",
-      "Sher Shah Suri"
+    "id": "fnd-008",
+    "question": "उत्तर भारतको 'शास्त्रीय युग' मानिने गुप्त साम्राज्य (Gupta Empire) को स्थापना कसले गरेका थिए?",
+    "options": [
+      "औरंगजेब",
+      "हुमायूँ",
+      "शेरशाह सूरी",
+      "श्रीगुप्त (Sri Gupta)"
     ],
-    answerIndex: 0,
-    explanation: "Sri Gupta founded the Gupta dynasty around the 3rd century CE, which later flourished under rulers like Chandragupta I, Samudragupta, and Chandragupta II."
+    "answerIndex": 3,
+    "explanation": "तेस्रो शताब्दीतिर श्रीगुप्त (Sri Gupta) ले गुप्त वंशको सुरुवात गरे, जसलाई पछि चन्द्रगुप्त प्रथम, समुद्रगुप्त र चन्द्रगुप्त द्वितीयले विस्तार गरे।"
   },
   {
-    id: "fnd-009",
-    question: "Mughal Empire in South Asia kasle 1526 ma First Battle of Panipat pachi establish gareka thiye?",
-    options: [
-      "Babur (Zahir al-Din Muhammad)",
-      "Akbar",
-      "Shah Jahan",
-      "Jahangir"
+    "id": "fnd-009",
+    "question": "सन् १५२६ को पानीपतको पहिलो लडाइँपछि दक्षिण एसियामा मुगल साम्राज्य (Mughal Empire) कसले स्थापना गरे?",
+    "options": [
+      "अकबर",
+      "बाबर (Babur)",
+      "शाहजहाँ",
+      "जहाँगीर"
     ],
-    answerIndex: 0,
-    explanation: "Babur defeated Ibrahim Lodi at Panipat in 1526 to establish Mughal rule in northern India."
+    "answerIndex": 1,
+    "explanation": "सन् १५२६ मा पानीपतमा इब्राहिम लोदीलाई पराजित गरी बाबर (Babur) ले भारतमा मुगल शासन सुरु गरे।"
   },
   {
-    id: "fnd-010",
-    question: "Ottoman Empire ko early rise (late 13th–early 14th century in Anatolia) kun eponymous ruler sanga jorinchha?",
-    options: [
-      "Osman I",
-      "Saladin",
-      "Charlemagne",
-      "Peter the Great"
+    "id": "fnd-010",
+    "question": "अनातोलियामा उठेको ओटोमन साम्राज्य (Ottoman Empire) को नाम कुन शासकसँग जोडिएको छ?",
+    "options": [
+      "सलादिन",
+      "शार्लेमेन",
+      "उस्मान प्रथम (Osman I)",
+      "पिटर महान"
     ],
-    answerIndex: 0,
-    explanation: "The Ottoman Empire takes its name from Osman I, founder of the Ottoman dynasty."
+    "answerIndex": 2,
+    "explanation": "ओटोमन राजवंशका संस्थापक उस्मान प्रथम (Osman I) को नामबाट ओटोमन साम्राज्य नामकरण भएको हो।"
   },
   {
-    id: "fnd-011",
-    question: "Mongol Empire (one of the largest contiguous land empires in history) 1206 ma kasle unite/establish gareka thiye?",
-    options: [
-      "Temüjin (Genghis Khan)",
-      "Attila the Hun",
-      "Julius Caesar",
-      "Suleiman the Magnificent"
+    "id": "fnd-011",
+    "question": "इतिहासकै विशाल भू-साम्राज्यमध्ये एक मंगोल साम्राज्य (Mongol Empire) सन् १२०६ मा कसले संगठित गरे?",
+    "options": [
+      "तेमुजिन / चेन्गिज खान (Genghis Khan)",
+      "एटिला द हन",
+      "जुलियस सिजर",
+      "सुलेमान महान"
     ],
-    answerIndex: 0,
-    explanation: "Temüjin was proclaimed Genghis Khan in 1206, uniting Mongol tribes and launching the Mongol Empire."
+    "answerIndex": 0,
+    "explanation": "सन् १२०६ मा तेमुजिनले चेन्गिज खान (Genghis Khan) को उपाधि लिएर मंगोल कबिलाहरूलाई एकताबद्ध गरे।"
   },
   {
-    id: "fnd-012",
-    question: "Achaemenid Empire (First Persian Empire) 6th century BCE ma kasle establish gareka thiye?",
-    options: [
-      "Cyrus the Great",
-      "Alexander the Great",
-      "Hammurabi",
-      "Nebuchadnezzar II"
+    "id": "fnd-012",
+    "question": "ईसापूर्व छैटौँ शताब्दीमा पहिलो फारसी साम्राज्य (Achaemenid Empire) कसले स्थापना गरे?",
+    "options": [
+      "अलेक्जेन्डर महान",
+      "हम्मुराबी",
+      "नेबुक्याड्नेजर द्वितीय",
+      "साइरस महान (Cyrus the Great)"
     ],
-    answerIndex: 0,
-    explanation: "Cyrus the Great founded the Achaemenid Persian Empire in the 6th century BCE."
+    "answerIndex": 3,
+    "explanation": "साइरस महान (Cyrus the Great) ले ईसापूर्व छैटौँ शताब्दीमा अकामेनिड फारसी साम्राज्यको जग बसाले।"
   },
   {
-    id: "fnd-013",
-    question: "Kathmandu Valley ko late-medieval Malla division pachi Kantipur, Lalitpur (Patan), ra Bhaktapur ko rule kasle garthye?",
-    options: [
-      "Separate branches of the Malla dynasty (after King Yaksha Malla's era)",
-      "The British East India Company",
-      "The Roman Empire",
-      "The Inca Empire"
+    "id": "fnd-013",
+    "question": "यक्ष मल्लको कालपछि काठमाडौं उपत्यका विभाजित हुँदा कान्तिपुर, ललितपुर र भक्तपुरमा कसले शासन गरे?",
+    "options": [
+      "ब्रिटिस इस्ट इन्डिया कम्पनी",
+      "मल्ल वंशका अलग-अलग शाखाहरूले",
+      "रोमन साम्राज्य",
+      "इन्का साम्राज्य"
     ],
-    answerIndex: 0,
-    explanation: "Following the era of Yaksha Malla, the Kathmandu Valley fractured into the rival Malla kingdoms of Kantipur, Lalitpur, and Bhaktapur."
+    "answerIndex": 1,
+    "explanation": "यक्ष मल्लको शासनपछि उपत्यका कान्तिपुर, ललितपुर (पाटन) र भक्तपुर गरी तीन मल्ल राज्यमा बाँडियो।"
   },
   {
-    id: "fnd-014",
-    question: "Chola dynasty (south Indian maritime/temple-building empire) ko classical rise ma kun early/imperial rulers prominent chhan?",
-    options: [
-      "Vijayalaya (re-establishing Chola power in the 9th century) and later Rajaraja I & Rajendra I",
-      "Babur and Humayun",
-      "Napoleon and Louis XIV",
-      "Augustus and Nero"
+    "id": "fnd-014",
+    "question": "दक्षिण भारतको चोल वंश (Chola dynasty) को पुनरुत्थान र शास्त्रीय उत्कर्षसँग कुन शासकहरू जोडिएका छन्?",
+    "options": [
+      "बाबर र हुमायूँ",
+      "नेपोलियन र लुई चौधौँ",
+      "विजयालय (९औँ शताब्दी) तथा पछि राजाराज प्रथम र राजेन्द्र प्रथम",
+      "अगस्टस र निरो"
     ],
-    answerIndex: 0,
-    explanation: "Vijayalaya revived Chola rule in Thanjavur in the 9th century CE, setting the stage for Rajaraja I and Rajendra I."
+    "answerIndex": 2,
+    "explanation": "नवौँ शताब्दीमा विजयालय (Vijayalaya) ले चोल सत्ता पुनर्जीवित गरे र पछि राजाराज प्रथम तथा राजेन्द्र प्रथमले साम्राज्य चम्काए।"
   },
   {
-    id: "fnd-015",
-    question: "Sikhism (religious tradition founded in the Punjab region) ko founder ko hun?",
-    options: [
-      "Guru Nanak Dev Ji",
-      "Guru Gobind Singh Ji",
-      "Gautama Buddha",
-      "Mahavira"
+    "id": "fnd-015",
+    "question": "पञ्जाब क्षेत्रमा स्थापित शिख धर्म (Sikhism) का संस्थापक को हुन्?",
+    "options": [
+      "गुरु नानक देव जी (Guru Nanak)",
+      "गुरु गोविन्द सिंह जी",
+      "गौतम बुद्ध",
+      "महावीर"
     ],
-    answerIndex: 0,
-    explanation: "Guru Nanak was the first Sikh Guru and founder of Sikhism."
+    "answerIndex": 0,
+    "explanation": "गुरु नानक (Guru Nanak) पहिलो शिख गुरु र शिख धर्मका संस्थापक हुन्।"
   },
   {
-    id: "fnd-016",
-    question: "Buddhism ko historic founder Siddhartha Gautama (Shakyamuni Buddha) ko janmasthal Nepal ma kun ho?",
-    options: [
-      "Lumbini",
-      "Pokhara",
-      "Jumla",
-      "Dharan"
+    "id": "fnd-016",
+    "question": "बौद्ध धर्म (Buddhism) का प्रवर्तक सिद्धार्थ गौतमको जन्मस्थल नेपालको कुन ठाउँ हो?",
+    "options": [
+      "पोखरा",
+      "लुम्बिनी (Lumbini)",
+      "जुम्ला",
+      "धरान"
     ],
-    answerIndex: 0,
-    explanation: "Siddhartha Gautama was born in Lumbini in southern Nepal."
+    "answerIndex": 1,
+    "explanation": "सिद्धार्थ गौतम (शाक्यमुनि बुद्ध) को जन्म दक्षिणी नेपालको लुम्बिनी (Lumbini) मा भएको हो।"
   },
   {
-    id: "fnd-017",
-    question: "Jainism ko historical lineage ma '24th Tirthankara' ko rup ma chhinine teacher ko hun?",
-    options: [
-      "Mahavira (Vardhamana Mahavira)",
-      "Confucius",
-      "Laozi",
-      "Zoroaster"
+    "id": "fnd-017",
+    "question": "जैन धर्म (Jainism) को परम्परामा '२४औँ तीर्थंकर' (24th Tirthankara) भनेर चिनिने गुरु को हुन्?",
+    "options": [
+      "कन्फ्युसियस",
+      "लाओत्से",
+      "महावीर (Vardhamana Mahavira)",
+      "जरथुस्त्र"
     ],
-    answerIndex: 0,
-    explanation: "Mahavira is the 24th and last Tirthankara of classical Jainism."
+    "answerIndex": 2,
+    "explanation": "वर्धमान महावीर (Mahavira) जैन परम्पराका २४औँ तथा अन्तिम तीर्थंकर मानिन्छन्।"
   },
   {
-    id: "fnd-018",
-    question: "Confucianism ra Daoism (Taoism) in ancient China ko foundational figures ko ko sanga jorinchhan?",
-    options: [
-      "Confucius (Kongzi) for Confucianism; Laozi (Lao Tzu) traditionally associated with Daoism",
-      "Plato and Aristotle",
-      "Cleopatra and Julius Caesar",
-      "Galileo and Newton"
+    "id": "fnd-018",
+    "question": "प्राचीन चीनका कन्फ्युसियसवाद (Confucianism) र ताओवाद (Daoism) का आधारभूत व्यक्तित्व को-को हुन्?",
+    "options": [
+      "प्लेटो र एरिस्टोटल",
+      "क्लियोपेट्रा र जुलियस सिजर",
+      "ग्यालिलियो र न्युटन",
+      "कन्फ्युसियस (Kongzi) र लाओत्से (Laozi)"
     ],
-    answerIndex: 0,
-    explanation: "Confucius and Laozi are the foundational figures of Confucian and Daoist traditions in Chinese thought."
+    "answerIndex": 3,
+    "explanation": "चिनियाँ चिन्तन परम्परामा कन्फ्युसियस र लाओत्से क्रमशः कन्फ्युसियसवाद र ताओवादसँग जोडिएका प्रमुख व्यक्तित्व हुन्।"
   },
   {
-    id: "fnd-019",
-    question: "International Red Cross and Red Crescent Movement ko inspiration (1859 Battle of Solferino pachi 1863 founding) ma kasle key role khele?",
-    options: [
-      "Henry Dunant",
-      "Florence Nightingale",
-      "Louis Pasteur",
-      "Charles Darwin"
+    "id": "fnd-019",
+    "question": "सन् १८५९ को सोल्फरिनो लडाइँपछि १८६३ मा रेडक्रस (Red Cross) स्थापना गर्न कसले मुख्य भूमिका खेले?",
+    "options": [
+      "हेनरी ड्युनान्ट (Henry Dunant)",
+      "फ्लोरेन्स नाइटिंगेल",
+      "लुई पास्चर",
+      "चार्ल्स डार्विन"
     ],
-    answerIndex: 0,
-    explanation: "Swiss humanitarian Henry Dunant's account of Solferino and advocacy helped establish the International Committee of the Red Cross in 1863."
+    "answerIndex": 0,
+    "explanation": "स्वीस मानवतावादी हेनरी ड्युनान्ट (Henry Dunant) को अनुभव र पहलबाट अन्तर्राष्ट्रिय रेडक्रसको जग बस्यो।"
   },
   {
-    id: "fnd-020",
-    question: "Nobel Prizes ko establishment Alfred Nobel ko 1895 will bata bhayo—kun fields ma original prizes establish bhayeka thiye?",
-    options: [
-      "Physics, Chemistry, Physiology or Medicine, Literature, and Peace (with Economics added later via Sveriges Riksbank)",
-      "Computer Science, Athletics, Astronomy, and Law",
-      "Aviation, Cinema, Chess, and Botany",
-      "Geology, Architecture, Music, and Cartography"
+    "id": "fnd-020",
+    "question": "अल्फ्रेड नोबेलको १८९५ को इच्छापत्रअनुसार मूल रूपमा कुन-कुन क्षेत्रका नोबेल पुरस्कार (Nobel Prizes) स्थापना गरिए?",
+    "options": [
+      "कम्प्युटर विज्ञान, एथलेटिक्स, खगोलशास्त्र, कानुन",
+      "भौतिकशास्त्र, रसायनशास्त्र, चिकित्सा/शरीरविज्ञान, साहित्य र शान्ति",
+      "उड्डयन, सिनेमा, चेस, वनस्पतिशास्त्र",
+      "भूगर्भशास्त्र, वास्तुकला, संगीत, नक्सांकन"
     ],
-    answerIndex: 0,
-    explanation: "Alfred Nobel's will established prizes in Physics, Chemistry, Medicine/Physiology, Literature, and Peace."
+    "answerIndex": 1,
+    "explanation": "अल्फ्रेड नोबेलको इच्छापत्रले भौतिकशास्त्र, रसायनशास्त्र, चिकित्सा/शरीरविज्ञान, साहित्य र शान्ति पुरस्कार स्थापना गर्‍यो; अर्थशास्त्र पछि थपिएको हो।"
   },
   {
-    id: "fnd-021",
-    question: "Modern Olympic Games (1896 Athens) revive/establish garna key initiative kasle liyeko thiyo?",
-    options: [
-      "Baron Pierre de Coubertin",
-      "Jesse Owens",
-      "Usain Bolt",
-      "Pele"
+    "id": "fnd-021",
+    "question": "सन् १८९६ को एथेन्स खेलकुदबाट आधुनिक ओलम्पिक (Modern Olympic Games) पुनर्जीवित गर्न कसले अगुवाइ गरे?",
+    "options": [
+      "जेसी ओवेन्स",
+      "उसेन बोल्ट",
+      "ब्यारोन पियरे डे कुबर्टिन (Pierre de Coubertin)",
+      "पेले"
     ],
-    answerIndex: 0,
-    explanation: "French educator and historian Pierre de Coubertin founded the International Olympic Committee (1894) and spearheaded the modern Olympic revival in 1896."
+    "answerIndex": 2,
+    "explanation": "पियरे डे कुबर्टिन (Pierre de Coubertin) ले अन्तर्राष्ट्रिय ओलम्पिक समिति गठन गरी १८९६ मा आधुनिक ओलम्पिक सुरु गराए।"
   },
   {
-    id: "fnd-022",
-    question: "World Health Organization (WHO) ra UNICEF jasta UN specialized/affiliated agencies ko establishment ko context k ho?",
-    options: [
-      "Established in the post-WWII era (1946/1948 for WHO; 1946 initially for children's emergency relief for UNICEF) under the UN framework",
-      "Founded in 1500 during the Renaissance in Italy",
-      "Founded in 1999 by private tech startups",
-      "Founded in 1776 in Philadelphia"
+    "id": "fnd-022",
+    "question": "विश्व स्वास्थ्य संगठन (WHO) र युनिसेफ (UNICEF) जस्ता संस्थाहरूको स्थापना कुन ऐतिहासिक सन्दर्भमा भयो?",
+    "options": [
+      "इटालीको पुनर्जागरणकाल (सन् १५००) मा",
+      "सन् १९९९ मा निजी प्रविधि कम्पनीहरूले",
+      "सन् १७७६ मा फिलाडेल्फियामा",
+      "दोस्रो विश्वयुद्धपछिको राष्ट्रसंघीय बहुपक्षीय ढाँचा (१९४६–१९४८) मा"
     ],
-    answerIndex: 0,
-    explanation: "WHO (constitution in force 1948) and UNICEF (founded December 1946) were created in the post-WWII multilateral era."
+    "answerIndex": 3,
+    "explanation": "युनिसेफ (१९४६) र विश्व स्वास्थ्य संगठन (१९४८ मा विधान लागू) दोस्रो विश्वयुद्धपछि अन्तर्राष्ट्रिय सहकार्य अन्तर्गत स्थापना भए।"
   },
   {
-    id: "fnd-023",
-    question: "World Bank (IBRD) ra International Monetary Fund (IMF) 1944 ma kun conference bata establish garne agreement bhayo?",
-    options: [
-      "Bretton Woods Conference (New Hampshire, USA)",
-      "Yalta Conference",
-      "Bandung Conference",
-      "Kyoto Summit"
+    "id": "fnd-023",
+    "question": "विश्व बैंक (World Bank) र अन्तर्राष्ट्रिय मुद्रा कोष (IMF) स्थापना गर्ने सहमति सन् १९४४ को कुन सम्मेलनबाट भयो?",
+    "options": [
+      "ब्रेटन वुड्स सम्मेलन (Bretton Woods Conference)",
+      "याल्टा सम्मेलन",
+      "बाङडुङ सम्मेलन",
+      "क्योटो शिखर सम्मेलन"
     ],
-    answerIndex: 0,
-    explanation: "The 1944 Bretton Woods Conference established the framework for the IMF and the International Bank for Reconstruction and Development (World Bank)."
+    "answerIndex": 0,
+    "explanation": "सन् १९४४ को ब्रेटन वुड्स सम्मेलन (अमेरिका) ले आईएमएफ र विश्व बैंकको संरचना तय गर्‍यो।"
   },
   {
-    id: "fnd-024",
-    question: "Non-Aligned Movement (NAM) ko historical roots ma 1955 ko kun conference pivotal maninchha?",
-    options: [
-      "Bandung Conference (Asian-African Conference in Indonesia)",
-      "Vienna Congress of 1815",
-      "Treaty of Westphalia (1648)",
-      "Magna Carta (1215)"
+    "id": "fnd-024",
+    "question": "असंलग्न आन्दोलन (Non-Aligned Movement) को ऐतिहासिक जरा सन् १९५५ को कुन सम्मेलनसँग जोडिन्छ?",
+    "options": [
+      "भियना कंग्रेस (१८१५)",
+      "बाङडुङ सम्मेलन (Bandung Conference)",
+      "वेस्टफेलिया सन्धि (१६४८)",
+      "म्याग्ना कार्टा (१२१५)"
     ],
-    answerIndex: 0,
-    explanation: "The 1955 Bandung Conference laid key groundwork for Non-Aligned Movement solidarity among newly independent/developing nations."
+    "answerIndex": 1,
+    "explanation": "सन् १९५५ को बाङडुङ एसियाली-अफ्रिकी सम्मेलनले असंलग्न सहकार्यको आधार तयार पार्‍यो।"
   },
   {
-    id: "fnd-025",
-    question: "Prague Spring / Non-violent / Independence movements ma 'Mahatma Gandhi' ko key campaign (like Satyagraha / Salt March) kun desh ko independence sanga jorinchha?",
-    options: [
-      "India",
-      "Brazil",
-      "Canada",
-      "Norway"
+    "id": "fnd-025",
+    "question": "सत्याग्रह र नुन मार्च जस्ता अहिंसात्मक आन्दोलनमार्फत महात्मा गान्धी (Mahatma Gandhi) कुन देशको स्वतन्त्रता संघर्षमा जोडिए?",
+    "options": [
+      "ब्राजिल",
+      "क्यानडा",
+      "भारत (India)",
+      "नर्वे"
     ],
-    answerIndex: 0,
-    explanation: "Mahatma Gandhi led major non-violent civil resistance campaigns in India's independence movement."
+    "answerIndex": 2,
+    "explanation": "महात्मा गान्धीले भारतको स्वतन्त्रता आन्दोलनमा अहिंसात्मक नागरिक प्रतिरोधको नेतृत्व गरे।"
   },
   {
-    id: "fnd-026",
-    question: "Republic of Turkey (1923) ko founding father ko rup ma kaslai chininchha?",
-    options: [
-      "Mustafa Kemal Atatürk",
-      "Sultan Mehmed II",
-      "Saladin",
-      "Cyrus the Great"
+    "id": "fnd-026",
+    "question": "सन् १९२३ मा स्थापित आधुनिक टर्की गणतन्त्र (Republic of Turkey) का संस्थापक नेता को हुन्?",
+    "options": [
+      "सुल्तान मेहमेद द्वितीय",
+      "सलादिन",
+      "साइरस महान",
+      "मुस्तफा केमाल अतातुर्क (Mustafa Kemal Atatürk)"
     ],
-    answerIndex: 0,
-    explanation: "Mustafa Kemal Atatürk led the Turkish War of Independence and founded the Republic of Turkey in 1923."
+    "answerIndex": 3,
+    "explanation": "मुस्तफा केमाल अतातुर्क (Atatürk) ले स्वतन्त्रता युद्धको नेतृत्व गरी १९२३ मा टर्की गणतन्त्र स्थापना गरे।"
   },
   {
-    id: "fnd-027",
-    question: "Modern People's Republic of China (1949) ko establishment ma key leader ko hun?",
-    options: [
-      "Mao Zedong",
-      "Sun Yat-sen",
-      "Kublai Khan",
-      "Qin Shi Huang"
+    "id": "fnd-027",
+    "question": "सन् १९४९ मा जनवादी गणतन्त्र चीन (People's Republic of China) स्थापनाका प्रमुख नेता को थिए?",
+    "options": [
+      "माओ त्सेतुङ (Mao Zedong)",
+      "सन यात-सेन",
+      "कुब्लाइ खान",
+      "किन शि हुआङ"
     ],
-    answerIndex: 0,
-    explanation: "Mao Zedong proclaimed the founding of the People's Republic of China on October 1, 1949."
+    "answerIndex": 0,
+    "explanation": "अक्टोबर १, १९४९ मा माओ त्सेतुङ (Mao Zedong) ले जनवादी गणतन्त्र चीनको स्थापना घोषणा गरे।"
   },
   {
-    id: "fnd-028",
-    question: "Imperial China ko first unified dynasty (221 BCE) kasle establish gareka thiye?",
-    options: [
-      "Qin Shi Huang (Ying Zheng)",
-      "Confucius",
-      "Genghis Khan",
-      "Sun Tzu"
+    "id": "fnd-028",
+    "question": "ईसापूर्व २२१ मा चीनलाई एकीकृत गरी शाही वंश (Imperial China) सुरु गर्ने शासक को थिए?",
+    "options": [
+      "कन्फ्युसियस",
+      "किन शि हुआङ (Qin Shi Huang)",
+      "चेन्गिज खान",
+      "सन त्जु"
     ],
-    answerIndex: 0,
-    explanation: "Qin Shi Huang unified China in 221 BCE and took the title 'First Emperor' (Shi Huangdi)."
+    "answerIndex": 1,
+    "explanation": "किन शि हुआङ (Qin Shi Huang) ले ईसापूर्व २२१ मा चीन एकीकृत गरी 'प्रथम सम्राट' को उपाधि लिए।"
   },
   {
-    id: "fnd-029",
-    question: "Inca Empire (pre-Columbian Andes) ko imperial expansion ma kun ruler famous chhan?",
-    options: [
-      "Pachacuti (Pachacuti Inca Yupanqui)",
-      "Montezuma II",
-      "Hernán Cortés",
-      "Simón Bolívar"
+    "id": "fnd-029",
+    "question": "एन्डिज क्षेत्रको इन्का साम्राज्य (Inca Empire) विस्तार गर्ने प्रख्यात शासक को हुन्?",
+    "options": [
+      "मोन्टेजुमा द्वितीय",
+      "हर्नान कोर्तेस",
+      "पाचाकुती (Pachacuti)",
+      "सिमोन बोलिभार"
     ],
-    answerIndex: 0,
-    explanation: "Pachacuti transformed the Kingdom of Cusco into the expansive Inca Empire in the 15th century."
+    "answerIndex": 2,
+    "explanation": "पन्ध्रौँ शताब्दीमा पाचाकुती (Pachacuti) ले कुस्को राज्यलाई विशाल इन्का साम्राज्यमा रूपान्तरण गरे।"
   },
   {
-    id: "fnd-030",
-    question: "Roman Republic (509 BCE) ko traditional founding event ma kun transition famous cha?",
-    options: [
-      "Overthrow of the Roman monarchy (traditionally Tarquin the Proud) and establishment of republican magistracies/Senate",
-      "Signing of the UN Charter in 1945",
-      "Fall of the Berlin Wall in 1989",
-      "Discovery of Antarctica in 1820"
+    "id": "fnd-030",
+    "question": "रोमन गणतन्त्र (Roman Republic, ईसापूर्व ५०९) को परम्परागत सुरुवात कुन परिवर्तनसँग जोडिन्छ?",
+    "options": [
+      "संयुक्त राष्ट्र बडापत्रमा हस्ताक्षर (१९४५)",
+      "बर्लिन पर्खाल ढल्नु (१९८९)",
+      "अन्टार्कटिका पत्ता लाग्नु (१८२०)",
+      "राजतन्त्र अन्त्य गरी गणतान्त्रिक पद र सिनेट स्थापना"
     ],
-    answerIndex: 0,
-    explanation: "Traditional Roman history dates the founding of the Roman Republic to around 509 BCE following the expulsion of the last king."
+    "answerIndex": 3,
+    "explanation": "परम्परागत रोमन इतिहासअनुसार अन्तिम राजालाई हटाई गणतान्त्रिक शासन र सिनेट सुरु भएपछि रोमन गणतन्त्र बन्यो।"
   },
   {
-    id: "fnd-031",
-    question: "First Roman Emperor (principate) 27 BCE ma kasle establish gare?",
-    options: [
-      "Augustus (Octavian)",
-      "Julius Caesar",
-      "Hannibal",
-      "Spartacus"
+    "id": "fnd-031",
+    "question": "ईसापूर्व २७ मा रोमन साम्राज्य (Principate) को जग बसाल्ने प्रथम सम्राट को बने?",
+    "options": [
+      "अगस्टस / अक्टाभियन (Augustus)",
+      "जुलियस सिजर",
+      "ह्यानिबल",
+      "स्पार्टाकस"
     ],
-    answerIndex: 0,
-    explanation: "Octavian became Augustus in 27 BCE, marking the transition from the Roman Republic to the Roman Empire."
+    "answerIndex": 0,
+    "explanation": "अक्टाभियनले ईसापूर्व २७ मा अगस्टस (Augustus) को उपाधि लिई गणतन्त्रबाट साम्राज्यतर्फ संक्रमण गराए।"
   },
   {
-    id: "fnd-032",
-    question: "Byzantine Empire (Eastern Roman Empire) ko new capital Constantinople (on ancient Byzantium) kasle dedicate/establish gare?",
-    options: [
-      "Constantine I (Constantine the Great)",
-      "Justinian I",
-      "Alexander the Great",
-      "Pericles"
+    "id": "fnd-032",
+    "question": "पूर्वी रोमन साम्राज्य (Byzantine Empire) को नयाँ राजधानी कन्स्टान्टिनोपल (सन् ३३०) कसले समर्पित/स्थापित गरे?",
+    "options": [
+      "जस्टिनियन प्रथम",
+      "कन्स्टान्टाइन प्रथम (Constantine I)",
+      "अलेक्जेन्डर महान",
+      "पेरिक्लिज"
     ],
-    answerIndex: 0,
-    explanation: "Constantine I dedicated Constantinople as the new imperial capital in 330 CE."
+    "answerIndex": 1,
+    "explanation": "कन्स्टान्टाइन प्रथम (Constantine the Great) ले सन् ३३० मा कन्स्टान्टिनोपललाई शाही राजधानीका रूपमा स्थापित गरे।"
   },
   {
-    id: "fnd-033",
-    question: "Frankish / Carolingian Empire ko peak ruler 'Charlemagne' (Charles the Great) lai 800 CE ma k title diyeko thiyo?",
-    options: [
-      "Emperor of the Romans (crowned by Pope Leo III)",
-      "Sultan of Delhi",
-      "Shogun of Edo",
-      "Pharaoh of Upper Egypt"
+    "id": "fnd-033",
+    "question": "क्यारोलिन्जियन शासक शार्लेमेन (Charlemagne) लाई सन् ८०० मा कुन उपाधि प्रदान गरिएको थियो?",
+    "options": [
+      "दिल्लीका सुल्तान",
+      "एडोका सोगुन",
+      "रोमनहरूको सम्राट (Emperor of the Romans)",
+      "माथिल्लो इजिप्टका फारो"
     ],
-    answerIndex: 0,
-    explanation: "Charlemagne was crowned Emperor in 800 CE, uniting much of Western and Central Europe under Carolingian rule."
+    "answerIndex": 2,
+    "explanation": "पोप लियो तृतीयले सन् ८०० मा शार्लेमेन (Charlemagne) लाई सम्राटको मुकुट पहिराए।"
   },
   {
-    id: "fnd-034",
-    question: "Holy Roman Empire (medieval/early modern Central Europe) ko traditional 962 CE imperial establishment ma kun ruler prominent chhan?",
-    options: [
-      "Otto I (Otto the Great)",
-      "Napoleon III",
-      "William the Conqueror",
-      "Henry VIII"
+    "id": "fnd-034",
+    "question": "मध्यकालीन पवित्र रोमन साम्राज्य (Holy Roman Empire) को सन् ९६२ को शाही स्थापनासँग कुन शासक जोडिएका छन्?",
+    "options": [
+      "नेपोलियन तृतीय",
+      "विलियम द कन्क्वेरर",
+      "हेनरी आठौँ",
+      "ओटो प्रथम (Otto I)"
     ],
-    answerIndex: 0,
-    explanation: "Otto I was crowned emperor in 962 CE, anchoring the medieval Holy Roman Empire."
+    "answerIndex": 3,
+    "explanation": "सन् ९६२ मा ओटो प्रथम (Otto the Great) सम्राट बनेपछि पवित्र रोमन साम्राज्यको शाही परम्परा बलियो बन्यो।"
   },
   {
-    id: "fnd-035",
-    question: "Delhi Sultanate (northern India) ko early establishment 13th century ma kun dynasty/ruler sanga suru bhayo?",
-    options: [
-      "Mamluk / Slave dynasty founded by Qutb al-Din Aibak (following Muhammad of Ghor's campaigns)",
-      "Maratha Empire under Shivaji",
-      "Vijayanagara Empire under Harihara & Bukka",
-      "Maurya Empire under Ashoka"
+    "id": "fnd-035",
+    "question": "उत्तर भारतमा तेह्रौँ शताब्दीमा दिल्ली सल्तनत (Delhi Sultanate) को सुरुवात कुन वंश/शासकबाट भयो?",
+    "options": [
+      "कुतुबुद्दिन ऐबक (Qutb al-Din Aibak) द्वारा स्थापित मामलुक/दास वंश",
+      "शिवाजीको मराठा साम्राज्य",
+      "हरिहर र बुक्काको विजयनगर साम्राज्य",
+      "अशोकको मौर्य साम्राज्य"
     ],
-    answerIndex: 0,
-    explanation: "Qutb al-Din Aibak established the Mamluk dynasty in Delhi in 1206, inaugurating the Delhi Sultanate."
+    "answerIndex": 0,
+    "explanation": "सन् १२०६ मा कुतुबुद्दिन ऐबकले दिल्लीमा मामलुक वंश स्थापना गरी दिल्ली सल्तनत सुरु गरे।"
   },
   {
-    id: "fnd-036",
-    question: "Vijayanagara Empire (South India, 1336) ko establishment ma kun two brothers ko name dherai famous cha?",
-    options: [
-      "Harihara I and Bukka Raya I",
-      "Babur and Humayun",
-      "Bimbisara and Ajatashatru",
-      "Akbar and Birbal"
+    "id": "fnd-036",
+    "question": "दक्षिण भारतको विजयनगर साम्राज्य (सन् १३३६) स्थापना गर्ने दुई दाजुभाइ को-को थिए?",
+    "options": [
+      "बाबर र हुमायूँ",
+      "हरिहर प्रथम र बुक्का राय प्रथम (Harihara I, Bukka Raya I)",
+      "बिम्बिसार र अजातशत्रु",
+      "अकबर र बीरबल"
     ],
-    answerIndex: 0,
-    explanation: "Brothers Harihara I and Bukka Raya I founded the Vijayanagara Empire in 1336."
+    "answerIndex": 1,
+    "explanation": "सन् १३३६ मा हरिहर प्रथम र बुक्का राय प्रथमले विजयनगर साम्राज्य स्थापना गरे।"
   },
   {
-    id: "fnd-037",
-    question: "Maratha Empire ko foundational leader ko rup ma kaslai chininchha?",
-    options: [
-      "Chhatrapati Shivaji Maharaj",
-      "Ranjit Singh",
-      "Tipu Sultan",
-      "Nadir Shah"
+    "id": "fnd-037",
+    "question": "पश्चिमी भारतमा मराठा साम्राज्य (Maratha Empire) को जग बसाल्ने नेता को मानिन्छन्?",
+    "options": [
+      "रणजित सिंह",
+      "टिपु सुल्तान",
+      "छत्रपति शिवाजी महाराज (Shivaji Maharaj)",
+      "नादिर शाह"
     ],
-    answerIndex: 0,
-    explanation: "Shivaji Maharaj founded the Maratha sovereignty/empire in western India in the 17th century."
+    "answerIndex": 2,
+    "explanation": "सत्रौँ शताब्दीमा छत्रपति शिवाजी महाराजले मराठा सार्वभौमिकता र साम्राज्यको जग बसाले।"
   },
   {
-    id: "fnd-038",
-    question: "Sikh Empire in Punjab (early 19th century) kasle establish gareka thiye?",
-    options: [
-      "Maharaja Ranjit Singh",
-      "Guru Nanak",
-      "Lord Dalhousie",
-      "Warren Hastings"
+    "id": "fnd-038",
+    "question": "उन्नाइसौँ शताब्दीको सुरुमा पञ्जाबमा शिख साम्राज्य (Sikh Empire) कसले स्थापना गरे?",
+    "options": [
+      "गुरु नानक",
+      "लर्ड डलहौजी",
+      "वारेन हेस्टिङ्स",
+      "महाराजा रणजित सिंह (Ranjit Singh)"
     ],
-    answerIndex: 0,
-    explanation: "Maharaja Ranjit Singh united Sikh misls and established the Sikh Empire with its capital in Lahore."
+    "answerIndex": 3,
+    "explanation": "महाराजा रणजित सिंहले शिख मिसलहरूलाई एकीकृत गरी लाहोरलाई केन्द्र बनाएर शिख साम्राज्य स्थापित गरे।"
   },
   {
-    id: "fnd-039",
-    question: "East India Company (English East India Company) 1600 ma kun royal charter bata establish bhayeko thiyo?",
-    options: [
-      "Royal charter granted by Queen Elizabeth I of England",
-      "Treaty of Versailles in 1919",
-      "United Nations resolution in 1971",
-      "Magna Carta in 1215"
+    "id": "fnd-039",
+    "question": "अंग्रेजी इस्ट इन्डिया कम्पनी (East India Company) सन् १६०० मा कुन शाही बडापत्रबाट स्थापना भयो?",
+    "options": [
+      "इङ्ल्यान्डकी महारानी एलिजाबेथ प्रथमको शाही बडापत्र (Royal Charter)",
+      "भर्सल्स सन्धि (१९१९)",
+      "संयुक्त राष्ट्रसंघको प्रस्ताव (१९७१)",
+      "म्याग्ना कार्टा (१२१५)"
     ],
-    answerIndex: 0,
-    explanation: "Queen Elizabeth I granted the royal charter in December 1600 to London merchants trading in the Indian Ocean/East Indies."
+    "answerIndex": 0,
+    "explanation": "डिसेम्बर १६०० मा महारानी एलिजाबेथ प्रथमले लन्डनका व्यापारीहरूलाई व्यापारिक बडापत्र प्रदान गरिन्।"
   },
   {
-    id: "fnd-040",
-    question: "Dutch East India Company ('VOC' — Vereenigde Oostindische Compagnie) kun century ma establish bhayo?",
-    options: [
-      "17th century (1602)",
-      "10th century (902)",
-      "20th century (1962)",
-      "5th century (402)"
+    "id": "fnd-040",
+    "question": "डच इस्ट इन्डिया कम्पनी (VOC) कुन शताब्दीमा स्थापना भएको थियो?",
+    "options": [
+      "दसौँ शताब्दी (९०२)",
+      "सत्रौँ शताब्दी (१६०२)",
+      "बिसौँ शताब्दी (१९६२)",
+      "पाँचौँ शताब्दी (४०२)"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1602, the VOC became one of the earliest joint-stock trading corporations with major influence in maritime trade."
+    "answerIndex": 1,
+    "explanation": "सन् १६०२ मा स्थापित VOC समुद्री व्यापारमा प्रभावशाली प्रारम्भिक संयुक्त-पुँजी निगम बन्यो।"
   },
   {
-    id: "fnd-041",
-    question: "Tribhuvan University (TU — Nepal ko first university) kun year ma establish bhayeko thiyo?",
-    options: [
-      "1959 AD (2016 BS)",
-      "1816 AD",
-      "1990 AD",
-      "2008 AD"
+    "id": "fnd-041",
+    "question": "नेपालको पहिलो विश्वविद्यालय त्रिभुवन विश्वविद्यालय (Tribhuvan University) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १८१६ ई.",
+      "सन् १९९० ई.",
+      "सन् १९५९ ई. (२०१६ वि.सं.)",
+      "सन् २००८ ई."
     ],
-    answerIndex: 0,
-    explanation: "Tribhuvan University was established in 1959 AD (2016 BS) as Nepal's first institution of higher learning."
+    "answerIndex": 2,
+    "explanation": "त्रिभुवन विश्वविद्यालय २०१६ वि.सं. (सन् १९५९ ई.) मा नेपालको पहिलो विश्वविद्यालयका रूपमा स्थापना भयो।"
   },
   {
-    id: "fnd-042",
-    question: "Kathmandu University (KU) kun year ma establish bhayeko thiyo?",
-    options: [
-      "1991 AD",
-      "1768 AD",
-      "1846 AD",
-      "1920 AD"
+    "id": "fnd-042",
+    "question": "काठमाडौं विश्वविद्यालय (Kathmandu University) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १७६८ ई.",
+      "सन् १८४६ ई.",
+      "सन् १९२० ई.",
+      "सन् १९९१ ई."
     ],
-    answerIndex: 0,
-    explanation: "Kathmandu University was established in 1991 AD as Nepal's first private/non-government university."
+    "answerIndex": 3,
+    "explanation": "काठमाडौं विश्वविद्यालय सन् १९९१ ई. मा स्थापना भएको हो।"
   },
   {
-    id: "fnd-043",
-    question: "Nepal Academy (Nepal Pragya Pratisthan) ko founding roots kun decade ma jorinchhan?",
-    options: [
-      "1950s (established in 1957 AD / 2014 BS as Royal Nepal Academy)",
-      "1650s",
-      "1750s",
-      "2020s"
+    "id": "fnd-043",
+    "question": "नेपाल प्रज्ञा-प्रतिष्ठान (Nepal Academy) को स्थापना कुन दशकमा भएको हो?",
+    "options": [
+      "१९५० को दशक (२०१४ वि.सं. / सन् १९५७ ई.)",
+      "१६५० को दशक",
+      "१७५० को दशक",
+      "२०२० को दशक"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1957 AD (2014 BS), the institution supports literature, arts, culture, and language research in Nepal."
+    "answerIndex": 0,
+    "explanation": "२०१४ वि.सं. (सन् १९५७ ई.) मा स्थापित यो संस्थाले साहित्य, कला, संस्कृति र भाषा अनुसन्धानमा काम गर्छ।"
   },
   {
-    id: "fnd-044",
-    question: "Sugauli Treaty (1815/1816) Anglo-Nepalese War pachi kun two sides bich sign bhayeko thiyo?",
-    options: [
-      "Kingdom of Nepal and the British East India Company",
-      "Nepal and China (Qing dynasty)",
-      "France and Spain",
-      "USA and Japan"
+    "id": "fnd-044",
+    "question": "नेपाल-अंग्रेज युद्धपछि सुगौली सन्धि (Sugauli Treaty, १८१५/१८१६) कुन दुई पक्षबीच भएको थियो?",
+    "options": [
+      "नेपाल र छिङ राजवंश (चीन)",
+      "नेपाल र ब्रिटिस इस्ट इन्डिया कम्पनी",
+      "फ्रान्स र स्पेन",
+      "अमेरिका र जापान"
     ],
-    answerIndex: 0,
-    explanation: "The Treaty of Sugauli concluded the Anglo-Nepalese War (1814–1816) between Nepal and the British East India Company."
+    "answerIndex": 1,
+    "explanation": "सन् १८१४–१८१६ को युद्ध अन्त्य गर्ने सुगौली सन्धि नेपाल र ब्रिटिस इस्ट इन्डिया कम्पनीबीच भएको थियो।"
   },
   {
     id: "fnd-045",
@@ -543,1192 +543,1568 @@ export const questions = [
     answerIndex: 0,
     explanation: "Nepal's current Constitution was promulgated on September 20, 2015 (Ashwin 3, 2072 BS)."
   },
-  {
-    id: "fnd-046",
-    question: "Nepal ko 'Chitwan National Park' (first national park of Nepal) kun year ma establish bhayeko thiyo?",
-    options: [
-      "1973 AD (later inscribed as a UNESCO World Heritage Site in 1984)",
-      "1846 AD",
-      "1901 AD",
-      "2015 AD"
+{
+    "id": "fnd-046",
+    "question": "नेपालको पहिलो राष्ट्रिय निकुञ्ज चितवन राष्ट्रिय निकुञ्ज (Chitwan National Park) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १८४६ ई.",
+      "सन् १९७३ ई. (१९८४ मा विश्व सम्पदामा सूचीकृत)",
+      "सन् १९०१ ई.",
+      "सन् २०१५ ई."
     ],
-    answerIndex: 0,
-    explanation: "Chitwan National Park was established in 1973 AD as Nepal's first national park (earlier gazetted as a wildlife reserve in the early 1970s)."
+    "answerIndex": 1,
+    "explanation": "चितवन राष्ट्रिय निकुञ्ज सन् १९७३ ई. मा नेपालको पहिलो राष्ट्रिय निकुञ्जका रूपमा स्थापना भयो र १९८४ मा युनेस्को विश्व सम्पदामा सूचीकृत भयो।"
   },
   {
-    id: "fnd-047",
-    question: "World Wide Fund for Nature (WWF) ra International Union for Conservation of Nature (IUCN) ko establishment ko broad purpose k ho?",
-    options: [
-      "Nature conservation, biodiversity protection, threatened species recovery, and sustainable natural resource use",
-      "Commercial oil drilling inside polar ice caps",
-      "Building nuclear weapons",
-      "Setting international tennis rankings"
+    "id": "fnd-047",
+    "question": "विश्व वन्यजन्तु कोष (WWF) र प्रकृति संरक्षण संघ (IUCN) स्थापनाको मुख्य उद्देश्य के हो?",
+    "options": [
+      "ध्रुवीय हिउँमुनि व्यावसायिक तेल उत्खनन",
+      "आणविक हतियार निर्माण",
+      "प्रकृति संरक्षण, जैविक विविधता जोगाउने र दिगो स्रोत उपयोग",
+      "अन्तर्राष्ट्रिय टेनिस वरीयता निर्धारण"
     ],
-    answerIndex: 0,
-    explanation: "IUCN (founded 1948) and WWF (founded 1961) are major global conservation organizations."
+    "answerIndex": 2,
+    "explanation": "आईयूसीएन (१९४८) र डब्लूडब्लूडब्लूएफ (१९६१) प्रकृति, जैविक विविधता र संकटापन्न प्रजातिको संरक्षणमा कार्यरत प्रमुख संस्था हुन्।"
   },
   {
-    id: "fnd-048",
-    question: "UNESCO (United Nations Educational, Scientific and Cultural Organization) ko core mandate ma kun area parthaina?",
-    options: [
-      "Conducting offensive military warfare",
-      "Promoting education, natural/social sciences, culture, and communication/information",
-      "World Heritage site designation and cultural preservation",
-      "International scientific cooperation"
+    "id": "fnd-048",
+    "question": "युनेस्को (UNESCO) को मूल कार्यक्षेत्र (mandate) भित्र कुन विषय पर्दैन?",
+    "options": [
+      "आक्रामक सैन्य युद्ध सञ्चालन",
+      "शिक्षा, प्राकृतिक/सामाजिक विज्ञान, संस्कृति र सञ्चार",
+      "विश्व सम्पदा मनोनयन र सांस्कृतिक संरक्षण",
+      "अन्तर्राष्ट्रिय वैज्ञानिक सहकार्य"
     ],
-    answerIndex: 0,
-    explanation: "UNESCO promotes international peace and cooperation through education, science, and culture—not military warfare."
+    "answerIndex": 0,
+    "explanation": "युनेस्को (UNESCO) ले शिक्षा, विज्ञान, संस्कृति र सञ्चारमार्फत शान्ति तथा सहकार्य प्रवर्द्धन गर्छ; सैन्य युद्ध यसको कार्यक्षेत्र होइन।"
   },
   {
-    id: "fnd-049",
-    question: "Royal Society of London (one of the oldest continuously existing scientific academies) kun century ma establish bhayo?",
-    options: [
-      "17th century (1660)",
-      "10th century (960)",
-      "20th century (1960)",
-      "3rd century BCE"
+    "id": "fnd-049",
+    "question": "लन्डनको रोयल सोसाइटी (Royal Society of London) कुन शताब्दीमा स्थापना भएको हो?",
+    "options": [
+      "दसौँ शताब्दी (९६०)",
+      "बिसौँ शताब्दी (१९६०)",
+      "ईसापूर्व तेस्रो शताब्दी",
+      "सत्रौँ शताब्दी (१६६०)"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1660, the Royal Society played a central role in early modern experimental science."
+    "answerIndex": 3,
+    "explanation": "सन् १६६० मा स्थापित रोयल सोसाइटीले आधुनिक प्रयोगात्मक विज्ञानको विकासमा महत्त्वपूर्ण भूमिका खेल्यो।"
   },
   {
-    id: "fnd-050",
-    question: "Harvard University (oldest institution of higher learning in the United States) kun century ma establish bhayo?",
-    options: [
-      "17th century (1636)",
-      "12th century (1136)",
-      "19th century (1836)",
-      "20th century (1936)"
+    "id": "fnd-050",
+    "question": "अमेरिकाको पुरानो उच्च शिक्षा संस्था हार्वर्ड विश्वविद्यालय (Harvard University) कुन शताब्दीमा स्थापना भयो?",
+    "options": [
+      "बाह्रौँ शताब्दी (११३६)",
+      "सत्रौँ शताब्दी (१६३६)",
+      "उन्नाइसौँ शताब्दी (१८३६)",
+      "बिसौँ शताब्दी (१९३६)"
     ],
-    answerIndex: 0,
-    explanation: "Harvard was established in 1636 in Cambridge, Massachusetts."
+    "answerIndex": 1,
+    "explanation": "हार्वर्ड विश्वविद्यालय सन् १६३६ मा म्यासाचुसेट्सको क्याम्ब्रिजमा स्थापना भएको हो।"
   },
   {
-    id: "fnd-051",
-    question: "University of Bologna (widely cited as the oldest continuously operating university in the Western world) kun century ma establish bhayo?",
-    options: [
-      "Late 11th century (traditionally 1088)",
-      "18th century (1788)",
-      "20th century (1988)",
-      "2nd century BCE"
+    "id": "fnd-051",
+    "question": "पश्चिमी जगतको सबैभन्दा पुरानो निरन्तर सञ्चालित विश्वविद्यालय मानिने बोलोग्ना विश्वविद्यालय (University of Bologna) कुन शताब्दीमा स्थापना भयो?",
+    "options": [
+      "अठारौँ शताब्दी (१७८८)",
+      "बिसौँ शताब्दी (१९८८)",
+      "एघारौँ शताब्दीको अन्त्यतिर (परम्परागत रूपमा १०८८)",
+      "ईसापूर्व दोस्रो शताब्दी"
     ],
-    answerIndex: 0,
-    explanation: "The University of Bologna traces its origins to 1088 in Italy."
+    "answerIndex": 2,
+    "explanation": "इटालीको बोलोग्ना विश्वविद्यालयको ऐतिहासिक सुरुवात सन् १०८८ तिर मानिन्छ।"
   },
   {
-    id: "fnd-052",
-    question: "Nalanda Mahavihara (ancient center of higher Buddhist learning in Bihar) ko patronage/establishment ma kun dynasties/eras jorinchhan?",
-    options: [
-      "Ancient/Gupta and Pala periods in eastern India",
-      "Modern Silicon Valley tech founders",
-      "Viking explorers in Greenland",
-      "19th-century railways in Argentina"
+    "id": "fnd-052",
+    "question": "बिहारको प्राचीन बौद्ध उच्च शिक्षा केन्द्र नालन्दा महाविहार (Nalanda Mahavihara) कुन काल/राजवंशसँग जोडिन्छ?",
+    "options": [
+      "प्राचीन गुप्त तथा पाल काल (पूर्वी भारत)",
+      "आधुनिक सिलिकन भ्यालीका प्रविधि संस्थापकहरू",
+      "ग्रिनल्यान्डका भाइकिङ अन्वेषकहरू",
+      "अर्जेन्टिनाका उन्नाइसौँ शताब्दीका रेलमार्गहरू"
     ],
-    answerIndex: 0,
-    explanation: "Nalanda flourished from the Gupta period through the Pala dynasty as a renowned monastic university."
+    "answerIndex": 0,
+    "explanation": "नालन्दा गुप्त कालदेखि पाल राजवंशसम्म प्रतिष्ठित बौद्ध विश्वविद्यालयका रूपमा फस्टायो।"
   },
   {
-    id: "fnd-053",
-    question: "Bank of England (often cited as a foundational modern central bank, 1694) kun purpose le suru bhayeko thiyo?",
-    options: [
-      "Initially established as a private bank acting as banker to the English government to help finance war debt, evolving into a central bank",
-      "Founded as an airline company in 1990",
-      "Founded as a fishing cooperative in Alaska",
-      "Founded in ancient Babylon"
+    "id": "fnd-053",
+    "question": "सन् १६९४ मा स्थापित बैंक अफ इङ्ल्यान्ड (Bank of England) सुरुमा कुन उद्देश्यले बनेको थियो?",
+    "options": [
+      "सन् १९९० मा विमान सेवा कम्पनीका रूपमा",
+      "अलास्कामा माछापालन सहकारीका रूपमा",
+      "प्राचीन बेबिलोनमा",
+      "युद्ध ऋण व्यवस्थापनमा सरकारलाई सघाउने निजी बैंकका रूपमा (पछि केन्द्रीय बैंक बन्यो)"
     ],
-    answerIndex: 0,
-    explanation: "Chartered in 1694, the Bank of England became a model for modern central banking."
+    "answerIndex": 3,
+    "explanation": "सन् १६९४ को बडापत्रबाट स्थापित बैंक अफ इङ्ल्यान्ड आधुनिक केन्द्रीय बैंकिङ प्रणालीको नमुना बन्यो।"
   },
   {
-    id: "fnd-054",
-    question: "Nepal Rastra Bank (NRB — Nepal ko central bank) kun year ma establish bhayeko thiyo?",
-    options: [
-      "1956 AD (Baishakh 14, 2013 BS)",
-      "1816 AD",
-      "1768 AD",
-      "2015 AD"
+    "id": "fnd-054",
+    "question": "नेपालको केन्द्रीय बैंक नेपाल राष्ट्र बैंक (Nepal Rastra Bank) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १८१६ ई.",
+      "सन् १९५६ ई. (२०१३ वैशाख १४)",
+      "सन् १७६८ ई.",
+      "सन् २०१५ ई."
     ],
-    answerIndex: 0,
-    explanation: "Nepal Rastra Bank was established on April 26, 1956 AD (Baishakh 14, 2013 BS) under the Nepal Rastra Bank Act, 1955."
+    "answerIndex": 1,
+    "explanation": "नेपाल राष्ट्र बैंक ऐन, २०१२ बमोजिम २०१३ वैशाख १४ (सन् १९५६ अप्रिल २६) मा नेपाल राष्ट्र बैंक स्थापना भयो।"
   },
   {
-    id: "fnd-055",
-    question: "Gorkha Patra (Nepal ko oldest continuing newspaper) kun year ma establish/published bhayo?",
-    options: [
-      "1901 AD (Baishakh 24, 1958 BS, during Dev Shumsher's brief premiership)",
-      "1700 AD",
-      "1990 AD",
-      "2010 AD"
+    "id": "fnd-055",
+    "question": "नेपालको सबैभन्दा पुरानो निरन्तर प्रकाशित पत्रिका गोरखापत्र (Gorkhapatra) कुन सालमा सुरु भयो?",
+    "options": [
+      "सन् १७०० ई.",
+      "सन् १९९० ई.",
+      "सन् १९०१ ई. (१९५८ वैशाख २४, देव शमशेरको पालामा)",
+      "सन् २०१० ई."
     ],
-    answerIndex: 0,
-    explanation: "Gorkhapatra began publication in 1901 AD (1958 BS) during Prime Minister Dev Shumsher's tenure."
+    "answerIndex": 2,
+    "explanation": "प्रधानमन्त्री देव शमशेरको कार्यकालमा १९५८ वैशाख २४ (सन् १९०१) मा गोरखापत्र प्रकाशन सुरु भयो।"
   },
   {
-    id: "fnd-056",
-    question: "Prithvi Narayan Shah ko 'Divya Upadesh' (political & statecraft teachings/maxims) ma foreign policy ra national defense ko famous metaphor ma kun image use garinchha?",
-    options: [
-      "'A yam between two boulders' (describing Nepal's geopolitical position between two great powers)",
-      "'A submarine under the Atlantic Ocean'",
-      "'A desert island with zero neighbors'",
-      "'A space station orbiting Mars'"
+    "id": "fnd-056",
+    "question": "पृथ्वीनारायण शाहको 'दिव्योपदेश' मा परराष्ट्र र भू-रणनीतिक अवस्था बुझाउन कुन प्रसिद्ध बिम्ब प्रयोग गरिएको छ?",
+    "options": [
+      "'दुई ढुंगाबीचको तरुल' (A yam between two boulders)",
+      "'एटलान्टिक महासागरमुनिको पनडुब्बी'",
+      "'छिमेकीविहीन मरुभूमि टापु'",
+      "'मंगल ग्रह घुम्ने अन्तरिक्ष स्टेसन'"
     ],
-    answerIndex: 0,
-    explanation: "Prithvi Narayan Shah's Divya Upadesh famously compared Nepal to a delicate root/yam caught between two large boulders."
+    "answerIndex": 0,
+    "explanation": "दिव्योपदेशमा पृथ्वीनारायण शाहले नेपाललाई दुई ठूला शक्तिका बीचमा रहेको तरुलसँग तुलना गरेका छन्।"
   },
   {
-    id: "fnd-057",
-    question: "Bhimsen Thapa ko political career ma kun conflict/era prominent cha?",
-    options: [
-      "Rise after Rana Bahadur Shah's assassination (1806), leading Nepal during the Anglo-Nepalese War (1814–1816) and early post-Sugauli politics",
-      "Leading the 2015 Constituent Assembly",
-      "Establishing the Mongol Empire in 1206",
-      "Signing the UN Charter in 1945"
+    "id": "fnd-057",
+    "question": "भीमसेन थापाको राजनीतिक जीवन मुख्यतः कुन कालखण्ड र घटनासँग जोडिएको छ?",
+    "options": [
+      "सन् २०१५ को संविधानसभा नेतृत्व",
+      "रणबहादुर शाहको हत्या (१८०६) पछिको उदय, नेपाल-अंग्रेज युद्ध (१८१४–१८१६) र सुगौली सन्धिपछिको राजनीति",
+      "सन् १२०६ मा मंगोल साम्राज्य स्थापना",
+      "सन् १९४५ मा राष्ट्रसंघ बडापत्र हस्ताक्षर"
     ],
-    answerIndex: 0,
-    explanation: "Bhimsen Thapa served as Mukhtiyar/Prime Minister across a pivotal era including the Anglo-Nepalese War and Treaty of Sugauli."
+    "answerIndex": 1,
+    "explanation": "भीमसेन थापाले नेपाल-अंग्रेज युद्ध र सुगौली सन्धिको निर्णायक कालखण्डमा मुख्तियार/प्रधानमन्त्रीका रूपमा काम गरे।"
   },
   {
-    id: "fnd-058",
-    question: "1950–1951 political movement in Nepal (ending 104 years of Rana rule) ma King Tribhuvan ra Nepali Congress ko k role thiyo?",
-    options: [
-      "King Tribhuvan's asylum in the Indian Embassy/India and the 1950–51 armed/political movement led by Nepali Congress culminated in the Delhi Compromise and end of Rana autocracy",
-      "Established hereditary Rana rule for another 200 years",
-      "Joined the European Union in 1951",
-      "Moved Nepal's capital to Lhasa"
+    "id": "fnd-058",
+    "question": "१०४ वर्षे राणा शासन अन्त्य गर्ने सन् १९५०–१९५१ को आन्दोलनमा राजा त्रिभुवन र नेपाली कांग्रेसको भूमिका के रह्यो?",
+    "options": [
+      "राणा शासन अझै २०० वर्ष लम्बियो",
+      "नेपाल युरोपेली संघमा प्रवेश गर्‍यो",
+      "राजा त्रिभुवनको प्रस्थान र नेपाली कांग्रेसको सशस्त्र/राजनीतिक संघर्षपछि दिल्ली सम्झौता भई राणा शासन अन्त्य भयो",
+      "राजधानी ल्हासा सारियो"
     ],
-    answerIndex: 0,
-    explanation: "The 1950–1951 movement ended Rana hereditary rule and restored royal authority alongside multiparty/democratic aspirations."
+    "answerIndex": 2,
+    "explanation": "१९५०–१९५१ को जनआन्दोलन र दिल्ली सम्झौताले वंशानुगत राणा शासन अन्त्य गरी राजनीतिक परिवर्तन ल्यायो।"
   },
   {
-    id: "fnd-059",
-    question: "Sati system (widow burning) ra slavery abolition in Nepal ko historical milestones kun rulers sanga jorinchhan?",
-    options: [
-      "Chandra Shumsher (abolition of Sati in 1920 AD / 1977 BS and emancipation of slaves in the 1920s)",
-      "King Ashoka in 250 BCE",
-      "Raja Janak in Mithila",
-      "Gautama Buddha in Lumbini"
+    "id": "fnd-059",
+    "question": "नेपालमा सती प्रथा र दास प्रथा उन्मूलनका ऐतिहासिक कदम कुन शासकसँग जोडिन्छन्?",
+    "options": [
+      "ईसापूर्व २५० मा सम्राट अशोक",
+      "मिथिलाका राजा जनक",
+      "लुम्बिनीमा गौतम बुद्ध",
+      "चन्द्र शमशेर (१९२० ई. / १९७७ वि.सं. मा सती प्रथा र १९२० को दशकमा दास मुक्ति)"
     ],
-    answerIndex: 0,
-    explanation: "Prime Minister Chandra Shumsher enacted the abolition of Sati (1920 AD) and slavery emancipation measures in Nepal."
+    "answerIndex": 3,
+    "explanation": "प्रधानमन्त्री चन्द्र शमशेरको पालामा नेपालमा सती प्रथा र दास प्रथा उन्मूलन गर्ने कानुनी तथा सामाजिक कदम चालिए।"
   },
   {
-    id: "fnd-060",
-    question: "Tri-Chandra College (first college in Nepal, 1918 AD) kun Rana prime minister ko name bata establish bhayo?",
-    options: [
-      "Chandra Shumsher (named after King Tribhuvan and Chandra Shumsher)",
-      "Jung Bahadur Rana",
-      "Padma Shumsher",
-      "Mohan Shumsher"
+    "id": "fnd-060",
+    "question": "नेपालको पहिलो कलेज त्रि-चन्द्र कलेज (Tri-Chandra College, सन् १९१८) कुन राणा प्रधानमन्त्रीको नामबाट स्थापित भयो?",
+    "options": [
+      "जंगबहादुर राणा",
+      "चन्द्र शमशेर (राजा त्रिभुवन र चन्द्र शमशेरको नामबाट)",
+      "पद्म शमशेर",
+      "मोहन शमशेर"
     ],
-    answerIndex: 0,
-    explanation: "Tri-Chandra College was established in 1918 AD during Chandra Shumsher's premiership."
+    "answerIndex": 1,
+    "explanation": "सन् १९१८ ई. (१९७५ वि.सं.) मा चन्द्र शमशेरको कार्यकालमा त्रि-चन्द्र कलेज स्थापना भयो।"
   },
   {
-    id: "fnd-061",
-    question: "Darbar High School (Bhanu Secondary School at Rani Pokhari—first modern Western-style school in Nepal, 1853/1854) kasle establish gareka thiye?",
-    options: [
-      "Jung Bahadur Rana (initially for Rana family children before later opening more broadly)",
-      "King Prithvi Narayan Shah",
-      "King Mahendra",
-      "Pushpa Lal Shrestha"
+    "id": "fnd-061",
+    "question": "नेपालको पहिलो आधुनिक विद्यालय दरबार हाई स्कुल (सन् १८५३/१८५४) कसले स्थापना गरेका थिए?",
+    "options": [
+      "पृथ्वीनारायण शाह",
+      "राजा महेन्द्र",
+      "जंगबहादुर राणा",
+      "पुष्पलाल श्रेष्ठ"
     ],
-    answerIndex: 0,
-    explanation: "Jung Bahadur Rana founded Darbar High School in the mid-19th century after visiting Britain."
+    "answerIndex": 2,
+    "explanation": "बेलायत भ्रमणपछि जंगबहादुर राणाले रानीपोखरीछेउ दरबार हाई स्कुल (हाल भानु माध्यमिक विद्यालय) स्थापना गरे।"
   },
   {
-    id: "fnd-062",
-    question: "Bir Hospital (oldest hospital in Nepal, 1889/1890 AD) kasle establish gareka thiye?",
-    options: [
-      "Bir Shumsher",
-      "Bhimsen Thapa",
-      "King Birendra",
-      "King Gyanendra"
+    "id": "fnd-062",
+    "question": "नेपालको सबैभन्दा पुरानो अस्पताल वीर अस्पताल (Bir Hospital, सन् १८८९/१८९०) कसले स्थापना गरेका थिए?",
+    "options": [
+      "वीर शमशेर (Bir Shumsher)",
+      "भीमसेन थापा",
+      "राजा वीरेन्द्र",
+      "राजा ज्ञानेन्द्र"
     ],
-    answerIndex: 0,
-    explanation: "Bir Hospital was established during Prime Minister Bir Shumsher's tenure around 1889–1890 AD."
+    "answerIndex": 0,
+    "explanation": "प्रधानमन्त्री वीर शमशेरको पालामा सन् १८८९–१८९० तिर वीर अस्पताल स्थापना भएको हो।"
   },
   {
-    id: "fnd-063",
-    question: "Pharping Hydropower Station (first hydropower project in Nepal, 1911 AD / 500 kW) kasle establish/commissioned gare?",
-    options: [
-      "Chandra Shumsher era (commissioned in 1911 AD along the Pharping canal/stream)",
-      "Prithvi Narayan Shah in 1769",
-      "Maurya Empire in 200 BC",
-      "United Nations in 1945"
+    "id": "fnd-063",
+    "question": "नेपालको पहिलो जलविद्युत् आयोजना फर्पिङ जलविद्युत् (५०० किलोवाट, सन् १९११) कुन कालमा सञ्चालनमा आयो?",
+    "options": [
+      "१७६९ मा पृथ्वीनारायण शाहको पालामा",
+      "चन्द्र शमशेरको कार्यकालमा (सन् १९११ ई.)",
+      "ईसापूर्व २०० को मौर्य कालमा",
+      "सन् १९४५ को राष्ट्रसंघ कालमा"
     ],
-    answerIndex: 0,
-    explanation: "Pharping Hydropower (500 kW), commissioned in 1911 AD, was Nepal's first hydroelectric plant."
+    "answerIndex": 1,
+    "explanation": "सन् १९११ ई. (१९६८ जेठ) मा फर्पिङ जलविद्युत् केन्द्र सञ्चालनमा आएर नेपालमा जलविद्युत् सुरु भयो।"
   },
   {
-    id: "fnd-064",
-    question: "Pashupatinath Temple ko historic/traditional roots ma kun era/dynasty prominent cha (with later renovations by Malla and other rulers)?",
-    options: [
-      "Ancient/Licchavi and pre-Licchavi sacred heritage, with major architectural/temple renovations across centuries including Malla rulers",
-      "Built as a steel skyscraper in 2022",
-      "Located in southern Brazil",
-      "Founded in 1995"
+    "id": "fnd-064",
+    "question": "पशुपतिनाथ मन्दिरको ऐतिहासिक जरा कुन कालसँग जोडिन्छ, जसको जीर्णोद्धार पछि मल्ललगायत शासकहरूले गरे?",
+    "options": [
+      "सन् २०२२ मा बनेको स्टिल टावर",
+      "दक्षिणी ब्राजिलमा अवस्थित",
+      "प्राचीन लिच्छवि तथा पूर्व-लिच्छवि शैव सम्पदा",
+      "सन् १९९५ मा स्थापित"
     ],
-    answerIndex: 0,
-    explanation: "Pashupatinath is an ancient sacred site with Licchavi-era inscriptions/heritage and centuries of restoration and patronage."
+    "answerIndex": 2,
+    "explanation": "पशुपतिनाथ प्राचीन तथा लिच्छविकालीन धार्मिक सम्पदा हो, जसमा मल्लकाललगायत समयमा थुप्रै मर्मत र संरचना थपिए।"
   },
   {
-    id: "fnd-065",
-    question: "Bhaktapur ko famous 'Nyatapola Temple' (five-storey pagoda) kasle 1702 AD ma banayeka thiye?",
-    options: [
-      "King Bhupatindra Malla",
-      "King Mahendra",
-      "Jung Bahadur Rana",
-      "King Tribhuvan"
+    "id": "fnd-065",
+    "question": "भक्तपुरको प्रसिद्ध पाँचतले मन्दिर न्यातापोल (Nyatapola Temple, सन् १७०२) कसले बनाएका थिए?",
+    "options": [
+      "राजा महेन्द्र",
+      "जंगबहादुर राणा",
+      "राजा त्रिभुवन",
+      "राजा भूपतीन्द्र मल्ल (King Bhupatindra Malla)"
     ],
-    answerIndex: 0,
-    explanation: "King Bhupatindra Malla of Bhaktapur built the iconic five-storey Nyatapola Temple around 1702 AD."
+    "answerIndex": 3,
+    "explanation": "भक्तपुरका राजा भूपतीन्द्र मल्लले सन् १७०२ तिर पाँचतले न्यातापोल मन्दिर निर्माण गराए।"
   },
   {
-    id: "fnd-066",
-    question: "Lalitpur (Patan) ko 'Krishna Mandir' (shikhara-style stone temple at Patan Durbar Square, 17th century) kasle banayeka thiye?",
-    options: [
-      "King Siddhi Narasimha Malla",
-      "Prithvi Narayan Shah",
-      "Chandra Shumsher",
-      "Babur"
+    "id": "fnd-066",
+    "question": "पाटन दरबार स्क्वायरको शिखरशैलीको कृष्ण मन्दिर (Krishna Mandir, १७औँ शताब्दी) कसले बनाएका थिए?",
+    "options": [
+      "पृथ्वीनारायण शाह",
+      "राजा सिद्धिनरसिंह मल्ल (King Siddhi Narasimha Malla)",
+      "चन्द्र शमशेर",
+      "बाबर"
     ],
-    answerIndex: 0,
-    explanation: "King Siddhi Narasimha Malla built Krishna Mandir in Patan Durbar Square in the 17th century."
+    "answerIndex": 1,
+    "explanation": "ललितपुरका राजा सिद्धिनरसिंह मल्लले सत्रौँ शताब्दीमा पाटन दरबार स्क्वायरमा कृष्ण मन्दिर बनाए।"
   },
   {
-    id: "fnd-067",
-    question: "Kathmandu Durbar Square ko 'Hanuman Dhoka' palace complex ma Hanuman statue kasle rakheka thiye?",
-    options: [
-      "King Pratap Malla (17th century)",
-      "King Dipendra",
-      "Bir Shumsher",
-      "Ashoka"
+    "id": "fnd-067",
+    "question": "हनुमानढोका दरबार परिसरमा हनुमानको मूर्ति कसले स्थापना गरेका थिए?",
+    "options": [
+      "राजा दीपेन्द्र",
+      "वीर शमशेर",
+      "राजा प्रताप मल्ल (King Pratap Malla)",
+      "सम्राट अशोक"
     ],
-    answerIndex: 0,
-    explanation: "King Pratap Malla installed the Hanuman idol at the palace entrance, giving the complex the name Hanuman Dhoka."
+    "answerIndex": 2,
+    "explanation": "सत्रौँ शताब्दीमा राजा प्रताप मल्लले दरबारको मुख्य ढोकामा हनुमानको मूर्ति राखेपछि यो ठाउँ हनुमानढोका कहलियो।"
   },
   {
-    id: "fnd-068",
-    question: "Rani Pokhari (Nhu Pukhu) in central Kathmandu kasle banayeka thiye?",
-    options: [
-      "King Pratap Malla (in the 17th century)",
-      "King Gyanendra",
-      "Jung Bahadur Rana",
-      "King Mahendra"
+    "id": "fnd-068",
+    "question": "काठमाडौंको मध्यभागमा रहेको रानीपोखरी (न्हु पुखु) कसले बनाएका थिए?",
+    "options": [
+      "राजा प्रताप मल्ल (King Pratap Malla)",
+      "राजा ज्ञानेन्द्र",
+      "जंगबहादुर राणा",
+      "राजा महेन्द्र"
     ],
-    answerIndex: 0,
-    explanation: "King Pratap Malla constructed Rani Pokhari in central Kathmandu in the 17th century."
+    "answerIndex": 0,
+    "explanation": "राजा प्रताप मल्लले सत्रौँ शताब्दीमा काठमाडौंको बीचमा रानीपोखरी निर्माण गराए।"
   },
   {
-    id: "fnd-069",
-    question: "Boudhanath Stupa ra Swayambhunath Stupa ko historic tradition ma kun ancient/medieval heritage jorinchha?",
-    options: [
-      "Ancient/early-medieval Buddhist heritage of the Kathmandu Valley enriched by centuries of Newar/Himalayan Buddhist patronage and restoration",
-      "Built in 2018 by NASA",
-      "Located in central London",
-      "Ancient Greek amphitheaters"
+    "id": "fnd-069",
+    "question": "स्वयम्भूनाथ र बौद्धनाथ स्तूप कुन ऐतिहासिक तथा सांस्कृतिक परम्परासँग जोडिएका छन्?",
+    "options": [
+      "सन् २०१८ मा नासाले बनाएको",
+      "लन्डनको केन्द्रमा रहेको",
+      "काठमाडौं उपत्यकाको प्राचीन/मध्यकालीन बौद्ध तथा नेवार सम्पदा",
+      "प्राचीन ग्रिसका रंगशालाहरू"
     ],
-    answerIndex: 0,
-    explanation: "Swayambhunath and Boudhanath are landmark Buddhist stupas in Kathmandu Valley with deep historical and cultural continuity."
+    "answerIndex": 2,
+    "explanation": "स्वयम्भूनाथ र बौद्धनाथ काठमाडौं उपत्यकाका ऐतिहासिक बौद्ध स्तूप हुन्, जसको संरक्षणमा पुस्ताौँदेखि स्थानीय परम्परा जोडिएको छ।"
   },
   {
-    id: "fnd-070",
-    question: "American Declaration of Independence (1776) ko primary drafter ko hun?",
-    options: [
-      "Thomas Jefferson",
-      "George III",
-      "Napoleon",
-      "Winston Churchill"
+    "id": "fnd-070",
+    "question": "अमेरिकी स्वतन्त्रता घोषणापत्र (Declaration of Independence, सन् १७७६) का मुख्य मस्यौदाकार को हुन्?",
+    "options": [
+      "जर्ज तृतीय",
+      "थोमस जेफरसन (Thomas Jefferson)",
+      "नेपोलियन",
+      "विन्स्टन चर्चिल"
     ],
-    answerIndex: 0,
-    explanation: "Thomas Jefferson was the principal author of the 1776 US Declaration of Independence."
+    "answerIndex": 1,
+    "explanation": "थोमस जेफरसन सन् १७७६ को अमेरिकी स्वतन्त्रता घोषणापत्रका प्रमुख लेखक थिए।"
   },
   {
-    id: "fnd-071",
-    question: "French Revolution (1789) ko symbolic starting point ma kun event famous cha?",
-    options: [
-      "Storming of the Bastille in Paris (July 14, 1789)",
-      "Signing of the Magna Carta in 1215",
-      "Apollo 11 Moon landing in 1969",
-      "Battle of Waterloo in 1815"
+    "id": "fnd-071",
+    "question": "सन् १७८९ को फ्रान्सेली क्रान्ति (French Revolution) को प्रतीकात्मक सुरुवात कुन घटना मानिन्छ?",
+    "options": [
+      "म्याग्ना कार्टामा हस्ताक्षर (१२१५)",
+      "अपोलो ११ चन्द्रमा अवतरण (१९६९)",
+      "पेरिसको बास्टिल किल्लामा आक्रमण (जुलाई १४, १७८९)",
+      "वाटरलुको लडाइँ (१८१५)"
     ],
-    answerIndex: 0,
-    explanation: "The storming of the Bastille on July 14, 1789 is a landmark symbol of the French Revolution."
+    "answerIndex": 2,
+    "explanation": "जुलाई १४, १७८९ मा पेरिसको बास्टिल किल्लामा भएको आक्रमण फ्रान्सेली क्रान्तिको चर्चित प्रतीक बन्यो।"
   },
   {
-    id: "fnd-072",
-    question: "Magna Carta (1215) in England ko historical significance k ma cha?",
-    options: [
-      "Royal charter sealed by King John establishing that even the monarch is subject to law/customary rights of barons/freemen—an early milestone in constitutional/rule-of-law history",
-      "Established the Internet",
-      "Unified South America",
-      "Ended World War II"
+    "id": "fnd-072",
+    "question": "बेलायतको म्याग्ना कार्टा (Magna Carta, सन् १२१५) को ऐतिहासिक महत्त्व के हो?",
+    "options": [
+      "इन्टरनेटको स्थापना",
+      "दक्षिण अमेरिकाको एकीकरण",
+      "दोस्रो विश्वयुद्धको अन्त्य",
+      "राजा पनि कानुन र स्थापित अधिकारको अधीनमा रहने प्रारम्भिक संवैधानिक नजीर"
     ],
-    answerIndex: 0,
-    explanation: "Magna Carta (1215) became an enduring symbol of limiting arbitrary royal power under law."
+    "answerIndex": 3,
+    "explanation": "सन् १२१५ को म्याग्ना कार्टाले स्वेच्छाचारी शाही शक्तिलाई कानुनको सीमामा बाँध्ने ऐतिहासिक सन्देश दियो।"
   },
   {
-    id: "fnd-073",
-    question: "German Empire unification (1871) ma key Prussian statesman ko name dherai famous cha?",
-    options: [
-      "Otto von Bismarck",
-      "Martin Luther",
-      "Ludwig van Beethoven",
-      "Albert Einstein"
+    "id": "fnd-073",
+    "question": "सन् १८७१ को जर्मन एकीकरण (German unification) मा कुन प्रशासकीय नेताको नाम चर्चित छ?",
+    "options": [
+      "ओटो भोन बिस्मार्क (Otto von Bismarck)",
+      "मार्टिन लुथर",
+      "लुडविग भान बिथोभन",
+      "अल्बर्ट आइन्स्टाइन"
     ],
-    answerIndex: 0,
-    explanation: "Otto von Bismarck orchestrated German unification under Prussian leadership in 1871."
+    "answerIndex": 0,
+    "explanation": "ओटो भोन बिस्मार्कले प्रशाको नेतृत्वमा १८७१ मा जर्मन एकीकरणलाई पूर्णता दिए।"
   },
   {
-    id: "fnd-074",
-    question: "Italian unification ('Risorgimento') ma key political/military figures ma kun names prominent chhan?",
-    options: [
-      "Camillo di Cavour, Giuseppe Garibaldi, and Giuseppe Mazzini (under Victor Emmanuel II)",
-      "Simon Bolivar and Jose de San Martin",
-      "Nelson Mandela and Desmond Tutu",
-      "Ho Chi Minh and Mao Zedong"
+    "id": "fnd-074",
+    "question": "इटालीको एकीकरण (Risorgimento) सँग जोडिएका प्रमुख व्यक्तित्वहरू को-को हुन्?",
+    "options": [
+      "सिमोन बोलिभार र जोसे डे सान मार्टिन",
+      "क्यामिलो डि काभुर, जिउसेप्पे गारिबाल्डी र जिउसेप्पे मात्सिनी",
+      "नेल्सन मन्डेला र डेसमन्ड टुटु",
+      "हो चि मिन्ह र माओ त्सेतुङ"
     ],
-    answerIndex: 0,
-    explanation: "Figures like Cavour, Garibaldi, and Mazzini were central to 19th-century Italian unification."
+    "answerIndex": 1,
+    "explanation": "उन्नाइसौँ शताब्दीको इटालियन एकीकरणमा काभुर, गारिबाल्डी र मात्सिनीको भूमिका अग्रणी रह्यो।"
   },
   {
-    id: "fnd-075",
-    question: "South American independence movements ma 'El Libertador' bhanera chhinine leader ko hun?",
-    options: [
-      "Simón Bolívar",
-      "Hernán Cortés",
-      "Francisco Pizarro",
-      "Ferdinand Magellan"
+    "id": "fnd-075",
+    "question": "दक्षिण अमेरिकी स्वतन्त्रता आन्दोलनमा 'एल लिबर्टाडोर' (El Libertador) भनेर चिनिने नेता को हुन्?",
+    "options": [
+      "हर्नान कोर्तेस",
+      "फ्रान्सिस्को पिजारो",
+      "सिमोन बोलिभार (Simón Bolívar)",
+      "फर्डिनान्ड म्यागेलन"
     ],
-    answerIndex: 0,
-    explanation: "Simón Bolívar played a leading role in liberating several South American territories from Spanish rule."
+    "answerIndex": 2,
+    "explanation": "सिमोन बोलिभारले दक्षिण अमेरिकाका धेरै भूभागलाई औपनिवेशिक शासनबाट मुक्त गराउन नेतृत्व गरे।"
   },
   {
-    id: "fnd-076",
-    question: "Modern post-apartheid democratic South Africa (1994) ko iconic leader ko hun?",
-    options: [
-      "Nelson Mandela",
-      "Cecil Rhodes",
-      "Kwame Nkrumah",
-      "Julius Nyerere"
+    "id": "fnd-076",
+    "question": "रंगभेद अन्त्यपछि सन् १९९४ को लोकतान्त्रिक दक्षिण अफ्रिकाका चर्चित नेता को हुन्?",
+    "options": [
+      "सेसिल रोड्स",
+      "क्वामे नक्रमा",
+      "जुलियस न्येरेरे",
+      "नेल्सन मन्डेला (Nelson Mandela)"
     ],
-    answerIndex: 0,
-    explanation: "Nelson Mandela became South Africa's first Black president in democratic elections in 1994 following the end of apartheid."
+    "answerIndex": 3,
+    "explanation": "रंगभेद समाप्त भएपछि सन् १९९४ मा नेल्सन मन्डेला दक्षिण अफ्रिकाका पहिलो अश्वेत लोकतान्त्रिक राष्ट्रपति बने।"
   },
   {
-    id: "fnd-077",
-    question: "Soviet Union (USSR) 1922 ma establish bhayeko thiyo, ra 1991 ma kun process bata dissolve bhayo?",
-    options: [
-      "Dissolved in December 1991 into 15 independent post-Soviet republics (with Russia as a major successor state)",
-      "Merged into a single global empire with Brazil",
-      "Moved to the Moon",
-      "Dissolved in 1776"
+    "id": "fnd-077",
+    "question": "सन् १९२२ मा गठित सोभियत संघ (USSR) सन् १९९१ मा कसरी विघटन भयो?",
+    "options": [
+      "डिसेम्बर १९९१ मा १५ स्वतन्त्र गणतन्त्रमा विघटन भई शीतयुद्धको एक ध्रुव अन्त्य भयो",
+      "ब्राजिलसँग मिलेर एउटै साम्राज्य बन्यो",
+      "चन्द्रमामा सारियो",
+      "सन् १७७६ मा विघटन भयो"
     ],
-    answerIndex: 0,
-    explanation: "The USSR formally dissolved in late 1991, ending the Cold War geopolitical bloc."
+    "answerIndex": 0,
+    "explanation": "सन् १९९१ को अन्त्यतिर सोभियत संघ औपचारिक रूपमा विघटन भई १५ स्वतन्त्र राज्यहरू बने।"
   },
   {
-    id: "fnd-078",
-    question: "Berlin Wall (1961) ko construction kun Cold War division ko symbol thiyo, ra kun year ma khulyo/fall bhayo?",
-    options: [
-      "Divided East and West Berlin during the Cold War; fell in November 1989",
-      "Divided North and South Korea; fell in 1945",
-      "Built in 1200 BC around Rome; fell in 1999",
-      "Built across the Sahara Desert; fell in 1800"
+    "id": "fnd-078",
+    "question": "सन् १९६१ मा बनेको बर्लिन पर्खाल (Berlin Wall) कुन विभाजनको प्रतीक थियो र कहिले खुल्यो/ढल्यो?",
+    "options": [
+      "उत्तर र दक्षिण कोरिया विभाजन; १९४५ मा ढल्यो",
+      "शीतयुद्धमा पूर्वी र पश्चिमी बर्लिन विभाजन; नोभेम्बर १९८९ मा खुल्यो/ढल्यो",
+      "१२०० ईसापूर्व रोम वरिपरि बनेको; १९९९ मा ढल्यो",
+      "सहारा मरुभूमिमा बनेको; १८०० मा ढल्यो"
     ],
-    answerIndex: 0,
-    explanation: "Erected in 1961 and opened/dismantled starting in November 1989, the Berlin Wall symbolized Cold War division in Europe."
+    "answerIndex": 1,
+    "explanation": "सन् १९६१ मा निर्मित बर्लिन पर्खाल शीतयुद्धको युरोपेली विभाजनको प्रतीक थियो र नोभेम्बर १९८९ मा खुल्यो।"
   },
   {
-    id: "fnd-079",
-    question: "World Trade Organization (WTO) 1995 ma kun earlier post-WWII trade framework lai replace/institutionalize garera establish bhayo?",
-    options: [
-      "GATT (General Agreement on Tariffs and Trade)",
-      "NATO",
-      "OPEC",
-      "Interpol"
+    "id": "fnd-079",
+    "question": "विश्व व्यापार संगठन (WTO) सन् १९९५ मा कुन पुरानो व्यापार प्रणालीको जगमा स्थापित भयो?",
+    "options": [
+      "नाटो (NATO)",
+      "ओपेक (OPEC)",
+      "ग्याट (GATT — General Agreement on Tariffs and Trade)",
+      "इन्टरपोल (Interpol)"
     ],
-    answerIndex: 0,
-    explanation: "The WTO was established in 1995 following the Uruguay Round, building on the GATT trade system."
+    "answerIndex": 2,
+    "explanation": "सन् १९९५ मा ग्याट (GATT) ढाँचालाई संस्थागत रूप दिँदै विश्व व्यापार संगठन (WTO) स्थापना गरियो।"
   },
   {
-    id: "fnd-080",
-    question: "OPEC (Organization of the Petroleum Exporting Countries) 1960 ma kun core oil-producing countries bata establish bhayo?",
-    options: [
-      "Founding members Iran, Iraq, Kuwait, Saudi Arabia, and Venezuela",
-      "Nepal, Bhutan, Switzerland, and Austria",
-      "Norway, Sweden, Finland, and Denmark",
-      "Canada, Mexico, and Brazil"
+    "id": "fnd-080",
+    "question": "सन् १९६० मा ओपेक (OPEC) स्थापना गर्ने संस्थापक तेल उत्पादक देशहरू कुन-कुन हुन्?",
+    "options": [
+      "नेपाल, भुटान, स्विट्जरल्यान्ड, अस्ट्रिया",
+      "नर्वे, स्वीडेन, फिनल्यान्ड, डेनमार्क",
+      "क्यानडा, मेक्सिको, ब्राजिल",
+      "इरान, इराक, कुवेत, साउदी अरेबिया र भेनेजुएला"
     ],
-    answerIndex: 0,
-    explanation: "OPEC was founded in Baghdad in September 1960 by Iran, Iraq, Kuwait, Saudi Arabia, and Venezuela."
+    "answerIndex": 3,
+    "explanation": "सेप्टेम्बर १९६० मा बग्दादमा इरान, इराक, कुवेत, साउदी अरेबिया र भेनेजुएलाले ओपेक स्थापना गरे।"
+  },
+{
+    "id": "fnd-081",
+    "question": "सन् १९४९ मा नेटो (NATO) कुन सुरक्षा सन्दर्भमा स्थापना भएको थियो?",
+    "options": [
+      "दक्षिण एसियाली कृषि अनुसन्धान समूह",
+      "प्रारम्भिक शीतयुद्धको तनावबीच उत्तर एटलान्टिक सामूहिक प्रतिरक्षा गठबन्धन",
+      "प्राचीन समुद्री मसला संघ",
+      "अन्तर्राष्ट्रिय चेस महासंघ"
+    ],
+    "answerIndex": 1,
+    "explanation": "अप्रिल १९४९ मा उत्तर एटलान्टिक सन्धिमार्फत नेटो (North Atlantic Treaty Organization) स्थापना गरियो।"
   },
   {
-    id: "fnd-081",
-    question: "NATO (North Atlantic Treaty Organization) 1949 ma kun security context ma establish bhayo?",
-    options: [
-      "Post-WWII collective defense alliance in the North Atlantic amid early Cold War tensions",
-      "South Asian agricultural research group",
-      "Ancient maritime spice guild",
-      "International chess federation"
+    "id": "fnd-082",
+    "question": "बिम्स्टेक (BIMSTEC) मा नेपाल कुन क्षेत्रीय सम्पर्क सञ्जालसँग जोडिएको छ?",
+    "options": [
+      "आर्कटिक महासागरका देशहरू मात्र",
+      "दक्षिण अमेरिकी एन्डिज राज्यहरू मात्र",
+      "बंगालको खाडी क्षेत्र हुँदै दक्षिण र दक्षिणपूर्वी एसिया जोड्ने बहुक्षेत्रीय सहकार्य",
+      "क्यारिबियन टापु राष्ट्रहरू मात्र"
     ],
-    answerIndex: 0,
-    explanation: "NATO was established in April 1949 by the North Atlantic Treaty."
+    "answerIndex": 2,
+    "explanation": "बिम्स्टेकले बंगालको खाडी वरिपरिका दक्षिण र दक्षिणपूर्वी एसियाली सदस्य राष्ट्रहरू (नेपालसहित) बीच सहकार्य गर्छ।"
   },
   {
-    id: "fnd-082",
-    question: "BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation) ma Nepal kun regional link sanga jorinchha?",
-    options: [
-      "Bridges South Asia and Southeast Asia across the Bay of Bengal sphere (including countries like Nepal, Bangladesh, Bhutan, India, Sri Lanka, Myanmar, and Thailand)",
-      "Arctic Ocean countries only",
-      "South American Andes states only",
-      "Caribbean island states only"
+    "id": "fnd-083",
+    "question": "काठमाडौंको धरहरा (Bhimsen Tower) मूलतः उन्नाइसौँ शताब्दीमा कसले बनाएका थिए?",
+    "options": [
+      "प्रधानमन्त्री भीमसेन थापा (Bhimsen Thapa)",
+      "पृथ्वीनारायण शाह",
+      "राजा ज्ञानेन्द्र",
+      "बाबर"
     ],
-    answerIndex: 0,
-    explanation: "BIMSTEC connects members spanning South and Southeast Asia around the Bay of Bengal region, including Nepal."
+    "answerIndex": 0,
+    "explanation": "उन्नाइसौँ शताब्दीमा प्रधानमन्त्री भीमसेन थापाले मूल धरहरा निर्माण गराएका थिए।"
   },
   {
-    id: "fnd-083",
-    question: "Kathmandu ko 'Dharahara' (Bhimsen Tower) originally 19th century ma kasle banayeka thiye?",
-    options: [
-      "Prime Minister Bhimsen Thapa",
-      "King Prithvi Narayan Shah",
-      "King Gyanendra",
-      "Babur"
+    "id": "fnd-084",
+    "question": "सिंहदरबार (Singha Durbar) मूलतः कसले आफ्नो निवासका रूपमा बनाएका थिए?",
+    "options": [
+      "राजा जनक",
+      "सम्राट अशोक",
+      "जंगबहादुर राणा (१८४६ मा)",
+      "चन्द्र शमशेर (Chandra Shumsher, बीसौँ शताब्दीको सुरुतिर)"
     ],
-    answerIndex: 0,
-    explanation: "Bhimsen Thapa commissioned the original tower (Dharahara) in the 19th century."
+    "answerIndex": 3,
+    "explanation": "चन्द्र शमशेरले १९०० को दशकको सुरुतिर सिंहदरबार बनाएका थिए, जुन पछि केन्द्रीय प्रशासनको केन्द्र बन्यो।"
   },
   {
-    id: "fnd-084",
-    question: "Singha Durbar (historic seat of Nepal's central government in Kathmandu) originally kasle residence ko rup ma banayeko thiyo?",
-    options: [
-      "Chandra Shumsher (built in the early 20th century as his grand residence)",
-      "King Janak",
-      "Ashoka",
-      "Jung Bahadur Rana in 1846"
+    "id": "fnd-085",
+    "question": "काठमाडौंको अमृत साइन्स क्याम्पस (ASCOL) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १७६८ ई.",
+      "सन् १९५६/१९५७ ई. (२०१३–२०१४ वि.सं. आसपास)",
+      "सन् १८०० ई.",
+      "सन् २०२१ ई."
     ],
-    answerIndex: 0,
-    explanation: "Chandra Shumsher built Singha Durbar in the early 1900s, and it later became the central secretariat/seat of government."
+    "answerIndex": 1,
+    "explanation": "नेपालमा विज्ञान शिक्षा अघि बढाउन २०१३/२०१४ वि.सं. (सन् १९५६/१९५७) तिर अमृत साइन्स क्याम्पस स्थापना भयो।"
   },
   {
-    id: "fnd-085",
-    question: "Amrit Science Campus (ASCOL — prominent science college in Kathmandu) kun year ma establish bhayo?",
-    options: [
-      "1956/1957 AD (around 2013–2014 BS, associated with Amrit Prasad Pradhan)",
-      "1768 AD",
-      "1800 AD",
-      "2021 AD"
+    "id": "fnd-086",
+    "question": "नेपाल रेडक्रस सोसाइटी (Nepal Red Cross Society) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १८१६ ई.",
+      "सन् १७०० ई.",
+      "सन् १९६३ ई. (२०२० वि.सं.)",
+      "सन् २०१० ई."
     ],
-    answerIndex: 0,
-    explanation: "ASCOL was established in the mid-1950s (2013/2014 BS) to advance science education in Nepal."
+    "answerIndex": 2,
+    "explanation": "नेपाल रेडक्रस सोसाइटी २०२१/२०२० वि.सं. (सन् १९६३ ई.) मा स्थापना भएको हो।"
   },
   {
-    id: "fnd-086",
-    question: "Nepal Red Cross Society kun year ma establish bhayeko thiyo?",
-    options: [
-      "1963 AD (2020 BS)",
-      "1816 AD",
-      "1700 AD",
-      "2010 AD"
+    "id": "fnd-087",
+    "question": "नेपाल उद्योग वाणिज्य महासंघ (FNCCI) को संस्थागत भूमिका के हो?",
+    "options": [
+      "डोल्पाको हिमाली राष्ट्रिय निकुञ्ज",
+      "प्राचीन लिच्छविकालीन टक्सार",
+      "कीर्तिपुरको क्रिकेट रंगशाला",
+      "सन् १९६५ मा स्थापित निजी क्षेत्र र वाणिज्य-उद्योगको छाता संस्था"
     ],
-    answerIndex: 0,
-    explanation: "Nepal Red Cross Society was established in 1963 AD (2020 BS)."
+    "answerIndex": 3,
+    "explanation": "सन् १९६५ ई. मा स्थापित FNCCI नेपालको व्यवसाय तथा निजी क्षेत्रको प्रमुख प्रतिनिधि संस्था हो।"
   },
   {
-    id: "fnd-087",
-    question: "Federation of Nepalese Chambers of Commerce and Industry (FNCCI) ko institutional evolution ma kun role cha?",
-    options: [
-      "Apex national business/private-sector representative body in Nepal established in the mid-20th century (1965 AD)",
-      "A glacier national park in Dolpa",
-      "An ancient Licchavi coin mint",
-      "A cricket stadium in Kirtipur"
+    "id": "fnd-088",
+    "question": "युरोपेली अन्तरिक्ष एजेन्सी (ESA) र नासा (NASA) बीचको संस्थागत भिन्नता के हो?",
+    "options": [
+      "नासा अमेरिकी संघीय एजेन्सी (१९५८) हो भने ESA युरोपेली सदस्य राष्ट्रहरूको अन्तरसरकारी संस्था हो",
+      "दुवै नेपालका एउटै सरकारी निकाय हुन्",
+      "दुवै १६०० मा महारानी एलिजाबेथले स्थापना गरिन्",
+      "दुवैले कुनै उपग्रह वा यान प्रक्षेपण गर्दैनन्"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1965 AD, FNCCI is a major umbrella organization representing commerce and industry in Nepal."
+    "answerIndex": 0,
+    "explanation": "नासा (NASA) संयुक्त राज्य अमेरिकाको अन्तरिक्ष एजेन्सी हो भने ESA धेरै युरोपेली देश मिलेर बनेको अन्तरिक्ष संस्था हो।"
   },
   {
-    id: "fnd-088",
-    question: "European Space Agency (ESA) ra NASA ko establishment ko distinct institutional nature k ho?",
-    options: [
-      "NASA is the civilian space agency of the United States (established 1958); ESA is a multinational intergovernmental space organization of European member states",
-      "Both are identical single-country agencies of Nepal",
-      "Both were founded in 1600 by Queen Elizabeth I",
-      "Neither launches satellites or space probes"
+    "id": "fnd-089",
+    "question": "भारतीय अन्तरिक्ष अनुसन्धान संगठन (ISRO) को जग INCOSPAR (१९६२) सँग कुन वैज्ञानिकको नाम जोडिन्छ?",
+    "options": [
+      "सी. भी. रमन",
+      "विक्रम साराभाई (Vikram Sarabhai)",
+      "श्रीनिवास रामानुजन",
+      "होमी जे. भाभा"
     ],
-    answerIndex: 0,
-    explanation: "NASA is a US federal agency (created 1958), while ESA pools resources across European member states."
+    "answerIndex": 1,
+    "explanation": "विक्रम साराभाईलाई भारतीय अन्तरिक्ष कार्यक्रमका पिता मानिन्छ, जसको जग INCOSPAR बाट ISRO मा विकसित भयो।"
   },
   {
-    id: "fnd-089",
-    question: "Indian Space Research Organisation (ISRO) ko foundational institution INCOSPAR (1962) sanga kun Indian space pioneer ko name jorinchha?",
-    options: [
-      "Vikram Sarabhai",
-      "C. V. Raman",
-      "Srinivasa Ramanujan",
-      "Homi J. Bhabha (also key in nuclear science)"
+    "id": "fnd-090",
+    "question": "जेनेभा नजिकै सन् १९५४ मा स्थापित सर्न (CERN) को मुख्य उद्देश्य के हो?",
+    "options": [
+      "युरोपमा व्यावसायिक केरा खेती",
+      "विश्व फुटबलको अफसाइड नियम बनाउने",
+      "आधारभूत कण भौतिकशास्त्र (particle physics) र उच्च-ऊर्जा कोलाइडर अनुसन्धान",
+      "पनामा नहर सञ्चालन"
     ],
-    answerIndex: 0,
-    explanation: "Vikram Sarabhai is widely regarded as the father of India's space program, which grew from INCOSPAR into ISRO."
+    "answerIndex": 2,
+    "explanation": "सन् १९५४ मा स्थापित सर्न (CERN) ले लार्ज ह्याड्रन कोलाइडर (LHC) सहित कण भौतिकशास्त्रका प्रयोगशाला सञ्चालन गर्छ।"
   },
   {
-    id: "fnd-090",
-    question: "CERN (European Organization for Nuclear Research near Geneva) 1954 ma kun goal le establish garieko thiyo?",
-    options: [
-      "Multinational fundamental particle physics research and high-energy collider science",
-      "Commercial banana farming in Europe",
-      "Setting world football offside rules",
-      "Managing maritime canals in Panama"
+    "id": "fnd-091",
+    "question": "बिबिसी (BBC) सन् १९२२ मा सुरुमा कुन स्वरूपमा स्थापित भएको थियो?",
+    "options": [
+      "सन् १९९५ को टेलिभिजन सञ्जाल",
+      "सन् १८२० को रेल कम्पनी",
+      "समुद्री ढुवानी बैंक",
+      "रेडियो उत्पादकहरूको कन्सोर्टियम British Broadcasting Company Ltd. (१९२७ मा सार्वजनिक निगम बन्यो)"
     ],
-    answerIndex: 0,
-    explanation: "Established in 1954, CERN operates major particle physics facilities including the Large Hadron Collider (LHC)."
+    "answerIndex": 3,
+    "explanation": "बिबिसी १९२२ मा British Broadcasting Company का रूपमा सुरु भई १९२७ मा रोयल चार्टरमार्फत सार्वजनिक संस्था बन्यो।"
   },
   {
-    id: "fnd-091",
-    question: "BBC (British Broadcasting Corporation) originally 1922 ma kun form ma establish bhayeko thiyo?",
-    options: [
-      "British Broadcasting Company Ltd. (a consortium of radio manufacturers before becoming the public corporation in 1927)",
-      "A television network in 1995",
-      "A railway company in 1820",
-      "A maritime shipping bank"
+    "id": "fnd-092",
+    "question": "रेडियो नेपाल (Radio Nepal) कुन सालमा स्थापना भएको हो?",
+    "options": [
+      "सन् १९५१ ई. (२००७ चैत २०)",
+      "सन् १७६८ ई.",
+      "सन् १८४६ ई.",
+      "सन् २००८ ई."
     ],
-    answerIndex: 0,
-    explanation: "The BBC began in 1922 as the British Broadcasting Company before receiving its royal charter as a public corporation in 1927."
+    "answerIndex": 0,
+    "explanation": "राजनीतिक परिवर्तनको सन्दर्भमा २००७ चैत २० (सन् १९५१) मा रेडियो नेपालको प्रसारण सुरु भयो।"
   },
   {
-    id: "fnd-092",
-    question: "Radio Nepal (Nepal ko national radio broadcaster) kun year ma establish bhayeko thiyo?",
-    options: [
-      "1951 AD (Chaitra 20, 2007 BS)",
-      "1768 AD",
-      "1846 AD",
-      "2008 AD"
+    "id": "fnd-093",
+    "question": "नेपालको पहिलो टेलिभिजन नेपाल टेलिभिजन (NTV) कुन सालमा सुरु भयो?",
+    "options": [
+      "सन् १९०१ ई.",
+      "सन् १९८५ ई. (२०४१/२०४२ वि.सं.)",
+      "सन् १९५१ ई.",
+      "सन् २०१५ ई."
     ],
-    answerIndex: 0,
-    explanation: "Radio Nepal began broadcasting in 1951 AD (2007 BS) during the transformative political era of that period."
+    "answerIndex": 1,
+    "explanation": "सन् १९८५ ई. (२०४१/२०४२ वि.सं.) मा नेपाल टेलिभिजन नेपालको पहिलो टेलिभिजन च्यानलका रूपमा सुरु भयो।"
   },
   {
-    id: "fnd-093",
-    question: "Nepal Television (NTV) Nepal ko first television broadcaster kun year ma establish/launched bhayo?",
-    options: [
-      "1985 AD (2041/2042 BS)",
-      "1901 AD",
-      "1951 AD",
-      "2015 AD"
+    "id": "fnd-094",
+    "question": "फिफा (FIFA) कुन सालमा स्थापना भएको थियो?",
+    "options": [
+      "सन् १८०४",
+      "सन् १९५४",
+      "सन् १९०४ (पेरिसमा)",
+      "सन् १९९४"
     ],
-    answerIndex: 0,
-    explanation: "Nepal Television launched in 1985 AD as Nepal's first television channel."
+    "answerIndex": 2,
+    "explanation": "अन्तर्राष्ट्रिय फुटबल नियमनका लागि मे १९०४ मा पेरिसमा फिफा स्थापना भएको थियो।"
   },
   {
-    id: "fnd-094",
-    question: "FIFA (Federation Internationale de Football Association) kun year ma establish bhayeko thiyo?",
-    options: [
-      "1904 (in Paris)",
-      "1804",
-      "1954",
-      "1994"
+    "id": "fnd-095",
+    "question": "अन्तर्राष्ट्रिय क्रिकेट परिषद (ICC) को प्रारम्भिक रूप Imperial Cricket Conference (१९०९) कुन देशहरूले सुरु गरे?",
+    "options": [
+      "नेपाल, भुटान र माल्दिभ्स",
+      "ब्राजिल, अर्जेन्टिना र चिली",
+      "नर्वे, स्वीडेन र फिनल्यान्ड",
+      "इङ्ल्यान्ड, अस्ट्रेलिया र दक्षिण अफ्रिका"
     ],
-    answerIndex: 0,
-    explanation: "FIFA was founded in Paris in May 1904 to govern international association football."
+    "answerIndex": 3,
+    "explanation": "सन् १९०९ मा इङ्ल्यान्ड, अस्ट्रेलिया र दक्षिण अफ्रिकाले Imperial Cricket Conference सुरु गरे, जुन पछि विश्वव्यापी ICC बन्यो।"
   },
   {
-    id: "fnd-095",
-    question: "ICC (International Cricket Council) ko early founding roots (Imperial Cricket Conference, 1909) kun countries bata suru bhayeko thiyo?",
-    options: [
-      "Initially founded in 1909 by England, Australia, and South Africa (later evolving into the global ICC)",
-      "Nepal, Bhutan, and Maldives",
-      "Brazil, Argentina, and Chile",
-      "Norway, Sweden, and Finland"
+    "id": "fnd-096",
+    "question": "अमेरिकी नेसनल एकेडेमी अफ साइन्सेज (National Academy of Sciences) सन् १८६३ मा कसको पालामा स्थापित भयो?",
+    "options": [
+      "राष्ट्रपति अब्राहम लिंकन (Abraham Lincoln)",
+      "क्रिस्टोफर कोलम्बस (१४९२)",
+      "टोकियोमा १९९९ मा",
+      "लन्डनमा १७०० मा"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1909 as the Imperial Cricket Conference by England, Australia, and South Africa, the ICC later expanded to govern global cricket."
+    "answerIndex": 0,
+    "explanation": "अमेरिकी गृहयुद्धका क्रममा सन् १८६३ मा राष्ट्रपति अब्राहम लिंकनले नेसनल एकेडेमी अफ साइन्सेज गठनको कानुनमा हस्ताक्षर गरे।"
   },
   {
-    id: "fnd-096",
-    question: "National Academy of Sciences (USA) 1863 ma kun leader/era ma establish bhayeko thiyo?",
-    options: [
-      "Signed into law by President Abraham Lincoln during the American Civil War",
-      "Founded in 1492 by Christopher Columbus",
-      "Founded in 1999 in Tokyo",
-      "Founded in 1700 in London"
+    "id": "fnd-097",
+    "question": "फ्रेन्च एकेडेमी अफ साइन्सेज (Académie des sciences) सन् १६६६ मा कसको पालामा स्थापना भयो?",
+    "options": [
+      "नेपोलियन तृतीय (१८९९)",
+      "लुई चौधौँ (Louis XIV) र मन्त्री कोलबर्ट (Colbert)",
+      "शार्लेमेन (८००)",
+      "जुलियस सिजर (४४ ईसापूर्व)"
     ],
-    answerIndex: 0,
-    explanation: "President Abraham Lincoln signed the act incorporating the US National Academy of Sciences in 1863."
+    "answerIndex": 1,
+    "explanation": "सन् १६६६ मा लुई चौधौँ र मन्त्री जीन-ब्याप्टिस्ट कोलबर्टको पहलमा यो विज्ञान प्रतिष्ठान स्थापना भयो।"
   },
   {
-    id: "fnd-097",
-    question: "French Academy of Sciences ('Academie des sciences') 1666 ma kun French minister/king era ma establish bhayo?",
-    options: [
-      "Louis XIV and his minister Jean-Baptiste Colbert",
-      "Napoleon III in 1899",
-      "Charlemagne in 800",
-      "Julius Caesar in 44 BC"
+    "id": "fnd-098",
+    "question": "भानुभक्त आचार्यले रामायणलाई नेपालीमा अनुवाद गर्दा नेपाली साहित्यमा कस्तो प्रभाव पर्‍यो?",
+    "options": [
+      "बाफ इन्जिन आविष्कार भयो",
+      "संयुक्त राष्ट्रसंघ बन्यो",
+      "नेपाली भाषामा साहित्यलाई जनस्तरमा लोकप्रिय बनाई 'आदिकवि' को पहिचान स्थापित गर्‍यो",
+      "युरेनस ग्रह पत्ता लाग्यो"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1666 under Louis XIV and Colbert, it became a major scientific institution."
+    "answerIndex": 2,
+    "explanation": "भानुभक्त आचार्यको रामायण अनुवादले नेपाली साहित्यको विकास र लोकप्रियतामा ऐतिहासिक जग बसाल्यो।"
   },
   {
-    id: "fnd-098",
-    question: "Bhanubhakta Acharya ko 'Ramayana' translation into Nepali ko cultural/literary founding significance k ma cha?",
-    options: [
-      "Helped popularize and standardize accessible Nepali literary expression across hill/mountain communities and earned him the honorific 'Adikavi'",
-      "Invented the steam locomotive",
-      "Founded the United Nations",
-      "Discovered Uranus"
+    "id": "fnd-099",
+    "question": "मदन पुरस्कार (Madan Puraskar) कुन गुठी/कालसँग जोडिएको छ?",
+    "options": [
+      "१७६८ मा पृथ्वीनारायण शाहद्वारा",
+      "१८१६ को सुगौली सन्धिद्वारा",
+      "सन् २०२२ मा",
+      "मदन पुरस्कार गुठी (२०१२ वि.सं. / १९५५ ई. आसपास)"
     ],
-    answerIndex: 0,
-    explanation: "Bhanubhakta Acharya's rendering of the Ramayana into Nepali is a foundational milestone in Nepali literature."
+    "answerIndex": 3,
+    "explanation": "नेपाली साहित्यका कृति पुरस्कृत गर्न २०१२ वि.सं. (सन् १९५५ तिर) मदन पुरस्कार गुठी स्थापना भयो।"
   },
   {
-    id: "fnd-099",
-    question: "Madan Puraskar (one of Nepal's most prestigious literary awards) kun year/trust bata establish bhayo?",
-    options: [
-      "Established in the mid-1950s (around 1955/2012 BS) via Madan Puraskar Guthi (named after Rani Jagadamba / Madan Shumsher)",
-      "Established in 1768 by Prithvi Narayan Shah",
-      "Established in 1816 by Sugauli Treaty",
-      "Established in 2022"
+    "id": "fnd-100",
+    "question": "सगरमाथा राष्ट्रिय निकुञ्ज (१९७६) र लुम्बिनी (१९९७) जस्ता युनेस्को विश्व सम्पदा सूचीकरणले के देखाउँछ?",
+    "options": [
+      "नेपालका विशिष्ट प्राकृतिक र सांस्कृतिक सम्पदाको अन्तर्राष्ट्रिय पहिचान र संरक्षण",
+      "सबै सम्पदा सपिङ मलमा रूपान्तरण",
+      "संरक्षण नियम खारेजी",
+      "सम्पदा नेपालबाहिर सार्ने काम"
     ],
-    answerIndex: 0,
-    explanation: "Madan Puraskar Guthi was established in the mid-1950s (2012 BS) to recognize notable works in Nepali literature."
+    "answerIndex": 0,
+    "explanation": "युनेस्को विश्व सम्पदा सूचीकरणले विश्वव्यापी महत्त्वका प्राकृतिक तथा सांस्कृतिक स्थलको पहिचान र संरक्षणलाई जोड दिन्छ।"
   },
   {
-    id: "fnd-100",
-    question: "Sagarmatha National Park (1976) ra Lumbini (1997) jasta Nepal ka UNESCO World Heritage sites ko establishment/inscription le k highlight garchha?",
-    options: [
-      "International recognition of Nepal's outstanding natural (e.g., Sagarmatha, Chitwan) and cultural (e.g., Kathmandu Valley monuments, Lumbini) heritage",
-      "Conversion of all heritage sites into private shopping malls",
-      "Removal of all conservation rules",
-      "Moving all monuments out of Nepal"
+    "id": "fnd-101",
+    "question": "लिच्छवि शासनकालमा अंशुवर्मा कुन उपाधि र भूमिकासँग जोडिनुहुन्छ?",
+    "options": [
+      "राणा प्रधानमन्त्री",
+      "महासामन्त तथा प्रभावशाली शासक",
+      "मुगल सम्राट",
+      "भिएतनामी नेता"
     ],
-    answerIndex: 0,
-    explanation: "UNESCO World Heritage status highlights globally significant cultural and natural sites and supports heritage protection and stewardship."
+    "answerIndex": 1,
+    "explanation": "लिच्छवि कालमा अंशुवर्मा महासामन्तका रूपमा उदय भई शासन व्यवस्थामा प्रभावशाली बने।"
+  },
+  {
+    "id": "fnd-102",
+    "question": "सिम्रौनगढमा कर्णाट वंश (Karnat dynasty) को स्थापना कसले गरेका थिए?",
+    "options": [
+      "अंशुवर्मा",
+      "जयस्थिति मल्ल",
+      "नान्यदेव (Nanyadeva)",
+      "भीमसेन थापा"
+    ],
+    "answerIndex": 2,
+    "explanation": "सन् १०९७ तिर नान्यदेवले सिम्रौनगढमा कर्णाट वंशको शासन स्थापना गरे।"
+  },
+  {
+    "id": "fnd-103",
+    "question": "नेपाल संवत् (Nepal Sambat) को सुरुवात कुन इस्वीसँग जोडिन्छ?",
+    "options": [
+      "१९४५ AD",
+      "१९८५ AD",
+      "५७ BCE",
+      "८७९ CE (राघवदेव काल)"
+    ],
+    "answerIndex": 3,
+    "explanation": "परम्परागत रूपमा ८७९ CE तिर राजा राघवदेवसँग जोडेर नेपाल संवत् सुरु भएको मानिन्छ।"
+  },
+  {
+    "id": "fnd-104",
+    "question": "यक्ष मल्लको शासनपछि काठमाडौँ उपत्यका मुख्यतः कुन तीन राज्यमा विभाजित भयो?",
+    "options": [
+      "कान्तिपुर, पाटन (ललितपुर) र भक्तपुर",
+      "गोरखा, जुम्ला र पाल्पा",
+      "डोटी, बैतडी र डडेलधुरा",
+      "मोरङ, सुनसरी र झापा"
+    ],
+    "answerIndex": 0,
+    "explanation": "यक्ष मल्लको कालपछि उपत्यका कान्तिपुर, ललितपुर र भक्तपुर गरी तीन मल्ल राज्यमा बाँडियो।"
+  },
+  {
+    "id": "fnd-105",
+    "question": "गोरखामा न्याय र थिति सुधारका लागि ('न्याय नपाए गोरखा जानू') को चिनिन्छन्?",
+    "options": [
+      "जंगबहादुर राणा",
+      "राम शाह (Ram Shah)",
+      "चन्द्र शमशेर",
+      "पृथ्वी वीरविक्रम शाह"
+    ],
+    "answerIndex": 1,
+    "explanation": "सत्रौँ शताब्दीको सुरुतिर गोरखाका राजा राम शाह न्याय र सामाजिक थिति सुधारका लागि प्रख्यात छन्।"
+  },
+  {
+    "id": "fnd-106",
+    "question": "नेपाल प्रजा परिषद् को स्थापना र प्रारम्भिक गतिविधिमा को अग्रणी थिए?",
+    "options": [
+      "पद्मशमशेर",
+      "जंगबहादुर राणा",
+      "टंकप्रसाद आचार्य (Tanka Prasad Acharya)",
+      "बलभद्र कुँवर"
+    ],
+    "answerIndex": 2,
+    "explanation": "१९९३ वि.सं. (सन् १९३६) तिर स्थापित नेपाल प्रजा परिषद्सँग टंकप्रसाद आचार्य जोडिनुहुन्छ।"
+  },
+  {
+    "id": "fnd-107",
+    "question": "नेपाल सरकारको वैधानिक कानुन २००४ कसले जारी गरेका थिए?",
+    "options": [
+      "मोहन शमशेर",
+      "राजा त्रिभुवन",
+      "राजा महेन्द्र",
+      "पद्मशमशेर राणा (Padma Shumsher)"
+    ],
+    "answerIndex": 3,
+    "explanation": "राणा प्रधानमन्त्री पद्मशमशेरले २००४ सालमा नेपाल सरकारको वैधानिक कानुन घोषणा गरेका थिए।"
+  },
+  {
+    "id": "fnd-108",
+    "question": "नेपालमा सर्वोच्च अदालत (Supreme Court) को औपचारिक स्थापना कुन वि.सं. मा भयो?",
+    "options": [
+      "२०१३ वि.सं. (जेठ ८)",
+      "१९०० वि.सं.",
+      "२०७२ वि.सं.",
+      "१९७५ वि.सं."
+    ],
+    "answerIndex": 0,
+    "explanation": "नेपालको सर्वोच्च अदालत २०१३ साल जेठ ८ गते औपचारिक रूपमा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-109",
+    "question": "नेपाल बार एसोसिएसन (Nepal Bar Association) को स्थापना कहिले भएको थियो?",
+    "options": [
+      "२०४६ वि.सं.",
+      "२०१३ वि.सं. पौष ७",
+      "२०६५ वि.सं.",
+      "१९९० वि.सं."
+    ],
+    "answerIndex": 1,
+    "explanation": "२०१३ पौष ७ मा देवनाथ प्रसाद वर्माको नेतृत्वमा नेपाल बार एसोसिएसन स्थापना भयो।"
+  },
+  {
+    "id": "fnd-110",
+    "question": "त्रिभुवन विश्वविद्यालय (Tribhuvan University) कुन सालमा स्थापित भयो?",
+    "options": [
+      "२०४६ वि.सं.",
+      "१९७५ वि.सं.",
+      "२०१६ वि.सं. (१९५९ AD)",
+      "२००७ वि.सं."
+    ],
+    "answerIndex": 2,
+    "explanation": "२०१६ साल असार १२ गते (सन् १९५९) त्रिभुवन विश्वविद्यालय स्थापना भएको हो।"
+  },
+
+  {
+    "id": "fnd-111",
+    "question": "संयुक्त राष्ट्रसङ्घ (United Nations — UN) को स्थापना कहिले भयो?",
+    "options": [
+      "८ डिसेम्बर १९८५",
+      "२४ अक्टोबर १९४५",
+      "१ जनवरी १९९५",
+      "४ अप्रिल १९४९"
+    ],
+    "answerIndex": 1,
+    "explanation": "दोस्रो विश्वयुद्धपछि २४ अक्टोबर १९४५ मा संयुक्त राष्ट्रसङ्घ (United Nations) स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-112",
+    "question": "नेपाल संयुक्त राष्ट्रसङ्घ (UN) को सदस्य कहिले बन्यो?",
+    "options": [
+      "अक्टोबर १९४५",
+      "जनवरी १९९५",
+      "डिसेम्बर १९५५",
+      "अगस्ट १९६७"
+    ],
+    "answerIndex": 2,
+    "explanation": "नेपाल सन् १९५५ डिसेम्बरमा संयुक्त राष्ट्रसङ्घ (UN) को सदस्य बनेको हो।"
+  },
+  {
+    "id": "fnd-113",
+    "question": "सार्क (SAARC) को स्थापना कहिले भएको थियो?",
+    "options": [
+      "२४ अक्टोबर १९४५",
+      "८ अगस्ट १९६७",
+      "१७ फेब्रुअरी १८६३",
+      "८ डिसेम्बर १९८५"
+    ],
+    "answerIndex": 3,
+    "explanation": "South Asian Association for Regional Cooperation (SAARC) ८ डिसेम्बर १९८५ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-114",
+    "question": "आसियान (ASEAN) को स्थापना कहिले भयो?",
+    "options": [
+      "८ अगस्ट १९६७",
+      "२४ अक्टोबर १९४५",
+      "१ जनवरी १९९५",
+      "१८९४"
+    ],
+    "answerIndex": 0,
+    "explanation": "Association of Southeast Asian Nations (ASEAN) ८ अगस्ट १९६७ मा स्थापित भएको हो।"
+  },
+  {
+    "id": "fnd-115",
+    "question": "विश्व स्वास्थ्य सङ्गठन (WHO) को स्थापना कहिले भयो?",
+    "options": [
+      "११ डिसेम्बर १९४६",
+      "७ अप्रिल १९४८",
+      "२९ जुलाई १९५७",
+      "१६ नोभेम्बर १९४५"
+    ],
+    "answerIndex": 1,
+    "explanation": "World Health Organization (WHO) ७ अप्रिल १९४८ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-116",
+    "question": "युनेस्को (UNESCO) को स्थापना कहिले भएको थियो?",
+    "options": [
+      "८ डिसेम्बर १९८५",
+      "१ जनवरी १९९५",
+      "१६ नोभेम्बर १९४५",
+      "४ अप्रिल १९४९"
+    ],
+    "answerIndex": 2,
+    "explanation": "UNESCO १६ नोभेम्बर १९४५ मा स्थापना भएको संयुक्त राष्ट्रसङ्घको विशिष्टीकृत संस्था हो।"
+  },
+  {
+    "id": "fnd-117",
+    "question": "युनिसेफ (UNICEF) कहिले स्थापना भयो?",
+    "options": [
+      "२४ अक्टोबर १९४५",
+      "७ अप्रिल १९४८",
+      "१९६७",
+      "११ डिसेम्बर १९४६"
+    ],
+    "answerIndex": 3,
+    "explanation": "UNICEF ११ डिसेम्बर १९४६ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-118",
+    "question": "विश्व व्यापार सङ्गठन (WTO) कहिले स्थापना भयो?",
+    "options": [
+      "१ जनवरी १९९५",
+      "२४ अक्टोबर १९४५",
+      "१९४४",
+      "१९६१"
+    ],
+    "answerIndex": 0,
+    "explanation": "World Trade Organization (WTO) १ जनवरी १९९५ मा लागू भई स्थापना भयो।"
+  },
+  {
+    "id": "fnd-119",
+    "question": "अन्तर्राष्ट्रिय मुद्रा कोष (IMF) र विश्व बैंक कुन सम्मेलनसँग जोडिन्छन्?",
+    "options": [
+      "सार्क बडापत्र",
+      "ब्रेटन वुड्स (Bretton Woods, १९४४)",
+      "म्याग्ना कार्टा",
+      "पेरिस सम्झौता"
+    ],
+    "answerIndex": 1,
+    "explanation: "IMF र World Bank सन् १९४४ को Bretton Woods प्रणालीसँग जोडिएका संस्था हुन्।"
+  },
+  {
+    "id": "fnd-120",
+    "question": "नाटो (NATO) को स्थापना कहिले भयो?",
+    "options": [
+      "८ डिसेम्बर १९८५",
+      "१ जनवरी १९९५",
+      "४ अप्रिल १९४९",
+      "१८६३"
+    ],
+    "answerIndex": 2,
+    "explanation: "North Atlantic Treaty Organization (NATO) ४ अप्रिल १९४९ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-121",
+    "question": "अन्तर्राष्ट्रिय ओलम्पिक समिति (IOC) को स्थापना कुन वर्ष भयो?",
+    "options": [
+      "१९४५",
+      "१९८५",
+      "१९०९",
+      "१८९४"
+    ],
+    "answerIndex": 3,
+    "explanation: "International Olympic Committee (IOC) २३ जुन १८९४ मा स्थापना भएको थियो।"
+  },
+  {
+    "id": "fnd-122",
+    "question": "फिफा (FIFA) को स्थापना कहिले भएको थियो?",
+    "options": [
+      "२१ मे १९०४",
+      "१८९४",
+      "१९४८",
+      "१९८५"
+    ],
+    "answerIndex": 0,
+    "explanation: "Fédération Internationale de Football Association (FIFA) २१ मे १९०४ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-123",
+    "question": "अन्तर्राष्ट्रिय क्रिकेट परिषद् (ICC) को स्थापना कहिले भएको मानिन्छ?",
+    "options": [
+      "२४ अक्टोबर १९४५",
+      "१५ जुन १९०९",
+      "८ अगस्ट १९६७",
+      "१९९५"
+    ],
+    "answerIndex": 1,
+    "explanation: "International Cricket Council (ICC) १५ जुन १९०९ मा स्थापित भएको अभिलेख छ।"
+  },
+  {
+    "id": "fnd-124",
+    "question": "रेडक्रसको अन्तर्राष्ट्रिय समिति (ICRC) को स्थापना कहिले भयो?",
+    "options": [
+      "२४ अक्टोबर १९४५",
+      "१ जनवरी १९९५",
+      "१७ फेब्रुअरी १८६३",
+      "१९८५"
+    ],
+    "answerIndex": 2,
+    "explanation: "International Committee of the Red Cross (ICRC) १७ फेब्रुअरी १८६३ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-125",
+    "question": "अन्तर्राष्ट्रिय श्रम सङ्गठन (ILO) को स्थापना कहिले भयो?",
+    "options": [
+      "१ जनवरी १९९५",
+      "१९८५",
+      "१९६७",
+      "२९ अक्टोबर १९१९"
+    ],
+    "answerIndex": 3,
+    "explanation: "International Labour Organisation (ILO) सन् १९१९ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-126",
+    "question": "ओपेक (OPEC) को स्थापना कहिले भएको थियो?",
+    "options": [
+      "सेप्टेम्बर १९६०",
+      "१९४५",
+      "१९९५",
+      "१९०४"
+    ],
+    "answerIndex": 0,
+    "explanation: "Organization of the Petroleum Exporting Countries (OPEC) सेप्टेम्बर १९६० मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-127",
+    "question": "अन्तर्राष्ट्रिय आणविक ऊर्जा एजेन्सी (IAEA) कहिले स्थापना भयो?",
+    "options": [
+      "१८६३",
+      "२९ जुलाई १९५७",
+      "१९०९",
+      "१९९५"
+    ],
+    "answerIndex": 1,
+    "explanation: "International Atomic Energy Agency (IAEA) २९ जुलाई १९५७ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-128",
+    "question": "एसियाली विकास बैंक (ADB) कहिले स्थापना भएको थियो?",
+    "options": [
+      "२४ अक्टोबर १९४५",
+      "८ डिसेम्बर १९८५",
+      "१९ डिसेम्बर १९६६",
+      "१८९४"
+    ],
+    "answerIndex": 2,
+    "explanation: "Asian Development Bank (ADB) १९ डिसेम्बर १९६६ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-129",
+    "question": "अन्तर्राष्ट्रिय न्यायालय (ICJ) को चार्टर सन्दर्भ कुन वर्षसँग जोडिन्छ?",
+    "options": [
+      "१९०४",
+      "१९८५",
+      "२००४",
+      "१९४५"
+    ],
+    "answerIndex": 3,
+    "explanation: "International Court of Justice (ICJ) संयुक्त राष्ट्रसङ्घ चार्टर (१९४५) सँग जोडिएको प्रमुख न्यायिक अङ्ग हो।"
+  },
+  {
+    "id": "fnd-130",
+    "question": "नेपालले विश्व व्यापार सङ्गठन (WTO) को सदस्यता कहिले प्राप्त गर्‍यो?",
+    "options": [
+      "२३ अप्रिल २००४",
+      "२४ अक्टोबर १९४५",
+      "८ डिसेम्बर १९८५",
+      "१९४८"
+    ],
+    "answerIndex": 0,
+    "explanation: "नेपाल २३ अप्रिल २००४ मा World Trade Organization (WTO) को सदस्य बनेको हो।"
+  },
+  {
+    "id": "fnd-131",
+    "question": "असंलग्न आन्दोलन (NAM) को ऐतिहासिक सुरुवात कुन वर्षसँग जोडिन्छ?",
+    "options": [
+      "१९०४",
+      "१९६१",
+      "१९९५",
+      "१८६३"
+    ],
+    "answerIndex": 1,
+    "explanation: "Non-Aligned Movement (NAM) सन् १९६१ सँग जोडिएको प्रमुख कूटनीतिक आन्दोलन हो।"
+  },
+  {
+    "id": "fnd-132",
+    "question": "खाद्य तथा कृषि सङ्गठन (FAO) कहिले स्थापना भयो?",
+    "options": [
+      "८ डिसेम्बर १९८५",
+      "१९६७",
+      "१६ अक्टोबर १९४५",
+      "१९९५"
+    ],
+    "answerIndex": 2,
+    "explanation: "Food and Agriculture Organization (FAO) १६ अक्टोबर १९४५ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-133",
+    "question": "विश्व मौसम विज्ञान सङ्गठन (WMO) कहिले स्थापना भयो?",
+    "options": [
+      "१९०४",
+      "१९८५",
+      "२००४",
+      "२३ मार्च १९५०"
+    ],
+    "answerIndex": 3,
+    "explanation: "World Meteorological Organization (WMO) २३ मार्च १९५० मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-134",
+    "question": "विश्व बौद्धिक सम्पत्ति सङ्गठन (WIPO) कहिले स्थापना भयो?",
+    "options": [
+      "१४ जुलाई १९६७",
+      "१९४५",
+      "१९८५",
+      "१९०४"
+    ],
+    "answerIndex": 0,
+    "explanation: "World Intellectual Property Organization (WIPO) १४ जुलाई १९६७ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-135",
+    "question": "एपेक (APEC) को स्थापना कुन वर्ष भएको थियो?",
+    "options": [
+      "१९४५",
+      "१९८९",
+      "१९०४",
+      "१९६०"
+    ],
+    "answerIndex": 1,
+    "explanation: "Asia-Pacific Economic Cooperation (APEC) नोभेम्बर १९८९ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-136",
+    "question": "न्यू डेभलपमेन्ट बैंक (NDB) कहिले स्थापना भएको थियो?",
+    "options": [
+      "१९४५",
+      "१९६७",
+      "१५ जुलाई २०१४",
+      "१९८५"
+    ],
+    "answerIndex": 2,
+    "explanation: "New Development Bank (NDB) १५ जुलाई २०१४ मा स्थापित भएको हो।"
+  },
+  {
+    "id": "fnd-137",
+    "question": "एसियाली पूर्वाधार लगानी बैंक (AIIB) कहिले स्थापना भयो?",
+    "options": [
+      "१९४५",
+      "१९६७",
+      "१९८५",
+      "१६ जनवरी २०१६"
+    ],
+    "answerIndex": 3,
+    "explanation: "Asian Infrastructure Investment Bank (AIIB) १६ जनवरी २०१६ मा स्थापित भएको हो।"
+  },
+  {
+    "id": "fnd-138",
+    "question": "रासायनिक हतियार निषेध सङ्गठन (OPCW) कहिले स्थापना भयो?",
+    "options": [
+      "२९ अप्रिल १९९७",
+      "१९४५",
+      "१९०९",
+      "१९६०"
+    ],
+    "answerIndex": 0,
+    "explanation: "Organisation for the Prohibition of Chemical Weapons (OPCW) २९ अप्रिल १९९७ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-139",
+    "question": "विश्व वन्यजन्तु कोष (WWF) कहिले स्थापना भएको थियो?",
+    "options": [
+      "१९४५",
+      "२९ अप्रिल १९६१",
+      "१९९५",
+      "१९०४"
+    ],
+    "answerIndex": 1,
+    "explanation: "World Wide Fund for Nature (WWF) २९ अप्रिल १९६१ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-140",
+    "question": "विश्व आर्थिक मञ्च (WEF) कहिले स्थापना भयो?",
+    "options": [
+      "१९४५",
+      "१९८५",
+      "जनवरी १९७१",
+      "१९०४"
+    ],
+    "answerIndex": 2,
+    "explanation: "World Economic Forum (WEF) जनवरी १९७१ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-141",
+    "question": "संयुक्त राष्ट्रसङ्घ जनसङ्ख्या कोष (UNFPA) कहिले स्थापना भयो?",
+    "options": [
+      "१९४५",
+      "१९८५",
+      "१९०४",
+      "१९६९"
+    ],
+    "answerIndex": 3,
+    "explanation: "United Nations Population Fund (UNFPA) सन् १९६९ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-142",
+    "question": "यूरोपीय सङ्घ (EU) को साझा मुद्रा कुन हो जुन धेरै सदस्य राष्ट्रले प्रयोग गर्छन्?",
+    "options": [
+      "युरो (Euro)",
+      "रुपैयाँ",
+      "येन",
+      "पेसो"
+    ],
+    "answerIndex": 0,
+    "explanation: "European Union का धेरै सदस्य राष्ट्रहरूले साझा मुद्रा Euro प्रयोग गर्छन्।"
+  },
+  {
+    "id": "fnd-143",
+    "question": "बिमस्टेक (BIMSTEC) को स्थापना कुन वर्ष भएको थियो?",
+    "options": [
+      "१९४५",
+      "१९९७",
+      "१९०४",
+      "१९६०"
+    ],
+    "answerIndex": 1,
+    "explanation: "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) सन् १९९७ मा स्थापित भयो।"
+  },
+  {
+    "id": "fnd-144",
+    "question": "सार्क सचिवालय (SAARC Secretariat) कहाँ अवस्थित छ?",
+    "options": [
+      "जेनेभा",
+      "पेरिस",
+      "काठमाडौँ, नेपाल",
+      "वासिङ्टन डीसी"
+    ],
+    "answerIndex": 2,
+    "explanation: "SAARC को सचिवालय नेपालको राजधानी काठमाडौँ (Kathmandu) मा छ।"
+  },
+  {
+    "id": "fnd-145",
+    "question": "आसियान (ASEAN) को सचिवालय/मुख्यालय सामान्यतः कहाँ तोकिन्छ?",
+    "options": [
+      "काठमाडौँ",
+      "लन्डन",
+      "ब्रसेल्स",
+      "जाकार्ता, इन्डोनेसिया"
+    ],
+    "answerIndex": 3,
+    "explanation: "ASEAN इन्डोनेसियाको जाकार्ता (Jakarta) सँग जोडिन्छ।"
+  },
+  {
+    "id": "fnd-146",
+    "question": "नेपालमा 'जनआन्दोलन भाग-२' (2062/63) कति दिनसम्म चलेको थियो?",
+    "options": [
+      "२२ चैत २०६२ देखि ११ वैशाख २०६३",
+      "१ वैशाख मात्र",
+      "१० दिन मात्र",
+      "१०० वर्ष"
+    ],
+    "answerIndex": 0,
+    "explanation: "जनआन्दोलन भाग-२ २२ चैत २०६२ देखि ११ वैशाख २०६३ सम्म चल्यो।"
+  },
+  {
+    "id": "fnd-147",
+    "question": "नेपालमा 'लोकतन्त्र दिवस' कुन तिथिसँग जोडिन्छ?",
+    "options": [
+      "माघ १६",
+      "वैशाख ११",
+      "फागुन ७",
+      "असोज ३"
+    ],
+    "answerIndex": 1,
+    "explanation: "नेपालमा वैशाख ११ लाई लोकतन्त्र दिवसका रूपमा स्मरण गरिन्छ।"
+  },
+  {
+    "id": "fnd-148",
+    "question": "नेपालमा 'गणतन्त्र दिवस' कहिले मनाइन्छ?",
+    "options": [
+      "वैशाख ११",
+      "फागुन ७",
+      "जेठ १५",
+      "माघ १६"
+    ],
+    "answerIndex": 2,
+    "explanation: "नेपाल गणतन्त्र घोषणा भएको ऐतिहासिक दिन जेठ १५ लाई गणतन्त्र दिवस मानिन्छ।"
+  },
+  {
+    "id": "fnd-149",
+    "question": "नेपालमा 'संविधान दिवस' कुन दिन मनाइन्छ?",
+    "options": [
+      "जेठ १५",
+      "वैशाख ११",
+      "फागुन ७",
+      "असोज ३"
+    ],
+    "answerIndex": 3,
+    "explanation: "नेपालको वर्तमान संविधान जारी भएको दिन असोज ३ लाई संविधान दिवस मानिन्छ।"
+  },
+  {
+    "id": "fnd-150",
+    "question": "नेपालका प्रथम राष्ट्रपति को हुनुहुन्थ्यो?",
+    "options": [
+      "डा. रामवरण यादव",
+      "बीपी कोइराला",
+      "टङ्कप्रसाद आचार्य",
+      "जङ्गबहादुर राणा"
+    ],
+    "answerIndex": 0,
+    "explanation: "सङ्घीय लोकतान्त्रिक गणतन्त्र नेपालका प्रथम राष्ट्रपति डा. रामवरण यादव हुनुहुन्थ्यो।"
+  },
+{
+    "id": "fnd-151",
+    "question": "शाङ्घाई सहयोग सङ्गठन (SCO) कुन वर्ष स्थापित भएको थियो?",
+    "options": [
+      "१९४५",
+      "२००१",
+      "१९०९",
+      "१९६७"
+    ],
+    "answerIndex": 1,
+    "explanation": "Shanghai Cooperation Organisation (SCO) सन् २००१ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-152",
+    "question": "एम्नेस्टी इन्टरनेसनल (Amnesty International) कुन वर्ष स्थापित भयो?",
+    "options": [
+      "१९४५",
+      "१९९५",
+      "१९६१",
+      "१८६३"
+    ],
+    "answerIndex": 2,
+    "explanation": "Amnesty International सन् १९६१ मा स्थापित मानव अधिकार सङ्गठन हो।"
+  },
+  {
+    "id": "fnd-153",
+    "question": "विश्व पर्यटन सङ्गठन (UNWTO / UN Tourism) सन्दर्भ कुन वर्षसँग जोडिन्छ?",
+    "options": [
+      "१९०४",
+      "१९४५",
+      "२०१६",
+      "१९७४"
+    ],
+    "answerIndex": 3,
+    "explanation: "United Nations World Tourism Organization सन् १९७४ सँग जोडिन्छ।"
+  },
+  {
+    "id": "fnd-154",
+    "question": "अन्तर्राष्ट्रिय आप्रवासन सङ्गठन (IOM) कुन वर्ष स्थापित भयो?",
+    "options": [
+      "१९५१",
+      "१९९७",
+      "२००१",
+      "१९१४"
+    ],
+    "answerIndex": 0,
+    "explanation: "International Organization for Migration (IOM) सन् १९५१ मा स्थापित भएको हो।"
+  },
+  {
+    "id": "fnd-155",
+    "question": "अन्तर्राष्ट्रिय सामुद्रिक सङ्गठन (IMO) कुन वर्ष स्थापित भयो?",
+    "options": [
+      "१९८५",
+      "१९४८",
+      "२००१",
+      "१९९५"
+    ],
+    "answerIndex": 1,
+    "explanation: "International Maritime Organization (IMO) सन् १९४८ मा स्थापित भएको हो।"
+  },
+  {
+    "id": "fnd-156",
+    "question": "अन्तर्राष्ट्रिय नागरिक उड्डयन सङ्गठन (ICAO) कुन वर्ष स्थापित भयो?",
+    "options": [
+      "१९९५",
+      "२०१६",
+      "१९४४",
+      "१९०४"
+    ],
+    "answerIndex": 2,
+    "explanation: "International Civil Aviation Organization (ICAO) सन् १९४४ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-157",
+    "question": "आर्थिक सहयोग तथा विकास सङ्गठन (OECD) कहिले स्थापना भयो?",
+    "options": [
+      "१९४५",
+      "१९८५",
+      "१९०४",
+      "३० सेप्टेम्बर १९६१"
+    ],
+    "answerIndex": 3,
+    "explanation: "Organisation for Economic Co-operation and Development (OECD) ३० सेप्टेम्बर १९६१ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-158",
+    "question": "संयुक्त राष्ट्रसङ्घ औद्योगिक विकास सङ्गठन (UNIDO) कहिले स्थापना भयो?",
+    "options": [
+      "१७ नोभेम्बर १९६६",
+      "१९४५",
+      "१९९५",
+      "१९०९"
+    ],
+    "answerIndex": 0,
+    "explanation: "United Nations Industrial Development Organization (UNIDO) १७ नोभेम्बर १९६६ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-159",
+    "question": "अन्तर्राष्ट्रिय प्रकृति संरक्षण सङ्घ (IUCN) कहिले स्थापना भयो?",
+    "options": [
+      "१९९५",
+      "१९४८",
+      "२००४",
+      "१९०४"
+    ],
+    "answerIndex": 1,
+    "explanation: "International Union for Conservation of Nature (IUCN) सन् १९४८ मा स्थापना भएको हो।"
+  },
+  {
+    "id": "fnd-160",
+    "question": "राष्ट्रमण्डल (Commonwealth of Nations) को वेस्टमिन्स्टर सन्दर्भ कुन वर्षसँग जोडिन्छ?",
+    "options": [
+      "१९८५",
+      "२००४",
+      "१९३१",
+      "१९०४"
+    ],
+    "answerIndex": 2,
+    "explanation: "Commonwealth of Nations को आधुनिक संवैधानिक सन्दर्भ ११ डिसेम्बर १९३१ सँग जोडिन्छ।"
+  },
+  {
+    "id": "fnd-161",
+    "question": "अन्तर्राष्ट्रिय दूरसञ्चार सङ्घ (ITU) को स्थापना कुन वर्षसँग जोडिन्छ?",
+    "options": [
+      "१९८५",
+      "२००१",
+      "१९९५",
+      "१८६५"
+    ],
+    "answerIndex": 3,
+    "explanation: "International Telecommunication Union (ITU) को स्थापना सन् १८६५ मा भएको हो।"
+  },
+  {
+    "id": "fnd-162",
+    "question": "अन्तर्राष्ट्रिय मानकीकरण सङ्गठन (ISO) कुन वर्ष स्थापित भयो?",
+    "options": [
+      "१९४७",
+      "१९८५",
+      "२००१",
+      "१९०४"
+    ],
+    "answerIndex": 0,
+    "explanation: "International Organization for Standardization (ISO) सन् १९४७ मा स्थापित भएको हो।"
+  },
+  {
+    "id": "fnd-163",
+    "question": "दक्षिण एसियाली मुक्त व्यापार सम्झौता (SAFTA) कुन मितिबाट लागू भएको मानिन्छ?",
+    "options": [
+      "२४ अक्टोबर १९४५",
+      "१ जनवरी २००६",
+      "१९५१",
+      "१९०९"
+    ],
+    "answerIndex": 1,
+    "explanation: "South Asian Free Trade Area (SAFTA) सम्झौता १ जनवरी २००६ सँग जोडिन्छ।"
+  },
+  {
+    "id": "fnd-164",
+    "question": "सार्क (SAARC) को स्थापना कुन सहरको शिखर सम्मेलनसँग जोडिन्छ?",
+    "options": [
+      "लन्डन",
+      "पेरिस",
+      "ढाका (बङ्गलादेश)",
+      "टोकियो"
+    ],
+    "answerIndex": 2,
+    "explanation: "सन् १९८५ डिसेम्बरमा ढाका शिखर सम्मेलनमार्फत सार्क औपचारिक रूपमा सुरु भएको हो।"
+  },
+  {
+    "id": "fnd-165",
+    "question": "नेपालमा पहिलो संविधानसभा निर्वाचन कहिले सम्पन्न भएको थियो?",
+    "options": [
+      "२०१३ वि.सं.",
+      "१९९० वि.सं.",
+      "२०७२ वि.सं.",
+      "२८ चैत २०६४"
+    ],
+    "answerIndex": 3,
+    "explanation: "पहिलो संविधानसभा निर्वाचन २८ चैत २०६४ मा सम्पन्न भएको थियो।"
+  },
+  {
+    "id": "fnd-166",
+    "question": "दोस्रो संविधानसभा निर्वाचन नेपालमा कहिले भएको थियो?",
+    "options": [
+      "४ मङ्सिर २०७०",
+      "२८ चैत २०६४",
+      "२०१६ वि.सं.",
+      "१९४५ AD"
+    ],
+    "answerIndex": 0,
+    "explanation: "दोस्रो संविधानसभा निर्वाचन ४ मङ्सिर २०७० मा सम्पन्न भएको थियो।"
+  },
+  {
+    "id": "fnd-167",
+    "question": "नेपालको प्रतिनिधिसभाले नेपाललाई धर्मनिरपेक्ष राष्ट्र घोषणा कहिले गर्‍यो?",
+    "options": [
+      "२००४ वि.सं.",
+      "४ जेठ २०६३",
+      "१९५५ AD",
+      "१९८५ AD"
+    ],
+    "answerIndex": 1,
+    "explanation: "प्रतिनिधिसभाको ऐतिहासिक घोषणा ४ जेठ २०६३ मा भएको थियो।"
+  },
+  {
+    "id": "fnd-168",
+    "question": "नेपालमा 'सहिद दिवस' कुन तिथिसँग सम्बन्धित छ?",
+    "options": [
+      "वैशाख ११",
+      "असोज ३",
+      "माघ १६",
+      "जेठ १५"
+    ],
+    "answerIndex": 2,
+    "explanation: "नेपालमा सहिदहरूको सम्झनामा माघ १६ लाई सहिद दिवस मनाइन्छ।"
+  },
+  {
+    "id": "fnd-169",
+    "question": "नेपालमा 'प्रजातन्त्र दिवस' कुन तिथिसँग जोडिन्छ?",
+    "options": [
+      "माघ १६",
+      "जेठ १५",
+      "असोज ३",
+      "फागुन ७"
+    ],
+    "answerIndex": 3,
+    "explanation: "फागुन ७ नेपालको प्रजातान्त्रिक इतिहाससँग जोडिएको महत्त्वपूर्ण दिवस हो।"
+  },
+  {
+    "id": "fnd-170",
+    "question": "नेपालमा 'कानुन दिवस' कुन तिथिसँग सम्बन्धित छ?",
+    "options": [
+      "वैशाख २६",
+      "माघ १६",
+      "असोज ३",
+      "पुस १"
+    ],
+    "answerIndex": 0,
+    "explanation: "नेपालमा वैशाख २६ लाई कानुन दिवसका रूपमा मनाइन्छ।"
+  },
+  {
+    "id": "fnd-171",
+    "question": "नेपालमा 'मुलुकी ऐन दिवस' कुन तिथिसँग जोडिन्छ?",
+    "options": [
+      "वैशाख ११",
+      "भदौ १",
+      "माघ १६",
+      "असोज ३"
+    ],
+    "answerIndex": 1,
+    "explanation: "भदौ १ लाई मुलुकी ऐन दिवससँग जोडेर स्मरण गरिन्छ।"
+  },
+  {
+    "id": "fnd-172",
+    "question": "नेपालमा 'बाल दिवस' कुन तिथिसँग सम्बन्धित छ?",
+    "options": [
+      "वैशाख २६",
+      "फागुन ७",
+      "भदौ २९",
+      "जेठ १५"
+    ],
+    "answerIndex": 2,
+    "explanation: "नेपालमा भदौ २९ मा राष्ट्रिय बाल दिवस मनाइन्छ।"
+  },
+  {
+    "id": "fnd-173",
+    "question": "नेपालमा 'शिक्षा दिवस' कुन तिथिसँग जोडिन्छ?",
+    "options": [
+      "भदौ १",
+      "असोज ३",
+      "माघ १६",
+      "फागुन १२"
+    ],
+    "answerIndex": 3,
+    "explanation: "नेपालमा फागुन १२ शिक्षा दिवससँग सम्बन्धित छ।"
+  },
+  {
+    "id": "fnd-174",
+    "question": "नेपालमा 'विस्तृत शान्ति सम्झौता' (Comprehensive Peace Accord) कुन मितिमा भएको थियो?",
+    "options": [
+      "५ मङ्सिर २०६३",
+      "१५ जेठ २०६५",
+      "४ मङ्सिर २०७०",
+      "२००४ वि.सं."
+    ],
+    "answerIndex": 0,
+    "explanation: "विस्तृत शान्ति सम्झौता ५ मङ्सिर २०६३ मा सम्पन्न भएको थियो।"
+  },
+  {
+    "id": "fnd-175",
+    "question": "सन् १९४६ मा 'नेपाली राष्ट्रिय कांग्रेस' गठनमा अग्रणी भूमिका खेल्ने व्यक्तित्वमा को पर्छन्?",
+    "options": [
+      "पद्मशमशेर",
+      "बीपी कोइराला / गणेशमान सिंह",
+      "राजा नरेन्द्रदेव",
+      "अरि मल्ल"
+    ],
+    "answerIndex": 1,
+    "explanation: "सन् १९४६ मा गठित नेपाली राष्ट्रिय कांग्रेससँग बीपी कोइराला, गणेशमान सिंह आदि नेताहरू जोडिन्छन्।"
   },
   
-  {
-    id: "fnd-101",
-    question: "लिच्छवि शासनकालपछि नेपालमा अंशुवर्मा कुन उपाधि/भूमिकासँग जोडिनुभयो?",
-    options: ["महासामन्त / राजा", "राणा प्रधानमन्त्री", "मुगल सम्राट", "भिएतनामी नेता"],
-    answerIndex: 0,
-    explanation: "लिच्छवि कालमा अंशुवर्मा प्रभावशाली शासकका रूपमा उभिनुभयो।"
-  },
-  {
-    id: "fnd-102",
-    question: "सिम्रौनगढमा कर्णाट वंश (Karnat dynasty) को स्थापना कसले गरेका थिए?",
-    options: ["नान्यदेव (Nanyadeva)", "अंशूवर्मा", "जयस्थिति मल्ल", "भीमसेन थापा"],
-    answerIndex: 0,
-    explanation: "सन् १०९७ तिर नान्यदेवले सिम्रौनगढमा कर्णाट वंशको शासन सुरु गरेका थिए।"
-  },
-  {
-    id: "fnd-103",
-    question: "नेपाल संवत् (Nepal Sambat) को सुरुवात कुन संवत्/इस्वीसँग जोडिन्छ?",
-    options: ["८७९ CE (राघवदेव काल)", "१९४५ AD", "१९८५ AD", "५७ BCE"],
-    answerIndex: 0,
-    explanation: "Nepal Sambat को परम्परागत सुरुवात ८७९ CE (राजा राघवदेवसँग जोडिएको) मानिन्छ।"
-  },
-  {
-    id: "fnd-104",
-    question: "काठमाडौँ उपत्यकामा मल्ल राज्यहरूलाई अन्ततः तीन भागमा विभाजन गर्ने शासक को थिए?",
-    options: ["यक्ष मल्ल", "अरि मल्ल", "महेन्द्र मल्ल", "रणबहादुर शाह"],
-    answerIndex: 0,
-    explanation: "यक्ष मल्लपछि कान्तिपुर, पाटन र भक्तपुर तीन राज्यको स्वरूप बलियो बन्यो।"
-  },
-  {
-    id: "fnd-105",
-    question: "गोरखामा सामाजिक/न्यायिक सुधारका नियम (जस्तै 'न्याय नपाए गोरखा जानू') सँग को जोडिन्छन्?",
-    options: ["राम शाह (Ram Shah)", "जङ्गबहादुर राणा", "चन्द्रशमशेर", "पृथ्वी वीरविक्रम"],
-    answerIndex: 0,
-    explanation: "गोरखाका राजा राम शाह (सत्रौँ शताब्दीको सुरुतिर) न्याय र थिति सुधारका लागि चिनिन्छन्।"
-  },
-  {
-    id: "fnd-106",
-    question: "नेपालको पहिलो राजनीतिक दलमध्ये मानिने 'नेपाल प्रजा परिषद्' को नेतृत्वमा को अग्रणी थिए?",
-    options: ["टङ्कप्रसाद आचार्य", "पद्मशमशेर", "जङ्गबहादुर", "बलभद्र कुँवर"],
-    answerIndex: 0,
-    explanation: "सन् १९३५ (१९९३ वि.सं. आसपास) मा स्थापित नेपाल प्रजा परिषद्सँग टङ्कप्रसाद आचार्य जोडिन्छन्।"
-  },
-  {
-    id: "fnd-107",
-    question: "नेपालको पहिलो लिखित संवैधानिक कानुन ('नेपाल सरकारको वैधानिक कानुन २००४') कसले जारी गरे?",
-    options: ["पद्मशमशेर राणा", "मोहनशमशेर", "राजा त्रिभुवन", "राजा महेन्द्र"],
-    answerIndex: 0,
-    explanation: "राणा प्रधानमन्त्री पद्मशमशेरले २००४ सालमा वैधानिक कानुन घोषणा गरेका थिए।"
-  },
-  {
-    id: "fnd-108",
-    question: "नेपालमा सर्वोच्च अदालत (Supreme Court) को औपचारिक स्थापना कुन वि.सं. मा भएको मानिन्छ?",
-    options: ["२०१३ वि.सं.", "१९०० वि.सं.", "२०७२ वि.सं.", "१९७५ वि.सं."],
-    answerIndex: 0,
-    explanation: "नेपालको सर्वोच्च अदालत २०१३ साल जेठ ८ गते स्थापना भएको अभिलेख पाइन्छ।"
-  },
-  {
-    id: "fnd-109",
-    question: "नेपाल बार एसोसिएसन (Nepal Bar Association) को स्थापना कहिले भएको थियो?",
-    options: ["२०१३ वि.सं. पौष ७", "२०४६ वि.सं.", "२०६५ वि.सं.", "१९९० वि.सं."],
-    answerIndex: 0,
-    explanation: "नेपाल बार एसोसिएसन २०१३ पौष ७ मा (संस्थापक अध्यक्ष देवनाथ प्रसाद वर्मा) स्थापित भएको थियो।"
-  },
-  {
-    id: "fnd-110",
-    question: "त्रिभुवन विश्वविद्यालय (Tribhuvan University) कुन सालमा स्थापित भयो?",
-    options: ["२०१६ वि.सं. (1959 AD)", "२०४६ वि.सं.", "१९७५ वि.सं.", "२००७ वि.सं."],
-    answerIndex: 0,
-    explanation: "त्रिभुवन विश्वविद्यालय २०१६ साल असार १२ गते स्थापना भएको थियो।"
-  },
-  {
-    id: "fnd-111",
-    question: "संयुक्त राष्ट्रसङ्घ (United Nations — UN) को स्थापना कहिले भयो?",
-    options: ["२४ अक्टोबर १९४५", "८ डिसेम्बर १९८५", "१ जनवरी १९९५", "४ अप्रिल १९४९"],
-    answerIndex: 0,
-    explanation: "दोस्रो विश्वयुद्धपछि २४ अक्टोबर १९४५ मा संयुक्त राष्ट्रसङ्घ स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-112",
-    question: "नेपाल संयुक्त राष्ट्रसङ्घको सदस्य कहिले बन्यो?",
-    options: ["डिसेम्बर १९५५", "अक्टोबर १९४५", "जनवरी १९९५", "अगस्ट १९६७"],
-    answerIndex: 0,
-    explanation: "नेपाल सन् १९५५ डिसेम्बरमा संयुक्त राष्ट्रसङ्घको सदस्य बनेको हो।"
-  },
-  {
-    id: "fnd-113",
-    question: "सार्क (SAARC) को स्थापना कहिले भएको थियो?",
-    options: ["८ डिसेम्बर १९८५", "२४ अक्टोबर १९४५", "८ अगस्ट १९६७", "१७ फेब्रुअरी १८६३"],
-    answerIndex: 0,
-    explanation: "South Asian Association for Regional Cooperation (SAARC) ८ डिसेम्बर १९८५ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-114",
-    question: "आसियान (ASEAN) को स्थापना कहिले भयो?",
-    options: ["८ अगस्ट १९६७", "२४ अक्टोबर १९४५", "१ जनवरी १९९५", "१८९४"],
-    answerIndex: 0,
-    explanation: "Association of Southeast Asian Nations (ASEAN) ८ अगस्ट १९६७ मा स्थापित भएको हो।"
-  },
-  {
-    id: "fnd-115",
-    question: "विश्व स्वास्थ्य सङ्गठन (WHO) को स्थापना कहिले भयो?",
-    options: ["७ अप्रिल १९४८", "११ डिसेम्बर १९४६", "२९ जुलाई १९५७", "१६ नोभेम्बर १९४५"],
-    answerIndex: 0,
-    explanation: "World Health Organization (WHO) ७ अप्रिल १९४८ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-116",
-    question: "युनेस्को (UNESCO) को स्थापना कहिले भएको थियो?",
-    options: ["१६ नोभेम्बर १९४५", "८ डिसेम्बर १९८५", "१ जनवरी १९९५", "४ अप्रिल १९४९"],
-    answerIndex: 0,
-    explanation: "UNESCO १६ नोभेम्बर १९४५ मा स्थापना भएको संयुक्त राष्ट्रसङ्घको विशिष्टीकृत संस्था हो।"
-  },
-  {
-    id: "fnd-117",
-    question: "युनिसेफ (UNICEF) कहिले स्थापना भयो?",
-    options: ["११ डिसेम्बर १९४६", "२४ अक्टोबर १९४५", "७ अप्रिल १९४८", "१९६७"],
-    answerIndex: 0,
-    explanation: "UNICEF ११ डिसेम्बर १९४६ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-118",
-    question: "विश्व व्यापार सङ्गठन (WTO) कहिले स्थापना भयो?",
-    options: ["१ जनवरी १९९५", "२४ अक्टोबर १९४५", "१९४४", "१९६१"],
-    answerIndex: 0,
-    explanation: "World Trade Organization (WTO) १ जनवरी १९९५ मा लागू भई स्थापना भयो।"
-  },
-  {
-    id: "fnd-119",
-    question: "अन्तर्राष्ट्रिय मुद्रा कोष (IMF) र विश्व बैंक कुन सम्मेलन/सन्दर्भसँग जोडिन्छन्?",
-    options: ["ब्रेटन वुड्स (१९४४ आसपास)", "सार्क बडापत्र", "म्याग्ना कार्टा", "पेरिस सम्झौता"],
-    answerIndex: 0,
-    explanation: "IMF र World Bank सन् १९४४ को Bretton Woods प्रणाली/सन्दर्भसँग जोडिएका संस्था हुन्।"
-  },
-  {
-    id: "fnd-120",
-    question: "नाटो (NATO) को स्थापना कहिले भयो?",
-    options: ["४ अप्रिल १९४९", "८ डिसेम्बर १९८५", "१ जनवरी १९९५", "१८६३"],
-    answerIndex: 0,
-    explanation: "North Atlantic Treaty Organization (NATO) ४ अप्रिल १९४९ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-121",
-    question: "अन्तर्राष्ट्रिय ओलम्पिक समिति (IOC) को स्थापना कुन वर्ष भयो?",
-    options: ["१८९४", "१९४५", "१९८५", "१९०९"],
-    answerIndex: 0,
-    explanation: "International Olympic Committee (IOC) २३ जुन १८९४ मा स्थापना भएको थियो।"
-  },
-  {
-    id: "fnd-122",
-    question: "फिफा (FIFA) को स्थापना कहिले भएको थियो?",
-    options: ["२१ मे १९०४", "१८९४", "१९४८", "१९८५"],
-    answerIndex: 0,
-    explanation: "Fédération Internationale de Football Association (FIFA) २१ मे १९०४ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-123",
-    question: "अन्तर्राष्ट्रिय क्रिकेट परिषद् (ICC) को स्थापना कहिले भएको मानिन्छ?",
-    options: ["१५ जुन १९०९", "२४ अक्टोबर १९४५", "८ अगस्ट १९६७", "१९९५"],
-    answerIndex: 0,
-    explanation: "International Cricket Council (ICC) १५ जुन १९०९ मा स्थापित भएको अभिलेख छ।"
-  },
-  {
-    id: "fnd-124",
-    question: "रेडक्रसको अन्तर्राष्ट्रिय समिति (ICRC) को स्थापना कहिले भयो?",
-    options: ["१७ फेब्रुअरी १८६३", "२४ अक्टोबर १९४५", "१ जनवरी १९९५", "१९८५"],
-    answerIndex: 0,
-    explanation: "International Committee of the Red Cross (ICRC) १७ फेब्रुअरी १८६३ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-125",
-    question: "अन्तर्राष्ट्रिय श्रम सङ्गठन (ILO) को स्थापना कहिले भयो?",
-    options: ["२९ अक्टोबर १९१९", "१ जनवरी १९९५", "१९८५", "१९६७"],
-    answerIndex: 0,
-    explanation: "International Labour Organisation (ILO) सन् १९१९ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-126",
-    question: "ओपेक (OPEC) को स्थापना कहिले भएको थियो?",
-    options: ["सेप्टेम्बर १९६०", "१९४५", "१९९५", "१९०४"],
-    answerIndex: 0,
-    explanation: "Organization of the Petroleum Exporting Countries (OPEC) सेप्टेम्बर १९६० मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-127",
-    question: "अन्तर्राष्ट्रिय आणविक ऊर्जा एजेन्सी (IAEA) कहिले स्थापना भयो?",
-    options: ["२९ जुलाई १९५७", "१८६३", "१९०९", "१९९५"],
-    answerIndex: 0,
-    explanation: "International Atomic Energy Agency (IAEA) २९ जुलाई १९५७ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-128",
-    question: "एसियाली विकास बैंक (ADB) कहिले स्थापना भएको थियो?",
-    options: ["१९ डिसेम्बर १९६६", "२४ अक्टोबर १९४५", "८ डिसेम्बर १९८५", "१८९४"],
-    answerIndex: 0,
-    explanation: "Asian Development Bank (ADB) १९ डिसेम्बर १९६६ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-129",
-    question: "अन्तर्राष्ट्रिय न्यायालय (ICJ) को चार्टर/स्थापना सन्दर्भ कुन वर्षसँग जोडिन्छ?",
-    options: ["१९४५", "१९०४", "१९८५", "२००४"],
-    answerIndex: 0,
-    explanation: "International Court of Justice (ICJ) संयुक्त राष्ट्रसङ्घ चार्टर (१९४५) सँग जोडिएको प्रमुख न्यायिक अङ्ग हो।"
-  },
-  {
-    id: "fnd-130",
-    question: "नेपालमा विश्व व्यापार सङ्गठन (WTO) को सदस्यता कहिले प्राप्त भयो?",
-    options: ["२३ अप्रिल २००४", "२४ अक्टोबर १९४५", "८ डिसेम्बर १९८५", "१९४८"],
-    answerIndex: 0,
-    explanation: "नेपाल २३ अप्रिल २००४ मा WTO को सदस्य बनेको हो।"
-  },
-  {
-    id: "fnd-131",
-    question: "असंलग्न आन्दोलन (NAM) को ऐतिहासिक सुरुवात/सम्मेलन कुन वर्षसँग जोडिन्छ?",
-    options: ["१९६१", "१९०४", "१९९५", "१८६३"],
-    answerIndex: 0,
-    explanation: "Non-Aligned Movement (NAM) सन् १९६१ सँग जोडिएको प्रमुख कूटनीतिक आन्दोलन हो।"
-  },
-  {
-    id: "fnd-132",
-    question: "खाद्य तथा कृषि सङ्गठन (FAO) कहिले स्थापना भयो?",
-    options: ["१६ अक्टोबर १९४५", "८ डिसेम्बर १९८५", "१९६७", "१९९५"],
-    answerIndex: 0,
-    explanation: "Food and Agriculture Organization (FAO) १६ अक्टोबर १९४५ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-133",
-    question: "विश्व मौसम विज्ञान सङ्गठन (WMO) कहिले स्थापना भयो?",
-    options: ["२३ मार्च १९५०", "१९०४", "१९८५", "२००४"],
-    answerIndex: 0,
-    explanation: "World Meteorological Organization (WMO) २३ मार्च १९५० मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-134",
-    question: "विश्व बौद्धिक सम्पत्ति सङ्गठन (WIPO) कहिले स्थापना भयो?",
-    options: ["१४ जुलाई १९६७", "१९४५", "१९८५", "१९०४"],
-    answerIndex: 0,
-    explanation: "World Intellectual Property Organization (WIPO) १४ जुलाई १९६७ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-135",
-    question: "एपेक (APEC) को स्थापना कुन वर्ष भएको थियो?",
-    options: ["१९८९", "१९४५", "१९०४", "१९६०"],
-    answerIndex: 0,
-    explanation: "Asia-Pacific Economic Cooperation (APEC) नोभेम्बर १९८९ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-136",
-    question: "न्यू डेभलपमेन्ट बैंक (NDB) कहिले स्थापना भएको थियो?",
-    options: ["१५ जुलाई २०१४", "१९४५", "१९६७", "१९८५"],
-    answerIndex: 0,
-    explanation: "New Development Bank १५ जुलाई २०१४ मा स्थापित भएको हो।"
-  },
-  {
-    id: "fnd-137",
-    question: "एसियाली पूर्वाधार लगानी बैंक (AIIB) कहिले स्थापना भयो?",
-    options: ["१६ जनवरी २०१६", "१९४५", "१९६७", "१९८५"],
-    answerIndex: 0,
-    explanation: "Asian Infrastructure Investment Bank (AIIB) १६ जनवरी २०१६ मा स्थापित भएको हो।"
-  },
-  {
-    id: "fnd-138",
-    question: "रासायनिक हतियार निषेध सङ्गठन (OPCW) कहिले स्थापना भयो?",
-    options: ["२९ अप्रिल १९९७", "१९४५", "१९०९", "१९६०"],
-    answerIndex: 0,
-    explanation: "Organisation for the Prohibition of Chemical Weapons (OPCW) २९ अप्रिल १९९७ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-139",
-    question: "विश्व वन्यजन्तु कोष (WWF) कहिले स्थापना भएको थियो?",
-    options: ["२९ अप्रिल १९६१", "१९४५", "१९९५", "१९०४"],
-    answerIndex: 0,
-    explanation: "World Wide Fund for Nature (WWF) २९ अप्रिल १९६१ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-140",
-    question: "विश्व आर्थिक मञ्च (WEF) कहिले स्थापना भयो?",
-    options: ["जनवरी १९७१", "१९४५", "१९८५", "१९०४"],
-    answerIndex: 0,
-    explanation: "World Economic Forum (WEF) जनवरी १९७१ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-141",
-    question: "संयुक्त राष्ट्रसङ्घ जनसङ्ख्या कोष (UNFPA) कहिले स्थापना भयो?",
-    options: ["१९६९", "१९४५", "१९८५", "१९०४"],
-    answerIndex: 0,
-    explanation: "UNFPA सन् १९६९ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-142",
-    question: "यूरोपीय सङ्घ (EU) को साझा मुद्रा कुन हो जुन धेरै सदस्य राष्ट्रले प्रयोग गर्छन्?",
-    options: ["युरो (Euro)", "रुपैयाँ", "येन", "पेसो"],
-    answerIndex: 0,
-    explanation: "European Union का धेरै सदस्य राष्ट्रहरूले साझा मुद्रा Euro प्रयोग गर्छन्।"
-  },
-  {
-    id: "fnd-143",
-    question: "बिमस्टेक (BIMSTEC) को स्थापना कुन वर्ष भएको थियो?",
-    options: ["१९९७", "१९४५", "१९०४", "१९६०"],
-    answerIndex: 0,
-    explanation: "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) सन् १९९७ मा स्थापित भयो।"
-  },
-  {
-    id: "fnd-144",
-    question: "सार्क सचिवालय (SAARC Secretariat) कहाँ अवस्थित छ?",
-    options: ["काठमाडौँ, नेपाल", "जेनेभा", "पेरिस", "वासिङ्टन डीसी"],
-    answerIndex: 0,
-    explanation: "SAARC को सचिवालय नेपालको राजधानी काठमाडौँमा छ।"
-  },
-  {
-    id: "fnd-145",
-    question: "आसियान (ASEAN) को सचिवालय/मुख्यालय सामान्यतः कहाँ तोकिन्छ?",
-    options: ["जाकार्ता, इन्डोनेसिया", "काठमाडौँ", "लन्डन", "ब्रसेल्स"],
-    answerIndex: 0,
-    explanation: "ASEAN इन्डोनेसियाको जाकार्तासँग जोडिन्छ।"
-  },
-  {
-    id: "fnd-146",
-    question: "नेपालमा 'जनआन्दोलन भाग-२' (2062/63) कति दिनसम्म चलेको थियो?",
-    options: ["२२ चैत २०६२ देखि ११ वैशाख २०६३", "१ वैशाख मात्र", "१० दिन मात्र", "१०० वर्ष"],
-    answerIndex: 0,
-    explanation: "जनआन्दोलन भाग-२ २२ चैत २०६२ देखि ११ वैशाख २०६३ सम्म चल्यो।"
-  },
-  {
-    id: "fnd-147",
-    question: "नेपालमा 'लोकतन्त्र दिवस' कुन तिथिसँग जोडिन्छ?",
-    options: ["वैशाख ११", "माघ १६", "फागुन ७", "असोज ३"],
-    answerIndex: 0,
-    explanation: "नेपालमा वैशाख ११ लाई लोकतन्त्र दिवसका रूपमा स्मरण गरिन्छ।"
-  },
-  {
-    id: "fnd-148",
-    question: "नेपालमा 'गणतन्त्र दिवस' कहिले मनाइन्छ?",
-    options: ["जेठ १५", "वैशाख ११", "फागुन ७", "माघ १६"],
-    answerIndex: 0,
-    explanation: "नेपाल गणतन्त्र घोषणा भएको ऐतिहासिक दिन जेठ १५ लाई गणतन्त्र दिवस मानिन्छ।"
-  },
-  {
-    id: "fnd-149",
-    question: "नेपालमा 'संविधान दिवस' कुन दिन मनाइन्छ?",
-    options: ["असोज ३", "जेठ १५", "वैशाख ११", "फागुन ७"],
-    answerIndex: 0,
-    explanation: "नेपालको वर्तमान संविधान जारी भएको दिन असोज ३ लाई संविधान दिवस मानिन्छ।"
-  },
-  {
-    id: "fnd-150",
-    question: "नेपालका प्रथम राष्ट्रपति को हुनुहुन्थ्यो?",
-    options: ["डा. रामवरण यादव", "बीपी कोइराला", "टङ्कप्रसाद आचार्य", "जङ्गबहादुर राणा"],
-    answerIndex: 0,
-    explanation: "सङ्घीय लोकतान्त्रिक गणतन्त्र नेपालका प्रथम राष्ट्रपति डा. रामवरण यादव हुनुहुन्थ्यो।"
-  },
-  {
-    id: "fnd-151",
-    question: "शाङ्घाई सहयोग सङ्गठन (SCO) कुन वर्ष स्थापित भएको थियो?",
-    options: ["२००१", "१९४५", "१९०९", "१९६७"],
-    answerIndex: 0,
-    explanation: "Shanghai Cooperation Organisation (SCO) सन् २००१ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-152",
-    question: "एम्नेस्टी इन्टरनेसनल (Amnesty International) कुन वर्ष स्थापित भयो?",
-    options: ["१९६१", "१९४५", "१९९५", "१८६३"],
-    answerIndex: 0,
-    explanation: "Amnesty International सन् १९६१ मा स्थापित मानव अधिकार सङ्गठन हो।"
-  },
-  {
-    id: "fnd-153",
-    question: "विश्व पर्यटन सङ्गठन (UNWTO / UN Tourism) सन्दर्भ कुन वर्षसँग जोडिन्छ?",
-    options: ["१९७४", "१९०४", "१९४५", "२०१६"],
-    answerIndex: 0,
-    explanation: "United Nations World Tourism Organization सन् १९७४ सँग जोडिन्छ।"
-  },
-  {
-    id: "fnd-154",
-    question: "अन्तर्राष्ट्रिय आप्रवासन सङ्गठन (IOM) कुन वर्ष स्थापित भयो?",
-    options: ["१९५१", "१९९७", "२००१", "१९१४"],
-    answerIndex: 0,
-    explanation: "International Organization for Migration (IOM) सन् १९५१ मा स्थापित भएको हो।"
-  },
-  {
-    id: "fnd-155",
-    question: "अन्तर्राष्ट्रिय सामुद्रिक सङ्गठन (IMO) कुन वर्ष स्थापित भयो?",
-    options: ["१९४८", "१९८५", "२००१", "१९९५"],
-    answerIndex: 0,
-    explanation: "International Maritime Organization (IMO) सन् १९४८ मा स्थापित भएको हो।"
-  },
-  {
-    id: "fnd-156",
-    question: "अन्तर्राष्ट्रिय नागरिक उड्डयन सङ्गठन (ICAO) कुन वर्ष स्थापित भयो?",
-    options: ["१९४४", "१९९५", "२०१६", "१९०४"],
-    answerIndex: 0,
-    explanation: "International Civil Aviation Organization (ICAO) सन् १९४४ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-157",
-    question: "आर्थिक सहयोग तथा विकास सङ्गठन (OECD) कहिले स्थापना भयो?",
-    options: ["३० सेप्टेम्बर १९६१", "१९४५", "१९८५", "१९०४"],
-    answerIndex: 0,
-    explanation: "OECD ३० सेप्टेम्बर १९६१ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-158",
-    question: "संयुक्त राष्ट्रसङ्घ औद्योगिक विकास सङ्गठन (UNIDO) कहिले स्थापना भयो?",
-    options: ["१७ नोभेम्बर १९६६", "१९४५", "१९९५", "१९०९"],
-    answerIndex: 0,
-    explanation: "UNIDO १७ नोभेम्बर १९६६ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-159",
-    question: "अन्तर्राष्ट्रिय प्रकृति संरक्षण सङ्घ (IUCN) कहिले स्थापना भयो?",
-    options: ["१९४८", "१९९५", "२००४", "१९०४"],
-    answerIndex: 0,
-    explanation: "International Union for Conservation of Nature (IUCN) सन् १९४८ मा स्थापना भएको हो।"
-  },
-  {
-    id: "fnd-160",
-    question: "राष्ट्रमण्डल (Commonwealth of Nations) को वेस्टमिन्स्टर सन्दर्भ कुन वर्षसँग जोडिन्छ?",
-    options: ["१९३१", "१९८५", "२००४", "१९०४"],
-    answerIndex: 0,
-    explanation: "Commonwealth of Nations को आधुनिक संवैधानिक सन्दर्भ ११ डिसेम्बर १९३१ सँग जोडिन्छ।"
-  },
-  {
-    id: "fnd-161",
-    question: "अन्तर्राष्ट्रिय दूरसञ्चार सङ्घ (ITU) को स्थापना कुन वर्षसँग जोडिन्छ?",
-    options: ["१८६५", "१९८५", "२००१", "१९९५"],
-    answerIndex: 0,
-    explanation: "International Telecommunication Union (ITU) को स्थापना सन् १८६५ मा भएको हो।"
-  },
-  {
-    id: "fnd-162",
-    question: "अन्तर्राष्ट्रिय मानकीकरण सङ्गठन (ISO) कुन वर्ष स्थापित भयो?",
-    options: ["१९४७", "१९८५", "२००१", "१९०४"],
-    answerIndex: 0,
-    explanation: "International Organization for Standardization (ISO) सन् १९४७ मा स्थापित भएको हो।"
-  },
-  {
-    id: "fnd-163",
-    question: "दक्षिण एसियाली मुक्त व्यापार सम्झौता (SAFTA) कुन मितिबाट लागू भएको मानिन्छ?",
-    options: ["१ जनवरी २००६", "२४ अक्टोबर १९४५", "१९५१", "१९०९"],
-    answerIndex: 0,
-    explanation: "South Asian Free Trade Area (SAFTA) सम्झौता १ जनवरी २००६ सँग जोडिन्छ।"
-  },
-  {
-    id: "fnd-164",
-    question: "सार्कको स्थापना कुन सहरको शिखर सम्मेलनसँग जोडिन्छ?",
-    options: ["ढाका (बङ्गलादेश)", "लन्डन", "पेरिस", "टोकियो"],
-    answerIndex: 0,
-    explanation: "सन् १९८५ डिसेम्बरमा ढाका शिखर सम्मेलनमार्फत सार्क औपचारिक रूपमा सुरु भएको हो।"
-  },
-  {
-    id: "fnd-165",
-    question: "नेपालमा पहिलो संविधानसभा निर्वाचन कहिले सम्पन्न भएको थियो?",
-    options: ["२८ चैत २०६४", "२०१३ वि.सं.", "१९९० वि.सं.", "२०७२ वि.सं."],
-    answerIndex: 0,
-    explanation: "पहिलो संविधानसभा निर्वाचन २८ चैत २०६४ मा सम्पन्न भएको थियो।"
-  },
-  {
-    id: "fnd-166",
-    question: "दोस्रो संविधानसभा निर्वाचन नेपालमा कहिले भएको थियो?",
-    options: ["४ मङ्सिर २०७०", "२८ चैत २०६४", "२०१६ वि.सं.", "१९४५ AD"],
-    answerIndex: 0,
-    explanation: "दोस्रो संविधानसभा निर्वाचन ४ मङ्सिर २०७० मा सम्पन्न भएको थियो।"
-  },
-  {
-    id: "fnd-167",
-    question: "नेपालको प्रतिनिधिसभाले नेपाललाई धर्मनिरपेक्ष राष्ट्र घोषणा कहिले गर्यो?",
-    options: ["४ जेठ २०६३", "२००४ वि.सं.", "१९५५ AD", "१९८५ AD"],
-    answerIndex: 0,
-    explanation: "प्रतिनिधिसभाको ऐतिहासिक घोषणा ४ जेठ २०६३ मा भएको थियो।"
-  },
-  {
-    id: "fnd-168",
-    question: "नेपालमा 'सहिद दिवस' कुन तिथिसँग सम्बन्धित छ?",
-    options: ["माघ १६", "वैशाख ११", "असोज ३", "जेठ १५"],
-    answerIndex: 0,
-    explanation: "नेपालमा सहिदहरूको सम्झनामा माघ १६ लाई सहिद दिवस मनाइन्छ।"
-  },
-  {
-    id: "fnd-169",
-    question: "नेपालमा 'प्रजातन्त्र दिवस' कुन तिथिसँग जोडिन्छ?",
-    options: ["फागुन ७", "माघ १६", "जेठ १५", "असोज ३"],
-    answerIndex: 0,
-    explanation: "फागुन ७ नेपालको प्रजातान्त्रिक इतिहाससँग जोडिएको महत्त्वपूर्ण दिवस हो।"
-  },
-  {
-    id: "fnd-170",
-    question: "नेपालमा 'कानुन दिवस' कुन तिथिसँग सम्बन्धित छ?",
-    options: ["वैशाख २६", "माघ १६", "असोज ३", "पुस १"],
-    answerIndex: 0,
-    explanation: "नेपालमा वैशाख २६ लाई कानुन दिवसका रूपमा मनाइन्छ।"
-  },
-  {
-    id: "fnd-171",
-    question: "नेपालमा 'मुलुकी ऐन दिवस' कुन तिथिसँग जोडिन्छ?",
-    options: ["भदौ १", "वैशाख ११", "माघ १६", "असोज ३"],
-    answerIndex: 0,
-    explanation: "भदौ १ लाई मुलुकी ऐन दिवससँग जोडेर स्मरण गरिन्छ।"
-  },
-  {
-    id: "fnd-172",
-    question: "नेपालमा 'बाल दिवस' कुन तिथिसँग सम्बन्धित छ?",
-    options: ["भदौ २९", "वैशाख २६", "फागुन ७", "जेठ १५"],
-    answerIndex: 0,
-    explanation: "नेपालमा भदौ २९ मा राष्ट्रिय बाल दिवस मनाइन्छ।"
-  },
-  {
-    id: "fnd-173",
-    question: "नेपालमा 'शिक्षा दिवस' कुन तिथिसँग जोडिन्छ?",
-    options: ["फागुन १२", "भदौ १", "असोज ३", "माघ १६"],
-    answerIndex: 0,
-    explanation: "नेपालमा फागुन १२ शिक्षा दिवससँग सम्बन्धित छ।"
-  },
-  {
-    id: "fnd-174",
-    question: "नेपालमा 'विस्तृत शान्ति सम्झौता' कुन मितिमा भएको थियो?",
-    options: ["५ मङ्सिर २०६३", "१५ जेठ २०६५", "४ मङ्सिर २०७०", "२००४ वि.सं."],
-    answerIndex: 0,
-    explanation: "विस्तृत शान्ति सम्झौता ५ मङ्सिर २०६३ मा सम्पन्न भएको थियो।"
-  },
-  {
-    id: "fnd-175",
-    question: "सन् १९४६ मा 'नेपाली राष्ट्रिय कांग्रेस' गठनमा अग्रणी भूमिका खेल्ने व्यक्तित्वमा को पर्छन्?",
-    options: ["बीपी कोइराला / गणेशमान सिंह", "पद्मशमशेर", "राजा नरेन्द्रदेव", "अरि मल्ल"],
-    answerIndex: 0,
-    explanation: "सन् १९४६ मा गठित नेपाली राष्ट्रिय कांग्रेससँग बीपी कोइराला, गणेशमान सिंह आदि नेताहरू जोडिन्छन्।"
-  },
   {
     id: "fnd-176",
     question: "राणा शासनकालमा 'प्रधान न्यायालय' (१९९७ वि.सं.) को सनद जारी गर्ने को थिए?",

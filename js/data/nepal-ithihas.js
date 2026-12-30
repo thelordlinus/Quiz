@@ -3,1045 +3,2405 @@
  * Covers ancient/medieval/modern statecraft, inscriptions, treaties, reforms, and political shifts.
  */
 export const questions = [
-  {
-    id: "hist-01",
-    question: "Lichhavi kaal ko 'Changunarayan Pillar Inscription' (Vikram Samvat 521 / 464 AD) kasle rakheka thiye ra tesko historical weight k cha?",
-    options: [
-      "King Mandev I; earliest epigraphically dated royal inscription of Nepal",
-      "King Jaya Prakash Malla; treaty with Tibet",
-      "Jung Bahadur Rana; first Muluki Ain",
-      "Prithvi Narayan Shah; conquest of Kirtipur"
+{
+    "id": "hist-01",
+    "question": "लिच्छवि कालको 'Changunarayan Pillar Inscription' (४६४ AD) कसले राखेका थिए र यसको ऐतिहासिक महत्त्व के छ?",
+    "options": [
+      "जयप्रकाश मल्ल; तिब्बत सन्धि",
+      "मानदेव प्रथम; पहिलो मितिबद्ध अभिलेख",
+      "जङ्गबहादुर; पहिलो मुलुकी ऐन",
+      "पृथ्वीनारायण शाह; कीर्तिपुर विजय"
     ],
-    answerIndex: 0,
-    explanation: "Mandev I ko Changunarayan inscription (464 AD) Nepali history ma earliest reliable dated stone inscription maninchha, giving clear genealogy and events."
+    "answerIndex": 1,
+    "explanation": "मानदेव प्रथमको चाँगुनारायण अभिलेख (४६४ AD) नेपालको पहिलो मितिबद्ध विश्वसनीय शिलालेख मानिन्छ।"
   },
   {
-    id: "hist-02",
-    question: "Lichhavi administration ma 'Panchali' bhanna le k bujhinchha?",
-    options: [
-      "Local self-governing administrative councils/bodies handling village/settlement affairs",
-      "Royal cavalry regiments stationed at borders",
-      "Gold coin minting guild in Patan",
-      "High-altitude monastic tax collectors"
+    "id": "hist-02",
+    "question": "लिच्छवि प्रशासनमा 'Panchali' भन्नाले के बुझिन्छ?",
+    "options": [
+      "सीमामा खटिने घोडचढी सेना",
+      "पाटनको सुन सिक्का संघ",
+      "स्थानीय स्वशासित प्रशासनिक परिषद",
+      "उच्च हिमाली कर सङ्कलक"
     ],
-    answerIndex: 0,
-    explanation: "Panchalis played an important local administrative role in Lichhavi settlements, reflecting organized local governance alongside royal officers."
+    "answerIndex": 2,
+    "explanation": "लिच्छवि बस्तीहरूमा Panchali ले स्थानीय प्रशासनिक तथा सामुदायिक कामकाज सम्हाल्थ्यो।"
   },
   {
-    id: "hist-03",
-    question: "Malla kaal ma 'Jayasthiti Malla' ko name mainly kun administrative/social reform sanga jorinchha?",
-    options: [
-      "Codification of social/caste regulations, land measurement/tenure systems, and legal/customary order in Kathmandu Valley",
-      "Signing the Sugauli Treaty with East India Company",
-      "Abolition of Sati system in 1920",
-      "Establishment of Tribhuvan University"
+    "id": "hist-03",
+    "question": "मल्ल कालमा 'Jayasthiti Malla' मुख्यतः कुन सुधारसँग जोडिन्छन्?",
+    "options": [
+      "सुगौली सन्धि हस्ताक्षर",
+      "सती प्रथा उन्मूलन (१९२०)",
+      "त्रिभुवन विश्वविद्यालय स्थापना",
+      "सामाजिक नियम, नापतौल र भूमि व्यवस्था"
     ],
-    answerIndex: 0,
-    explanation: "Jayasthiti Malla is noted in medieval history for systematizing social rules, weights/measures, and land/administrative customs in the valley."
+    "answerIndex": 3,
+    "explanation": "जयस्थिति मल्ल काठमाडौँ उपत्यकामा सामाजिक नियम, नापतौल र भूमि प्रशासन व्यवस्थित गर्न चिनिन्छन्।"
   },
   {
-    id: "hist-04",
-    question: "Pratap Malla lai 'Kavindra' kin bhanchhan, ra unko Rani Pokhari sanga k sambandha cha?",
-    options: [
-      "He was a multi-lingual poet-ruler and built Rani Pokhari (Nhu Pukhu) in memory of his son",
-      "He introduced the first printed newspaper in Nepal",
-      "He abolished Rana hereditary premiership",
-      "He led the Anglo-Nepalese War of 1814"
+    "id": "hist-04",
+    "question": "Pratap Malla लाई 'Kavindra' किन भनिन्छ र रानीपोखरीसँग उहाँको के सम्बन्ध छ?",
+    "options": [
+      "बहुभाषी कवि-राजा; छोराको सम्झनामा रानीपोखरी",
+      "पहिलो छापा पत्रिका सुरुवात",
+      "राणा प्रधानमन्त्री शासन अन्त्य",
+      "१८१४ को अङ्ग्रेज-नेपाल युद्ध नेतृत्व"
     ],
-    answerIndex: 0,
-    explanation: "Pratap Malla was known as 'Kavindra' (king of poets) for his literary/linguistic command and constructed Rani Pokhari."
+    "answerIndex": 0,
+    "explanation": "प्रताप मल्ल भाषा/साहित्य ज्ञानले 'Kavindra' भनिन्थे र रानीपोखरी (Nhu Pukhu) निर्माण गराएका थिए।"
   },
   {
-    id: "hist-05",
-    question: "1768–1769 AD (BS 1825–1826) ma Kathmandu Valley unification pachhi Prithvi Narayan Shah le kun nagari lai capital banayeko kura 'Dibya Upadesh' ma highlight hunchha?",
-    options: [
-      "Kathmandu (Kantipur)",
-      "Bhaktapur (Bhadgaon)",
-      "Nuwakot",
-      "Patan (Lalitpur)"
+    "id": "hist-05",
+    "question": "१७६८–१७६९ AD मा उपत्यका एकीकरणपछि पृथ्वीनारायण शाहले कसलाई राजधानी बनाए?",
+    "options": [
+      "भक्तपुर (भादगाउँ)",
+      "Kathmandu (कान्तिपुर)",
+      "नुवाकोट",
+      "पाटन (ललितपुर)"
     ],
-    answerIndex: 0,
-    explanation: "After conquering Kantipur (Indra Jatra 1768) and later Lalitpur and Bhaktapur, Kathmandu became the royal capital of the unified kingdom."
+    "answerIndex": 1,
+    "explanation": "कान्तिपुर, ललितपुर र भक्तपुर जितेपछि Kathmandu एकीकृत राज्यको राजधानी बन्यो।"
   },
   {
-    id: "hist-06",
-    question: "'Dibya Upadesh' ma Prithvi Narayan Shah le Nepal ko geopolitical position lai k sanga compare gareka chhan?",
-    options: [
-      "A yam between two boulders (dui dhunga bich ko tarul)",
-      "An island fortress in the southern sea",
-      "A desert caravan hub along the Silk Road",
-      "A single unified empire spanning the entire Gangetic plain"
+    "id": "hist-06",
+    "question": "'Dibya Upadesh' मा पृथ्वीनारायण शाहले नेपालको अवस्थालाई केसँग तुलना गरेका छन्?",
+    "options": [
+      "दक्षिणी समुद्रको टापु किल्ला",
+      "गङ्गा मैदानको विशाल साम्राज्य",
+      "दुई ढुङ्गा बीचको तरुल",
+      "सिल्क रोडको मरुभूमि केन्द्र"
     ],
-    answerIndex: 0,
-    explanation: "The famous 'dui dhunga bich ko tarul' metaphor captures Nepal's delicate strategic position between two giant neighbors."
+    "answerIndex": 2,
+    "explanation": "'दुई ढुङ्गा बीचको तरुल' उपमाले दुई ठूला छिमेकीबीच नेपालको संवेदनशील भूराजनीतिक अवस्था जनाउँछ।"
   },
   {
-    id: "hist-07",
-    question: "Anglo-Nepalese War (1814–1816) ko ending ma signed 'Sugauli Treaty' le Nepal ko territorial boundaries ma k major impact paryo?",
-    options: [
-      "Nepal ceded territories including Kumaon, Garhwal, west of Kali (Mahakali), and parts of Tarai, setting the Mahakali western boundary",
-      "Nepal annexed Sikkim and Darjeeling permanently",
-      "Nepal became a formal British protectorate losing internal sovereignty",
-      "Nepal abolished the Shah monarchy in 1816"
+    "id": "hist-07",
+    "question": "अङ्ग्रेज-नेपाल युद्ध (१८१४–१८१६) को अन्त्यको 'Sugauli Treaty' ले सिमानामा के प्रभाव पार्यो?",
+    "options": [
+      "सिक्किम र दार्जिलिङ स्थायी गाभियो",
+      "आन्तरिक सम्प्रभुता गुम्यो",
+      "शाह राजतन्त्र अन्त्य भयो",
+      "महाकाली पश्चिम सिमाना र भूभाग गुम्यो"
     ],
-    answerIndex: 0,
-    explanation: "The Sugauli Treaty (signed Dec 1815 / ratified March 1816) redrew borders—fixing the Mahakali in the west and ceding western/southern territories (though parts of Tarai were later returned in 1816/1860)."
+    "answerIndex": 3,
+    "explanation": "Sugauli Treaty ले पश्चिममा महाकाली सिमाना तय गर्यो र कुमाउँ, गढवाल तथा तराईका केही भाग गुमे।"
   },
   {
-    id: "hist-08",
-    question: "1846 AD ko 'Kot Parva' (Kot Massacre) ko direct political outcome k thiyo?",
-    options: [
-      "Ascent of Jung Bahadur Kunwar (Rana) to supreme power and the start of hereditary Rana prime ministerial rule",
-      "End of the 104-year Rana regime",
-      "Promulgation of the 1990 Constitution",
-      "Formation of the first multi-party elected cabinet"
+    "id": "hist-08",
+    "question": "१८४६ AD को 'Kot Parva' (कोट पर्व) को प्रत्यक्ष राजनीतिक परिणाम के थियो?",
+    "options": [
+      "जङ्गबहादुरको उदय र राणा शासन सुरु",
+      "१०४ वर्षे राणा शासनको अन्त्य",
+      "१९९० को संविधान घोषणा",
+      "पहिलो निर्वाचित मन्त्रिमण्डल गठन"
     ],
-    answerIndex: 0,
-    explanation: "Kot Parva eliminated rival nobles/factions at court, allowing Jung Bahadur to consolidate power and establish the Rana system."
+    "answerIndex": 0,
+    "explanation": "कोट पर्वपछि जङ्गबहादुर कुँवर (राणा) शक्तिमा आए र वंशानुगत राणा प्रधानमन्त्री शासन सुरु भयो।"
   },
   {
-    id: "hist-09",
-    question: "Jung Bahadur Rana le 1854 AD (BS 1910) ma introduce gareko 'Muluki Ain' ko historical significance k ho?",
-    options: [
-      "First comprehensive codified national legal code attempting uniform written law across Nepal",
-      "First modern constitution drafted by an elected constituent assembly",
-      "Treaty ceding eastern Nepal to Tibet",
-      "Charter establishing local municipal elections in all 77 districts"
+    "id": "hist-09",
+    "question": "जङ्गबहादुर राणाले १८५४ AD (१९१० वि.सं.) मा ल्याएको 'Muluki Ain' को महत्त्व के हो?",
+    "options": [
+      "संविधानसभाद्वारा निर्मित संविधान",
+      "पहिलो संहिताबद्ध राष्ट्रिय कानुनी संहिता",
+      "तिब्बतलाई पूर्वी नेपाल दिने सन्धि",
+      "७७ जिल्लामा स्थानीय चुनाव चार्टर"
     ],
-    answerIndex: 0,
-    explanation: "The 1854 Muluki Ain codified civil, criminal, and social/caste rules into a unified legal text under state authority."
+    "answerIndex": 1,
+    "explanation": "१८५४ को Muluki Ain ले फौजदारी, देवानी र सामाजिक कानुनलाई लिखित संहितामा ल्यायो।"
   },
   {
-    id: "hist-10",
-    question: "1923 AD ko 'Treaty of Perpetual Peace and Friendship' between Britain and Nepal le Sugauli Treaty bhanda agadi k change lyayo?",
-    options: [
-      "Explicitly recognized Nepal's full internal and external independence/sovereignty and elevated diplomatic representation",
-      "Handed over Nepal's foreign policy to the East India Company",
-      "Ended the Shah dynasty immediately",
-      "Established Nepal's current seven-province federal map"
+    "id": "hist-10",
+    "question": "बेलायत र नेपालबीचको १९२३ AD को सन्धिले के परिवर्तन ल्यायो?",
+    "options": [
+      "परराष्ट्र नीति इस्ट इन्डिया कम्पनीलाई",
+      "शाह वंश तत्काल अन्त्य",
+      "नेपालको पूर्ण स्वतन्त्रता/सम्प्रभुता पुष्टि",
+      "सात प्रदेशको सङ्घीय नक्सा स्थापना"
     ],
-    answerIndex: 0,
-    explanation: "The Dec 1923 treaty formally affirmed Nepal's unrestricted independence and upgraded the British envoy status in Kathmandu."
+    "answerIndex": 2,
+    "explanation": "१९२३ को सन्धिले नेपालको पूर्ण आन्तरिक र बाह्य स्वतन्त्रता औपचारिक रूपमा स्वीकार गर्यो।"
   },
   {
-    id: "hist-11",
-    question: "Chandra Shamsher Rana ko tenure ma (1924 AD / BS 1981) kun major social institution legally abolished bhayo?",
-    options: [
-      "Slavery (Das Pratha)",
-      "Land revenue (Malpot) taxation",
-      "Passport requirement for foreign travel",
-      "Civil service examinations"
+    "id": "hist-11",
+    "question": "चन्द्रशमशेरको पालामा (१९२४ AD / १९८१ वि.सं.) कुन प्रथा कानुनी रूपमा अन्त्य भयो?",
+    "options": [
+      "मालपोत कर प्रणाली",
+      "विदेश यात्रा राहदानी",
+      "निजामती परीक्षा",
+      "दास प्रथा (Slavery)"
     ],
-    answerIndex: 0,
-    explanation: "Chandra Shamsher is widely noted in Nepali history for the formal emancipation/abolition of slavery (Das Pratha) in 1924."
+    "answerIndex": 3,
+    "explanation": "चन्द्रशमशेरको शासनकालमा १९२४ AD (१९८१ वि.सं.) मा दास प्रथा औपचारिक रूपमा अन्त्य गरियो।"
   },
   {
-    id: "hist-12",
-    question: "1950–1951 AD (BS 2007) ko revolution ko main result k thiyo?",
-    options: [
-      "Ended 104 years of autocratic Rana rule, restored King Tribhuvan's active role, and opened multi-party/democratic transition",
-      "Established the Panchayat system for 30 years",
-      "Created the Federal Democratic Republic of Nepal",
-      "Merged Nepal into the British Commonwealth"
+    "id": "hist-12",
+    "question": "१९५०–१९५१ AD (२००७ साल) को क्रान्तिको मुख्य परिणाम के थियो?",
+    "options": [
+      "१०४ वर्षे राणा शासन अन्त्य र प्रजातान्त्रिक सुरुवात",
+      "३० वर्षे पञ्चायत व्यवस्था स्थापना",
+      "सङ्घीय लोकतान्त्रिक गणतन्त्र स्थापना",
+      "ब्रिटिस कमनवेल्थमा गाभिने निर्णय"
     ],
-    answerIndex: 0,
-    explanation: "The 1950–51 movement (Delhi Compromise / Feb 1951 royal proclamation) ended Rana hereditary rule and initiated constitutional/democratic experiments."
+    "answerIndex": 0,
+    "explanation": "२००७ सालको परिवर्तनले राणा शासन अन्त्य गरी राजा त्रिभुवनको भूमिका र प्रजातान्त्रिक अभ्यास खोल्यो।"
   },
   {
-    id: "hist-13",
-    question: "King Mahendra le December 1960 (Poush 1, 2017 BS) ma kun step liyera parliamentary democracy suspend garnubhayo?",
-    options: [
-      "Dismissed the elected BP Koirala government, suspended parliamentary provisions, and later introduced the partyless Panchayat system",
-      "Signed the Sugauli Treaty",
-      "Abolished the monarchy in favor of a republic",
-      "Introduced the 2015 Constitution"
+    "id": "hist-13",
+    "question": "राजा महेन्द्रले डिसेम्बर १९६० (पुस १, २०१७) मा कुन कदम चाले?",
+    "options": [
+      "सुगौली सन्धिमा हस्ताक्षर",
+      "संसद विघटन र पञ्चायतको बाटो",
+      "गणतन्त्र पक्षमा राजतन्त्र अन्त्य",
+      "२०१५ को संविधान जारी"
     ],
-    answerIndex: 0,
-    explanation: "On Poush 1, 2017 BS (Dec 1960), King Mahendra took over executive power, ended the 1959 parliamentary experiment, and paved the way for the Panchayat system."
+    "answerIndex": 1,
+    "explanation": "पुस १, २०१७ मा राजा महेन्द्रले निर्वाचित सरकार अपदस्थ गरी संसदीय व्यवस्था निलम्बन गरे।"
   },
   {
-    id: "hist-14",
-    question: "1979 student protests pachhi King Birendra le 1980 (BS 2037) ma kun political choice ma 'Janamat Sangraha' (National Referendum) garaunu bhayo?",
-    options: [
-      "Reformed Panchayat system vs Multi-party democratic system",
-      "Monarchy vs Federal Republic",
-      "Joining vs leaving SAARC",
-      "Keeping vs abolishing Nepali calendar"
+    "id": "hist-14",
+    "question": "१९८० (२०३७ साल) को 'Janamat Sangraha' मा कुन दुई विकल्प थिए?",
+    "options": [
+      "राजतन्त्र बनाम सङ्घीय गणतन्त्र",
+      "सार्कमा रहने बनाम बाहिरिने",
+      "सुधारिएको पञ्चायत बनाम बहुदलीय व्यवस्था",
+      "नेपाली पात्रो राख्ने बनाम हटाउने"
     ],
-    answerIndex: 0,
-    explanation: "The May 1980 referendum asked voters to choose between 'Sudharieko Panchayat' (reformed Panchayat) and 'Bahudaliya Byabastha' (multi-party system)."
+    "answerIndex": 2,
+    "explanation": "२०३७ को जनमत सङ्ग्रहमा सुधारिएको पञ्चायत र बहुदलीय व्यवस्थाबीच मतदान गरियो।"
   },
   {
-    id: "hist-15",
-    question: "1990 ko 'Jana Andolan I' pachhi promulgate bhayeko Constitution of the Kingdom of Nepal (1990 / BS 2047) le k shift lyayo?",
-    options: [
-      "Transitioned Nepal to a constitutional monarchy with multi-party parliamentary democracy and fundamental rights",
-      "Made Nepal a single-party socialist republic",
-      "Restored hereditary Rana prime ministers",
-      "Divided Nepal into 77 autonomous republics"
+    "id": "hist-15",
+    "question": "१९९० (२०४७ साल) को जनआन्दोलनपछिको संविधानले के बदलाव ल्यायो?",
+    "options": [
+      "एकदलीय समाजवादी गणतन्त्र",
+      "वंशानुगत राणा प्रधानमन्त्री फिर्ता",
+      "७७ स्वायत्त गणतन्त्र विभाजन",
+      "संवैधानिक राजतन्त्र र बहुदलीय लोकतन्त्र"
     ],
-    answerIndex: 0,
-    explanation: "The 1990 constitution curtailed absolute royal powers in favor of constitutional monarchy, multi-party parliament, and independent judiciary."
+    "answerIndex": 3,
+    "explanation": "२०४७ को संविधानले संवैधानिक राजतन्त्र, बहुदलीय संसद र मौलिक हक सुनिश्चित गर्यो।"
   },
   {
-    id: "hist-16",
-    question: "Comprehensive Peace Accord (CPA) November 2006 (Mangsir 5, 2063 BS) ko central historical purpose k thiyo?",
-    options: [
-      "Formally ended the decade-long armed conflict between the Government of Nepal and the CPN (Maoist)",
-      "Ended the Anglo-Nepalese War",
-      "Established the East India Company trading post in Kathmandu",
-      "Created the SAARC secretariat"
+    "id": "hist-16",
+    "question": "विस्तृत शान्ति सम्झौता (CPA, मङ्सिर २०६३) को मुख्य उद्देश्य के थियो?",
+    "options": [
+      "दशवर्षे सशस्त्र द्वन्द्वको औपचारिक अन्त्य",
+      "अङ्ग्रेज-नेपाल युद्ध अन्त्य",
+      "काठमाडौँमा व्यापार चौकी स्थापना",
+      "सार्क सचिवालय स्थापना"
     ],
-    answerIndex: 0,
-    explanation: "The 2006 CPA ended the armed conflict and set the roadmap for constituent assembly elections and political restructuring."
+    "answerIndex": 0,
+    "explanation": "२००६ को CPA ले राज्य र माओवादीबीचको सशस्त्र द्वन्द्व अन्त्य गरी संविधानसभा र शान्ति प्रक्रिया अघि बढायो।"
   },
   {
-    id: "hist-17",
-    question: "Nepal ko first Constituent Assembly le May 2008 (Jestha 15, 2065 BS) ma kun historic resolution pass garyo?",
-    options: [
-      "Declared Nepal a Federal Democratic Republic, abolishing the ~240-year-old Shah monarchy",
-      "Re-established the Kot Parva council",
-      "Adopted the Vikram Samvat calendar officially",
-      "Signed the Treaty of Sugauli"
+    "id": "hist-17",
+    "question": "पहिलो संविधानसभाले जेठ २०६५ (मे २००८) मा कुन ऐतिहासिक प्रस्ताव पारित गर्यो?",
+    "options": [
+      "कोट पर्व परिषद पुनर्गठन",
+      "सङ्घीय लोकतान्त्रिक गणतन्त्र घोषणा",
+      "विक्रम संवत् आधिकारिक अपनाउने",
+      "सुगौली सन्धि हस्ताक्षर"
     ],
-    answerIndex: 0,
-    explanation: "The first meeting of the Constituent Assembly in May 2008 voted overwhelmingly to end monarchy and establish a Federal Democratic Republic."
+    "answerIndex": 1,
+    "explanation": "जेठ १५, २०६५ मा संविधानसभाको पहिलो बैठकले राजतन्त्र अन्त्य गरी सङ्घीय लोकतान्त्रिक गणतन्त्र घोषणा गर्यो।"
   },
   {
-    id: "hist-18",
-    question: "Current Constitution of Nepal promulgated on September 20, 2015 (Aswin 3, 2072 BS) ko main structural innovation k ho?",
-    options: [
-      "Established a three-tier federal structure (Federal, 7 Provinces, and Local levels) with secular and inclusive provisions",
-      "Returned to partyless Panchayat governance",
-      "Made Nepal a hereditary monarchy again",
-      "Eliminated local elected bodies"
+    "id": "hist-18",
+    "question": "असोज ३, २०७२ (सेप्टेम्बर २०, २०१५) को संविधानको मुख्य संरचना के हो?",
+    "options": [
+      "निर्दलीय पञ्चायत शासन फिर्ता",
+      "वंशानुगत राजतन्त्र पुनर्गठन",
+      "तीन तहको सङ्घीय संरचना र ७ प्रदेश",
+      "स्थानीय निर्वाचित निकाय खारेजी"
     ],
-    answerIndex: 0,
-    explanation: "The 2015 constitution created federal, provincial (7 provinces), and local governments (rural/urban municipalities) with constitutional power-sharing."
+    "answerIndex": 2,
+    "explanation": "२०७२ को संविधानले सङ्घ, ७ प्रदेश र स्थानीय तहसहित तीन तहको सङ्घीय व्यवस्था स्थापना गर्यो।"
   },
   {
-    id: "hist-19",
-    question: "Kirat kaal ko historical source haru ma 'Gopal Raj Bansawali' ra foreign accounts ko k role cha?",
-    options: [
-      "Since stone inscriptions from Kirat era are scarce, later genealogies (vansawalis) and classical references shape much of its traditional narrative",
-      "Kirat kings left hundreds of paper newspapers from 1000 BC",
-      "Kirat rule began only after the 1951 revolution",
-      "Gopal Raj Bansawali was written in English in 1990"
+    "id": "hist-19",
+    "question": "किरात कालको इतिहास बुझ्न 'Gopal Raj Bansawali' को भूमिका के छ?",
+    "options": [
+      "१००० BC का सयौँ कागजी पत्रिका",
+      "१९५१ पछि मात्र किरात शासन सुरु",
+      "१९९० मा अङ्ग्रेजीमा लेखिएको",
+      "समकालीन शिलालेख कम भएकाले वंशावली आधार"
     ],
-    answerIndex: 0,
-    explanation: "Early Kirat history relies heavily on traditional chronicles/vansawalis and later comparative scholarship, as contemporary dated inscriptions are very limited."
+    "answerIndex": 3,
+    "explanation": "किरात कालका मितिबद्ध अभिलेख सीमित भएकाले परम्परागत वंशावली र अध्ययनले कथा बुझ्न सघाउँछन्।"
   },
   {
-    id: "hist-20",
-    question: "Lichhavi ruler 'Amshuverma' le diplomatic ra administrative history ma kin charcha paauchhan?",
-    options: [
-      "Issued notable inscriptions, maintained active ties with Tibet and northern India, and used the title 'Mahasamanta' / 'Maharajadhiraja'",
-      "Built the Tribhuvan Highway in 1956",
-      "Founded the Communist Party of Nepal",
-      "Signed the 1923 treaty with Britain"
+    "id": "hist-20",
+    "question": "लिच्छवि शासक 'Amshuverma' प्रशासन र कूटनीतिमा किन चर्चित छन्?",
+    "options": [
+      "अभिलेख, तिब्बत/भारत सम्बन्ध र उपाधि",
+      "१९५६ मा त्रिभुवन राजमार्ग निर्माण",
+      "नेपाल कम्युनिस्ट पार्टी स्थापना",
+      "१९२३ को बेलायत सन्धि हस्ताक्षर"
     ],
-    answerIndex: 0,
-    explanation: "Amshuverma was a prominent 7th-century Lichhavi statesman/ruler known from inscriptions and Tibetan/Chinese records for administrative sophistication and diplomacy."
+    "answerIndex": 0,
+    "explanation": "अंशुवर्मा सातौँ शताब्दीका प्रभावशाली लिच्छवि शासक थिए, जसका अभिलेख र बाह्य सम्बन्ध उल्लेखनीय छन्।"
   },
   {
-    id: "hist-21",
-    question: "Malla kaal ma Kathmandu Valley ko three kingdoms (Kathmandu, Patan, Bhaktapur) split hune background k thiyo?",
-    options: [
-      "Division of the unified Malla realm among Yaksha Malla's heirs/successors, leading to rival valley principalities",
-      "Conquest by the Mughal Empire in 1500 AD",
-      "A single tsunami destroying all three cities",
-      "British annexation in 1700 AD"
+    "id": "hist-21",
+    "question": "मल्ल कालमा उपत्यकाका तीन राज्य (काठमाडौँ, पाटन, भक्तपुर) विभाजनको पृष्ठभूमि के थियो?",
+    "options": [
+      "मुगल साम्राज्यको १५०० AD विजय",
+      "यक्ष मल्लका उत्तराधिकारीबीच राज्य विभाजन",
+      "सुनामीले तीन सहर ध्वस्त",
+      "१७०० AD मा बेलायती कब्जा"
     ],
-    answerIndex: 0,
-    explanation: "After Yaksha Malla's reign, dynastic division fragmented power across Kathmandu, Lalitpur (Patan), and Bhaktapur, fueling rivalries before Shah conquest."
+    "answerIndex": 1,
+    "explanation": "यक्ष मल्लपछि राज्य विभाजन हुँदा तीन मल्ल राज्यबीच प्रतिस्पर्धा र कमजोरी देखा पर्यो।"
   },
   {
-    id: "hist-22",
-    question: "1767 AD ma 'Battle of Sindhuli' ko military significance Gorkhali unification campaign ma k thiyo?",
-    options: [
-      "Gorkhali forces under Kalu Pande / Sikhar Bohara / Vansaraj Gurung repelled an East India Company relief expedition sent to aid Kathmandu's Malla ruler",
-      "It ended all Gorkhali campaigns in eastern Nepal",
-      "It marked the surrender of Gorkha to Lamjung",
-      "It established the Rana dynasty"
+    "id": "hist-22",
+    "question": "१७६७ AD को 'Battle of Sindhuli' को सैन्य महत्त्व के थियो?",
+    "options": [
+      "पूर्वी नेपालको सबै अभियान अन्त्य",
+      "लमजुङसँग गोर्खाको आत्मसमर्पण",
+      "इस्ट इन्डिया कम्पनी फौजलाई रोक्नु",
+      "राणा वंशको स्थापना"
     ],
-    answerIndex: 0,
-    explanation: "The Sindhuli victory in late 1767 checked outside intervention from reaching Kathmandu Valley before Prithvi Narayan Shah completed its capture."
+    "answerIndex": 2,
+    "explanation": "सिन्धुली लडाइँमा गोर्खाली फौजले मल्ललाई सघाउन आएको कम्पनी फौज रोकेर उपत्यका विजय सहज बनायो।"
   },
   {
-    id: "hist-23",
-    question: "Bhimsen Thapa ko political career ma 'Mukhtiyar' pad ko k importance thiyo?",
-    options: [
-      "As Mukhtiyar (chief minister/head of administration), he centralized state authority for decades before falling out of favor in the 1830s",
-      "He served as first elected prime minister in 1959",
-      "He introduced the 2015 constitution",
-      "He led the 2006 peace talks"
+    "id": "hist-23",
+    "question": "भीमसेन थापाको राजनीतिक यात्रामा 'Mukhtiyar' पदको महत्त्व के थियो?",
+    "options": [
+      "१९५९ को पहिलो निर्वाचित प्रधानमन्त्री",
+      "२०१५ को संविधान मस्यौदाकार",
+      "२००६ को शान्ति वार्ता संयोजक",
+      "लामो समय राज्य प्रशासनको केन्द्रीकरण"
     ],
-    answerIndex: 0,
-    explanation: "Bhimsen Thapa wielded dominant Mukhtiyar authority in the early 19th century, modernizing army structure and navigating post-Sugauli court politics."
+    "answerIndex": 3,
+    "explanation": "भीमसेन थापाले मुख्तियारका रूपमा सेना र राज्य प्रशासन केन्द्रीकृत गरी प्रभावशाली भूमिका खेले।"
   },
   {
-    id: "hist-24",
-    question: "1857 ko Indian Rebellion (Sepoy Mutiny) bela Jung Bahadur Rana ko policy le Nepal ko foreign relations ma k garyo?",
-    options: [
-      "Sent Nepali troops to assist British forces, helping secure the return of 'Naya Muluk' (western Tarai districts: Banke, Bardiya, Kailali, Kanchanpur)",
-      "Declared war on Britain and lost Kathmandu",
-      "Annexed Tibet permanently",
-      "Ended hereditary Rana succession"
+    "id": "hist-24",
+    "question": "१८५७ को विद्रोहमा जङ्गबहादुरको नीतिले के परिणाम दियो?",
+    "options": [
+      "'नयाँ मुलुक' (चार तराई जिल्ला) फिर्ता",
+      "बेलायतसँग युद्ध र काठमाडौँ गुमाउनु",
+      "तिब्बत स्थायी गाभिने",
+      "राणा उत्तराधिकार अन्त्य"
     ],
-    answerIndex: 0,
-    explanation: "Military assistance in 1857 contributed to Britain restoring four western Tarai districts (known as Naya Muluk) to Nepal in 1860."
+    "answerIndex": 0,
+    "explanation": "१८५७ मा बेलायतलाई सैन्य सहयोग गरेपछि बाँके, बर्दिया, कैलाली र कञ्चनपुर (नयाँ मुलुक) फिर्ता भए।"
   },
   {
-    id: "hist-25",
-    question: "Rana kaal ma 'Roll System' (Rolwaling / succession roll) bhanna le k bujhinchha?",
-    options: [
-      "Hereditary succession order among male descendants of Jung Bahadur / Shamsher branches determining prime ministerial seniority",
-      "Voter registration roll for municipal elections",
-      "Tax assessment register for Tarai irrigation",
-      "Roster of Himalayan mountain peaks"
+    "id": "hist-25",
+    "question": "राणा कालमा 'Roll System' भन्नाले के बुझिन्छ?",
+    "options": [
+      "नगरपालिका मतदाता नामावली",
+      "राणा खलकमा प्रधानमन्त्री उत्तराधिकार क्रम",
+      "सिँचाइ कर दर्ता किताब",
+      "हिमाली चुचुराको सूची"
     ],
-    answerIndex: 0,
-    explanation: "The Rana 'Roll' fixed the order of succession to the premiership and top commands among Rana family branches, triggering intense intra-family power struggles."
+    "answerIndex": 1,
+    "explanation": "Roll ले राणा परिवारका शाखाबीच प्रधानमन्त्री र उच्च पदको उत्तराधिकार क्रम निर्धारण गर्थ्यो।"
   },
   {
-    id: "hist-26",
-    question: "1947–1948 AD ma 'Nepal Praja Parishad' ra underground/exile anti-Rana movements ko main goal k thiyo?",
-    options: [
-      "Ending autocratic Rana rule and establishing civil liberties and democratic governance",
-      "Expanding Rana roll succession for another 200 years",
-      "Replacing Devanagari with Cyrillic script",
-      "Moving the capital to Jumla"
+    "id": "hist-26",
+    "question": "'Nepal Praja Parishad' र राणाविरोधी आन्दोलनको मुख्य लक्ष्य के थियो?",
+    "options": [
+      "राणा रोल २०० वर्ष लम्ब्याउने",
+      "देवनागरीको सट्टा सिरिलिक लिपि",
+      "निरङ्कुश राणा शासन अन्त्य र अधिकार",
+      "राजधानी जुम्ला सार्ने"
     ],
-    answerIndex: 0,
-    explanation: "Founded in 1936 (1993 BS) with figures like Tanka Prasad Acharya and Dashrath Chand, Nepal Praja Parishad was a pioneering organized anti-Rana political force."
+    "answerIndex": 2,
+    "explanation": "१९९३ सालमा स्थापित नेपाल प्रजा परिषद निरङ्कुश राणा शासनविरुद्ध सङ्गठित राजनीतिक शक्ति बन्यो।"
   },
   {
-    id: "hist-27",
-    question: "Martyrs' Day (Sahid Diwas, Magh 16) ko historical connection Dashrath Chand, Gangalal Shrestha, Dharmabhakta Mathema, ra Shukraraj Shastri sanga k cha?",
-    options: [
-      "They were executed by the Rana regime for opposing autocracy and advocating people's rights/democracy",
-      "They signed the 1816 Sugauli Treaty",
-      "They were Lichhavi kings who built Pashupatinath",
-      "They drafted the 2015 Federal Constitution"
+    "id": "hist-27",
+    "question": "शहीद दिवस (माघ १६) को सम्बन्ध दशरथ चन्द, गङ्गालाल, धर्मभक्त र शुक्रराजसँग के छ?",
+    "options": [
+      "१८१६ को सुगौली सन्धि हस्ताक्षर",
+      "पशुपति बनाउने लिच्छवि राजा",
+      "२०१५ को संविधान मस्यौदाकार",
+      "राणाशासनविरुद्ध बलिदान दिने चार शहीद"
     ],
-    answerIndex: 0,
-    explanation: "These four iconic martyrs (Mahashahids) gave their lives in the struggle against Rana autocracy in 1941 AD (Magh 1997 BS)."
+    "answerIndex": 3,
+    "explanation": "यी चार महान् शहीदले नागरिक हक र प्रजातन्त्रका लागि राणा शासनकालमा जीवन उत्सर्ग गरे।"
   },
   {
-    id: "hist-28",
-    question: "1959 AD (Falgun 2015 BS) ko constitution antargat bhayeko first general election ma kun party le majority sit jityo ra ko Prime Minister bane?",
-    options: [
-      "Nepali Congress won majority; Bishweshwar Prasad Koirala became Prime Minister",
-      "Rana Samyukta Morcha won; Padma Shamsher became Prime Minister",
-      "Panchayat Parishad won; Surya Bahadur Thapa became Prime Minister",
-      "Praja Parishad won; Jung Bahadur became Prime Minister"
+    "id": "hist-28",
+    "question": "२०१५ सालको आमनिर्वाचनमा कुन दलले बहुमत जित्यो र को प्रधानमन्त्री बने?",
+    "options": [
+      "नेपाली कांग्रेस; बी. पी. कोइराला",
+      "राणा संयुक्त मोर्चा; पद्मशमशेर",
+      "पञ्चायत परिषद; सूर्यबहादुर थापा",
+      "प्रजा परिषद; जङ्गबहादुर"
     ],
-    answerIndex: 0,
-    explanation: "In the 1959 parliamentary election, Nepali Congress won a decisive majority and BP Koirala formed the first elected government."
+    "answerIndex": 0,
+    "explanation": "२०१५ को संसदीय चुनावमा नेपाली कांग्रेसले बहुमत ल्याई बी. पी. कोइराला प्रधानमन्त्री बने।"
   },
   {
-    id: "hist-29",
-    question: "Nepal 1955 ma United Nations ko member banda kun geopolitical balance ko context thiyo?",
-    options: [
-      "Cold War superpower bargaining (package admission of several countries) alongside Nepal's gradual opening to international diplomacy",
-      "Immediately after the 2008 republic declaration",
-      "During the 1768 conquest of Bhaktapur",
-      "Right after the 1814 Anglo-Nepalese War"
+    "id": "hist-29",
+    "question": "नेपाल १९५५ मा संयुक्त राष्ट्र सङ्घको सदस्य बन्दा कुन पृष्ठभूमि थियो?",
+    "options": [
+      "२००८ को गणतन्त्र घोषणा लगत्तै",
+      "शीतयुद्धकालीन प्याकेज प्रवेश र कूटनीति",
+      "१७६८ को भक्तपुर विजय बेला",
+      "१८१४ को अङ्ग्रेज युद्ध लगत्तै"
     ],
-    answerIndex: 0,
-    explanation: "Nepal joined the UN in December 1955 during a broader Cold War package deal admitting multiple nations."
+    "answerIndex": 1,
+    "explanation": "डिसेम्बर १९५५ मा शीतयुद्धको प्याकेज सम्झौताअन्तर्गत धेरै देशसँगै नेपाल राष्ट्र सङ्घमा प्रवेश गर्यो।"
   },
   {
-    id: "hist-30",
-    question: "1975 AD ma King Birendra le 'Zone of Peace' (Shanti Kshetra) proposal kin agadi sareka thiye?",
-    options: [
-      "To institutionalize international recognition of Nepal's peace, non-alignment, and stability between major powers",
-      "To join a military alliance in Europe",
-      "To abolish all national parks in Nepal",
-      "To replace Nepali currency with gold coins"
+    "id": "hist-30",
+    "question": "१९७५ मा राजा वीरेन्द्रले 'Zone of Peace' प्रस्ताव किन अघि सारेका थिए?",
+    "options": [
+      "युरोपेली सैन्य गठबन्धनमा जोडिन",
+      "सबै राष्ट्रिय निकुञ्ज खारेज गर्न",
+      "नेपालको शान्ति र तटस्थता मान्यता",
+      "नेपाली मुद्राको सट्टा सुनको सिक्का"
     ],
-    answerIndex: 0,
-    explanation: "Announced at King Birendra's coronation in 1975, the Zone of Peace proposal sought broad diplomatic backing for Nepal's peace and development focus."
+    "answerIndex": 2,
+    "explanation": "शान्ति क्षेत्र प्रस्तावले नेपालको शान्ति, असंलग्नता र विकास प्राथमिकतालाई अन्तर्राष्ट्रिय समर्थन खोजेको थियो।"
   },
   {
-    id: "hist-31",
-    question: "SAARC (South Asian Association for Regional Cooperation) ko charter kun year ma adopted bhayo ra secretariat kata cha?",
-    options: [
-      "Charter adopted in December 1985 (Dhaka); Secretariat located in Kathmandu, Nepal",
-      "Charter adopted in 1950 (New Delhi); Secretariat in Colombo",
-      "Charter adopted in 2001 (Thimphu); Secretariat in Male",
-      "Charter adopted in 1971 (Islamabad); Secretariat in Dhaka"
+    "id": "hist-31",
+    "question": "SAARC को बडापत्र कहिले अपनाइयो र सचिवालय कहाँ छ?",
+    "options": [
+      "१९५० (नयाँ दिल्ली); कोलम्बो",
+      "२००१ (थिम्पु); माले",
+      "१९७१ (इस्लामाबाद); ढाका",
+      "डिसेम्बर १९८५ (ढाका); काठमाडौँ"
     ],
-    answerIndex: 0,
-    explanation: "SAARC was formally established in December 1985 with its permanent Secretariat in Kathmandu."
+    "answerIndex": 3,
+    "explanation": "सार्क बडापत्र डिसेम्बर १९८५ मा अपनाइयो र यसको स्थायी सचिवालय काठमाडौँमा छ।"
   },
   {
-    id: "hist-32",
-    question: "1996 ma suru bhayeko Maoist insurgency ra 2001 ko Royal Palace massacre ('Narayanhiti Durbar Hatya Kanda') le Nepal ko political trajectory ma k impact pare?",
-    options: [
-      "Deepened political instability, reshaped civil-military-palace dynamics, and accelerated pressures that contributed to ending monarchy in 2008",
-      "Immediately restored Rana rule",
-      "Ended all parliamentary elections permanently",
-      "Moved Nepal's capital to Pokhara"
+    "id": "hist-32",
+    "question": "१९९६ को सशस्त्र द्वन्द्व र २००१ को दरबार हत्याकाण्डले कस्तो प्रभाव पार्यो?",
+    "options": [
+      "अस्थिरता बढ्यो र २००८ मा राजतन्त्र अन्त्य",
+      "राणा शासन तुरुन्त फिर्ता भयो",
+      "संसदीय चुनाव सधैँका लागि बन्द",
+      "राजधानी पोखरा सारियो"
     ],
-    answerIndex: 0,
-    explanation: "The 2001 palace tragedy brought King Gyanendra to the throne amid an escalating conflict, setting off major political shifts leading to the 2006 movement and 2008 republic."
+    "answerIndex": 0,
+    "explanation": "सशस्त्र द्वन्द्व र दरबार हत्याकाण्डपछिका घटनाक्रमले २००६ को आन्दोलन र २००८ को गणतन्त्रतर्फ बाटो खोले।"
   },
   {
-    id: "hist-33",
-    question: "Interim Constitution of Nepal 2007 (2063 BS) ko historical role k thiyo?",
-    options: [
-      "Served as the transitional constitutional framework after the 2006 movement and CPA until the 2015 constitution was promulgated",
-      "Was Nepal's first written law code from 1854",
-      "Established the Panchayat system in 1962",
-      "Was drafted during the Kirat period"
+    "id": "hist-33",
+    "question": "नेपालको अन्तरिम संविधान २०६३ (२००७) को ऐतिहासिक भूमिका के थियो?",
+    "options": [
+      "१८५४ को पहिलो लिखित कानुन",
+      "२००६ आन्दोलन र CPA पछिको सङ्क्रमण",
+      "१९६२ को पञ्चायत व्यवस्था स्थापना",
+      "किरात कालमा मस्यौदा गरिएको"
     ],
-    answerIndex: 0,
-    explanation: "The 2007 Interim Constitution guided the peace process, Constituent Assembly elections, declaration of republic, and federal transition."
+    "answerIndex": 1,
+    "explanation": "अन्तरिम संविधान २०६३ ले शान्ति प्रक्रिया, संविधानसभा चुनाव, गणतन्त्र घोषणा र सङ्घीय संक्रमण मार्गनिर्देश गर्यो।"
   },
   {
-    id: "hist-34",
-    question: "2015 Gorkha earthquake (April 25, 2015 / Baisakh 12, 2072 BS) ko magnitude kati thiyo ra tesle post-disaster recovery ma k push garyo?",
-    options: [
-      "Magnitude ~7.8 Mw; prompted major reconstruction frameworks (NRA) and hastened final consensus on the 2015 constitution",
-      "Magnitude ~5.0 Mw; caused no structural damage",
-      "Occurred in 1934 during Rana rule",
-      "Happened in the Bay of Bengal"
+    "id": "hist-34",
+    "question": "२०१५ को गोरखा भूकम्प (वैशाख १२, २०७२) को म्याग्निच्युड कति थियो?",
+    "options": [
+      "लगभग ५.० Mw; क्षति नभएको",
+      "१९३४ मा राणा कालमा गएको",
+      "लगभग ७.८ Mw; पुनर्निर्माण र संविधान",
+      "बङ्गालको खाडीमा गएको"
     ],
-    answerIndex: 0,
-    explanation: "The April 2015 ~7.8 earthquake caused severe loss of life and heritage damage, while political parties accelerated final agreement on the 2015 constitution later that year."
+    "answerIndex": 2,
+    "explanation": "२०७२ वैशाख १२ को ~७.८ म्याग्निच्युड भूकम्पले ठूलो क्षति पुर्यायो र सोही वर्ष संविधान निर्माण तीव्र बन्यो।"
   },
   {
-    id: "hist-35",
-    question: "Nepal ko 'Bikram Samvat (BS)' calendar Gregorian (AD) calendar bhanda roughly kati years agadi hunchha?",
-    options: [
-      "Around 56.7 years ahead (typically ~57 years ahead for most of the year)",
-      "Around 56.7 years behind",
-      "Exact same year and month",
-      "Around 104 years ahead"
+    "id": "hist-35",
+    "question": "नेपालको 'Bikram Samvat (BS)' पात्रो ग्रेगोरियन (AD) भन्दा कति वर्ष अघि हुन्छ?",
+    "options": [
+      "लगभग ५६.७ वर्ष पछि",
+      "बिल्कुल उही वर्ष र महिना",
+      "लगभग १०४ वर्ष अघि",
+      "लगभग ५६.७ वर्ष अघि (~५७ वर्ष)"
     ],
-    answerIndex: 0,
-    explanation: "BS runs roughly 56–57 years ahead of AD (e.g., 2026 AD corresponds to 2082/2083 BS depending on the month)."
+    "answerIndex": 3,
+    "explanation": "विक्रम संवत् ग्रेगोरियनभन्दा करिब ५६–५७ वर्ष अघि रहन्छ (जस्तै २०२६ AD मा २०८२/२०८३ BS पर्छ)।"
   },
   {
-    id: "hist-36",
-    question: "Lichhavi kaal ma 'Bhatta' ra 'Talaswami' jasta administrative terms le k sanket garchhan?",
-    options: [
-      "Specialized state officials/functionaries in royal and territorial administration",
-      "Types of Nepali folk musical instruments",
-      "High-altitude Himalayan passes",
-      "Modern banking licenses"
+    "id": "hist-36",
+    "question": "लिच्छवि कालमा 'Bhatta' र 'Talaswami' जस्ता पदले के सङ्केत गर्छन्?",
+    "options": [
+      "राज्य र स्थानीय प्रशासनका अधिकारी",
+      "नेपाली लोक बाजाका प्रकार",
+      "उच्च हिमाली भञ्ज्याङहरू",
+      "आधुनिक बैङ्किङ इजाजतपत्र"
     ],
-    answerIndex: 0,
-    explanation: "Lichhavi inscriptions preserve Sanskrit/hybrid administrative titles reflecting structured bureaucratic roles in taxation, land, and local governance."
+    "answerIndex": 0,
+    "explanation": "लिच्छवि अभिलेखका यी पदहरूले प्रशासन, कर र स्थानीय व्यवस्थापनका भूमिका देखाउँछन्।"
   },
   {
-    id: "hist-37",
-    question: "Malla kings haru le 'Ranajit Malla' (Bhaktapur), 'Jaya Prakash Malla' (Kathmandu), ra 'Tej Narsingh Malla' (Patan) ko time ma valley ma k common vulnerability thiyo?",
-    options: [
-      "Fragmented defenses and rival diplomacy among the three cities made them vulnerable to Prithvi Narayan Shah's blockade and conquest",
-      "All three had united into a single standing army of 500,000 troops",
-      "None of them had fortified towns or temples",
-      "They had already signed a merger treaty with Gorkha in 1600 AD"
+    "id": "hist-37",
+    "question": "रणजित मल्ल, जयप्रकाश मल्ल र तेजनरसिंह मल्लको समयमा उपत्यकाको कमजोरी के थियो?",
+    "options": [
+      "५ लाख स्थायी सेना एकीकृत थियो",
+      "तीन राज्यबीच विभाजन र नाकाबन्दी",
+      "कुनै किल्ला वा मन्दिर थिएनन्",
+      "१६०० AD मै गोर्खासँग सन्धि थियो"
     ],
-    answerIndex: 0,
-    explanation: "Economic blockades and lack of unified defense among the three divided Malla kingdoms weakened their resistance against Gorkha's campaign."
+    "answerIndex": 1,
+    "explanation": "तीन मल्ल राज्यबीच विभाजन, प्रतिस्पर्धा र आर्थिक नाकाबन्दीले एकीकरण अभियानसामु प्रतिरोध कमजोर बनायो।"
   },
   {
-    id: "hist-38",
-    question: "2006 ko 'Loktantra Andolan II' (April 2006 / Baisakh 2063 BS) ko immediate political outcome k thiyo?",
-    options: [
-      "King Gyanendra reinstated the dissolved House of Representatives, paving the way for the CPA and democratic transition",
-      "Rana rule was reinstated",
-      "Parliament was permanently abolished",
-      "Nepal joined the European Union"
+    "id": "hist-38",
+    "question": "वैशाख २०६३ को लोकतन्त्र आन्दोलनको तत्काल राजनीतिक परिणाम के थियो?",
+    "options": [
+      "राणा शासन पुनः लागू भयो",
+      "संसद सधैँका लागि खारेज भयो",
+      "विघटित प्रतिनिधिसभा पुनस्र्थापना",
+      "नेपाल युरोपेली सङ्घमा प्रवेश"
     ],
-    answerIndex: 0,
-    explanation: "Mass nationwide protests in April 2006 led to the reinstatement of Parliament, ending direct royal rule and advancing peace negotiations."
+    "answerIndex": 2,
+    "explanation": "वैशाख २०६३ को जनआन्दोलनपछि प्रतिनिधिसभा पुनस्र्थापना भई शान्ति वार्ता र लोकतान्त्रिक प्रक्रिया अघि बढ्यो।"
   },
   {
-    id: "hist-39",
-    question: "Nepal ko 'Guthi' institution ko historical role k thiyo?",
-    options: [
-      "Endowed land/assets dedicated to maintaining temples, festivals, rest houses (patis/pauwas), social welfare, and cultural continuity",
-      "Private commercial stock exchange established in 1800",
-      "Foreign military base in Terai",
-      "Postal telegraph network"
+    "id": "hist-39",
+    "question": "नेपालमा 'Guthi' संस्थाको ऐतिहासिक भूमिका के थियो?",
+    "options": [
+      "१८०० मा स्थापित निजी सेयर बजार",
+      "तराईमा विदेशी सैन्य अड्डा",
+      "हुलाक तार सञ्जाल",
+      "मन्दिर, जात्रा, पाटी र सम्पदा संरक्षण"
     ],
-    answerIndex: 0,
-    explanation: "Guthis historically funded heritage upkeep, rituals, public shelters, and community traditions—especially prominent in Newar and broader Nepali society."
+    "answerIndex": 3,
+    "explanation": "गुठीले जात्रा, मन्दिर, पाटी-पौवा र सांस्कृतिक परम्परा जोगाउन आर्थिक/संस्थागत आधार दिन्थ्यो।"
   },
   {
-    id: "hist-40",
-    question: "Nepal ko 2017 (2074 BS) local, provincial, and federal elections ko historical significance k thiyo?",
-    options: [
-      "First comprehensive elections across all three constitutional tiers under the 2015 federal constitution, operationalizing local and provincial governments",
-      "First elections under Jung Bahadur Rana",
-      "Elections held only in Kathmandu Municipality",
-      "Elections to choose a hereditary king"
+    "id": "hist-40",
+    "question": "२०७४ (२०१७) को स्थानीय, प्रदेश र सङ्घीय चुनावको ऐतिहासिक महत्त्व के थियो?",
+    "options": [
+      "सङ्घीय संविधानअनुसार तीनै तहमा चुनाव",
+      "जङ्गबहादुर राणाअन्तर्गत पहिलो चुनाव",
+      "काठमाडौँ नगरपालिकामा मात्र चुनाव",
+      "वंशानुगत राजा छान्ने चुनाव"
     ],
-    answerIndex: 0,
-    explanation: "The 2017 election cycle put elected local governments, seven provincial assemblies/governments, and federal parliament in place under the 2015 constitution."
-  },
-  
-  {
-    id: "nh-041",
-    question: "किरातकाल (Kirat period) पछिको ऐतिहासिक शासनकाल कुन मानिन्छ?",
-    options: ["लिच्छवि काल (Licchavi period)", "शाह काल मात्र", "राणा काल मात्र", "मधेस काल"],
-    answerIndex: 0,
-    explanation: "किरातकालपछि लिच्छवि शासकहरूको उदय भई अभिलेख तथा राज्य व्यवस्थाको नयाँ चरण सुरु भयो।"
-  },
-  {
-    id: "nh-042",
-    question: "लिच्छवि शासनमा 'मानगृह' (Mangriha) को निर्माण/प्रयोगसँग कुन राजा जोडिन्छन्?",
-    options: ["मानदेव प्रथम (Mandev I)", "जयस्थिति मल्ल", "जङ्गबहादुर राणा", "राजेन्द्र लक्ष्मी"],
-    answerIndex: 0,
-    explanation: "चाँगुनारायण अभिलेख र लिच्छवि इतिहासमा मानदेव प्रथम तथा मानगृहको महत्त्वपूर्ण उल्लेख पाइन्छ।"
-  },
-  {
-    id: "nh-043",
-    question: "चाँगुनारायणको प्रसिद्ध अभिलेख (४६४ CE आसपास) कुन राजासँग सम्बन्धित छ?",
-    options: ["मानदेव प्रथम", "पृथ्वीनारायण शाह", "भीमसेन थापा", "चन्द्रशमशेर"],
-    answerIndex: 0,
-    explanation: "चाँगुनारायण अभिलेख लिच्छवि राजा मानदेव प्रथमको शासनकालको प्रारम्भिक प्रमाण हो।"
-  },
-  {
-    id: "nh-044",
-    question: "लिच्छवि कालमा स्थानीय प्रशासनिक एकाइलाई सामान्यतः के भनिन्थ्यो?",
-    options: ["ग्राम / द्रङ्ग / तल", "प्रदेश / जिल्ला", "गाउँपालिका", "महानगरपालिका"],
-    answerIndex: 0,
-    explanation: "लिच्छवि अभिलेखहरूमा ग्राम, द्रङ्ग र तल जस्ता स्थानीय प्रशासनिक/व्यापारिक बस्ती एकाइहरू भेटिन्छन्।"
-  },
-  {
-    id: "nh-045",
-    question: "सिम्रौनगढको कर्णाट वंश (Karnat dynasty) को राजधानी कुन क्षेत्रमा थियो?",
-    options: ["बारा जिल्लाको सिम्रौनगढ", "जुम्ला", "काठमाडौँ", "ताप्लेजुङ"],
-    answerIndex: 0,
-    explanation: "नान्यदेवद्वारा स्थापित कर्णाट राज्यको केन्द्र वर्तमान बाराको सिम्रौनगढ क्षेत्रमा थियो।"
-  },
-  {
-    id: "nh-046",
-    question: "जुम्ला र कर्णाली भेगमा मध्यकालमा शक्तिशाली रहेको 'खस साम्राज्य' (Khasa kingdom) कुन शासनकालसँग जोडिन्छ?",
-    options: ["मध्यकालीन इतिहास", "आधुनिक गणतन्त्र", "ब्रिटिश काल", "समुद्री काल"],
-    answerIndex: 0,
-    explanation: "सिँजा/जुम्ला केन्द्रित खस मल्ल साम्राज्य मध्यकालीन नेपालको महत्त्वपूर्ण राजनीतिक शक्ति थियो।"
-  },
-  {
-    id: "nh-047",
-    question: "काठमाडौँ उपत्यकामा 'मल्लकाल' मा कला, संस्कृति र जात्राको विशेष उत्कर्ष कुन अवधिमा देखिन्छ?",
-    options: ["बाह्रौँदेखि अठारौँ शताब्दीसम्म", "उन्नाइसौँ शताब्दीको अन्त्य", "एक्काइसौँ शताब्दी", "पाँचौँ शताब्दीपूर्व"],
-    answerIndex: 0,
-    explanation: "मल्ल शासनकालमा काठमाडौँ, पाटन र भक्तपुरमा वास्तुकला, मूर्ति, लिपि र जात्रा परम्परा समृद्ध बने।"
-  },
-  {
-    id: "nh-048",
-    question: "कान्तिपुरका राजा प्रताप मल्ल (seventeenth century) कुन विषय/संस्कृतिका लागि विशेष चिनिन्छन्?",
-    options: ["बहुभाषिक अभिलेख, साहित्य र रानीपोखरी/सम्पदा निर्माण", "सुगौली सन्धि", "मकै पर्व", "भण्डारखाल पर्व"],
-    answerIndex: 0,
-    explanation: "प्रताप मल्ल भाषा, साहित्य, रानीपोखरी तथा हनुमानढोका क्षेत्रका सम्पदासँग जोडिन्छन्।"
-  },
-  {
-    id: "nh-049",
-    question: "भक्तपुरका राजा भूपतीन्द्र मल्ल (seventeenth–eighteenth century) कुन सम्पदासँग जोडिन्छन्?",
-    options: ["पचपन्न झ्याले दरबार / न्यातापोल / भक्तपुर कला", "नारायणहिटी दरबार", "सार्क सचिवालय", "धरहरा १९९०"],
-    answerIndex: 0,
-    explanation: "भक्तपुरको पचपन्न झ्याले दरबार र न्यातापोल मन्दिरसँग भूपतीन्द्र मल्लको नाम जोडिन्छ।"
-  },
-  {
-    id: "nh-050",
-    question: "पाटनका राजा सिद्धिनरसिंह मल्ल कुन सम्पदा वा परम्परासँग सम्बन्धित मानिन्छन्?",
-    options: ["कृष्ण मन्दिर (पाटन दरबार स्क्वायर) र कार्तिक नाच", "कोत पर्व", "सैनामैना", "कोशी सम्झौता"],
-    answerIndex: 0,
-    explanation: "पाटन दरबार स्क्वायरको कृष्ण मन्दिर र कार्तिक नाच परम्परा सिद्धिनरसिंह मल्लसँग जोडिएका छन्।"
-  },
-  {
-    id: "nh-051",
-    question: "गोरखाका राजा पृथ्वीनारायण शाहको जन्म कहिले भएको थियो?",
-    options: ["पुस २७, १७७९ वि.सं. (1723 AD)", "वैशाख १, १९००", "फागुन ७, २००७", "असोज ३, २०७२"],
-    answerIndex: 0,
-    explanation: "पृथ्वीनारायण शाहको जन्म पुस २७, १७७९ वि.सं. मा गोरखामा भएको ऐतिहासिक अभिलेख छ।"
-  },
-  {
-    id: "nh-052",
-    question: "पृथ्वीनारायण शाहको 'दिव्योपदेश' मा नेपाललाई कस्तो फूलबारीको रूपमा चित्रण गरिएको छ?",
-    options: ["चार जात छत्तीस वर्णको साझा फूलबारी", "एकल बगैँचा", "मरुभूमि", "समुद्री टापु"],
-    answerIndex: 0,
-    explanation: "दिव्योपदेशमा नेपाललाई विविध समुदायको साझा फूलबारीका रूपमा समेटिएको छ।"
-  },
-  {
-    id: "nh-053",
-    question: "कीर्तिपुरको ऐतिहासिक लडाइँ नेपालको कुन इतिहाससँग सम्बन्धित छ?",
-    options: ["उपत्यका एकीकरण अभियान (१८ औँ शताब्दी)", "सार्क शिखर सम्मेलन", "दोस्रो विश्वयुद्ध", "सन् १९९० को जनआन्दोलन"],
-    answerIndex: 0,
-    explanation: "काठमाडौँ उपत्यका एकीकरणका क्रममा कीर्तिपुरसँग भएको भिडन्त ऐतिहासिक घटनामा पर्छ।"
-  },
-  {
-    id: "nh-054",
-    question: "नुवाकोट विजय नेपालको एकीकरण यात्रामा किन महत्त्वपूर्ण मानिन्छ?",
-    options: ["काठमाडौँ उपत्यका प्रवेशको रणनीतिक मार्ग खुलेकोले", "समुद्री बन्दरगाह खुलेकोले", "रेलवे बनेकोले", "विमानस्थल बनेकोले"],
-    answerIndex: 0,
-    explanation: "नुवाकोट विजयले उपत्यकामाथि रणनीतिक दबाब र एकीकरण अभियान अघि बढाउन सहज बनायो।"
-  },
-  {
-    id: "nh-055",
-    question: "नेपाल-अंग्रेज युद्ध (Anglo-Nepalese War, 1814–1816) को अन्त्य कुन सन्धिबाट भयो?",
-    options: ["सुगौली सन्धि (Sugauli Treaty, 1816)", "कोशी सम्झौता", "गण्डक सम्झौता", "महाकाली सन्धि"],
-    answerIndex: 0,
-    explanation: "सन् १८१४–१८१६ को युद्धपछि सन् १८१६ को सुगौली सन्धिबाट युद्ध समाप्त भयो।"
-  },
-  {
-    id: "nh-056",
-    question: "नालापानी (Nalapani) को लडाइँमा वीरताका लागि को विशेष रूपमा स्मरणीय छन्?",
-    options: ["बलभद्र कुँवर", "जङ्गबहादुर राणा", "चन्द्रशमशेर", "पद्मशमशेर"],
-    answerIndex: 0,
-    explanation: "नेपाल-अंग्रेज युद्धका क्रममा नालापानी किल्लाको प्रतिरक्षामा बलभद्र कुँवरको नेतृत्व प्रसिद्ध छ।"
-  },
-  {
-    id: "nh-057",
-    question: "देउथलको लडाइँमा वीरगति प्राप्त गरेका नेपालका कमान्डर को थिए?",
-    options: ["भक्ति थापा", "भीमसेन थापा", "राजेन्द्र लक्ष्मी", "अमरसिंह थापा"],
-    answerIndex: 0,
-    explanation: "नेपाल-अंग्रेज युद्धको देउथल मोर्चामा भक्ति थापाले वीरगति प्राप्त गरेका थिए।"
-  },
-  {
-    id: "nh-058",
-    question: "नेपाल-अंग्रेज युद्धको पश्चिमी मोर्चामा 'बुढो बाघ' (Living Tiger) उपनामले को चिनिन्छन्?",
-    options: ["अमरसिंह थापा", "बलभद्र कुँवर", "रणबहादुर शाह", "जङ्गबहादुर राणा"],
-    answerIndex: 0,
-    explanation: "पश्चिमी मोर्चालाई सम्हालेका काजी अमरसिंह थापा नेपाली इतिहासमा 'बुढो बाघ' का रूपमा चिनिन्छन्।"
-  },
-  {
-    id: "nh-059",
-    question: "भीमसेन थापा नेपालको कुन पद/भूमिकासँग घनिष्ठ रूपमा जोडिएका छन्?",
-    options: ["मुख्तियार / प्रधानमन्त्री (१९ औँ शताब्दीको सुरुतिर)", "पहिलो राष्ट्रपति", "संविधानसभा अध्यक्ष", "मुख्य न्यायाधीश"],
-    answerIndex: 0,
-    explanation: "भीमसेन थापा लामो समय नेपालको मुख्य प्रशासक/मुख्तियारका रूपमा प्रभावशाली रहे।"
-  },
-  {
-    id: "nh-060",
-    question: "धरहरा (भीमसेन स्तम्भ) निर्माणको ऐतिहासिक सुरुवात कसको पालासँग जोडिन्छ?",
-    options: ["भीमसेन थापा", "महेन्द्र मल्ल", "नान्यदेव", "मानदेव"],
-    answerIndex: 0,
-    explanation: "धरहराको निर्माण भीमसेन थापाको कार्यकालसँग जोडिएको ऐतिहासिक संरचना हो।"
-  },
-  {
-    id: "nh-061",
-    question: "कोत पर्व (Kot Massacre) कुन सालमा भएको थियो?",
-    options: ["१९०३ वि.सं. असोज (1846 AD)", "१९९० वि.सं.", "२००७ वि.सं.", "२०६२ वि.सं."],
-    answerIndex: 0,
-    explanation: "१९०३ असोजको कोत पर्वपछि जङ्गबहादुर राणाको उदय र राणा शासनको जग बलियो बन्यो।"
-  },
-  {
-    id: "nh-062",
-    question: "भण्डारखाल पर्व (Bhandarkhal Parva) कुन सालसँग जोडिन्छ?",
-    options: ["१९०३ वि.सं. कात्तिक", "१९९० वि.सं.", "२०४६ वि.सं.", "२०७२ वि.सं."],
-    answerIndex: 0,
-    explanation: "कोत पर्वलगत्तै १९०३ कात्तिकमा भण्डारखाल पर्व भएको ऐतिहासिक अभिलेख छ।"
-  },
-  {
-    id: "nh-063",
-    question: "नेपालको पहिलो संहिताबद्ध कानुन 'मुलुकी ऐन, १९१०' कसले जारी गराए?",
-    options: ["जङ्गबहादुर राणा", "चन्द्रशमशेर", "जुद्धशमशेर", "मोहनशमशेर"],
-    answerIndex: 0,
-    explanation: "१९१० वि.सं. मा जङ्गबहादुर राणाको पालामा मुलुकी ऐन जारी भएको थियो।"
-  },
-  {
-    id: "nh-064",
-    question: "अलब पर्व (Alau Parva) कुन घटनासँग सम्बन्धित छ?",
-    options: ["१९३४ वि.सं. मा राणा सत्ता संघर्ष", "२०६३ को शान्ति सम्झौता", "२०१५ को निर्वाचन", "१९८५ को सार्क"],
-    answerIndex: 0,
-    explanation: "१९३४ वि.सं. तिर अलौ पर्व राणा परिवारभित्रको सत्ता संघर्षसँग जोडिएको घटना हो।"
-  },
-  {
-    id: "nh-065",
-    question: "चन्द्रशमशेरको कार्यकालमा नेपालमा कुन प्रमुख कानुनी/सामाजिक सुधार भएको थियो?",
-    options: ["सती प्रथा (१९७७) र दास प्रथा (१९८१) उन्मूलन", "संविधानसभा निर्वाचन", "गणतन्त्र घोषणा", "प्रदेश गठन"],
-    answerIndex: 0,
-    explanation: "चन्द्रशमशेरको पालामा वि.सं. १९७७ मा सती प्रथा र वि.सं. १९८१ मा दास प्रथा अन्त्य गर्ने ऐतिहासिक घोषणा भयो।"
-  },
-  {
-    id: "nh-066",
-    question: "नेपालमा 'मकै पर्व' (१९७७ वि.सं.) केसँग सम्बन्धित छ?",
-    options: ["राणा शासनकालमा अभिव्यक्ति/लेखनमाथि दमन र सजाय", "मकै बालीको रोग", "सिँचाइ नहर", "भूकम्प राहत"],
-    answerIndex: 0,
-    explanation: "१९७७ सालमा 'मकैको खेती' पुस्तकसँग जोडेर कृष्णलाल अधिकारीलगायतलाई दिइएको सजाय मकै पर्वका रूपमा चिनिन्छ।"
-  },
-  {
-    id: "nh-067",
-    question: "नेपालमा 'लाइब्रेरी पर्व' (१९८७ वि.सं.) केसँग सम्बन्धित छ?",
-    options: ["पुस्तकालय खोल्ने प्रयासमा राणा शासनको कारबाही", "बैंक स्थापना", "सार्क बैठक", "जनगणना"],
-    answerIndex: 0,
-    explanation: "१९८७ सालमा पुस्तकालय खोल्ने अभियानमा संलग्न युवाहरूलाई गरिएको कारबाही लाइब्रेरी पर्व भनेर चिनिन्छ।"
-  },
-  {
-    id: "nh-068",
-    question: "सहिद शुक्रराज शास्त्री, धर्मभक्त माथेमा, दशरथ चन्द र गङ्गालाल श्रेष्ठलाई कुन महिनामा सहिद बनाइएको थियो?",
-    options: ["माघ (१९९७ वि.सं.)", "वैशाख", "असोज", "कार्तिक"],
-    answerIndex: 0,
-    explanation: "१९९७ माघ महिनामा चार सहिदहरूलाई प्राणदण्ड दिइएको ऐतिहासिक तथ्य छ, जसको स्मरणमा माघ १६ मनाइन्छ।"
-  },
-  {
-    id: "nh-069",
-    question: "नेपालमा '१९९० को महाभूकम्प' कुन मितिमा गएको थियो?",
-    options: ["माघ २, १९९० वि.सं. (1934 AD)", "वैशाख १२, २०७२", "भाद्र ४, २०४५", "चैत्र २८, २०६४"],
-    answerIndex: 0,
-    explanation: "१९९० साल माघ २ गते गएको महाभूकम्पले काठमाडौँ उपत्यकासहित धेरै क्षेत्रमा ठूलो क्षति पुर्यायो।"
-  },
-  {
-    id: "nh-070",
-    question: "नेपालमा '२०७२ को महाभूकम्प' (गोरखा भूकम्प) कहिले गएको थियो?",
-    options: ["वैशाख १२, २०७२ (25 April 2015)", "माघ २, १९९०", "असोज ३, २०७२", "फागुन ७, २००७"],
-    answerIndex: 0,
-    explanation: "२०७२ साल वैशाख १२ गते (र वैशाख २९ को ठूलो परकम्प) नेपालमा विनाशकारी भूकम्प गएको थियो।"
-  },
-  {
-    id: "nh-071",
-    question: "१९५० को दशकमा १०४ वर्षे राणा शासन अन्त्य गरी प्रजातन्त्र स्थापना कुन सालमा भयो?",
-    options: ["फागुन ७, २००७ वि.सं. (1951 AD)", "१९०३ वि.सं.", "२०४६ वि.सं.", "२०६३ वि.सं."],
-    answerIndex: 0,
-    explanation: "२००७ साल फागुन ७ गते राणा शासन अन्त्य भई प्रजातान्त्रिक व्यवस्थाको सुरुवात भएको घोषणा गरियो।"
-  },
-  {
-    id: "nh-072",
-    question: "२००७ सालको परिवर्तनमा दिल्ली सम्झौता (Tripartite Agreement) मा कुन पक्षहरू जोडिएका थिए?",
-    options: ["राजा त्रिभुवन, राणा पक्ष र नेपाली कांग्रेस/आन्दोलनकारी", "सार्क सदस्य राष्ट्र मात्र", "संयुक्त राष्ट्रसङ्घ मात्र", "चीन र अमेरिका मात्र"],
-    answerIndex: 0,
-    explanation: "सन् १९५१ को दिल्ली सम्झौता राजा, राणा र राजनीतिक नेतृत्वबीचको समझदारीसँग जोडिन्छ।"
-  },
-  {
-    id: "nh-073",
-    question: "नेपालमा पहिलो आम संसदीय निर्वाचन कहिले सम्पन्न भएको थियो?",
-    options: ["फागुन/चैत्र २०१५ वि.सं. (1959 AD)", "१९९० वि.सं.", "२००४ वि.सं.", "२०७४ वि.सं."],
-    answerIndex: 0,
-    explanation: "२०१५ सालमा पहिलो संसदीय निर्वाचन भई बीपी कोइरालाको नेतृत्वमा जननिर्वाचित सरकार गठन भयो।"
-  },
-  {
-    id: "nh-074",
-    question: "२०१७ साल पुस १ गतेको कदमपछि नेपालमा कुन राजनीतिक व्यवस्था सुरु गरियो?",
-    options: ["निर्दलीय पञ्चायत व्यवस्था", "सङ्घीय लोकतान्त्रिक गणतन्त्र", "राणा शासन", "संविधानसभा"],
-    answerIndex: 0,
-    explanation: "२०१७ पुस १ पछि दलहरूमाथि प्रतिबन्ध लगाई पञ्चायत प्रणाली लागू गरियो।"
-  },
-  {
-    id: "nh-075",
-    question: "नेपालमा 'जनमत संग्रह' (Referendum) कुन सालमा भएको थियो?",
-    options: ["२०३७ वि.सं. (1980 AD)", "१९९० वि.सं.", "२००७ वि.सं.", "२०६५ वि.सं."],
-    answerIndex: 0,
-    explanation: "सुधारिएको पञ्चायत कि बहुदलीय व्यवस्था रोज्ने भन्ने विषयमा २०३७ सालमा जनमत संग्रह भएको थियो।"
-  },
-  {
-    id: "nh-076",
-    question: "२०४६ सालको जनआन्दोलन (पहिलो जनआन्दोलन) पछि नेपालमा कुन व्यवस्था पुनःस्थापित भयो?",
-    options: ["बहुदलीय प्रजातन्त्र र संवैधानिक राजतन्त्र", "निर्दलीय पञ्चायत", "राणा शासन", "सैनिक शासन"],
-    answerIndex: 0,
-    explanation: "२०४६ चैतमा ३० वर्षे पञ्चायत व्यवस्था अन्त्य भई बहुदलीय व्यवस्था पुनःस्थापित भयो।"
-  },
-  {
-    id: "nh-077",
-    question: "नेपाल अधिराज्यको संविधान, २०४७ कहिले जारी भएको थियो?",
-    options: ["कात्तिक २३, २०४७", "असोज ३, २०७२", "फागुन ७, २००७", "वैशाख १, २०१६"],
-    answerIndex: 0,
-    explanation: "जनआन्दोलन २०४६ पछिको संवैधानिक आयोगको मस्यौदाअनुसार २०४७ कात्तिक २३ मा संविधान जारी भयो।"
-  },
-  {
-    id: "nh-078",
-    question: "नेपालमा सशस्त्र द्वन्द्व (माओवादी द्वन्द्व) कुन अवधिमा चलेको थियो?",
-    options: ["२०५२ फागुनदेखि २०६३ मङ्सिरसम्म", "१९०३ देखि १९५० सम्म", "२०१५ देखि २०१७ सम्म", "२०७२ देखि २०७४ सम्म"],
-    answerIndex: 0,
-    explanation: "२०५२ फागुन १ मा सुरु भएको सशस्त्र द्वन्द्व २०६३ मङ्सिर ५ को विस्तृत शान्ति सम्झौतासँगै अन्त्य भयो।"
-  },
-  {
-    id: "nh-079",
-    question: "२०५८ साल जेठ १९ को दरबार हत्याकाण्डपछि नेपालको राजा को बने?",
-    options: ["ज्ञानेन्द्र शाह", "त्रिभुवन शाह", "महेन्द्र शाह", "पृथ्वीनारायण शाह"],
-    answerIndex: 0,
-    explanation: "२०५८ जेठको घटनापछि ज्ञानेन्द्र शाह राजा बने।"
-  },
-  {
-    id: "nh-080",
-    question: "माघ १९, २०६१ मा राजा ज्ञानेन्द्रले के कदम चालेका थिए?",
-    options: ["प्रत्यक्ष शासन हातमा लिई संकटकाल/सत्ता केन्द्रीकरण", "संविधानसभा गठन", "गणतन्त्र घोषणा", "सार्क सम्मेलन"],
-    answerIndex: 0,
-    explanation: "२०६१ माघ १९ मा प्रत्यक्ष शासन सुरु गरिएपछि दलहरू र नागरिक आन्दोलनबीच सहकार्य तीव्र बन्यो।"
-  },
-  {
-    id: "nh-081",
-    question: "२०६२/६३ को जनआन्दोलनमा सात राजनीतिक दल र माओवादीबीचको १२-बुँदे समझदारी कहिले भएको थियो?",
-    options: ["मङ्सिर २०६२ (November 2005)", "वैशाख २०६३", "जेठ २०६५", "असोज २०७२"],
-    answerIndex: 0,
-    explanation: "मङ्सिर २०६२ मा भएको १२-बुँदे समझदारीले शान्तिपूर्ण जनआन्दोलन र लोकतान्त्रिक रूपान्तरणको बाटो खोल्यो।"
-  },
-  {
-    id: "nh-082",
-    question: "नेपालको अन्तरिम संविधान, २०६३ कहिले जारी भएको थियो?",
-    options: ["माघ १, २०६३", "असोज ३, २०७२", "कात्तिक २३, २०४७", "फागुन ७, २००७"],
-    answerIndex: 0,
-    explanation: "जनआन्दोलन २०६२/६३ र विस्तृत शान्ति सम्झौतापछि माघ १, २०६३ मा अन्तरिम संविधान जारी भयो।"
-  },
-  {
-    id: "nh-083",
-    question: "पहिलो संविधानसभाले नेपाललाई सङ्घीय लोकतान्त्रिक गणतन्त्र घोषणा कहिले गर्यो?",
-    options: ["जेठ १५, २०६५ (28 May 2008)", "वैशाख ११, २०६३", "असोज ३, २०७२", "मङ्सिर ४, २०७०"],
-    answerIndex: 0,
-    explanation: "जेठ १५, २०६५ को संविधानसभा बैठकबाट २४० वर्ष लामो राजतन्त्र अन्त्य भई गणतन्त्र घोषणा गरियो।"
-  },
-  {
-    id: "nh-084",
-    question: "नेपालको वर्तमान संविधान (नेपालको संविधान) कहिले जारी भयो?",
-    options: ["असोज ३, २०७२ (20 September 2015)", "जेठ १५, २०६५", "माघ १, २०६३", "कात्तिक २३, २०४७"],
-    answerIndex: 0,
-    explanation: "दोस्रो संविधानसभाले तयार पारेको नेपालको संविधान असोज ३, २०७२ मा जारी भएको हो।"
-  },
-  {
-    id: "nh-085",
-    question: "नेपालको वर्तमान संविधानअनुसार नेपाल कस्तो राज्य प्रणालीमा आधारित छ?",
-    options: ["सङ्घीय लोकतान्त्रिक गणतन्त्रात्मक राज्य", "एकात्मक राजतन्त्र", "निर्दलीय पञ्चायत", "राणाशाही"],
-    answerIndex: 0,
-    explanation: "नेपालको संविधानले सङ्घ, प्रदेश र स्थानीय तहसहित सङ्घीय लोकतान्त्रिक गणतन्त्रात्मक व्यवस्था तय गरेको छ।"
-  },
-  {
-    id: "nh-086",
-    question: "ऐतिहासिक 'गोरखा राज्य' मा पृथ्वीनारायण शाहका पिता को थिए?",
-    options: ["नरभूपाल शाह", "राम शाह", "रणबहादुर शाह", "राज्येन्द्रविक्रम शाह"],
-    answerIndex: 0,
-    explanation: "पृथ्वीनारायण शाह गोरखाका राजा नरभूपाल शाहका छोरा थिए।"
-  },
-  {
-    id: "nh-087",
-    question: "मल्लकालको अन्त्यतिर कान्तिपुरका अन्तिम मल्ल राजा को मानिन्छन्?",
-    options: ["जयप्रकाश मल्ल", "यक्ष मल्ल", "अरि मल्ल", "महेन्द्र मल्ल"],
-    answerIndex: 0,
-    explanation: "गोरखाको उपत्यका विजय हुँदा कान्तिपुरका राजा जयप्रकाश मल्ल थिए।"
-  },
-  {
-    id: "nh-088",
-    question: "गोरखा विजय हुँदा भक्तपुरका अन्तिम मल्ल राजा को थिए?",
-    options: ["रणजित मल्ल", "भूपतीन्द्र मल्ल", "जयप्रकाश मल्ल", "तेजनरसिंह मल्ल"],
-    answerIndex: 0,
-    explanation: "भक्तपुरका अन्तिम मल्ल राजा रणजित मल्ल थिए।"
-  },
-  {
-    id: "nh-089",
-    question: "गोरखा विजय हुँदा पाटनका अन्तिम मल्ल राजा को मानिन्छन्?",
-    options: ["तेजनरसिंह मल्ल", "सिद्धिनरसिंह मल्ल", "यक्ष मल्ल", "जयप्रकाश मल्ल"],
-    answerIndex: 0,
-    explanation: "पाटनका अन्तिम मल्ल राजा तेजनरसिंह मल्ल थिए।"
-  },
-  {
-    id: "nh-090",
-    question: "नेपालको इतिहासमा 'राज्येन्द्र लक्ष्मी' को भूमिका कुन कालसँग जोडिन्छ?",
-    options: ["शाह कालको सुरुवाती एकीकरण र नायबी शासन", "गणतन्त्र काल", "सार्क स्थापना", "राणाकालको अन्त्य"],
-    answerIndex: 0,
-    explanation: "राजा प्रतापसिंह शाहको निधनपछि रानी राज्येन्द्र लक्ष्मीले नायबीका रूपमा एकीकरण अभियानलाई अघि बढाइन्।"
-  },
-  {
-    id: "nh-091",
-    question: "बहादुर शाह (पृथ्वीनारायण शाहका कान्छा छोरा) नेपाली इतिहासमा केका लागि विशेष चिनिन्छन्?",
-    options: ["नायबी शासनकालमा पूर्व-पश्चिम एकीकरण विस्तार", "मुलुकी ऐन १९१०", "सार्क सचिवालय", "असोज ३ को संविधान"],
-    answerIndex: 0,
-    explanation: "बहादुर शाहले नायबीको भूमिकामा नेपालको भौगोलिक एकीकरणलाई पूर्व र पश्चिमतिर विस्तार गरे।"
-  },
-  {
-    id: "nh-092",
-    question: "नेपालमा पहिलो पटक 'गोरखापत्र' (Gorkhapatra) प्रकाशन कहिले सुरु भयो?",
-    options: ["वैशाख २४, १९५८ वि.सं. (1901 AD)", "१९९० वि.सं.", "२००७ वि.सं.", "२०७२ वि.सं."],
-    answerIndex: 0,
-    explanation: "गोरखापत्र १९५८ वैशाख २४ मा साप्ताहिक रूपमा प्रकाशन सुरु भएको ऐतिहासिक पत्रिका हो।"
-  },
-  {
-    id: "nh-093",
-    question: "नेपालमा 'रेडियो नेपाल' को प्रसारण कहिले सुरु भएको मानिन्छ?",
-    options: ["चैत्र २०, २००७ वि.सं. (1951 AD)", "१९५८ वि.सं.", "२०१६ वि.सं.", "२०४६ वि.सं."],
-    answerIndex: 0,
-    explanation: "प्रजातन्त्र स्थापनाको सन्दर्भमा २००७ चैत्र २० मा रेडियो नेपालको प्रसारण सुरु भएको इतिहास छ।"
-  },
-  {
-    id: "nh-094",
-    question: "नेपालमा पहिलो जनगणना (census) को प्रारम्भिक अभिलेख कुन सालसँग जोडिन्छ?",
-    options: ["१९६८ वि.सं. (1911 AD)", "२०७८ वि.सं.", "२०४६ वि.सं.", "१९०० वि.सं."],
-    answerIndex: 0,
-    explanation: "नेपालको पहिलो व्यवस्थित जनगणना १९६८ वि.सं. (चन्द्रशमशेर काल) मा लिइएको मानिन्छ।"
-  },
-  {
-    id: "nh-095",
-    question: "नेपालमा 'नेपाल बैंक लिमिटेड' (पहिलो बैंक) कुन सालमा स्थापना भएको थियो?",
-    options: ["१९९४ वि.सं. कार्तिक ३० (1937 AD)", "२०१३ वि.सं.", "१९५८ वि.सं.", "२०६५ वि.सं."],
-    answerIndex: 0,
-    explanation: "नेपालको पहिलो बैंक नेपाल बैंक लिमिटेड १९९४ कात्तिक ३० मा स्थापना भएको हो।"
-  },
-  {
-    id: "nh-096",
-    question: "नेपाल राष्ट्र बैंक (केन्द्रीय बैंक) कुन सालमा स्थापना भएको थियो?",
-    options: ["२०१३ वि.सं. वैशाख १४ (1956 AD)", "१९९४ वि.सं.", "२०४७ वि.सं.", "२०७२ वि.सं."],
-    answerIndex: 0,
-    explanation: "नेपाल राष्ट्र बैंक २०१३ वैशाख १४ मा स्थापना भएको नेपालको केन्द्रीय बैंक हो।"
-  },
-  {
-    id: "nh-097",
-    question: "नेपालको 'राष्ट्रिय निकुञ्ज' प्रणालीमा चितवन राष्ट्रिय निकुञ्ज (पहिलो निकुञ्ज) कुन सालमा घोषणा भयो?",
-    options: ["२०३० वि.सं. (1973 AD)", "१९९० वि.सं.", "२०६३ वि.सं.", "१९५० वि.सं."],
-    answerIndex: 0,
-    explanation: "चितवन राष्ट्रिय निकुञ्ज नेपालको पहिलो राष्ट्रिय निकुञ्जका रूपमा २०३० सालमा स्थापना भएको हो।"
-  },
-  {
-    id: "nh-098",
-    question: "काठमाडौँ उपत्यकाका सात स्मारक समूह (Monument Zones) UNESCO विश्व सम्पदामा कहिले सूचीकृत भए?",
-    options: ["सन् १९७९ (२०३६ वि.सं.)", "सन् १९४५", "सन् २०१५", "सन् १९९५"],
-    answerIndex: 0,
-    explanation: "काठमाडौँ उपत्यकाको सांस्कृतिक सम्पदा क्षेत्र सन् १९७९ मा UNESCO World Heritage Site मा सूचीकृत भयो।"
-  },
-  {
-    id: "nh-099",
-    question: "सगरमाथा राष्ट्रिय निकुञ्ज UNESCO विश्व सम्पदा सूचीमा कुन वर्ष सूचीकृत भयो?",
-    options: ["सन् १९७९", "सन् १९५३", "सन् १९८५", "सन् २००४"],
-    answerIndex: 0,
-    explanation: "सगरमाथा राष्ट्रिय निकुञ्ज सन् १९७९ मा प्राकृतिक विश्व सम्पदामा सूचीकृत भएको हो।"
-  },
-  {
-    id: "nh-100",
-    question: "लुम्बिनी (गौतम बुद्धको जन्मस्थल) UNESCO विश्व सम्पदा सूचीमा कहिले सूचीकृत भयो?",
-    options: ["सन् १९९७", "सन् १९५३", "सन् १९७९", "सन् २००८"],
-    answerIndex: 0,
-    explanation: "लुम्बिनी सन् १९९७ मा UNESCO World Heritage Site मा सूचीकृत भएको ऐतिहासिक/धार्मिक स्थल हो।"
-  },
-  {
-    id: "nh-101",
-    question: "सगरमाथा शिखरमा पहिलो सफल मानव आरोहण (१९५३) को इतिहास कोसँग जोडिन्छ?",
-    options: ["तेन्जिङ नोर्गे शेर्पा र एडमन्ड हिलारी", "युरी गागारिन र नील आर्मस्ट्रङ", "राइट दाजुभाइ", "पाश्चर र कोख"],
-    answerIndex: 0,
-    explanation: "२९ मे १९५३ मा तेन्जिङ नोर्गे शेर्पा र एडमन्ड हिलारी सगरमाथाको चुचुरोमा पुगेका थिए।"
-  },
-  {
-    id: "nh-102",
-    question: "नेपालको इतिहासमा 'सुगौली सन्धि' पछि नेपालको सिमाना पूर्वमा मेची र पश्चिममा कुन नदी तोकियो?",
-    options: ["महाकाली नदी (काली नदी)", "कर्णाली मात्र", "बागमती मात्र", "कोशी मात्र"],
-    answerIndex: 0,
-    explanation: "सुगौली सन्धिपछि नेपालको सिमाना पूर्वमा मेची र पश्चिममा महाकाली/काली नदीको सन्दर्भमा निर्धारण गरियो।"
-  },
-  {
-    id: "nh-103",
-    question: "सन् १८५७ को भारतीय विद्रोहपछि 'नयाँ मुलुक' (बाँके, बर्दिया, कैलाली, कञ्चनपुर) नेपाललाई फिर्ता गरिनु कुन कालसँग जोडिन्छ?",
-    options: ["जङ्गबहादुर राणाको कार्यकाल", "लिच्छवि काल", "मल्ल काल", "गणतन्त्र काल"],
-    answerIndex: 0,
-    explanation: "सन् १८५७ को घटनाक्रमपछि राणा शासनकालमा बाँके, बर्दिया, कैलाली र कञ्चनपुर नेपालमा फिर्ता भएको ऐतिहासिक सन्दर्भ छ।"
-  },
-  {
-    id: "nh-104",
-    question: "नेपालमा पहिलो पञ्चवर्षीय योजना (First Five-Year Plan) कुन सालमा सुरु भयो?",
-    options: ["२०१३ वि.सं. (1956 AD)", "१९९० वि.सं.", "२०४६ वि.सं.", "२०७२ वि.सं."],
-    answerIndex: 0,
-    explanation: "नेपालको पहिलो पञ्चवर्षीय योजना २०१३ साल (२०१३–२०१८) मा सुरु भएको थियो।"
-  },
-  {
-    id: "nh-105",
-    question: "नेपालमा 'सङ्घीयता' र 'सात प्रदेश' को संरचना कुन संविधानबाट संस्थागत भयो?",
-    options: ["नेपालको संविधान, २०७२", "१९९० को संविधान", "२००४ को कानुन", "२०४७ को संविधान"],
-    answerIndex: 0,
-    explanation: "नेपालको संविधान, २०७२ ले सङ्घीयता र सात प्रदेशको संरचना संस्थागत गर्यो।"
-  },
-  {
-    id: "nh-106",
-    question: "नेपालमा 'राणा शासन' कति वर्षसम्म चलेको ऐतिहासिक कालखण्ड मानिन्छ?",
-    options: ["१०४ वर्ष (१९०३–२००७ वि.सं.)", "५० वर्ष", "३०० वर्ष", "१० वर्ष"],
-    answerIndex: 0,
-    explanation: "१९०३ को कोत पर्वपछिको राणा प्रधानमन्त्री शासन २००७ सालको परिवर्तनसम्म करिब १०४ वर्ष रह्यो।"
-  },
-  {
-    id: "nh-107",
-    question: "काठमाडौँमा 'राजा त्रिभुवन' २००७ सालमा कहाँ शरण लिन पुगेका थिए?",
-    options: ["भारतीय दूतावास (र पछि भारत)", "लन्डन दरबार", "सार्क सचिवालय", "लुम्बिनी"],
-    answerIndex: 0,
-    explanation: "२००७ कात्तिकमा राजा त्रिभुवन भारतीय दूतावास र त्यसपछि भारत गएका थिए, जसले राजनीतिक मोड ल्यायो।"
-  },
-  {
-    id: "nh-108",
-    question: "नेपालको पहिलो जननिर्वाचित प्रधानमन्त्री को थिए?",
-    options: ["विश्वेश्वरप्रसाद कोइराला (बीपी कोइराला)", "जङ्गबहादुर राणा", "टङ्कप्रसाद आचार्य", "पुष्पलाल श्रेष्ठ"],
-    answerIndex: 0,
-    explanation: "२०१५ को निर्वाचनपछि विश्वेश्वरप्रसाद कोइराला नेपालका पहिलो जननिर्वाचित प्रधानमन्त्री बने।"
-  },
-  {
-    id: "nh-109",
-    question: "नेपालमा 'पञ्चायत व्यवस्था' कति वर्षसम्म चलेको थियो?",
-    options: ["करिब ३० वर्ष (२०१७–२०४६ वि.सं.)", "१०४ वर्ष", "५ वर्ष", "२ वर्ष"],
-    answerIndex: 0,
-    explanation: "२०१७ पुस १ मा सुरु भएको पञ्चायत व्यवस्था २०४६ चैतमा जनआन्दोलनबाट अन्त्य भयो।"
-  },
-  {
-    id: "nh-110",
-    question: "२०४६ सालको जनआन्दोलनको नेतृत्वकर्ता शक्तिका रूपमा कुन गठबन्धन चिनिन्छ?",
-    options: ["नेपाली कांग्रेस र वाम मोर्चा (संयुक्त जनआन्दोलन)", "राणा परिवार", "सार्क आयोग", "मुगल सेना"],
-    answerIndex: 0,
-    explanation: "२०४६ को जनआन्दोलनमा नेपाली कांग्रेस र संयुक्त वाम मोर्चाको सहकार्य निर्णायक रह्यो।"
-  },
-  {
-    id: "nh-111",
-    question: "नेपालमा २०४८ सालको आम निर्वाचनपछि को प्रधानमन्त्री बने?",
-    options: ["गिरिजाप्रसाद कोइराला", "जङ्गबहादुर राणा", "पद्मशमशेर", "भीमसेन थापा"],
-    answerIndex: 0,
-    explanation: "२०४८ सालको संसदीय निर्वाचनपछि गिरिजाप्रसाद कोइराला प्रधानमन्त्री बने।"
-  },
-  {
-    id: "nh-112",
-    question: "नेपालमा 'संसद विघटन' र मध्यावधि निर्वाचनको बहस २०५० को दशकमा कुन सन्दर्भसँग जोडिन्छ?",
-    options: ["बहुदलीय संसदीय अभ्यास र गठबन्धन राजनीतिको उतारचढाव", "मल्लकालको विभाजन", "सिम्रौनगढ पतन", "सुगौली युद्ध"],
-    answerIndex: 0,
-    explanation: "२०५१ पछि अल्पमत/गठबन्धन सरकार र संसद विघटनका घटनाक्रम नेपाली संसदीय इतिहासमा चिनिन्छन्।"
-  },
-  {
-    id: "nh-113",
-    question: "नेपालको इतिहासमा 'पुष्पलाल श्रेष्ठ' कुन राजनीतिक आन्दोलनसँग अग्रणी रूपमा जोडिन्छन्?",
-    options: ["नेपालको कम्युनिस्ट आन्दोलनको स्थापना/संगठन", "राणा प्रधानमन्त्रीत्व", "मल्ल राजवंश", "सुगौली सन्धि"],
-    answerIndex: 0,
-    explanation: "पुष्पलाल श्रेष्ठ नेपालमा कम्युनिस्ट पार्टीको स्थापना र वाम राजनीतिक संगठनसँग जोडिएका प्रमुख व्यक्तित्व हुन्।"
-  },
-  {
-    id: "nh-114",
-    question: "नेपालमा 'गणेशमान सिंह' लाई कुन उपनामले सम्मान गरिन्छ?",
-    options: ["सर्वमान्य नेता", "कवि शिरोमणि", "आदिकवि", "नाट्य सम्राट"],
-    answerIndex: 0,
-    explanation: "प्रजातन्त्र संघर्ष र २०४६ को जनआन्दोलनमा अगुवाइ गरेका गणेशमान सिंहलाई सर्वमान्य नेता भनिन्छ।"
-  },
-  {
-    id: "nh-115",
-    question: "नेपालमा 'मदन भण्डारी' कुन राजनीतिक विचारधारा र घटनासँग जोडिन्छन्?",
-    options: ["जनताको बहुदलीय जनवाद (जबज) र दासढुङ्गा दुर्घटना (२०५०)", "राणा शासन", "लिच्छवि शासन", "सार्क बडापत्र"],
-    answerIndex: 0,
-    explanation: "मदन भण्डारी 'जनताको बहुदलीय जनवाद' विचारधारा र २०५० जेठ ३ को दासढुङ्गा घटनासँग जोडिएका नेता हुन्।"
-  },
-  {
-    id: "nh-116",
-    question: "२०६२/६३ को जनआन्दोलनमा 'गिरिजाप्रसाद कोइराला' कुन भूमिकामा देखिए?",
-    options: ["सात दलको अगुवाइ र शान्ति प्रक्रिया/अन्तरिम सरकारको नेतृत्व", "राणा प्रधानमन्त्री", "मल्ल राजा", "किरात शासक"],
-    answerIndex: 0,
-    explanation: "गिरिजाप्रसाद कोइरालाले २०६२/६३ को आन्दोलन, विस्तृत शान्ति सम्झौता र सुरुवाती गणतान्त्रिक संक्रमणमा प्रमुख भूमिका खेले।"
-  },
-  {
-    id: "nh-117",
-    question: "नेपालमा 'स्थानीय तह निर्वाचन' २०७४ सालमा कति वर्षको लामो अन्तरालपछि भएको थियो?",
-    options: ["करिब २० वर्षपछि (अघिल्लो १९९७/२०५४ पछि)", "१ वर्षपछि", "१०० वर्षपछि", "५० वर्षपछि"],
-    answerIndex: 0,
-    explanation: "सङ्घीय संरचनाअनुसार २०७४ मा स्थानीय तह निर्वाचन हुँदा करिब दुई दशकको अन्तरालपछि स्थानीय जनप्रतिनिधि चुनिए।"
-  },
-  {
-    id: "nh-118",
-    question: "नेपालको संविधान, २०७२ ले स्थानीय तहलाई कतिवटा तहमा विभाजन गरेको छ?",
-    options: ["गाउँपालिका, नगरपालिका र महानगरपालिका (उपमहानगरसहित)", "अञ्चल र विकास क्षेत्र मात्र", "ग्राम र द्रङ्ग मात्र", "दुई तह मात्र"],
-    answerIndex: 0,
-    explanation: "संविधान २०७२ ले तीन तहको सरकार (सङ्घ, प्रदेश, स्थानीय तह) र स्थानीय तहमा गाउँपालिका/नगरपालिका व्यवस्था गर्यो।"
-  },
-  {
-    id: "nh-119",
-    question: "नेपालमा 'राष्ट्रिय झण्डा' को ऐतिहासिक विकासमा त्रिकोणात्मक (डबल पेनान्ट) स्वरूप कुन कालसँग जोडिन्छ?",
-    options: ["शाह तथा राणा काल हुँदै आधुनिक संवैधानिक स्वरूपसम्म", "समुद्री युग", "अन्टार्कटिक युग", "मरुभूमि युग"],
-    answerIndex: 0,
-    explanation: "नेपालको विशिष्ट दुई त्रिकोणात्मक झण्डाको ऐतिहासिक क्रम शाह/राणाकालीन झण्डा हुँदै वर्तमान संवैधानिक रूपसम्म विकसित भयो।"
-  },
-  {
-    id: "nh-120",
-    question: "नेपाली इतिहास अध्ययनमा 'अभिलेख, शिलालेख, ताम्रपत्र र वंशावली' किन प्राथमिक स्रोत मानिन्छन्?",
-    options: ["समकालीन मिति, घटना, शासन र सामाजिक व्यवस्थाको प्रत्यक्ष प्रमाण दिने भएकाले", "काल्पनिक कथा भएकाले", "नयाँ सफ्टवेयर भएकाले", "समुद्री नक्सा भएकाले"],
-    answerIndex: 0,
-    explanation: "अभिलेख, मुद्रा, ताम्रपत्र र समकालीन दस्तावेजहरूले अतीतका तथ्य र कालक्रम बुझ्न भरपर्दो आधार दिन्छन्।"
+    "answerIndex": 0,
+    "explanation": "२०७४ को चुनावले २०७२ को संविधानबमोजिम स्थानीय, प्रदेश र सङ्घीय सरकार सञ्चालनमा ल्यायो।"
+  },
+  {
+    "id": "nh-041",
+    "question": "किरातकाल (Kirat period) पछिको ऐतिहासिक शासनकाल कुन मानिन्छ?",
+    "options": [
+      "शाह काल मात्र",
+      "Licchavi period (लिच्छवि काल)",
+      "राणा काल मात्र",
+      "मधेस काल"
+    ],
+    "answerIndex": 1,
+    "explanation": "किरातकालपछि लिच्छवि शासकहरूको उदय भई अभिलेख तथा राज्य व्यवस्थाको नयाँ चरण सुरु भयो।"
+  },
+  {
+    "id": "nh-042",
+    "question": "लिच्छवि शासनमा 'Mangriha' को निर्माण/प्रयोगसँग कुन राजा जोडिन्छन्?",
+    "options": [
+      "जयस्थिति मल्ल",
+      "जङ्गबहादुर राणा",
+      "Mandev I (मानदेव प्रथम)",
+      "राजेन्द्र लक्ष्मी"
+    ],
+    "answerIndex": 2,
+    "explanation": "चाँगुनारायण अभिलेख र लिच्छवि इतिहासमा मानदेव प्रथम तथा मानगृहको महत्त्वपूर्ण उल्लेख पाइन्छ।"
+  },
+  {
+    "id": "nh-043",
+    "question": "चाँगुनारायणको प्रसिद्ध अभिलेख (४६४ CE आसपास) कुन राजासँग सम्बन्धित छ?",
+    "options": [
+      "पृथ्वीनारायण शाह",
+      "भीमसेन थापा",
+      "चन्द्रशमशेर",
+      "मानदेव प्रथम"
+    ],
+    "answerIndex": 3,
+    "explanation": "चाँगुनारायण अभिलेख लिच्छवि राजा मानदेव प्रथमको शासनकालको प्रारम्भिक प्रमाण हो।"
+  },
+  {
+    "id": "nh-044",
+    "question": "लिच्छवि कालमा स्थानीय प्रशासनिक एकाइलाई सामान्यतः के भनिन्थ्यो?",
+    "options": [
+      "ग्राम / द्रङ्ग / तल",
+      "प्रदेश / जिल्ला",
+      "गाउँपालिका",
+      "महानगरपालिका"
+    ],
+    "answerIndex": 0,
+    "explanation": "लिच्छवि अभिलेखहरूमा ग्राम, द्रङ्ग र तल जस्ता स्थानीय प्रशासनिक/व्यापारिक बस्ती एकाइहरू भेटिन्छन्।"
+  },
+  {
+    "id": "nh-045",
+    "question": "सिम्रौनगढको कर्णाट वंश (Karnat dynasty) को राजधानी कुन क्षेत्रमा थियो?",
+    "options": [
+      "बारा जिल्लाको सिम्रौनगढ",
+      "जुम्ला",
+      "काठमाडौँ",
+      "ताप्लेजुङ"
+    ],
+    "answerIndex": 0,
+    "explanation": "नान्यदेवद्वारा स्थापित कर्णाट राज्यको केन्द्र वर्तमान बाराको सिम्रौनगढ क्षेत्रमा थियो।"
+  },
+  {
+    "id": "nh-046",
+    "question": "जुम्ला र कर्णाली भेगमा मध्यकालमा शक्तिशाली रहेको 'खस साम्राज्य' (Khasa kingdom) कुन शासनकालसँग जोडिन्छ?",
+    "options": [
+      "आधुनिक गणतन्त्र",
+      "मध्यकालीन इतिहास",
+      "ब्रिटिश काल",
+      "समुद्री काल"
+    ],
+    "answerIndex": 1,
+    "explanation": "सिँजा/जुम्ला केन्द्रित खस मल्ल साम्राज्य मध्यकालीन नेपालको महत्त्वपूर्ण राजनीतिक शक्ति थियो।"
+  },
+  {
+    "id": "nh-047",
+    "question: "काठमाडौँ उपत्यकामा 'मल्लकाल' मा कला, संस्कृति र जात्राको विशेष उत्कर्ष कुन अवधिमा देखिन्छ?",
+    "options": [
+      "उन्नाइसौँ शताब्दीको अन्त्य",
+      "एक्काइसौँ शताब्दी",
+      "बाह्रौँदेखि अठारौँ शताब्दीसम्म",
+      "पाँचौँ शताब्दीपूर्व"
+    ],
+    "answerIndex": 2,
+    "explanation": "मल्ल शासनकालमा काठमाडौँ, पाटन र भक्तपुरमा वास्तुकला, मूर्ति, लिपि र जात्रा परम्परा समृद्ध बने।"
+  },
+  {
+    "id": "nh-048",
+    "question: "कान्तिपुरका राजा प्रताप मल्ल कुन विषय वा संस्कृतिका लागि विशेष चिनिन्छन्?",
+    "options": [
+      "सुगौली सन्धि",
+      "मकै पर्व",
+      "भण्डारखाल पर्व",
+      "बहुभाषिक अभिलेख, साहित्य र रानीपोखरी"
+    ],
+    "answerIndex": 3,
+    "explanation": "प्रताप मल्ल भाषा, साहित्य, रानीपोखरी तथा हनुमानढोका क्षेत्रका सम्पदासँग जोडिन्छन्।"
+  },
+  {
+    "id": "nh-049",
+    "question: "भक्तपुरका राजा भूपतीन्द्र मल्ल कुन सम्पदासँग जोडिन्छन्?",
+    "options": [
+      "पचपन्न झ्याले दरबार / न्यातापोल",
+      "नारायणहिटी दरबार",
+      "सार्क सचिवालय",
+      "धरहरा १९९०"
+    ],
+    "answerIndex": 0,
+    "explanation": "भक्तपुरको पचपन्न झ्याले दरबार र न्यातापोल मन्दिरसँग भूपतीन्द्र मल्लको नाम जोडिन्छ।"
+  },
+  {
+    "id": "nh-050",
+    "question: "पाटनका राजा सिद्धिनरसिंह मल्ल कुन सम्पदा वा परम्परासँग सम्बन्धित मानिन्छन्?",
+    "options": [
+      "कोत पर्व",
+      "कृष्ण मन्दिर र कार्तिक नाच",
+      "सैनामैना",
+      "कोशी सम्झौता"
+    ],
+    "answerIndex": 1,
+    "explanation": "पाटन दरबार स्क्वायरको कृष्ण मन्दिर र कार्तिक नाच परम्परा सिद्धिनरसिंह मल्लसँग जोडिएका छन्।"
+  },
+  {
+    "id": "nh-051",
+    "question: "गोरखाका राजा पृथ्वीनारायण शाहको जन्म कहिले भएको थियो?",
+    "options": [
+      "वैशाख १, १९००",
+      "फागुन ७, २००७",
+      "पुस २७, १७७९ वि.सं. (1723 AD)",
+      "असोज ३, २०७२"
+    ],
+    "answerIndex": 2,
+    "explanation": "पृथ्वीनारायण शाहको जन्म पुस २७, १७७९ वि.सं. मा गोरखामा भएको ऐतिहासिक अभिलेख छ।"
+  },
+  {
+    "id": "nh-052",
+    "question: "पृथ्वीनारायण शाहको 'दिव्योपदेश' मा नेपाललाई कस्तो फूलबारीको रूपमा चित्रण गरिएको छ?",
+    "options": [
+      "एकल बगैँचा",
+      "मरुभूमि",
+      "समुद्री टापु",
+      "चार जात छत्तीस वर्णको साझा फूलबारी"
+    ],
+    "answerIndex": 3,
+    "explanation": "दिव्योपदेशमा नेपाललाई विविध समुदायको साझा फूलबारीका रूपमा समेटिएको छ।"
+  },
+  {
+    "id": "nh-053",
+    "question: "कीर्तिपुरको ऐतिहासिक लडाइँ नेपालको कुन इतिहाससँग सम्बन्धित छ?",
+    "options": [
+      "उपत्यका एकीकरण अभियान (१८ औँ शताब्दी)",
+      "सार्क शिखर सम्मेलन",
+      "दोस्रो विश्वयुद्ध",
+      "सन् १९९० को जनआन्दोलन"
+    ],
+    "answerIndex": 0,
+    "explanation": "काठमाडौँ उपत्यका एकीकरणका क्रममा कीर्तिपुरसँग भएको भिडन्त ऐतिहासिक घटनामा पर्छ।"
+  },
+  {
+    "id": "nh-054",
+    "question: "नुवाकोट विजय नेपालको एकीकरण यात्रामा किन महत्त्वपूर्ण मानिन्छ?",
+    "options": [
+      "समुद्री बन्दरगाह खुलेकोले",
+      "उपत्यका प्रवेशको रणनीतिक मार्ग खुलेकोले",
+      "रेलवे बनेकोले",
+      "विमानस्थल बनेकोले"
+    ],
+    "answerIndex": 1,
+    "explanation": "नुवाकोट विजयले उपत्यकामाथि रणनीतिक दबाब र एकीकरण अभियान अघि बढाउन सहज बनायो।"
+  },
+  {
+    "id": "nh-055",
+    "question: "नेपाल-अंग्रेज युद्ध (१८१४–१८१६) को अन्त्य कुन सन्धिबाट भयो?",
+    "options": [
+      "कोशी सम्झौता",
+      "गण्डक सम्झौता",
+      "सुगौली सन्धि (Sugauli Treaty, 1816)",
+      "महाकाली सन्धि"
+    ],
+    "answerIndex": 2,
+    "explanation": "सन् १८१४–१८१६ को युद्धपछि सन् १८१६ को सुगौली सन्धिबाट युद्ध समाप्त भयो।"
+  },
+  {
+    "id": "nh-056",
+    "question: "नालापानी (Nalapani) को लडाइँमा वीरताका लागि को विशेष रूपमा स्मरणीय छन्?",
+    "options": [
+      "जङ्गबहादुर राणा",
+      "चन्द्रशमशेर",
+      "पद्मशमशेर",
+      "बलभद्र कुँवर"
+    ],
+    "answerIndex": 3,
+    "explanation": "नेपाल-अंग्रेज युद्धका क्रममा नालापानी किल्लाको प्रतिरक्षामा बलभद्र कुँवरको नेतृत्व प्रसिद्ध छ।"
+  },
+  {
+    "id": "nh-057",
+    "question: "देउथलको लडाइँमा वीरगति प्राप्त गरेका नेपालका कमान्डर को थिए?",
+    "options": [
+      "भक्ति थापा",
+      "भीमसेन थापा",
+      "राजेन्द्र लक्ष्मी",
+      "अमरसिंह थापा"
+    ],
+    "answerIndex": 0,
+    "explanation": "नेपाल-अंग्रेज युद्धको देउथल मोर्चामा भक्ति थापाले वीरगति प्राप्त गरेका थिए।"
+  },
+  {
+    "id": "nh-058",
+    "question: "नेपाल-अंग्रेज युद्धको पश्चिमी मोर्चामा 'बुढो बाघ' उपनामले को चिनिन्छन्?",
+    "options": [
+      "बलभद्र कुँवर",
+      "अमरसिंह थापा",
+      "रणबहादुर शाह",
+      "जङ्गबहादुर राणा"
+    ],
+    "answerIndex": 1,
+    "explanation": "पश्चिमी मोर्चालाई सम्हालेका काजी अमरसिंह थापा नेपाली इतिहासमा 'बुढो बाघ' का रूपमा चिनिन्छन्।"
+  },
+  {
+    "id": "nh-059",
+    "question: "भीमसेन थापा नेपालको कुन पद वा भूमिकासँग घनिष्ठ रूपमा जोडिएका छन्?",
+    "options": [
+      "पहिलो राष्ट्रपति",
+      "संविधानसभा अध्यक्ष",
+      "मुख्तियार / प्रधानमन्त्री (१९ औँ शताब्दीको सुरु)",
+      "मुख्य न्यायाधीश"
+    ],
+    "answerIndex": 2,
+    "explanation": "भीमसेन थापा लामो समय नेपालको मुख्य प्रशासक/मुख्तियारका रूपमा प्रभावशाली रहे।"
+  },
+  {
+    "id": "nh-060",
+    "question: "धरहरा (भीमसेन स्तम्भ) निर्माणको ऐतिहासिक सुरुवात कसको पालासँग जोडिन्छ?",
+    "options": [
+      "महेन्द्र मल्ल",
+      "नान्यदेव",
+      "मानदेव",
+      "भीमसेन थापा"
+    ],
+    "answerIndex": 3,
+    "explanation": "धरहराको निर्माण भीमसेन थापाको कार्यकालसँग जोडिएको ऐतिहासिक संरचना हो।"
+  },
+  {
+    "id": "nh-061",
+    "question: "कोत पर्व (Kot Massacre) कुन सालमा भएको थियो?",
+    "options": [
+      "१९०३ वि.सं. असोज (1846 AD)",
+      "१९९० वि.सं.",
+      "२००७ वि.सं.",
+      "२०६२ वि.सं."
+    ],
+    "answerIndex": 0,
+    "explanation": "१९०३ असोजको कोत पर्वपछि जङ्गबहादुर राणाको उदय र राणा शासनको जग बलियो बन्यो।"
+  },
+  {
+    "id": "nh-062",
+    "question: "भण्डारखाल पर्व (Bhandarkhal Parva) कुन सालसँग जोडिन्छ?",
+    "options": [
+      "१९९० वि.सं.",
+      "१९०३ वि.सं. कात्तिक",
+      "२०४६ वि.सं.",
+      "२०७२ वि.सं."
+    ],
+    "answerIndex": 1,
+    "explanation": "कोत पर्वलगत्तै १९०३ कात्तिकमा भण्डारखाल पर्व भएको ऐतिहासिक अभिलेख छ।"
+  },
+  {
+    "id": "nh-063",
+    "question: "नेपालको पहिलो संहिताबद्ध कानुन 'मुलुकी ऐन, १९१०' कसले जारी गराए?",
+    "options": [
+      "चन्द्रशमशेर",
+      "जुद्धशमशेर",
+      "जङ्गबहादुर राणा",
+      "मोहनशमशेर"
+    ],
+    "answerIndex": 2,
+    "explanation": "१९१० वि.सं. मा जङ्गबहादुर राणाको पालामा मुलुकी ऐन जारी भएको थियो।"
+  },
+  {
+    "id": "nh-064",
+    "question: "अलौ पर्व (Alau Parva) कुन घटनासँग सम्बन्धित छ?",
+    "options": [
+      "२०६३ को शान्ति सम्झौता",
+      "२०१५ को निर्वाचन",
+      "१९८५ को सार्क",
+      "१९३४ वि.सं. मा राणा सत्ता संघर्ष"
+    ],
+    "answerIndex": 3,
+    "explanation": "१९३४ वि.सं. तिर अलौ पर्व राणा परिवारभित्रको सत्ता संघर्षसँग जोडिएको घटना हो।"
+  },
+  {
+    "id": "nh-065",
+    "question: "चन्द्रशमशेरको कार्यकालमा नेपालमा कुन प्रमुख कानुनी वा सामाजिक सुधार भएको थियो?",
+    "options": [
+      "सती प्रथा (१९७७) र दास प्रथा (१९८१) उन्मूलन",
+      "संविधानसभा निर्वाचन",
+      "गणतन्त्र घोषणा",
+      "प्रदेश गठन"
+    ],
+    "answerIndex": 0,
+    "explanation": "चन्द्रशमशेरको पालामा वि.सं. १९७७ मा सती प्रथा र वि.सं. १९८१ मा दास प्रथा अन्त्य गर्ने ऐतिहासिक घोषणा भयो।"
+  },
+  {
+    "id": "nh-066",
+    "question: "नेपालमा 'मकै पर्व' (१९७७ वि.सं.) केसँग सम्बन्धित छ?",
+    "options": [
+      "मकै बालीको रोग",
+      "राणा शासनमा अभिव्यक्ति र लेखनमाथि दमन",
+      "सिँचाइ नहर",
+      "भूकम्प राहत"
+    ],
+    "answerIndex": 1,
+    "explanation": "१९७७ सालमा 'मकैको खेती' पुस्तकसँग जोडेर कृष्णलाल अधिकारीलगायतलाई दिइएको सजाय मकै पर्वका रूपमा चिनिन्छ।"
+  },
+  {
+    "id": "nh-067",
+    "question: "नेपालमा 'लाइब्रेरी पर्व' (१९८७ वि.सं.) केसँग सम्बन्धित छ?",
+    "options": [
+      "बैंक स्थापना",
+      "सार्क बैठक",
+      "पुस्तकालय खोल्ने प्रयासमा राणा कारबाही",
+      "जनगणना"
+    ],
+    "answerIndex": 2,
+    "explanation": "१९८७ सालमा पुस्तकालय खोल्ने अभियानमा संलग्न युवाहरूलाई गरिएको कारबाही लाइब्रेरी पर्व भनेर चिनिन्छ।"
+  },
+  {
+    "id": "nh-068",
+    "question: "सहिद शुक्रराज शास्त्री, धर्मभक्त, दशरथ चन्द र गङ्गालाललाई कुन महिनामा सहिद बनाइएको थियो?",
+    "options": [
+      "वैशाख",
+      "असोज",
+      "कार्तिक",
+      "माघ (१९९७ वि.सं.)"
+    ],
+    "answerIndex": 3,
+    "explanation": "१९९७ माघ महिनामा चार सहिदहरूलाई प्राणदण्ड दिइएको ऐतिहासिक तथ्य छ, जसको स्मरणमा माघ १६ मनाइन्छ।"
+  },
+  {
+    "id": "nh-069",
+    "question: "नेपालमा '१९९० को महाभूकम्प' कुन मितिमा गएको थियो?",
+    "options": [
+      "माघ २, १९९० वि.सं. (1934 AD)",
+      "वैशाख १२, २०७२",
+      "भाद्र ४, २०४५",
+      "चैत्र २८, २०६४"
+    ],
+    "answerIndex": 0,
+    "explanation": "१९९० साल माघ २ गते गएको महाभूकम्पले काठमाडौँ उपत्यकासहित धेरै क्षेत्रमा ठूलो क्षति पुर्यायो।"
+  },
+  {
+    "id": "nh-070",
+    "question: "नेपालमा '२०७२ को महाभूकम्प' (गोरखा भूकम्प) कहिले गएको थियो?",
+    "options": [
+      "माघ २, १९९०",
+      "वैशाख १२, २०७२ (25 April 2015)",
+      "असोज ३, २०७२",
+      "फागुन ७, २००७"
+    ],
+    "answerIndex": 1,
+    "explanation: "२०७२ साल वैशाख १२ गते (र वैशाख २९ को ठूलो परकम्प) नेपालमा विनाशकारी भूकम्प गएको थियो।"
+  },
+  {
+    "id": "nh-071",
+    "question: "१९५० को दशकमा १०४ वर्षे राणा शासन अन्त्य गरी प्रजातन्त्र स्थापना कुन सालमा भयो?",
+    "options": [
+      "१९०३ वि.सं.",
+      "२०४६ वि.सं.",
+      "फागुन ७, २००७ वि.सं. (1951 AD)",
+      "२०६३ वि.सं."
+    ],
+    "answerIndex": 2,
+    "explanation: "२००७ साल फागुन ७ गते राणा शासन अन्त्य भई प्रजातान्त्रिक व्यवस्थाको सुरुवात भएको घोषणा गरियो।"
+  },
+  {
+    "id": "nh-072",
+    "question: "२००७ सालको परिवर्तनमा दिल्ली सम्झौतामा कुन पक्षहरू जोडिएका थिए?",
+    "options": [
+      "सार्क सदस्य राष्ट्र मात्र",
+      "संयुक्त राष्ट्रसङ्घ मात्र",
+      "चीन र अमेरिका मात्र",
+      "राजा त्रिभुवन, राणा पक्ष र कांग्रेस/आन्दोलनकारी"
+    ],
+    "answerIndex": 3,
+    "explanation": "सन् १९५१ को दिल्ली सम्झौता राजा, राणा र राजनीतिक नेतृत्वबीचको समझदारीसँग जोडिन्छ।"
+  },
+  {
+    "id": "nh-073",
+    "question: "नेपालमा पहिलो आम संसदीय निर्वाचन कहिले सम्पन्न भएको थियो?",
+    "options": [
+      "फागुन/चैत्र २०१५ वि.सं. (1959 AD)",
+      "१९९० वि.सं.",
+      "२००४ वि.सं.",
+      "२०७४ वि.सं."
+    ],
+    "answerIndex": 0,
+    "explanation": "२०१५ सालमा पहिलो संसदीय निर्वाचन भई बीपी कोइरालाको नेतृत्वमा जननिर्वाचित सरकार गठन भयो।"
+  },
+  {
+    "id": "nh-074",
+    "question: "२०१७ साल पुस १ गतेको कदमपछि नेपालमा कुन राजनीतिक व्यवस्था सुरु गरियो?",
+    "options": [
+      "सङ्घीय लोकतान्त्रिक गणतन्त्र",
+      "निर्दलीय पञ्चायत व्यवस्था",
+      "राणा शासन",
+      "संविधानसभा"
+    ],
+    "answerIndex": 1,
+    "explanation: "२०१७ पुस १ पछि दलहरूमाथि प्रतिबन्ध लगाई पञ्चायत प्रणाली लागू गरियो।"
+  },
+  {
+    "id": "nh-075",
+    "question: "नेपालमा 'जनमत संग्रह' (Referendum) कुन सालमा भएको थियो?",
+    "options": [
+      "१९९० वि.सं.",
+      "२००७ वि.सं.",
+      "२०३७ वि.सं. (1980 AD)",
+      "२०६५ वि.सं."
+    ],
+    "answerIndex": 2,
+    "explanation": "सुधारिएको पञ्चायत कि बहुदलीय व्यवस्था रोज्ने भन्ने विषयमा २०३७ सालमा जनमत संग्रह भएको थियो।"
+  },
+  {
+    "id": "nh-076",
+    "question: "२०४६ सालको जनआन्दोलन (पहिलो जनआन्दोलन) पछि नेपालमा कुन व्यवस्था पुनःस्थापित भयो?",
+    "options": [
+      "निर्दलीय पञ्चायत",
+      "राणा शासन",
+      "सैनिक शासन",
+      "बहुदलीय प्रजातन्त्र र संवैधानिक राजतन्त्र"
+    ],
+    "answerIndex": 3,
+    "explanation": "२०४६ चैतमा ३० वर्षे पञ्चायत व्यवस्था अन्त्य भई बहुदलीय व्यवस्था पुनःस्थापित भयो।"
+  },
+  {
+    "id": "nh-077",
+    "question: "नेपाल अधिराज्यको संविधान, २०४७ कहिले जारी भएको थियो?",
+    "options": [
+      "कात्तिक २३, २०४७",
+      "असोज ३, २०७२",
+      "फागुन ७, २००७",
+      "वैशाख १, २०१६"
+    ],
+    "answerIndex": 0,
+    "explanation": "जनआन्दोलन २०४६ पछिको संवैधानिक आयोगको मस्यौदाअनुसार २०४७ कात्तिक २३ मा संविधान जारी भयो।"
+  },
+  {
+    "id": "nh-078",
+    "question: "नेपालमा सशस्त्र द्वन्द्व (माओवादी द्वन्द्व) कुन अवधिमा चलेको थियो?",
+    "options": [
+      "१९०३ देखि १९५० सम्म",
+      "२०५२ फागुनदेखि २०६३ मङ्सिरसम्म",
+      "२०१५ देखि २०१७ सम्म",
+      "२०७२ देखि २०७४ सम्म"
+    ],
+    "answerIndex": 1,
+    "explanation": "२०५२ फागुन १ मा सुरु भएको सशस्त्र द्वन्द्व २०६३ मङ्सिर ५ को विस्तृत शान्ति सम्झौतासँगै अन्त्य भयो।"
+  },
+  {
+    "id": "nh-079",
+    "question: "२०५८ साल जेठ १९ को दरबार हत्याकाण्डपछि नेपालको राजा को बने?",
+    "options": [
+      "त्रिभुवन शाह",
+      "महेन्द्र शाह",
+      "ज्ञानेन्द्र शाह",
+      "पृथ्वीनारायण शाह"
+    ],
+    "answerIndex": 2,
+    "explanation": "२०५८ जेठको घटनापछि ज्ञानेन्द्र शाह राजा बने।"
+  },
+  {
+    "id": "nh-080",
+    "question: "माघ १९, २०६१ मा राजा ज्ञानेन्द्रले के कदम चालेका थिए?",
+    "options": [
+      "संविधानसभा गठन",
+      "गणतन्त्र घोषणा",
+      "सार्क सम्मेलन",
+      "प्रत्यक्ष शासन हातमा लिई सत्ता केन्द्रीकरण"
+    ],
+    "answerIndex": 3,
+    "explanation": "२०६१ माघ १९ मा प्रत्यक्ष शासन सुरु गरिएपछि दलहरू र नागरिक आन्दोलनबीच सहकार्य तीव्र बन्यो।"
+  },
+  {
+    "id": "nh-081",
+    "question": "२०६२/६३ को जनआन्दोलनमा सात राजनीतिक दल र माओवादीबीचको १२-बुँदे समझदारी कहिले भएको थियो?",
+    "options": [
+      "मङ्सिर २०६२ (November 2005)",
+      "वैशाख २०६३",
+      "जेठ २०६५",
+      "असोज २०७२"
+    ],
+    "answerIndex": 0,
+    "explanation": "मङ्सिर २०६२ मा भएको १२-बुँदे समझदारीले शान्तिपूर्ण जनआन्दोलन र लोकतान्त्रिक रूपान्तरणको बाटो खोल्यो।"
+  },
+  {
+    "id": "nh-082",
+    "question: "नेपालको अन्तरिम संविधान, २०६३ कहिले जारी भएको थियो?",
+    "options": [
+      "असोज ३, २०७२",
+      "माघ १, २०६३",
+      "कात्तिक २३, २०४७",
+      "फागुन ७, २००७"
+    ],
+    "answerIndex": 1,
+    "explanation": "जनआन्दोलन २०६२/६३ र विस्तृत शान्ति सम्झौतापछि माघ १, २०६३ मा अन्तरिम संविधान जारी भयो।"
+  },
+  {
+    "id": "nh-083",
+    "question: "पहिलो संविधानसभाले नेपाललाई सङ्घीय लोकतान्त्रिक गणतन्त्र घोषणा कहिले गर्यो?",
+    "options": [
+      "वैशाख ११, २०६३",
+      "असोज ३, २०७२",
+      "जेठ १५, २०६५ (28 May 2008)",
+      "मङ्सिर ४, २०७०"
+    ],
+    "answerIndex": 2,
+    "explanation": "जेठ १५, २०६५ को संविधानसभा बैठकबाट २४० वर्ष लामो राजतन्त्र अन्त्य भई गणतन्त्र घोषणा गरियो।"
+  },
+  {
+    "id": "nh-084",
+    "question: "नेपालको वर्तमान संविधान (नेपालको संविधान) कहिले जारी भयो?",
+    "options": [
+      "जेठ १५, २०६५",
+      "माघ १, २०६३",
+      "कात्तिक २३, २०४७",
+      "असोज ३, २०७२ (20 September 2015)"
+    ],
+    "answerIndex": 3,
+    "explanation": "दोस्रो संविधानसभाले तयार पारेको नेपालको संविधान असोज ३, २०७२ मा जारी भएको हो।"
+  },
+  {
+    "id": "nh-085",
+    "question: "नेपालको वर्तमान संविधानअनुसार नेपाल कस्तो राज्य प्रणालीमा आधारित छ?",
+    "options": [
+      "सङ्घीय लोकतान्त्रिक गणतन्त्रात्मक",
+      "एकात्मक राजतन्त्र",
+      "निर्दलीय पञ्चायत",
+      "राणाशाही"
+    ],
+    "answerIndex": 0,
+    "explanation": "नेपालको संविधानले सङ्घ, प्रदेश र स्थानीय तहसहित सङ्घीय लोकतान्त्रिक गणतन्त्रात्मक व्यवस्था तय गरेको छ।"
+  },
+  {
+    "id": "nh-086",
+    "question: "ऐतिहासिक 'गोरखा राज्य' मा पृथ्वीनारायण शाहका पिता को थिए?",
+    "options": [
+      "राम शाह",
+      "नरभूपाल शाह",
+      "रणबहादुर शाह",
+      "राज्येन्द्रविक्रम शाह"
+    ],
+    "answerIndex": 1,
+    "explanation": "पृथ्वीनारायण शाह गोरखाका राजा नरभूपाल शाहका छोरा थिए।"
+  },
+  {
+    "id": "nh-087",
+    "question: "मल्लकालको अन्त्यतिर कान्तिपुरका अन्तिम मल्ल राजा को मानिन्छन्?",
+    "options": [
+      "यक्ष मल्ल",
+      "अरि मल्ल",
+      "जयप्रकाश मल्ल",
+      "महेन्द्र मल्ल"
+    ],
+    "answerIndex": 2,
+    "explanation": "गोरखाको उपत्यका विजय हुँदा कान्तिपुरका राजा जयप्रकाश मल्ल थिए।"
+  },
+  {
+    "id": "nh-088",
+    "question: "गोरखा विजय हुँदा भक्तपुरका अन्तिम मल्ल राजा को थिए?",
+    "options": [
+      "भूपतीन्द्र मल्ल",
+      "जयप्रकाश मल्ल",
+      "तेजनरसिंह मल्ल",
+      "रणजित मल्ल"
+    ],
+    "answerIndex": 3,
+    "explanation": "भक्तपुरका अन्तिम मल्ल राजा रणजित मल्ल थिए।"
+  },
+  {
+    "id": "nh-089",
+    "question: "गोरखा विजय हुँदा पाटनका अन्तिम मल्ल राजा को मानिन्छन्?",
+    "options": [
+      "तेजनरसिंह मल्ल",
+      "सिद्धिनरसिंह मल्ल",
+      "यक्ष मल्ल",
+      "जयप्रकाश मल्ल"
+    ],
+    "answerIndex": 0,
+    "explanation": "पाटनका अन्तिम मल्ल राजा तेजनरसिंह मल्ल थिए।"
+  },
+  {
+    "id": "nh-090",
+    "question: "नेपालको इतिहासमा 'राज्येन्द्र लक्ष्मी' को भूमिका कुन कालसँग जोडिन्छ?",
+    "options": [
+      "गणतन्त्र काल",
+      "शाह कालको सुरुवाती एकीकरण र नायबी",
+      "सार्क स्थापना",
+      "राणाकालको अन्त्य"
+    ],
+    "answerIndex": 1,
+    "explanation": "राजा प्रतापसिंह शाहको निधनपछि रानी राज्येन्द्र लक्ष्मीले नायबीका रूपमा एकीकरण अभियानलाई अघि बढाइन्।"
+  },
+  {
+    "id": "nh-091",
+    "question: "बहादुर शाह (पृथ्वीनारायण शाहका कान्छा छोरा) केका लागि विशेष चिनिन्छन्?",
+    "options": [
+      "मुलुकी ऐन १९१०",
+      "सार्क सचिवालय",
+      "नायबीमा पूर्व-पश्चिम एकीकरण विस्तार",
+      "असोज ३ को संविधान"
+    ],
+    "answerIndex": 2,
+    "explanation": "बहादुर शाहले नायबीको भूमिकामा नेपालको भौगोलिक एकीकरणलाई पूर्व र पश्चिमतिर विस्तार गरे।"
+  },
+  {
+    "id": "nh-092",
+    "question: "नेपालमा पहिलो पटक 'गोरखापत्र' प्रकाशन कहिले सुरु भयो?",
+    "options": [
+      "१९९० वि.सं.",
+      "२००७ वि.सं.",
+      "२०७२ वि.सं.",
+      "वैशाख २४, १९५८ वि.सं. (1901 AD)"
+    ],
+    "answerIndex": 3,
+    "explanation": "गोरखापत्र १९५८ वैशाख २४ मा साप्ताहिक रूपमा प्रकाशन सुरु भएको ऐतिहासिक पत्रिका हो।"
+  },
+  {
+    "id": "nh-093",
+    "question: "नेपालमा 'रेडियो नेपाल' को प्रसारण कहिले सुरु भएको मानिन्छ?",
+    "options": [
+      "चैत्र २०, २००७ वि.सं. (1951 AD)",
+      "१९५८ वि.सं.",
+      "२०१६ वि.सं.",
+      "२०४६ वि.सं."
+    ],
+    "answerIndex": 0,
+    "explanation": "प्रजातन्त्र स्थापनाको सन्दर्भमा २००७ चैत्र २० मा रेडियो नेपालको प्रसारण सुरु भएको इतिहास छ।"
+  },
+  {
+    "id": "nh-094",
+    "question: "नेपालमा पहिलो जनगणना (census) को अभिलेख कुन सालसँग जोडिन्छ?",
+    "options": [
+      "२०७८ वि.सं.",
+      "१९६८ वि.सं. (1911 AD)",
+      "२०४६ वि.सं.",
+      "१९०० वि.सं."
+    ],
+    "answerIndex": 1,
+    "explanation": "नेपालको पहिलो व्यवस्थित जनगणना १९६८ वि.सं. (चन्द्रशमशेर काल) मा लिइएको मानिन्छ।"
+  },
+  {
+    "id": "nh-095",
+    "question: "नेपालमा 'नेपाल बैंक लिमिटेड' (पहिलो बैंक) कहिले स्थापना भएको थियो?",
+    "options": [
+      "२०१३ वि.सं.",
+      "१९५८ वि.सं.",
+      "१९९४ वि.सं. कात्तिक ३० (1937 AD)",
+      "२०६५ वि.सं."
+    ],
+    "answerIndex": 2,
+    "explanation: "नेपालको पहिलो बैंक नेपाल बैंक लिमिटेड १९९४ कात्तिक ३० मा स्थापना भएको हो।"
+  },
+  {
+    "id": "nh-096",
+    "question: "नेपाल राष्ट्र बैंक (केन्द्रीय बैंक) कहिले स्थापना भएको थियो?",
+    "options": [
+      "१९९४ वि.सं.",
+      "२०४७ वि.सं.",
+      "२०७२ वि.सं.",
+      "२०१३ वि.सं. वैशाख १४ (1956 AD)"
+    ],
+    "answerIndex": 3,
+    "explanation: "नेपाल राष्ट्र बैंक २०१३ वैशाख १४ मा स्थापना भएको नेपालको केन्द्रीय बैंक हो।"
+  },
+  {
+    "id": "nh-097",
+    "question: "चितवन राष्ट्रिय निकुञ्ज (पहिलो निकुञ्ज) कुन सालमा घोषणा भयो?",
+    "options": [
+      "२०३० वि.सं. (1973 AD)",
+      "१९९० वि.सं.",
+      "२०६३ वि.सं.",
+      "१९५० वि.सं."
+    ],
+    "answerIndex": 0,
+    "explanation: "चितवन राष्ट्रिय निकुञ्ज नेपालको पहिलो राष्ट्रिय निकुञ्जका रूपमा २०३० सालमा स्थापना भएको हो।"
+  },
+  {
+    "id": "nh-098",
+    "question: "काठमाडौँ उपत्यकाका सात स्मारक समूह UNESCO विश्व सम्पदामा कहिले सूचीकृत भए?",
+    "options": [
+      "सन् १९४५",
+      "सन् १९७९ (२०३६ वि.सं.)",
+      "सन् २०१५",
+      "सन् १९९५"
+    ],
+    "answerIndex": 1,
+    "explanation: "काठमाडौँ उपत्यकाको सांस्कृतिक सम्पदा क्षेत्र सन् १९७९ मा UNESCO World Heritage Site मा सूचीकृत भयो।"
+  },
+  {
+    "id": "nh-099",
+    "question: "सगरमाथा राष्ट्रिय निकुञ्ज UNESCO विश्व सम्पदा सूचीमा कुन वर्ष सूचीकृत भयो?",
+    "options": [
+      "सन् १९५३",
+      "सन् १९८५",
+      "सन् १९७९",
+      "सन् २००४"
+    ],
+    "answerIndex": 2,
+    "explanation: "सगरमाथा राष्ट्रिय निकुञ्ज सन् १९७९ मा प्राकृतिक विश्व सम्पदामा सूचीकृत भएको हो।"
+  },
+  {
+    "id": "nh-100",
+    "question: "लुम्बिनी (गौतम बुद्धको जन्मस्थल) UNESCO विश्व सम्पदा सूचीमा कहिले सूचीकृत भयो?",
+    "options": [
+      "सन् १९५३",
+      "सन् १९७९",
+      "सन् २००८",
+      "सन् १९९७"
+    ],
+    "answerIndex": 3,
+    "explanation": "लुम्बिनी सन् १९९७ मा UNESCO World Heritage Site मा सूचीकृत भएको ऐतिहासिक/धार्मिक स्थल हो।"
+  },
+  {
+    "id": "nh-101",
+    "question: "सगरमाथामा पहिलो सफल मानव आरोहण (१९५३) को इतिहास कोसँग जोडिन्छ?",
+    "options": [
+      "तेन्जिङ नोर्गे शेर्पा र एडमन्ड हिलारी",
+      "युरी गागारिन र नील आर्मस्ट्रङ",
+      "राइट दाजुभाइ",
+      "पाश्चर र कोख"
+    ],
+    "answerIndex": 0,
+    "explanation: "२९ मे १९५३ मा तेन्जिङ नोर्गे शेर्पा र एडमन्ड हिलारी सगरमाथाको चुचुरोमा पुगेका थिए।"
+  },
+  {
+    "id": "nh-102",
+    "question: "सुगौली सन्धिपछि सिमाना पूर्वमा मेची र पश्चिममा कुन नदी तोकियो?",
+    "options": [
+      "कर्णाली मात्र",
+      "महाकाली नदी (काली नदी)",
+      "बागमती मात्र",
+      "कोशी मात्र"
+    ],
+    "answerIndex": 1,
+    "explanation: "सुगौली सन्धिपछि नेपालको सिमाना पूर्वमा मेची र पश्चिममा महाकाली/काली नदीको सन्दर्भमा निर्धारण गरियो।"
+  },
+  {
+    "id": "nh-103",
+    "question: "सन् १८५७ पछि 'नयाँ मुलुक' (चार तराई जिल्ला) फिर्ता गरिनु कुन कालसँग जोडिन्छ?",
+    "options": [
+      "लिच्छवि काल",
+      "मल्ल काल",
+      "जङ्गबहादुर राणाको कार्यकाल",
+      "गणतन्त्र काल"
+    ],
+    "answerIndex": 2,
+    "explanation: "सन् १८५७ को घटनाक्रमपछि राणा शासनकालमा बाँके, बर्दिया, कैलाली र कञ्चनपुर नेपालमा फिर्ता भएको ऐतिहासिक सन्दर्भ छ।"
+  },
+  {
+    "id": "nh-104",
+    "question: "नेपालमा पहिलो पञ्चवर्षीय योजना कुन सालमा सुरु भयो?",
+    "options": [
+      "१९९० वि.सं.",
+      "२०४६ वि.सं.",
+      "२०७२ वि.सं.",
+      "२०१३ वि.सं. (1956 AD)"
+    ],
+    "answerIndex": 3,
+    "explanation: "नेपालको पहिलो पञ्चवर्षीय योजना २०१३ साल (२०१३–२०१८) मा सुरु भएको थियो।"
+  },
+  {
+    "id": "nh-105",
+    "question: "नेपालमा 'सङ्घीयता' र 'सात प्रदेश' को संरचना कुन संविधानबाट संस्थागत भयो?",
+    "options": [
+      "नेपालको संविधान, २०७२",
+      "१९९० को संविधान",
+      "२००४ को कानुन",
+      "२०४७ को संविधान"
+    ],
+    "answerIndex": 0,
+    "explanation": "नेपालको संविधान, २०७२ ले सङ्घीयता र सात प्रदेशको संरचना संस्थागत गर्यो।"
+  },
+  {
+    "id": "nh-106",
+    "question: "नेपालमा 'राणा शासन' कति वर्षसम्म चलेको ऐतिहासिक कालखण्ड मानिन्छ?",
+    "options": [
+      "५० वर्ष",
+      "१०४ वर्ष (१९०३–२००७ वि.सं.)",
+      "३०० वर्ष",
+      "१० वर्ष"
+    ],
+    "answerIndex": 1,
+    "explanation: "१९०३ को कोत पर्वपछिको राणा प्रधानमन्त्री शासन २००७ सालको परिवर्तनसम्म करिब १०४ वर्ष रह्यो।"
+  },
+  {
+    "id": "nh-107",
+    "question: "काठमाडौँमा 'राजा त्रिभुवन' २००७ सालमा कहाँ शरण लिन पुगेका थिए?",
+    "options": [
+      "लन्डन दरबार",
+      "सार्क सचिवालय",
+      "भारतीय दूतावास (र पछि भारत)",
+      "लुम्बिनी"
+    ],
+    "answerIndex": 2,
+    "explanation: "२००७ कात्तिकमा राजा त्रिभुवन भारतीय दूतावास र त्यसपछि भारत गएका थिए, जसले राजनीतिक मोड ल्यायो।"
+  },
+  {
+    "id": "nh-108",
+    "question: "नेपालको पहिलो जननिर्वाचित प्रधानमन्त्री को थिए?",
+    "options": [
+      "जङ्गबहादुर राणा",
+      "टङ्कप्रसाद आचार्य",
+      "पुष्पलाल श्रेष्ठ",
+      "विश्वेश्वरप्रसाद कोइराला (बीपी)"
+    ],
+    "answerIndex": 3,
+    "explanation: "२०१५ को निर्वाचनपछि विश्वेश्वरप्रसाद कोइराला नेपालका पहिलो जननिर्वाचित प्रधानमन्त्री बने।"
+  },
+  {
+    "id": "nh-109",
+    "question: "नेपालमा 'पञ्चायत व्यवस्था' कति वर्षसम्म चलेको थियो?",
+    "options": [
+      "करिब ३० वर्ष (२०१७–२०४६ वि.सं.)",
+      "१०४ वर्ष",
+      "५ वर्ष",
+      "२ वर्ष"
+    ],
+    "answerIndex": 0,
+    "explanation: "२०१७ पुस १ मा सुरु भएको पञ्चायत व्यवस्था २०४६ चैतमा जनआन्दोलनबाट अन्त्य भयो।"
+  },
+  {
+    "id": "nh-110",
+    "question: "२०४६ सालको जनआन्दोलनको नेतृत्वकर्ता शक्तिका रूपमा कुन गठबन्धन चिनिन्छ?",
+    "options": [
+      "राणा परिवार",
+      "कांग्रेस र वाम मोर्चा (संयुक्त)",
+      "सार्क आयोग",
+      "मुगल सेना"
+    ],
+    "answerIndex": 1,
+    "explanation": "२०४६ को जनआन्दोलनमा नेपाली कांग्रेस र संयुक्त वाम मोर्चाको सहकार्य निर्णायक रह्यो।"
+  },
+  {
+    "id": "nh-111",
+    "question: "नेपालमा २०४८ सालको आम निर्वाचनपछि को प्रधानमन्त्री बने?",
+    "options": [
+      "जङ्गबहादुर राणा",
+      "पद्मशमशेर",
+      "गिरिजाप्रसाद कोइराला",
+      "भीमसेन थापा"
+    ],
+    "answerIndex": 2,
+    "explanation": "२०४८ सालको संसदीय निर्वाचनपछि गिरिजाप्रसाद कोइराला प्रधानमन्त्री बने।"
+  },
+  {
+    "id": "nh-112",
+    "question": "२०५० को दशकमा 'संसद विघटन' र मध्यावधि निर्वाचनको बहस कुन सन्दर्भसँग जोडिन्छ?",
+    "options": [
+      "मल्लकालको विभाजन",
+      "बहुदलीय संसदीय अभ्यास र गठबन्धन",
+      "सिम्रौनगढ पतन",
+      "सुगौली युद्ध"
+    ],
+    "answerIndex": 1,
+    "explanation": "२०५१ पछि अल्पमत/गठबन्धन सरकार र संसद विघटनका घटनाक्रम नेपाली संसदीय इतिहासमा चिनिन्छन्।"
+  },
+  {
+    "id": "nh-113",
+    "question: "नेपालको इतिहासमा 'पुष्पलाल श्रेष्ठ' कुन राजनीतिक आन्दोलनसँग जोडिन्छन्?",
+    "options": [
+      "राणा प्रधानमन्त्रीत्व",
+      "मल्ल राजवंश",
+      "कम्युनिस्ट आन्दोलनको स्थापना/सङ्गठन",
+      "सुगौली सन्धि"
+    ],
+    "answerIndex": 2,
+    "explanation": "पुष्पलाल श्रेष्ठ नेपालमा कम्युनिस्ट पार्टीको स्थापना र वाम राजनीतिक सङ्गठनसँग जोडिएका प्रमुख व्यक्तित्व हुन्।"
+  },
+  {
+    "id": "nh-114",
+    "question: "नेपालमा 'गणेशमान सिंह' लाई कुन उपनामले सम्मान गरिन्छ?",
+    "options": [
+      "कवि शिरोमणि",
+      "आदिकवि",
+      "नाट्य सम्राट",
+      "सर्वमान्य नेता"
+    ],
+    "answerIndex": 3,
+    "explanation": "प्रजातन्त्र संघर्ष र २०४६ को जनआन्दोलनमा अगुवाइ गरेका गणेशमान सिंहलाई सर्वमान्य नेता भनिन्छ।"
+  },
+  {
+    "id": "nh-115",
+    "question: "नेपालमा 'मदन भण्डारी' कुन विचारधारा र घटनासँग जोडिन्छन्?",
+    "options": [
+      "जनताको बहुदलीय जनवाद र दासढुङ्गा",
+      "राणा शासन",
+      "लिच्छवि शासन",
+      "सार्क बडापत्र"
+    ],
+    "answerIndex": 0,
+    "explanation: "मदन भण्डारी 'जनताको बहुदलीय जनवाद' विचारधारा र २०५० जेठ ३ को दासढुङ्गा घटनासँग जोडिएका नेता हुन्।"
+  },
+  {
+    "id": "nh-116",
+    "question: "२०६२/६३ को जनआन्दोलनमा 'गिरिजाप्रसाद कोइराला' कुन भूमिकामा देखिए?",
+    "options": [
+      "राणा प्रधानमन्त्री",
+      "सात दल अगुवाइ र शान्ति/अन्तरिम नेतृत्व",
+      "मल्ल राजा",
+      "किरात शासक"
+    ],
+    "answerIndex": 1,
+    "explanation: "गिरिजाप्रसाद कोइरालाले २०६२/६३ को आन्दोलन, विस्तृत शान्ति सम्झौता र सुरुवाती गणतान्त्रिक संक्रमणमा प्रमुख भूमिका खेले।"
+  },
+  {
+    "id": "nh-117",
+    "question: "२०७४ मा 'स्थानीय तह निर्वाचन' कति वर्षको अन्तरालपछि भएको थियो?",
+    "options": [
+      "१ वर्षपछि",
+      "१०० वर्षपछि",
+      "करिब २० वर्षपछि",
+      "५० वर्षपछि"
+    ],
+    "answerIndex": 2,
+    "explanation": "सङ्घीय संरचनाअनुसार २०७४ मा स्थानीय तह निर्वाचन हुँदा करिब दुई दशकको अन्तरालपछि स्थानीय जनप्रतिनिधि चुनिए।"
+  },
+  {
+    "id": "nh-118",
+    "question: "नेपालको संविधान, २०७२ ले स्थानीय तहलाई कसरी व्यवस्थित गरेको छ?",
+    "options": [
+      "अञ्चल र विकास क्षेत्र मात्र",
+      "ग्राम र द्रङ्ग मात्र",
+      "दुई तह मात्र",
+      "गाउँपालिका र नगरपालिका (महानगर/उपमहानगर)"
+    ],
+    "answerIndex": 3,
+    "explanation": "संविधान २०७२ ले तीन तहको सरकार (सङ्घ, प्रदेश, स्थानीय तह) र स्थानीय तहमा गाउँपालिका/नगरपालिका व्यवस्था गर्यो।"
+  },
+  {
+    "id": "nh-119",
+    "question: "नेपालको 'राष्ट्रिय झण्डा' को त्रिकोणात्मक स्वरूप कुन क्रमसँग जोडिन्छ?",
+    "options": [
+      "शाह/राणाकाल हुँदै संवैधानिक स्वरूपसम्म",
+      "समुद्री युग",
+      "अन्टार्कटिक युग",
+      "मरुभूमि युग"
+    ],
+    "answerIndex": 0,
+    "explanation": "नेपालको विशिष्ट दुई त्रिकोणात्मक झण्डाको ऐतिहासिक क्रम शाह/राणाकालीन झण्डा हुँदै वर्तमान संवैधानिक रूपसम्म विकसित भयो।"
+  },
+  {
+    "id": "nh-120",
+    "question: "'अभिलेख, शिलालेख, ताम्रपत्र र वंशावली' किन प्राथमिक स्रोत मानिन्छन्?",
+    "options": [
+      "काल्पनिक कथा भएकाले",
+      "समकालीन मिति, घटना र शासन प्रमाण दिने",
+      "नयाँ सफ्टवेयर भएकाले",
+      "समुद्री नक्सा भएकाले"
+    ],
+    "answerIndex": 1,
+    "explanation": "अभिलेख, मुद्रा, ताम्रपत्र र समकालीन दस्तावेजहरूले अतीतका तथ्य र कालक्रम बुझ्न भरपर्दो आधार दिन्छन्।"
+  },
+
+    {
+    "id": "nh-121",
+    "question: "नेपालको प्राचीन इतिहासमा 'गोपाल' र 'महिषपाल' (आभीर) वंशको उल्लेख कुन स्रोतमा पाइन्छ?",
+    "options": [
+      "गोपालराज वंशावली र पौराणिक परम्परामा",
+      "२०७२ को संविधानमा मात्र",
+      "सार्क बडापत्रमा",
+      "१९९० को भूकम्प प्रतिवेदनमा"
+    ],
+    "answerIndex": 0,
+    "explanation": "गोपाल र महिषपाल वंशको उल्लेख गोपालराज वंशावली लगायत परम्परागत ऐतिहासिक अभिलेखहरूमा भेटिन्छ।"
+  },
+  {
+    "id": "nh-122",
+    "question: "किरातकालका प्रसिद्ध शासकहरूमध्ये 'यलम्बर' (Yalambar) को नाम कुन सन्दर्भमा आउँछ?",
+    "options": [
+      "राणा प्रधानमन्त्रीका रूपमा",
+      "प्रारम्भिक किरात शासकका रूपमा वंशावलीमा",
+      "सुगौली सन्धि हस्ताक्षरकर्ताका रूपमा",
+      "पहिलो राष्ट्रपतिका रूपमा"
+    ],
+    "answerIndex": 1,
+    "explanation": "किरात वंशावलीहरूमा यलम्बरलाई प्रारम्भिक/प्रसिद्ध किरात शासकका रूपमा स्मरण गरिन्छ।"
+  },
+  {
+    "id": "nh-123",
+    "question: "लिच्छवि शासनकालमा 'भोट' (तिब्बत) सँगको सम्बन्ध र राजकुमारी भृकुटीको ऐतिहासिक प्रसङ्ग कुन शताब्दीतिर जोडिन्छ?",
+    "options": [
+      "१९ औँ शताब्दी",
+      "२० औँ शताब्दी",
+      "सातौँ शताब्दी (अंशुवर्मा/नरेन्द्रदेव काल)",
+      "प्रथम शताब्दी"
+    ],
+    "answerIndex": 2,
+    "explanation": "सातौँ शताब्दी आसपास तिब्बतसँगको वैवाहिक तथा कूटनीतिक सम्बन्ध र सांस्कृतिक आदानप्रदानको ऐतिहासिक सन्दर्भ जोडिएको छ।"
+  },
+  {
+    "id": "nh-124",
+    "question: "लिच्छवि राजा 'नरेन्द्रदेव' को समयमा चिनियाँ यात्री वा दूतहरूसँगको सम्पर्कले के देखाउँछ?",
+    "options": [
+      "नेपाल पूर्ण रूपमा बाह्य सम्पर्कविहीन थियो",
+      "केवल समुद्री व्यापार मात्र हुन्थ्यो",
+      "युरोपेली उपनिवेश सुरु भइसकेको थियो",
+      "सक्रिय क्षेत्रीय कूटनीति र बाह्य अभिलेखमा उल्लेख"
+    ],
+    "answerIndex": 3,
+    "explanation": "नरेन्द्रदेवको शासनकाल (सातौँ शताब्दी) र चिनियाँ अभिलेखहरूले लिच्छवि नेपालको बाह्य कूटनीतिक सम्पर्क देखाउँछन्।"
+  },
+  {
+    "id": "nh-125",
+    "question: "मल्लकालमा 'अरि मल्ल' (Ari Malla) को शासनकाल नेपालको इतिहासमा किन चिनिन्छ?",
+    "options": [
+      "प्रारम्भिक मल्ल शासकका रूपमा नाम जोडिनु",
+      "१९१० को मुलुकी ऐन जारी गर्नु",
+      "२०६५ मा गणतन्त्र घोषणा गर्नु",
+      "सगरमाथा आरोहण गर्नु"
+    ],
+    "answerIndex": 0,
+    "explanation": "अरि मल्ल १२ औँ/१३ औँ शताब्दीतिरका प्रारम्भिक मल्ल शासकका रूपमा चिनिन्छन्।"
+  },
+  {
+    "id": "nh-126",
+    "question: "मल्ल राजा 'यक्ष मल्ल' (Yaksha Malla) को शासनकालको एक प्रमुख विशेषता के मानिन्छ?",
+    "options": [
+      "राणा शासनको स्थापना",
+      "विस्तृत उपत्यका तथा सीमावर्ती प्रभाव र पछि विभाजनको पूर्वसन्ध्या",
+      "सार्क सचिवालय स्थापना",
+      "पहिलो जनगणना"
+    ],
+    "answerIndex": 1,
+    "explanation": "यक्ष मल्लको समयमा मल्ल प्रभाव फराकिलो थियो र उहाँपछिको विभाजनले उपत्यकामा तीन राज्य बन्न आधार तयार भयो।"
+  },
+  {
+    "id": "nh-127",
+    "question: "काठमाडौँका मल्ल राजा 'महेन्द्र मल्ल' कुन मुद्रा वा धार्मिक परम्परासँग जोडिन्छन्?",
+    "options": [
+      "नेपाली रुपैयाँ २०२५",
+      "गोरखापत्र १९५८",
+      "महेन्द्र मल्ली चाँदीको मुद्रा र तलेजु परम्परा",
+      "२०७२ को संविधान"
+    ],
+    "answerIndex": 2,
+    "explanation": "महेन्द्र मल्लको समयको 'महेन्द्र मल्ली' मुद्रा र तलेजु भवानीसँग जोडिएका परम्परा इतिहासमा चर्चित छन्।"
+  },
+  {
+    "id": "nh-128",
+    "question: "गोरखाका राजा 'राम शाह' (Ram Shah) कुन प्रसिद्ध भनाइ वा न्याय सुधारका लागि चिनिन्छन्?",
+    "options": [
+      "सार्क शिखर सम्मेलन",
+      "२०१५ को निर्वाचन",
+      "कोत पर्व १९०३",
+      "'न्याय नपाए गोरखा जानू' भन्ने न्यायिक परम्परा"
+    ],
+    "answerIndex": 3,
+    "explanation": "राम शाह गोरखाका न्यायी राजाका रूपमा चिनिन्छन् र उहाँका नियम/थिति स्थानीय इतिहासमा प्रसिद्ध छन्।"
+  },
+  {
+    "id": "nh-129",
+    "question: "नेपाल एकीकरण अभियानमा 'चौबिसी राज्य' र 'बाइसी राज्य' केलाई जनाउँछन्?",
+    "options": [
+      "मध्य तथा पश्चिम पहाडका ससाना राज्य समूह",
+      "आधुनिक सात प्रदेश",
+      "सार्कका आठ सदस्य राष्ट्र",
+      "काठमाडौँका तीन सहर मात्र"
+    ],
+    "answerIndex": 0,
+    "explanation": "एकीकरणपूर्व गण्डकी भेगमा चौबिसी र कर्णाली/भेरी भेगमा बाइसी गरी थुप्रै साना राज्यहरू अस्तित्वमा थिए।"
+  },
+  {
+    "id": "nh-130",
+    "question: "पृथ्वीनारायण शाहको 'उपत्यका नाकाबन्दी' (आर्थिक नाकाबन्दी) रणनीतिको उद्देश्य के थियो?",
+    "options": [
+      "आयात-निर्यात रोकी मल्ल राज्यहरूको प्रतिरोध कमजोर पार्ने",
+      "समुद्री व्यापार बढाउने",
+      "रेलमार्ग बनाउने",
+      "राणा शासन अन्त्य गर्ने"
+    ],
+    "answerIndex": 0,
+    "explanation": "उपत्यका वरपरका नाका र मार्ग नियन्त्रण गरी आपूर्ति रोक्ने रणनीतिले एकीकरण अभियानलाई सघायो।"
+  },
+  {
+    "id": "nh-131",
+    "question: "नेपालको इतिहासमा 'गोरखा-भोट युद्ध' (नेपाल-तिब्बत युद्ध, १८ औँ शताब्दीको अन्त्यतिर) को मुख्य कारणमध्ये कुन मानिन्छ?",
+    "options": [
+      "अन्तरिक्ष सिमाना विवाद",
+      "सिक्का, व्यापार र सीमा/भन्सारसम्बन्धी विवाद",
+      "सार्क सदस्यता विवाद",
+      "२०७२ को भूकम्प"
+    ],
+    "answerIndex": 1,
+    "explanation": "अठारौँ शताब्दीको अन्त्यतिर तिब्बतसँग मुद्रा, व्यापार र सीमासम्बन्धी विषयमा तनाव तथा युद्ध भएका थिए।"
+  },
+  {
+    "id": "nh-132",
+    "question: "नेपालको इतिहासमा 'दामोदर पाँडे' को नाम कुन कालखण्डसँग जोडिन्छ?",
+    "options": [
+      "गणतन्त्र काल २०६५",
+      "२०४६ को जनआन्दोलन",
+      "एकीकरणपछिको दरबार सत्ता संघर्ष (१९ औँ शताब्दी सुरु)",
+      "२०१५ को निर्वाचन"
+    ],
+    "answerIndex": 2,
+    "explanation": "दामोदर पाँडे शाहकालको सुरुवाती दरबार राजनीति र सत्ता संघर्षसँग जोडिएका प्रमुख भारदार थिए।"
+  },
+  {
+    "id": "nh-133",
+    "question: "नेपालको इतिहासमा 'थापा वंश' र 'पाँडे वंश' बीचको प्रतिस्पर्धाले केमा असर पार्यो?",
+    "options": [
+      "सार्क सचिवालयको स्थानमा",
+      "२०७२ को संविधानको धारामा",
+      "गोरखापत्रको भाषामा",
+      "१९ औँ शताब्दीको सुरुवाती दरबार सत्ता र नीतिमा"
+    ],
+    "answerIndex": 3,
+    "explanation": "थापा र पाँडे भारदार खलकबीचको शक्ति संघर्षले १९ औँ शताब्दीको सुरुमा दरबार र राज्य राजनीतिलाई प्रभावित गर्यो।"
+  },
+  {
+    "id": "nh-134",
+    "question: "नेपाल-अंग्रेज युद्ध (१८१४–१८१६) को अर्को प्रमुख मोर्चाका रूपमा 'जैथक' वा 'मकवानपुर/हरिहरपुर' को उल्लेख किन हुन्छ?",
+    "options": [
+      "युद्धका विभिन्न भूगोलमा भएका भिडन्तका स्थलका रूपमा",
+      "सार्क शिखर बैठकका स्थलका रूपमा",
+      "पहिलो बैंक खुलेका ठाउँका रूपमा",
+      "विमानस्थल बनेका ठाउँका रूपमा"
+    ],
+    "answerIndex": 0,
+    "explanation": "१८१४–१८१६ को युद्ध पूर्व, मध्य र पश्चिमका विभिन्न मोर्चामा लडिएको थियो।"
+  },
+  {
+    "id": "nh-135",
+    "question: "सुगौली सन्धिपछि नेपालको पश्चिमी सिमानामा 'महाकाली नदी' र पूर्वी सिमानामा 'मेची नदी' को महत्व के छ?",
+    "options": [
+      "तिब्बतको उत्तरी सिमाना तोक्नु",
+      "नेपालको आधुनिक भौगोलिक सिमानाको मूल आधार बन्नु",
+      "समुद्री सिमाना तोक्नु",
+      "सात प्रदेशको सिमाना तोक्नु"
+    ],
+    "answerIndex": 1,
+    "explanation": "पूर्वमा मेची र पश्चिममा महाकाली (र केही तराई/सीमा समायोजनसहित) नेपालको वर्तमान सिमानाको आधार बने।"
+  },
+  {
+    "id": "nh-136",
+    "question: "कोत पर्व (१९०३ असोज) हुँदा नेपालका राजा को थिए?",
+    "options": [
+      "राजा त्रिभुवन",
+      "राजा महेन्द्र",
+      "राजा राजेन्द्रविक्रम शाह",
+      "राजा ज्ञानेन्द्र"
+    ],
+    "answerIndex": 2,
+    "explanation": "१९०३ को कोत पर्वको समयमा राजेन्द्रविक्रम शाह राजा थिए र दरबारभित्र शक्ति संघर्ष उत्कर्षमा थियो।"
+  },
+  {
+    "id": "nh-137",
+    "question: "जङ्गबहादुर राणापछि राणा प्रधानमन्त्रीको पद सम्हाल्ने भाइहरूमा 'रणोद्दीप सिंह' (Ranodip Singh) कुन घटनासँग जोडिन्छन्?",
+    "options": [
+      "२०७२ को भूकम्प",
+      "२०६२/६३ को जनआन्दोलन",
+      "१९९० को भूकम्प",
+      "१९४२ वि.सं. को हत्या घटना र शमशेर सत्ता उदय"
+    ],
+    "answerIndex": 3,
+    "explanation": "१९४२ मा रणोद्दीप सिंहको हत्यापछि जङ्गबहादुरका छोराहरूबाट शासन शक्ति धीरशमशेरका छोराहरू (शमशेर खलक) तर्फ गयो।"
+  },
+  {
+    "id": "nh-138",
+    "question: "राणा शासनकालमा 'वीरशमशेर' को कार्यकालमा काठमाडौँको कुन संरचना/सुधार उल्लेखनीय मानिन्छ?",
+    "options": [
+      "वीर अस्पताल स्थापना र शहरी/सार्वजनिक निर्माणका काम",
+      "सङ्घीय गणतन्त्र घोषणा",
+      "संविधानसभा निर्वाचन",
+      "सार्क बडापत्र"
+    ],
+    "answerIndex": 0,
+    "explanation": "वीरशमशेरको कार्यकालमा वीर अस्पताल स्थापना लगायत काठमाडौँका केही शहरी/सार्वजनिक संरचना बने।"
+  },
+  {
+    "id": "nh-139",
+    "question: "राणा शासनकालमा 'देवशमशेर' छोटो समयका लागि प्रधानमन्त्री बने पनि कुन कारणले चिनिन्छन्?",
+    "options": [
+      "सुगौली सन्धिमा हस्ताक्षर",
+      "सुधारमुखी/उदार कदमका प्रयास र छिट्टै पदच्युत हुनु",
+      "२०६५ मा गणतन्त्र घोषणा",
+      "२०७२ मा संविधान जारी"
+    ],
+    "answerIndex": 1,
+    "explanation": "देवशमशेरले केही सुधारका कदम अघि बढाउन खोजे पनि राणा सत्ताभित्रैबाट छिट्टै हटाइए।"
+  },
+  {
+    "id": "nh-140",
+    "question: "जुद्धशमशेरको कार्यकालमा (१९९० को दशकतिर) नेपालको इतिहासमा कुन घटना/संस्था जोडिन्छ?",
+    "options": [
+      "पहिलो पञ्चवर्षीय योजना",
+      "गणतन्त्र घोषणा",
+      "१९९० को भूकम्प, नेपाल बैंक स्थापना र पहिलो पञ्चवर्षीय योजनाको पूर्वतयारी",
+      "२०६२/६३ जनआन्दोलन"
+    ],
+    "answerIndex": 2,
+    "explanation": "जुद्धशमशेरको लामो कार्यकालमा १९९० को महाभूकम्प, नेपाल बैंक स्थापना जस्ता घटनाक्रम घटे।"
+  },
+  {
+    "id": "nh-141",
+    "question: "पद्मशमशेरको कार्यकालमा (२००४ वि.सं. तिर) ल्याइएको 'वैधानिक कानुन, २००४' को ऐतिहासिक महत्व के थियो?",
+    "options": [
+      "सङ्घीय गणतन्त्र स्थापना",
+      "सार्क बडापत्र हस्ताक्षर",
+      "पहिलो जनगणना",
+      "राणा शासनभित्र लिखित संवैधानिक सुधारको पहिलो औपचारिक प्रयास"
+    ],
+    "answerIndex": 3,
+    "explanation": "२००४ सालमा पद्मशमशेरले वैधानिक कानुन जारी गरे, यद्यपि त्यो पूर्ण लोकतान्त्रिक व्यवस्थाभन्दा सीमित/प्रारम्भिक प्रयास थियो।"
+  },
+  {
+    "id": "nh-142",
+    "question: "नेपालमा '१९५० को शान्ति तथा मैत्री सन्धि' (भारत-नेपाल) कुन ऐतिहासिक परिवेशमा भएको थियो?",
+    "options": [
+      "राणा शासनको अन्त्य नजिकिँदै गर्दा र क्षेत्रीय भूराजनीतिक संक्रमणमा",
+      "सन् २००८ को गणतन्त्र घोषणापछि",
+      "सन् १८१६ को सुगौली युद्धअघि",
+      "सन् १९८५ को सार्क स्थापनापछि"
+    ],
+    "answerIndex": 0,
+    "explanation": "१९५० को सन्धि राणा शासनको अन्त्यतिरको संक्रमणकालीन समयमा सम्पन्न भएको थियो।"
+  },
+  {
+    "id": "nh-143",
+    "question: "२००७ सालको क्रान्तिमा 'मुक्ति सेना' (Mukti Sena) को भूमिका के थियो?",
+    "options": [
+      "सार्क शिखर सम्मेलन सुरक्षा",
+      "राणा शासनविरुद्ध सशस्त्र/आन्दोलनकारी संघर्षमा सहभागिता",
+      "१९९० को भूकम्प उद्धार",
+      "२०७२ को संविधान लेखन"
+    ],
+    "answerIndex": 1,
+    "explanation": "२००७ सालको क्रान्तिमा विभिन्न मोर्चामा मुक्ति सेनाले राणा शासनविरुद्ध संघर्षमा भूमिका खेलेको थियो।"
+  },
+  {
+    "id": "nh-144",
+    "question: "२००७ सालपछि 'राजा महेन्द्र' को शासनकालमा नेपालको परराष्ट्र नीतिमा कस्तो विस्तार देखियो?",
+    "options": [
+      "केवल एक छिमेकीसँग मात्र सीमित",
+      "संयुक्त राष्ट्रसङ्घ प्रवेश र विविध देशहरूसँग कूटनीतिक सम्बन्ध विस्तार",
+      "सार्क सदस्यता त्याग",
+      "समुद्री व्यापार विस्तार"
+    ],
+    "answerIndex": 1,
+    "explanation": "२०११ मा राजा महेन्द्र गद्दीमा आएपछि संयुक्त राष्ट्रसङ्घ प्रवेश (१९५५) र विभिन्न देशसँग कूटनीतिक सम्बन्ध बढ्यो।"
+  },
+  {
+    "id": "nh-145",
+    "question: "नेपालको संविधान, २०१५ (2015 BS Constitution) कुन शासन व्यवस्थासँग सम्बन्धित थियो?",
+    "options": [
+      "सङ्घीय गणतन्त्र",
+      "राणा वंशानुगत शासन",
+      "२०१५ को संसदीय निर्वाचन र संवैधानिक व्यवस्था",
+      "२०७२ को सङ्घीय प्रदेश"
+    ],
+    "answerIndex": 2,
+    "explanation": "२०१५ सालमा जारी संविधानअनुसार संसदीय निर्वाचन भई पहिलो जननिर्वाचित सरकार गठन भएको थियो।"
+  },
+  {
+    "id": "nh-146",
+    "question: "नेपालमा 'पञ्चायत व्यवस्था' मा 'गाउँ पञ्चायत, जिल्ला पञ्चायत र राष्ट्रिय पञ्चायत' कस्तो संरचना थियो?",
+    "options": [
+      "सात प्रदेशको सङ्घीय संरचना",
+      "सङ्घीय लोकतान्त्रिक गणतन्त्र",
+      "राणा रोल प्रणाली",
+      "निर्दलीय तहगत पञ्चायती संरचना"
+    ],
+    "answerIndex": 3,
+    "explanation": "पञ्चायतकालमा दलविहीन संरचनामा स्थानीयदेखि राष्ट्रिय पञ्चायतसम्म तहगत व्यवस्था थियो।"
+  },
+  {
+    "id": "nh-147",
+    "question: "२०३६ सालको विद्यार्थी आन्दोलनपछि २०३७ मा जनमत संग्रह घोषणा गर्नुको तात्कालिक सन्दर्भ के थियो?",
+    "options": [
+      "बढ्दो राजनीतिक असन्तोष र व्यवस्था सुधारको माग",
+      "सार्क शिखर सम्मेलन",
+      "२०७२ को भूकम्प",
+      "सुगौली युद्ध समाप्ति"
+    ],
+    "answerIndex": 0,
+    "explanation": "२०३६ को आन्दोलन र राजनीतिक मागपछि व्यवस्थाबारे जनताको मत बुझ्न २०३७ मा जनमत संग्रह गरियो।"
+  },
+  {
+    "id": "nh-148",
+    "question: "नेपालको इतिहासमा '२००७, २०४६ र २०६२/६३' का आन्दोलनहरूलाई साझा रूपमा केका रूपमा बुझिन्छ?",
+    "options": [
+      "सीमा विवादका युद्धहरू",
+      "लोकतन्त्र, नागरिक अधिकार र शासन रूपान्तरणका प्रमुख चरणहरू",
+      "सार्क सम्मेलनहरू",
+      "प्राकृतिक विपत्तिहरू"
+    ],
+    "answerIndex": 1,
+    "explanation": "यी तीनै कालखण्ड नेपालको राजनीतिक व्यवस्था, नागरिक अधिकार र लोकतान्त्रिक रूपान्तरणसँग जोडिएका छन्।"
+  },
+  {
+    "id": "nh-149",
+    "question: "नेपालको संविधान, २०४७ मा 'अदालत र मौलिक हक' को सन्दर्भमा कस्तो परिवर्तन आयो?",
+    "options": [
+      "मौलिक हक खारेज गरियो",
+      "राणा रोल लागू गरियो",
+      "मौलिक हकको सूची र न्यायिक पुनरावलोकनको व्यवस्था सुदृढ गरियो",
+      "सात प्रदेश बनाइयो"
+    ],
+    "answerIndex": 2,
+    "explanation": "२०४७ को संविधानले मौलिक हक, बहुदलीय प्रणाली र स्वतन्त्र न्यायपालिकाको प्रावधान अघि सार्यो।"
+  },
+  {
+    "id": "nh-150",
+    "question: "नेपालमा 'विकास क्षेत्र' (पाँच विकास क्षेत्र) को अवधारणा कुन कालखण्डमा प्रचलित थियो?",
+    "options": [
+      "लिच्छवि काल",
+      "मल्ल काल",
+      "किरात काल",
+      "पञ्चायत तथा २०४७/अन्तरिम संविधानकाल (२०७२ को सङ्घीयताअघिसम्म)"
+    ],
+    "answerIndex": 3,
+    "explanation": "पाँच विकास क्षेत्र र १४ अञ्चलको व्यवस्था २०७२ को संविधानले सङ्घीय सात प्रदेशमा रूपान्तरण नगर्दासम्म चल्यो।"
+  },
+  {
+    "id": "nh-151",
+    "question: "नेपालको इतिहासमा 'संविधानसभा निर्वाचन २०६४' (चैत्र २८, २०६४) किन ऐतिहासिक थियो?",
+    "options": [
+      "जनप्रतिनिधिमार्फत नयाँ संविधान लेख्न पहिलो संविधानसभा चुनिएकाले",
+      "पहिलो राणा प्रधानमन्त्री चुनिएकाले",
+      "सुगौली सन्धि अनुमोदन भएकाले",
+      "सार्क स्थापना भएकाले"
+    ],
+    "answerIndex": 0,
+    "explanation": "२०६४ को संविधानसभा निर्वाचनले राजतन्त्र अन्त्य गरी गणतन्त्र घोषणा गर्ने ऐतिहासिक संविधानसभा गठन गर्यो।"
+  },
+  {
+    "id": "nh-152",
+    "question: "पहिलो संविधानसभा २०७२ सालअघि किन विघटन/अवसान भएको थियो?",
+    "options": [
+      "संविधान लेखन पूरा भएकाले",
+      "निर्धारित म्याद/थप अवधिमा नयाँ संविधान जारी गर्न नसकेकाले",
+      "सार्क सम्मेलनका कारण",
+      "भूकम्पका कारण"
+    ],
+    "answerIndex": 1,
+    "explanation": "पहिलो संविधानसभाले बारम्बार म्याद थपिए पनि निर्धारित समयभित्र संविधान जारी गर्न नसक्दा २०७० मा दोस्रो संविधानसभा चुनाव भयो।"
+  },
+  {
+    "id": "nh-153",
+    "question: "नेपालमा 'दोस्रो संविधानसभा निर्वाचन' कहिले सम्पन्न भएको थियो?",
+    "options": [
+      "वैशाख १२, २०७२",
+      "जेठ १५, २०६५",
+      "मङ्सिर ४, २०७० (19 November 2013)",
+      "फागुन ७, २००७"
+    ],
+    "answerIndex": 2,
+    "explanation": "मङ्सिर ४, २०७० मा दोस्रो संविधानसभा निर्वाचन सम्पन्न भई त्यसैले नेपालको संविधान, २०७२ तयार पार्यो।"
+  },
+  {
+    "id": "nh-154",
+    "question: "नेपालमा 'सङ्घीय लोकतान्त्रिक गणतन्त्र' को पहिलो राष्ट्रपति को निर्वाचित हुनुभयो?",
+    "options": [
+      "विद्यादेवी भण्डारी",
+      "रामचन्द्र पौडेल",
+      "पुष्पकमल दाहाल",
+      "डा. रामवरण यादव"
+    ],
+    "answerIndex": 3,
+    "explanation": "गणतन्त्र स्थापनापछि २०६५ साउनमा डा. रामवरण यादव नेपालको पहिलो राष्ट्रपति निर्वाचित हुनुभयो।"
+  },
+  {
+    "id": "nh-155",
+    "question: "नेपालको इतिहासमा 'विद्यादेवी भण्डारी' कुन ऐतिहासिक उपलब्धिको सन्दर्भमा चिनिन्छिन्?",
+    "options": [
+      "नेपालको पहिलो महिला राष्ट्रपति",
+      "पहिलो राणा प्रधानमन्त्री",
+      "सुगौली सन्धि हस्ताक्षरकर्ता",
+      "गोरखापत्रका पहिलो सम्पादक"
+    ],
+    "answerIndex": 0,
+    "explanation": "विद्यादेवी भण्डारी (२०७२–२०७९) नेपालको इतिहासमा पहिलो महिला राष्ट्रपति बन्नुभयो।"
+  },
+  {
+    "id": "nh-156",
+    "question: "नेपालमा 'सत्य निरूपण तथा मेलमिलाप आयोग' र 'बेपत्ता पारिएका व्यक्तिको छानबिन आयोग' कुन सन्दर्भसँग जोडिन्छन्?",
+    "options": [
+      "१८१४ को अङ्ग्रेज युद्ध",
+      "सशस्त्र द्वन्द्वपछिको सङ्क्रमणकालीन न्याय प्रक्रिया",
+      "१९९० को भूकम्प",
+      "२०१५ को निर्वाचन"
+    ],
+    "answerIndex": 1,
+    "explanation": "विस्तृत शान्ति सम्झौता र सङ्क्रमणकालीन न्यायका सन्दर्भमा यी आयोगहरू गठन गरिएका हुन्।"
+  },
+  {
+    "id": "nh-157",
+    "question: "नेपालको इतिहासमा 'बिपी कोइराला' लाई साहित्य र राजनीति दुवै क्षेत्रमा किन विशेष सम्मान गरिन्छ?",
+    "options": [
+      "राणा शासन स्थापना गरेकाले",
+      "सुगौली सन्धि गरेकाले",
+      "प्रजातान्त्रिक आन्दोलनका नेता र आधुनिक कथा/उपन्यासका स्रष्टा भएकाले",
+      "सार्क बडापत्र लेखेकाकाले"
+    ],
+    "answerIndex": 2,
+    "explanation": "विश्वेश्वरप्रसाद कोइराला पहिलो जननिर्वाचित प्रधानमन्त्री हुनुका साथै नेपाली साहित्यका प्रभावशाली कथाकार/उपन्यासकार पनि थिए।"
+  },
+  {
+    "id": "nh-158",
+    "question: "नेपालको इतिहासमा 'मङ्गलादेवी सिंह' वा 'साहना प्रधान' जस्ता व्यक्तित्वहरू कुन सन्दर्भमा चिनिन्छन्?",
+    "options": [
+      "मल्ल राजवंशका शासकका रूपमा",
+      "राणा रोलका उत्तराधिकारीका रूपमा",
+      "सुगौली सन्धि हस्ताक्षरकर्ताका रूपमा",
+      "महिला अधिकार र लोकतान्त्रिक/वाम आन्दोलनका अग्रणीका रूपमा"
+    ],
+    "answerIndex": 3,
+    "explanation": "नेपालको लोकतान्त्रिक, वाम तथा महिला अधिकार आन्दोलनमा उहाँहरूको उल्लेखनीय योगदान रहेको इतिहास छ।"
+  },
+  {
+    "id": "nh-159",
+    "question: "नेपालको इतिहासमा 'सुगौली सन्धि' पछि 'अमरसिंह थापा' को अन्तिम समय कुन स्थानसँग जोडिन्छ?",
+    "options": [
+      "गोसाइँकुण्ड",
+      "जनकपुर",
+      "वीरगन्ज",
+      "नेपालगन्ज"
+    ],
+    "answerIndex": 0,
+    "explanation": "सुगौली सन्धिको घटनाक्रमपछि पश्चिमी मोर्चाका कमान्डर अमरसिंह थापा गोसाइँकुण्डतर्फ गएको ऐतिहासिक सन्दर्भ छ।"
+  },
+  {
+    "id": "nh-160",
+    "question: "नेपालको इतिहासमा 'काजी कालु पाँडे' को नाम कुन लडाइँसँग विशेष रूपमा जोडिन्छ?",
+    "options": [
+      "२०६२/६३ को जनआन्दोलन",
+      "कीर्तिपुरको लडाइँ (एकीकरण अभियान)",
+      "२०७२ को भूकम्प",
+      "१९९० को भूकम्प"
+    ],
+    "answerIndex": 1,
+    "explanation": "गोरखाको एकीकरण अभियानका क्रममा कीर्तिपुरको लडाइँमा काजी कालु पाँडेले वीरगति प्राप्त गरेका थिए।"
+  },
+  {
+    "id": "nh-161",
+    "question: "नेपालको इतिहासमा 'भोजपुर, धनकुटा, इलाम' आदि पूर्वी क्षेत्रको एकीकरणमा कसको भूमिका उल्लेखनीय मानिन्छ?",
+    "options": [
+      "चन्द्रशमशेर राणाको",
+      "पृथ्वीनारायण शाह र उहाँका फौज/कमान्डरहरूको",
+      "जङ्गबहादुर राणाको",
+      "राजा ज्ञानेन्द्रको"
+    ],
+    "answerIndex": 1,
+    "explanation": "उपत्यका विजयपछि पूर्वी किरात/लिम्बुवान र पहाडी क्षेत्रतिर एकीकरण अभियान विस्तार गरिएको थियो।"
+  },
+  {
+    "id": "nh-162",
+    "question: "नेपालको इतिहासमा 'सैन्य संगठन' को आधुनिकीकरण र एकीकरणमा पृथ्वीनारायण शाहको दृष्टिकोण के थियो?",
+    "options": [
+      "विदेशी भाडाका सेनामा पूर्ण निर्भरता",
+      "सशस्त्र बल पूर्ण विघटन",
+      "आन्तरिक स्रोत, तालिम र रणनीतिक किल्ला/मार्गको संयोजन",
+      "समुद्री नौसेना निर्माण"
+    ],
+    "answerIndex": 2,
+    "explanation": "पृथ्वीनारायण शाहले स्थानीय स्रोत, हतियार/तालिम र भूगोलको रणनीतिक उपयोगलाई महत्व दिएका थिए।"
+  },
+  {
+    "id": "nh-163",
+    "question: "नेपालको इतिहासमा 'भीमसेन थापा' पछि 'माथवरसिंह थापा' को हत्या (१९०२ वि.सं.) ले के सङ्केत गर्यो?",
+    "options": [
+      "राणा शासनको अन्त्य",
+      "सङ्घीय संविधान जारी",
+      "सार्क स्थापना",
+      "कोत पर्वअघिको दरबार षड्यन्त्र र अस्थिरताको तीव्रता"
+    ],
+    "answerIndex": 3,
+    "explanation": "१९०२ मा माथवरसिंह थापाको हत्यापछि दरबारमा तनाव झनै चर्कियो र १९०३ मा कोत पर्व भयो।"
+  },
+  {
+    "id": "nh-164",
+    "question: "नेपालको इतिहासमा 'जङ्गबहादुर राणा' को युरोप (बेलायत र फ्रान्स) भ्रमण (१९०६–१९०७ वि.सं. / 1850 AD) को महत्व के थियो?",
+    "options": [
+      "विश्व शक्ति केन्द्रसँग प्रत्यक्ष सम्पर्क र प्रविधि/प्रशासनबारे अवलोकन",
+      "सङ्घीय गणतन्त्र घोषणा",
+      "२०७२ को संविधान हस्ताक्षर",
+      "सार्क बडापत्र लेखन"
+    ],
+    "answerIndex": 0,
+    "explanation": "१९ औँ शताब्दीको मध्यतिर युरोप भ्रमण गर्ने जङ्गबहादुरले बाह्य विश्वको शक्ति र प्रविधिबारे प्रत्यक्ष बुझाइ लिए।"
+  },
+  {
+    "id": "nh-165",
+    "question: "नेपालमा 'टङ्कप्रसाद आचार्य' (Tanka Prasad Acharya) को नाम कुन सन्दर्भमा चिनिन्छ?",
+    "options": [
+      "राणा रोलका संस्थापकका रूपमा",
+      "नेपाल प्रजा परिषद र २००७ पछिको प्रधानमन्त्रीका रूपमा",
+      "मल्ल राजाका रूपमा",
+      "सगरमाथा आरोहीका रूपमा"
+    ],
+    "answerIndex": 1,
+    "explanation": "टङ्कप्रसाद आचार्य प्रजा परिषदका नेता र २००७ पछिको अवधिमा नेपालका प्रधानमन्त्री बनेका व्यक्तित्व हुन्।"
+  },
+  {
+    "id": "nh-166",
+    "question: "नेपालको इतिहासमा '२०१२ साल' मा 'मातृकाप्रसाद कोइराला' वा 'टङ्कप्रसाद आचार्य' जस्ता नेतृत्वले के देखाउँछ?",
+    "options": [
+      "सङ्घीय प्रदेश सरकारको गठन",
+      "सार्क शिखर सम्मेलन",
+      "२००७ पछिको संक्रमणकालमा विभिन्न राजनीतिक सरकार र प्रयोगहरू",
+      "राणा शासनको सुरुवात"
+    ],
+    "answerIndex": 2,
+    "explanation": "२००७ देखि २०१५ सम्मको अवधिमा संक्रमणकालीन सरकारहरू र राजनीतिक प्रयोगहरू चले।"
+  },
+  {
+    "id": "nh-167",
+    "question: "नेपालमा 'त्रिभुवन विश्वविद्यालय' (Tribhuvan University) को स्थापना कुन सालमा भएको थियो?",
+    "options": [
+      "१९९० वि.सं.",
+      "२०४६ वि.सं.",
+      "२०७२ वि.सं.",
+      "२०१६ वि.सं. (1959 AD)"
+    ],
+    "answerIndex": 3,
+    "explanation": "त्रिभुवन विश्वविद्यालय २०१६ सालमा स्थापना भई नेपालको उच्च शिक्षाको प्रमुख संस्था बन्यो।"
+  },
+  {
+    "id": "nh-168",
+    "question: "नेपालमा 'नेपाल प्रज्ञा-प्रतिष्ठान' (Nepal Academy) को स्थापना कुन दशकसँग जोडिन्छ?",
+    "options": [
+      "२०१० को दशक (२०१४ वि.सं. तिर)",
+      "१९०३ को दशक",
+      "२०७० को दशक",
+      "१९९० को दशक"
+    ],
+    "answerIndex": 0,
+    "explanation": "नेपालमा भाषा, साहित्य, संस्कृति र विज्ञान/कलाको प्रवर्द्धनका लागि २०१४ सालतिर प्रज्ञा-प्रतिष्ठान स्थापना भयो।"
+  },
+  {
+    "id": "nh-169",
+    "question: "नेपालमा 'हुलाक टिकट' (Postage stamp) को सुरुवात कुन शासनकालमा भएको ऐतिहासिक तथ्य छ?",
+    "options": [
+      "गणतन्त्र काल २०६५",
+      "राणा शासनकाल (१९३४ वि.सं. तिर 'श्री पशुपति' / 'हुलाक' टिकट)",
+      "२०७२ को संविधानपछि",
+      "सार्क स्थापनापछि"
+    ],
+    "answerIndex": 1,
+    "explanation": "रणोद्दीप सिंहको पालामा १९३४ वि.सं. तिर नेपालमा हुलाक टिकट प्रचलनमा आएको ऐतिहासिक अभिलेख छ।"
+  },
+  {
+    "id": "nh-170",
+    "question: "नेपालको इतिहासमा 'मदन पुरस्कार' को स्थापना कुन सालमा भएको थियो?",
+    "options": [
+      "२०७२ वि.सं.",
+      "१९९० वि.सं.",
+      "२०१२ वि.सं. (र पहिलो वितरण २०१३ तिर)",
+      "२०६५ वि.सं."
+    ],
+    "answerIndex": 2,
+    "explanation": "नेपाली भाषा-साहित्यको प्रतिष्ठित मदन पुरस्कार २०१२ सालमा रानी जगदम्बाको पहलमा स्थापना भएको हो।"
+  },
+  {
+    "id": "nh-171",
+    "question: "नेपालमा 'मदन पुरस्कार' पाउने पहिलो कृतिमध्ये 'हाम्रो लोक संस्कृति' का लेखक को हुन्?",
+    "options": [
+      "बीपी कोइराला",
+      "माधवप्रसाद घिमिरे",
+      "पारिजात",
+      "सत्यमोहन जोशी"
+    ],
+    "answerIndex": 3,
+    "explanation": "संस्कृतिविद् सत्यमोहन जोशीको 'हाम्रो लोक संस्कृति' ले पहिलो मदन पुरस्कार प्राप्त गरेको थियो।"
+  },
+  {
+    "id": "nh-172",
+    "question: "नेपालमा 'साझा प्रकाशन' वा 'गोरखापत्र' जस्ता संस्थाले ऐतिहासिक रूपमा केमा योगदान दिए?",
+    "options": [
+      "प्रकाशन, साहित्य, सूचना र सार्वजनिक पठन संस्कृतिको विकासमा",
+      "समुद्री नौसेना विस्तारमा",
+      "अन्तरिक्ष यान प्रक्षेपणमा",
+      "खनिज उत्खननमा"
+    ],
+    "answerIndex": 0,
+    "explanation": "गोरखापत्र र साझा प्रकाशनले समाचार, पुस्तक प्रकाशन र साहित्यिक पहुँच विस्तारमा महत्वपूर्ण भूमिका खेले।"
+  },
+  {
+    "id": "nh-173",
+    "question: "नेपालमा 'कोशी सम्झौता' र 'गण्डक सम्झौता' कुन दशकसँग सम्बन्धित छन्?",
+    "options": [
+      "१९९० को दशक",
+      "२०१० को दशक (सन् १९५४ र १९५९ तिर)",
+      "२०७० को दशक",
+      "१८१६ को दशक"
+    ],
+    "answerIndex": 1,
+    "explanation": "कोशी (१९५४) र गण्डक (१९५९) सम्झौताहरू २०१० को दशकका प्रमुख जलस्रोत सम्झौता हुन्।"
+  },
+  {
+    "id": "nh-174",
+    "question: "नेपालको इतिहासमा 'महाकाली सन्धि' (Integrated Mahakali Treaty) कुन वर्ष हस्ताक्षर भएको थियो?",
+    "options": [
+      "सन् १९५०",
+      "सन् १९८५",
+      "सन् १९९६ (२०५२/२०५३ वि.सं.)",
+      "सन् २०१५"
+    ],
+    "answerIndex": 2,
+    "explanation": "एकीकृत महाकाली सन्धि सन् १९९६ मा नेपाल र भारतबीच हस्ताक्षर भएको थियो।"
+  },
+  {
+    "id": "nh-175",
+    "question: "नेपालमा '२०४६ को जनआन्दोलन' को अन्त्य कुन दिन भएको मानिन्छ?",
+    "options": [
+      "माघ १, २०६३",
+      "असोज ३, २०७२",
+      "जेठ १५, २०६५",
+      "चैत्र २६, २०४६ (पञ्चायत अन्त्यको घोषणा)"
+    ],
+    "answerIndex": 3,
+    "explanation": "२०४६ चैत्र २६ गते राति पञ्चायत व्यवस्था अन्त्य र बहुदलीय व्यवस्था पुनःस्थापनाको घोषणा गरियो।"
+  },
+  {
+    "id": "nh-176",
+    "question: "नेपालको इतिहासमा '२०६२/६३ को जनआन्दोलन' कति दिनसम्म चलेको थियो?",
+    "options": [
+      "१९ दिन (चैत्र २४ देखि वैशाख ११, २०६३)",
+      "१०४ वर्ष",
+      "१ दिन",
+      "५० वर्ष"
+    ],
+    "answerIndex": 0,
+    "explanation": "चैत्र २४, २०६२ मा सुरु भएको दोस्रो जनआन्दोलन वैशाख ११, २०६३ मा प्रतिनिधिसभा पुनःस्थापनाको घोषणासँगै १९ दिनमा टुङ्गियो।"
+  },
+  {
+    "id": "nh-177",
+    "question: "वैशाख ११, २०६३ को शाही घोषणापछि नेपालमा कुन संस्था पुनःस्थापित भयो?",
+    "options": [
+      "राणा रोल परिषद",
+      "विघटित प्रतिनिधिसभा (House of Representatives)",
+      "अञ्चल अदालत",
+      "विकास क्षेत्र कार्यालय"
+    ],
+    "answerIndex": 1,
+    "explanation": "२०६३ वैशाख ११ को घोषणाबाट २०५९ मा विघटित प्रतिनिधिसभा पुनःस्थापित गरियो।"
+  },
+  {
+    "id": "nh-178",
+    "question: "नेपालमा 'सङ्घीय प्रदेश' को नामकरण र राजधानी टुङ्ग्याउने काम कुन तहको अधिकारमा पर्छ?",
+    "options": [
+      "संयुक्त राष्ट्रसङ्घको",
+      "सार्क सचिवालयको",
+      "सम्बन्धित प्रदेश सभाको दुई-तिहाइ बहुमतबाट",
+      "गाउँपालिकाको"
+    ],
+    "answerIndex": 2,
+    "explanation": "नेपालको संविधान, २०७२ बमोजिम प्रदेशको नाम र स्थायी राजधानी सम्बन्धित प्रदेश सभाको निर्णयबाट तय हुन्छ।"
+  },
+  {
+    "id": "nh-179",
+    "question: "नेपालको इतिहासमा 'मल्लकाल' मा 'कार्तिक नाच' (Kartik Nach) को सुरुवात कुन राजासँग जोडिन्छ?",
+    "options": [
+      "चन्द्रशमशेर",
+      "जङ्गबहादुर राणा",
+      "पृथ्वीनारायण शाह",
+      "सिद्धिनरसिंह मल्ल (पाटन)"
+    ],
+    "answerIndex": 3,
+    "explanation": "पाटनमा लामो समय चल्ने कार्तिक नाच परम्परा मल्ल राजा सिद्धिनरसिंह मल्लसँग जोडिएको ऐतिहासिक सम्पदा हो।"
+  },
+  {
+    "id": "nh-180",
+    "question: "नेपालको इतिहासमा 'सुगौली सन्धि' पछि 'बृटिस गोर्खा भर्ती' (Gorkha recruitment) को ऐतिहासिक पृष्ठभूमि के थियो?",
+    "options": [
+      "१९ औँ शताब्दीको युद्धपछिको सैन्य/कूटनीतिक सम्बन्ध विकास",
+      "सन् २००८ को गणतन्त्र घोषणा",
+      "सन् १९७९ को विश्व सम्पदा सूचीकरण",
+      "सन् २०१५ को भूकम्प"
+    ],
+    "answerIndex": 0,
+    "explanation": "अङ्ग्रेज-नेपाल युद्ध र त्यसपछिका सम्झौता/सम्बन्धसँगै नेपाली युवाहरू बेलायती (र पछि भारतीय) सेनामा भर्ती हुने परम्परा सुरु भयो।"
+  },
+  {
+    "id": "nh-181",
+    "question: "नेपालमा '१९९० को महाभूकम्प' का बेला प्रधानमन्त्री को थिए?",
+    "options": [
+      "जङ्गबहादुर राणा",
+      "जुद्धशमशेर राणा",
+      "पद्मशमशेर राणा",
+      "मोहनशमशेर राणा"
+    ],
+    "answerIndex": 1,
+    "explanation": "१९९० साल माघ २ गते महाभूकम्प जाँदा जुद्धशमशेर प्रधानमन्त्री थिए।"
+  },
+  {
+    "id": "nh-182",
+    "question: "नेपालमा 'राष्ट्रिय झण्डा' को वर्तमान संवैधानिक विवरण कुन संविधानमा स्पष्ट छ?",
+    "options": [
+      "१९१० को मुलुकी ऐनमा",
+      "१९९० को भूकम्प अभिलेखमा",
+      "नेपालको संविधान, २०७२ (अनुसूची १)",
+      "१८१६ को सुगौली सन्धिमा"
+    ],
+    "answerIndex": 2,
+    "explanation": "नेपालको संविधान, २०७२ को अनुसूची १ मा राष्ट्रिय झण्डा बनाउने ज्यामितीय विधि र आकार उल्लेख छ।"
+  },
+  {
+    "id": "nh-183",
+    "question: "नेपालको इतिहासमा 'लक्ष्मीप्रसाद देवकोटा' ले शिक्षा/संस्कृति मन्त्रीका रूपमा कहिले सेवा गरेका थिए?",
+    "options": [
+      "१९०३ को कोत पर्वपछि",
+      "२०६५ को गणतन्त्रपछि",
+      "२०७२ को संविधानपछि",
+      "२०१४ सालतिर (के.आई. सिंह नेतृत्वको मन्त्रिपरिषद्मा)"
+    ],
+    "answerIndex": 3,
+    "explanation": "महाकवि लक्ष्मीप्रसाद देवकोटाले २०१४ सालतिर शिक्षा तथा स्वायत्त शासन मन्त्रीका रूपमा जिम्मेवारी सम्हालेका थिए।"
+  },
+  {
+    "id": "nh-184",
+    "question: "नेपालमा 'सशस्त्र द्वन्द्व' अन्त्य गर्ने 'विस्तृत शान्ति सम्झौता' मा कसले हस्ताक्षर गरेका थिए?",
+    "options": [
+      "तत्कालीन प्रधानमन्त्री गिरिजाप्रसाद कोइराला र माओवादी अध्यक्ष पुष्पकमल दाहाल 'प्रचण्ड'",
+      "जङ्गबहादुर र राजेन्द्रविक्रम",
+      "राजा महेन्द्र र बीपी कोइराला",
+      "पृथ्वीनारायण शाह र जयप्रकाश मल्ल"
+    ],
+    "answerIndex": 0,
+    "explanation": "मङ्सिर ५, २०६३ मा गिरिजाप्रसाद कोइराला र पुष्पकमल दाहालले विस्तृत शान्ति सम्झौतामा हस्ताक्षर गरे।"
+  },
+  {
+    "id": "nh-185",
+    "question: "नेपालमा 'सङ्घीय संसद' (Federal Parliament) मा कतिवटा सदन छन्?",
+    "options": [
+      "एक सदन मात्र",
+      "दुई सदन: प्रतिनिधिसभा र राष्ट्रिय सभा",
+      "तीन सदन",
+      "चार सदन"
+    ],
+    "answerIndex": 1,
+    "explanation": "नेपालको संविधान, २०७२ अनुसार सङ्घीय संसदमा प्रतिनिधिसभा र राष्ट्रिय सभा गरी दुई सदन छन्।"
+  },
+  {
+    "id": "nh-186",
+    "question: "नेपालको इतिहासमा 'राष्ट्रिय जनगणना २०७८' कुन जनगणनाका रूपमा लिइन्छ?",
+    "options": [
+      "पहिलो जनगणना",
+      "पाँचौँ जनगणना",
+      "बाह्रौँ जनगणना (१९६८ को पहिलो जनगणनापछिको क्रममा)",
+      "दोस्रो जनगणना"
+    ],
+    "answerIndex": 2,
+    "explanation": "१९६८ सालको पहिलो जनगणनादेखि गणना गर्दा २०७८ सालको जनगणना बाह्रौँ जनगणना हो।"
+  },
+  {
+    "id": "nh-187",
+    "question: "नेपालको इतिहासमा 'शाह वंश' को शासन कति वर्षसम्म चलेको सन्दर्भ गणतन्त्र घोषणामा उल्लेख गरिन्छ?",
+    "options": [
+      "१०४ वर्ष",
+      "५० वर्ष",
+      "१०० वर्ष",
+      "करिब २४० वर्ष (१७६९ को उपत्यका विजय/एकीकरण सन्दर्भदेखि २०६५ सम्म)"
+    ],
+    "answerIndex": 3,
+    "explanation": "उपत्यका एकीकरणपछिको शाह राजतन्त्र करिब २४० वर्षपछि जेठ १५, २०६५ मा समाप्त भयो।"
+  },
+  {
+    "id": "nh-188",
+    "question: "नेपालको इतिहासमा 'पृथ्वीनारायण शाह' ले 'दिव्योपदेश' कसलाई सम्बोधन गर्दै दिएको मानिन्छ?",
+    "options": [
+      "आफ्ना सन्तान, भारदार र भावी पुस्तालाई राज्य सञ्चालनका मार्गदर्शनका रूपमा",
+      "बेलायती संसदलाई",
+      "संयुक्त राष्ट्रसङ्घलाई",
+      "सार्क शिखर सम्मेलनलाई"
+    ],
+    "answerIndex": 0,
+    "explanation": "दिव्योपदेशमा राज्य सुरक्षा, न्याय, अर्थ, कूटनीति र सामाजिक सद्भावसम्बन्धी मार्गदर्शन समेटिएका छन्।"
+  },
+  {
+    "id": "nh-189",
+    "question: "नेपालको इतिहासमा 'मल्लकाल' मा 'तलेजु भवानी' मन्दिरको महत्व के छ?",
+    "options": [
+      "सार्क सचिवालयको कार्यालय हुनु",
+      "मल्ल शासकहरूको इष्टदेवी/कुलदेवी र दरबार परिसरको प्रमुख मन्दिर हुनु",
+      "२०७२ को भूकम्पमा बनेको हुनु",
+      "पहिलो बैंक हुनु"
+    ],
+    "answerIndex": 1,
+    "explanation": "तलेजु भवानी मन्दिर काठमाडौँ, पाटन र भक्तपुरका दरबार स्क्वायरमा मल्लकालीन आस्था र वास्तुकलासँग जोडिएको छ।"
+  },
+  {
+    "id": "nh-190",
+    "question: "नेपालमा '१९९० को भूकम्प' पछि पुनःनिर्माण गरिएको 'धरहरा' कुन भूकम्पमा पुनः भत्कियो?",
+    "options": [
+      "१९३४ को भूकम्पमा",
+      "२००७ को आन्दोलनमा",
+      "२०७२ वैशाख १२ को गोरखा भूकम्पमा",
+      "२०४६ को आन्दोलनमा"
+    ],
+    "answerIndex": 2,
+    "explanation": "१९९० को भूकम्पपछि बनेको धरहरा २०७२ वैशाख १२ को भूकम्पमा भत्कियो र पछि नयाँ धरहरा निर्माण गरियो।"
+  },
+  {
+    "id": "nh-191",
+    "question: "नेपालमा 'सार्क' (SAARC) को स्थापना हुँदा सदस्य राष्ट्र कति थिए?",
+    "options": [
+      "८ राष्ट्र",
+      "५ राष्ट्र",
+      "१२ राष्ट्र",
+      "७ राष्ट्र (भारत, पाकिस्तान, बङ्गलादेश, श्रीलङ्का, नेपाल, भुटान, माल्दिभ्स)"
+    ],
+    "answerIndex": 3,
+    "explanation": "डिसेम्बर १९८५ मा ७ राष्ट्र मिलेर सार्क स्थापना भएको थियो र पछि अफगानिस्तान थपिएर ८ पुगे।"
+  },
+  {
+    "id": "nh-192",
+    "question: "नेपालको इतिहासमा 'कूटनीतिक सम्बन्ध' विस्तारमा २००७ सालअघिसम्म प्रमुख बाह्य सम्बन्ध कुन मुलुकहरूसँग सीमित थियो?",
+    "options": [
+      "मुख्यतः बेलायत (र पछि भारत/अमेरिका आदि सुरुवाती सम्पर्क)",
+      "युरोपेली सङ्घका २७ राष्ट्रसँग",
+      "अफ्रिकाका सबै राष्ट्रसँग",
+      "दक्षिण अमेरिकाका सबै राष्ट्रसँग"
+    ],
+    "answerIndex": 0,
+    "explanation": "राणाकालको अन्त्यतिरसम्म नेपालको औपचारिक कूटनीतिक सम्बन्ध सीमित राष्ट्रहरूसम्म मात्र थियो, जुन २००७ पछि तीव्र विस्तार भयो।"
+  },
+  {
+    "id": "nh-193",
+    "question: "नेपालमा 'मुलुकी देवानी संहिता' र 'मुलुकी अपराध संहिता' कहिलेदेखि लागू भए?",
+    "options": [
+      "१९१० भदौ १ देखि",
+      "२०७५ भदौ १ देखि (१९१० को मुलुकी ऐन प्रतिस्थापन गर्दै)",
+      "२०४७ कात्तिक २३ देखि",
+      "२०६५ जेठ १५ देखि"
+    ],
+    "answerIndex": 1,
+    "explanation": "पुरानो मुलुकी ऐनलाई विस्थापित गर्दै मुलुकी देवानी संहिता र मुलुकी अपराध संहिता २०७५ भदौ १ देखि लागू भए।"
+  },
+  {
+    "id": "nh-194",
+    "question: "नेपालको इतिहासमा 'माघ १६' लाई किन 'शहीद दिवस' का रूपमा मनाइन्छ?",
+    "options": [
+      "१९९० को भूकम्प गएको दिन भएकाले",
+      "सार्क बडापत्र हस्ताक्षर भएको दिन भएकाले",
+      "१९९७ माघमा सहिदहरूको बलिदानको स्मरणमा",
+      "२०७२ को संविधान जारी भएको दिन भएकाले"
+    ],
+    "answerIndex": 2,
+    "explanation": "प्रजातन्त्र र नागरिक अधिकारका लागि ज्यान गुमाउने सहिदहरूको सम्झनामा प्रत्येक वर्ष माघ १६ मा शहीद दिवस मनाइन्छ।"
+  },
+  {
+    "id": "nh-195",
+    "question: "नेपालको इतिहासमा 'गोरखा राज्य' को स्थापना कसले गरेका थिए?",
+    "options": [
+      "पृथ्वीनारायण शाहले",
+      "जङ्गबहादुर राणाले",
+      "मानदेव प्रथमले",
+      "द्रव्य शाहले (१६ औँ शताब्दीतिर)"
+    ],
+    "answerIndex": 3,
+    "explanation": "ऐतिहासिक परम्पराअनुसार द्रव्य शाहले गोरखामा शाह शासनको जग बसालेका थिए।"
+  },
+  {
+    "id": "nh-196",
+    "question: "नेपालको इतिहासमा 'खस मल्ल' शासकहरूमध्ये 'नागराज' वा 'क्रचल्ल' / 'पुण्य मल्ल' कुन क्षेत्रसँग जोडिन्छन्?",
+    "options": [
+      "सिँजा / जुम्ला तथा कर्णाली क्षेत्र",
+      "झापा / कोशी क्षेत्र",
+      "जनकपुर / मिथिला क्षेत्र",
+      "भक्तपुर / चाँगुनारायण क्षेत्र"
+    ],
+    "answerIndex": 0,
+    "explanation": "सिँजा र जुम्ला केन्द्रित खस मल्ल शासनकालका अभिलेख र शासकहरू कर्णाली/पश्चिम नेपालको इतिहाससँग जोडिएका छन्।"
+  },
+  {
+    "id": "nh-197",
+    "question: "नेपालको इतिहासमा 'कर्णाट वंश' को पतन कुन बाह्य आक्रमण वा ऐतिहासिक घटनाक्रमसँग जोडिन्छ?",
+    "options": [
+      "१९९० को भूकम्पसँग",
+      "१४ औँ शताब्दीतिरको बाह्य आक्रमण तथा राजनीतिक परिवर्तनसँग",
+      "२०६२/६३ को जनआन्दोलनसँग",
+      "सन् १९५३ को सगरमाथा आरोहणसँग"
+    ],
+    "answerIndex": 1,
+    "explanation": "सिम्रौनगढको कर्णाट राज्य चौधौँ शताब्दीतिरको आक्रमण तथा राजनीतिक उथलपुथलपछि कमजोर भयो।"
+  },
+  {
+    "id": "nh-198",
+    "question: "नेपालमा 'राजतन्त्र अन्त्य र गणतन्त्र स्थापना' को निर्णय कुन निकायले गरेको थियो?",
+    "options": [
+      "सर्वोच्च अदालतले",
+      "राष्ट्रिय योजना आयोगले",
+      "जनताबाट निर्वाचित संविधानसभाले",
+      "सार्क सचिवालयले"
+    ],
+    "answerIndex": 2,
+    "explanation": "संविधानसभाको पहिलो बैठकले बहुमतबाट नेपाललाई सङ्घीय लोकतान्त्रिक गणतन्त्र घोषणा गरेको थियो।"
+  },
+  {
+    "id": "nh-199",
+    "question: "नेपालमा 'स्थानीय तह' को पहिलो निर्वाचन २०७४ सालमा कुन चरणमा सम्पन्न भएको थियो?",
+    "options": [
+      "एकै दिन मात्र",
+      "१० चरणमा",
+      "५ चरणमा",
+      "तीन चरणमा (वैशाख ३१, असार १४ र असोज २, २०७४)"
+    ],
+    "answerIndex": 3,
+    "explanation": "२०७४ सालको स्थानीय तह निर्वाचन तीन चरणमा सम्पन्न गरिएको थियो।"
+  },
+  {
+    "id": "nh-200",
+    "question: "नेपालको इतिहास अध्ययन गर्दा 'प्राचीन, मध्य र आधुनिक' विभाजनले केमा मद्दत गर्छ?",
+    "options": [
+      "शासन व्यवस्था, समाज, संस्कृति र घटनाक्रमको कालक्रम बुझ्न",
+      "हिमालको उचाइ नाप्न",
+      "नदीको लम्बाइ घटाउन",
+      "मौसम पूर्वानुमान गर्न"
+    ],
+    "answerIndex": 0,
+    "explanation": "ऐतिहासिक काल विभाजनले विभिन्न युगका संस्था, परिवर्तन र निरन्तरतालाई व्यवस्थित रूपमा अध्ययन गर्न सघाउँछ।"
   }
 ];

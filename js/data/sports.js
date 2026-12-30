@@ -3,1907 +3,2404 @@
  * Style: Bilingual English-Nepali mix with natural English sports/technical terms.
  */
 export const questions = [
-  {
-    id: "spt-001",
-    question: "Modern Olympic Games ko revival (1896 Athens) ma kun organizer ko founding role prominent cha, ra ancient Olympics ko traditional start year kati maninchha?",
-    options: [
-      "Pierre de Coubertin (IOC founded 1894; 1896 Athens first modern Games), with ancient Games at Olympia traditionally dated to 776 BCE",
-      "Juan Antonio Samaranch (1950); ancient Games dated to 1200 CE",
-      "Thomas Bach (1920); ancient Games dated to 100 BCE",
-      "Baroness von Karmen (1984); ancient Games dated to 1500 BCE"
+{
+    "id": "spt-001",
+    "question": "आधुनिक ओलम्पिक खेलको पुनर्जागरण (१८९६ एथेन्स) मा कुन आयोजकको संस्थापक भूमिका प्रमुख छ, र प्राचीन ओलम्पिकको परम्परागत सुरुआत वर्ष कति मानिन्छ?",
+    "options": [
+      "Juan Antonio Samaranch (१९५०); प्राचीन खेल १२०० CE मा मिति तोकिएको",
+      "Pierre de Coubertin (IOC १८९४ मा स्थापित; १८९६ एथेन्स पहिलो आधुनिक खेल), प्राचीन ओलम्पिया खेल परम्परागत रूपमा ७७६ BCE मा मानिने",
+      "Thomas Bach (१९२०); प्राचीन खेल १०० BCE मा मिति तोकिएको",
+      "Baroness von Karmen (१९८४); प्राचीन खेल १५०० BCE मा मिति तोकिएको"
     ],
-    answerIndex: 0,
-    explanation: "Pierre de Coubertin helped establish the International Olympic Committee (1894) and revive the modern Games in Athens (1896), building on ancient Olympia traditions dated to 776 BCE."
+    "answerIndex": 1,
+    "explanation": "Pierre de Coubertin ले International Olympic Committee (१८९४) स्थापना गर्न र एथेन्स (१८९६) मा आधुनिक खेल पुनर्जीवित गर्न सघाए, जुन ७७६ BCE मानिने प्राचीन ओलम्पिया परम्परामा आधारित छ।"
   },
   {
-    id: "spt-002",
-    question: "Olympic motto 'Citius, Altius, Fortius' ('Faster, Higher, Stronger') ma 2021 ma kun fourth word add bhayo?",
-    options: [
-      "'Communiter' (meaning 'Together')",
-      "'Victor' (meaning 'Champion')",
-      "'Aeternum' (meaning 'Forever')",
-      "'Mundus' (meaning 'World')"
+    "id": "spt-002",
+    "question": "ओलम्पिक आदर्श वाक्य 'Citius, Altius, Fortius' ('छिटो, अग्लो, बलियो') मा २०२१ मा कुन चौथो शब्द थपियो?",
+    "options": [
+      "'Victor' (अर्थ 'विजेता')",
+      "'Aeternum' (अर्थ 'सधैँका लागि')",
+      "'Communiter' (अर्थ 'सँगै')",
+      "'Mundus' (अर्थ 'विश्व')"
     ],
-    answerIndex: 0,
-    explanation: "The IOC added 'Communiter' ('Together') in 2021 to 'Citius, Altius, Fortius'."
+    "answerIndex": 2,
+    "explanation: "IOC ले २०२१ मा 'Citius, Altius, Fortius' सँग 'Communiter' ('सँगै') थप्यो।"
   },
   {
-    id: "spt-003",
-    question: "All-time individual Olympic medal count (28 medals, including 23 gold) ma kun athlete top ma chhan?",
-    options: [
-      "Michael Phelps (swimming)",
-      "Usain Bolt (sprinting)",
-      "Simone Biles (gymnastics)",
-      "Roger Federer (tennis)"
+    "id": "spt-003",
+    "question: "सर्वकालीन व्यक्तिगत ओलम्पिक पदक सङ्ख्या (२८ पदक, २३ स्वर्णसहित) मा कुन खेलाडी शीर्षमा छन्?",
+    "options": [
+      "Usain Bolt (दौड)",
+      "Simone Biles (जिम्न्यास्टिक्स)",
+      "Roger Federer (टेनिस)",
+      "Michael Phelps (पौडी)"
     ],
-    answerIndex: 0,
-    explanation: "American swimmer Michael Phelps holds the all-time individual Olympic record with 28 medals (23 gold)."
+    "answerIndex": 3,
+    "explanation: "अमेरिकी पौडीबाज Michael Phelps ले २८ पदक (२३ स्वर्ण) सहित सर्वकालीन व्यक्तिगत ओलम्पिक कीर्तिमान राखेका छन्।"
   },
   {
-    id: "spt-004",
-    question: "2026 Winter Olympics ('Milano Cortina 2026', February 2026) ma kun discipline le Winter Olympic debut garyo?",
-    options: [
+    "id": "spt-004",
+    "question": "२०२६ शीतकालीन ओलम्पिक ('Milano Cortina २०२६', फेब्रुअरी २०२६) मा कुन विधामा शीतकालीन ओलम्पिक पदार्पण भयो?",
+    "options": [
       "Ski mountaineering ('skimo')",
       "Beach volleyball",
       "Water polo",
       "Skateboarding"
     ],
-    answerIndex: 0,
-    explanation: "Ski mountaineering made its Winter Olympic debut at Milano Cortina 2026."
+    "answerIndex": 0,
+    "explanation: "Ski mountaineering ले Milano Cortina २०२६ मा शीतकालीन ओलम्पिक पदार्पण गर्‍यो।"
   },
   {
-    id: "spt-005",
-    question: "Football (soccer) match ma standard regulation playing time kati hunchha, ra 'offside' rule ko core principle k ho?",
-    options: [
-      "Two 45-minute halves (90 minutes total plus stoppage/added time); an attacking player in an offside position is penalized only if involved in active play when the ball is played/touched by a teammate (with exceptions like goal kicks, throw-ins, or corners)",
-      "Four 20-minute quarters with no offside rule anywhere on the pitch",
-      "Two 30-minute halves where standing near the opponent's goal is always illegal even without the ball",
-      "90 minutes total with no extra/stoppage time ever added"
+    "id": "spt-005",
+    "question": "फुटबल खेलमा मानक नियमित खेल्ने समय कति हुन्छ, र 'offside' नियमको मूल सिद्धान्त के हो?",
+    "options": [
+      "प्रत्येक २० मिनेटका चार क्वार्टर र मैदानमा कतै offside नियम नहुने",
+      "दुई ४५-मिनेट हाफ (जम्मा ९० मिनेट साथै stoppage वा थप समय); offside स्थितिमा रहेको आक्रमणकारी खेलाडी सहकर्मीले बल खेल्दा वा छुँदा सक्रिय खेलमा संलग्न भए मात्र दण्डित हुन्छ (goal kick, throw-in वा corner जस्ता अपवादसहित)",
+      "दुई ३०-मिनेट हाफ जहाँ बल नभए पनि विपक्षी गोल नजिक उभिनु सधैँ गैरकानुनी हुन्छ",
+      "जम्मा ९० मिनेट र कहिल्यै अतिरिक्त वा stoppage समय नथपिने"
     ],
-    answerIndex: 0,
-    explanation: "Association football uses two 45-minute halves plus added time, and offside offenses depend on position relative to second-to-last opponent/ball at the moment of teammate play plus active involvement."
+    "answerIndex": 1,
+    "explanation: "Association football मा दुई ४५-मिनेट हाफ र थप समय हुन्छ, र offside अपराध सहकर्मीले बल खेल्दाको दोस्रो-अन्तिम विपक्षी वा बलको सापेक्ष स्थिति तथा सक्रिय संलग्नतामा निर्भर गर्छ।"
   },
   {
-    id: "spt-006",
-    question: "Football ma 'yellow card' vs 'red card' ko disciplinary meaning k ho?",
-    options: [
-      "Yellow card is a caution (two yellow cards in one match yield a red card); red card means dismissal/sending-off from the match (leaving the team down a player)",
-      "Red card gives a team +2 bonus goals; yellow card stops the clock for 20 minutes",
-      "Yellow card applies only to the goalkeeper; red card applies only to substitutes on the bench",
-      "Both mean a team wins automatically by forfeit"
+    "id": "spt-006",
+    "question": "फुटबलमा 'yellow card' र 'red card' को अनुशासनात्मक अर्थ के हो?",
+    "options": [
+      "Red card ले टोलीलाई +२ बोनस गोल दिन्छ; yellow card ले २० मिनेट घडी रोक्छ",
+      "Yellow card गोलकिपरमा मात्र लागू हुन्छ; red card बेन्चका विकल्प खेलाडीमा मात्र",
+      "Yellow card चेतावनी हो (एउटै खेलमा दुई yellow card पाए red card हुन्छ); red card को अर्थ खेलबाट निष्कासन हो (टोली एक खेलाडी कम हुन्छ)",
+      "दुवैको अर्थ टोली स्वतः forfeit बाट विजयी हुनु हो"
     ],
-    answerIndex: 0,
-    explanation: "Cautions are shown via yellow cards, and send-offs via red cards (including second-yellow dismissals)."
+    "answerIndex": 2,
+    "explanation: "चेतावनी yellow card मार्फत देखाइन्छ र निष्कासन red card मार्फत (दोस्रो yellow बाट हुने निष्कासनसहित) गरिन्छ।"
   },
   {
-    id: "spt-007",
-    question: "Cricket ma 'Test match', 'One Day International (ODI)', ra 'Twenty20 (T20)' ko standard overs/format structure kasto hunchha?",
-    options: [
-      "Test: up to five days with up to two innings per side (unlimited overs per innings, typically 90 overs/day target); ODI: typically 50 overs per side per innings; T20: typically 20 overs per side per innings",
-      "T20 is 5 days long; Test matches are 10 overs total",
-      "ODI uses a square 50x50 meter field with 15 players per team",
-      "All three formats have a strict 12-over limit"
+    "id": "spt-007",
+    "question": "क्रिकेटमा 'Test match', 'One Day International (ODI)' र 'Twenty२० (T२०)' को मानक ओभर वा ढाँचा संरचना कस्तो हुन्छ?",
+    "options": [
+      "T२० पाँच दिन लामो हुन्छ; Test खेल जम्मा १० ओभरको हुन्छ",
+      "ODI मा ५०x५० मिटरको वर्गाकार मैदान र टोलीमा १५ खेलाडी हुन्छन्",
+      "तीनै ढाँचामा कडा १२-ओभर सीमा हुन्छ",
+      "Test: पाँच दिनसम्म र प्रति टोली दुई इनिङ्ससम्म (प्रति इनिङ्स असीमित ओभर, सामान्यतः दैनिक ९० ओभर लक्ष्य); ODI: सामान्यतः प्रति टोली प्रति इनिङ्स ५० ओभर; T२०: सामान्यतः प्रति टोली प्रति इनिङ्स २० ओभर"
     ],
-    answerIndex: 0,
-    explanation: "Test cricket is multi-day two-innings format, while ODI (50 overs) and T20 (20 overs) are limited-overs formats."
+    "answerIndex": 3,
+    "explanation: "Test क्रिकेट बहु-दिवसीय दुई-इनिङ्स ढाँचा हो, जबकि ODI (५० ओभर) र T२० (२० ओभर) सीमित-ओभर ढाँचा हुन्।"
   },
   {
-    id: "spt-008",
-    question: "Cricket ma 'Leg Before Wicket (LBW)' dismissal ma kun factors key hunchhan?",
-    options: [
-      "Where the ball pitches (not pitching outside leg stump in most circumstances, or pitching on/in line), whether it hits the batter 'in line' between wicket and wicket (with exceptions if not playing a shot and pitching outside leg/off), and whether it would have gone on to hit the stumps",
-      "Whether the batter hits the ball into the boundary rope for six",
-      "Whether the umpire signals a wide ball",
-      "Whether the bowler oversteps the popping crease by 2 meters"
+    "id": "spt-008",
+    "question": "क्रिकेटमा 'Leg Before Wicket (LBW)' आउट हुँदा कुन कारकहरू मुख्य हुन्छन्?",
+    "options": [
+      "बल कहाँ पिच भयो (धेरै अवस्थामा leg stump बाहिर पिच नभएको, वा लाइनमा वा भित्र पिच भएको), विकेट र विकेटबीच 'in line' मा बलले छोयो वा छोएन (शट नखेलेको र leg वा off बाहिर पिच भए अपवादसहित), र बल स्टम्पमा लाग्थ्यो वा लाग्दैनथ्यो भन्ने अनुमान",
+      "ब्याटरले बल बाउन्ड्री डोरीपार छक्का हान्दा",
+      "अम्पायरले wide बलको सङ्केत गर्दा",
+      "बलरले popping crease २ मिटर नाघ्दा"
     ],
-    answerIndex: 0,
-    explanation: "LBW combines pitching, impact line, shot/no-shot rules, and projected trajectory into the stumps."
+    "answerIndex": 0,
+    "explanation: "LBW मा पिचिङ, प्रभाव लाइन, शट वा बिना-शट नियम र स्टम्पतर्फको अनुमानित गति पथ जोडिन्छन्।"
   },
   {
-    id: "spt-009",
-    question: "Cricket ma 'no-ball' (such as front-foot overstepping) pachi batting side lai k advantage milchha?",
-    options: [
-      "Penalty run added to the batting total, ball does not count as a valid legal delivery of the over, and in limited-overs formats (ODIs/T20s) typically awards a 'free hit' on the next delivery (where batter can only be dismissed by run out, hit the ball twice, obstructing the field, etc.)",
-      "Bowling side gets +10 bonus runs and ends the innings immediately",
-      "Batters must swap bowling ends for three overs",
-      "All fielders leave the field for 5 minutes"
+    "id": "spt-009",
+    "question": "क्रिकेटमा 'no-ball' (जस्तै front-foot overstepping) पछि ब्याटिङ टोलीलाई के फाइदा मिल्छ?",
+    "options": [
+      "बलिङ टोलीले +१० बोनस रन पाउँछ र इनिङ्स तुरुन्त सकिन्छ",
+      "ब्याटिङ योगमा पेनाल्टी रन थपिन्छ, बल ओभरको वैध डेलिभरी मानिँदैन, र सीमित-ओभर ढाँचा (ODI वा T२०) मा सामान्यतः अर्को बलमा 'free hit' मिल्छ (जहाँ ब्याटर run out, hit the ball twice, obstructing the field आदिबाट मात्र आउट हुन सक्छ)",
+      "ब्याटरहरूले तीन ओभरका लागि बलिङ छेउ साट्नुपर्छ",
+      "सबै फिल्डर ५ मिनेट मैदानबाहिर जानुपर्छ"
     ],
-    answerIndex: 0,
-    explanation: "A no-ball penalizes the bowling side with an extra run, requires a re-bowl of that delivery, and grants a free hit in ODI/T20 rules."
+    "answerIndex": 1,
+    "explanation: "No-ball ले बलिङ टोलीलाई अतिरिक्त रनको सजाय दिन्छ, त्यो बल फेरि फाल्नुपर्छ र ODI वा T२० नियममा free hit दिन्छ।"
   },
   {
-    id: "spt-010",
-    question: "Tennis ma four 'Grand Slam' tournaments kun kun hun?",
-    options: [
-      "Australian Open (hard court), Roland Garros / French Open (clay court), Wimbledon (grass court), and US Open (hard court)",
-      "Monte Carlo Masters, Indian Wells, Madrid Open, and Shanghai Masters",
-      "Davis Cup, Laver Cup, Billie Jean King Cup, and Hopman Cup",
-      "Tokyo Open, Rome Open, Doha Open, and Basel Open"
+    "id": "spt-010",
+    "question": "टेनिसमा चार 'Grand Slam' प्रतियोगिता कुन-कुन हुन्?",
+    "options": [
+      "Monte Carlo Masters, Indian Wells, Madrid Open र Shanghai Masters",
+      "Davis Cup, Laver Cup, Billie Jean King Cup र Hopman Cup",
+      "Australian Open (hard court), Roland Garros वा French Open (clay court), Wimbledon (grass court) र US Open (hard court)",
+      "Tokyo Open, Rome Open, Doha Open र Basel Open"
     ],
-    answerIndex: 0,
-    explanation: "The four Grand Slam majors are the Australian Open, French Open (Roland Garros), Wimbledon, and US Open."
+    "answerIndex": 2,
+    "explanation: "चार Grand Slam मेजर प्रतियोगिता Australian Open, French Open (Roland Garros), Wimbledon र US Open हुन्।"
   },
   {
-    id: "spt-011",
-    question: "Tennis ma 'Career Grand Slam' vs 'Golden Slam' ko achievement difference k ho?",
-    options: [
-      "Career Grand Slam: winning all four Grand Slam singles titles at least once over a career; Golden Slam: winning all four Grand Slam titles plus an Olympic gold medal (in singles)",
-      "Golden Slam means winning only two doubles matches in one afternoon",
-      "Career Grand Slam requires playing on ice skates",
-      "Both mean winning only one single match at Wimbledon"
+    "id": "spt-011",
+    "question": "टेनिसमा 'Career Grand Slam' र 'Golden Slam' उपलब्धिको भिन्नता के हो?",
+    "options": [
+      "Golden Slam को अर्थ एकै दिउँसो दुई doubles खेल मात्र जित्नु हो",
+      "Career Grand Slam मा ice skate लगाएर खेल्नुपर्छ",
+      "दुवैको अर्थ Wimbledon मा एकल खेल मात्र जित्नु हो",
+      "Career Grand Slam: करिअरमा कम्तीमा एकपटक चारै Grand Slam एकल उपाधि जित्नु; Golden Slam: चारै Grand Slam उपाधिसहित ओलम्पिक स्वर्ण पदक (एकलमा) पनि जित्नु"
     ],
-    answerIndex: 0,
-    explanation: "Adding an Olympic singles gold medal to all four Grand Slam singles titles completes a Golden Slam."
+    "answerIndex": 3,
+    "explanation: "चारै Grand Slam एकल उपाधिसँगै ओलम्पिक एकल स्वर्ण पदक थपे Golden Slam पूरा हुन्छ।"
   },
   {
-    id: "spt-012",
-    question: "Basketball ma (such as FIBA / NBA rules) standard field goal vs three-pointer vs free throw point value kati hunchha?",
-    options: [
-      "Standard field goal: 2 points; field goal from beyond the three-point arc: 3 points; successful free throw: 1 point",
-      "Standard field goal: 3 points; free throw: 5 points",
-      "Every basket is worth 1 point regardless of distance",
-      "Three-pointers exist only in soccer"
+    "id": "spt-012",
+    "question": "बास्केटबलमा (जस्तै FIBA वा NBA नियममा) मानक field goal, three-pointer र free throw को अङ्क मान कति हुन्छ?",
+    "options": [
+      "मानक field goal: २ अङ्क; three-point चापबाहिरको field goal: ३ अङ्क; सफल free throw: १ अङ्क",
+      "मानक field goal: ३ अङ्क; free throw: ५ अङ्क",
+      "दूरी जस्तोसुकै भए पनि हरेक बास्केट १ अङ्कको हुन्छ",
+      "Three-pointer फुटबलमा मात्र हुन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Scoring in basketball assigns 1 point per free throw, 2 points for inside-arc field goals, and 3 points for behind-the-arc field goals."
+    "answerIndex": 0,
+    "explanation: "बास्केटबलको अङ्क गणनाअनुसार free throw मा १, चापभित्रको field goal मा २ र चापबाहिरको field goal मा ३ अङ्क मिल्छ।"
   },
   {
-    id: "spt-013",
-    question: "Athletics (track & field) ma 'decathlon' (men) vs 'heptathlon' (women) ma kati events hunchhan?",
-    options: [
-      "Decathlon: 10 combined track and field events over two days; Heptathlon: 7 combined track and field events over two days",
-      "Decathlon: 4 events; Heptathlon: 20 events",
-      "Both consist of 100-meter sprint only",
-      "Decathlon is a swimming-only event"
+    "id": "spt-013",
+    "question": "एथलेटिक्समा 'decathlon' (पुरुष) र 'heptathlon' (महिला) मा कति स्पर्धा हुन्छन्?",
+    "options": [
+      "Decathlon: ४ स्पर्धा; Heptathlon: २० स्पर्धा",
+      "Decathlon: दुई दिनमा १० संयुक्त ट्र्याक र फिल्ड स्पर्धा; Heptathlon: दुई दिनमा ७ संयुक्त ट्र्याक र फिल्ड स्पर्धा",
+      "दुवैमा १००-मिटर दौड मात्र हुन्छ",
+      "Decathlon पौडी मात्रको स्पर्धा हो"
     ],
-    answerIndex: 0,
-    explanation: "Decathlon combines 10 track/field disciplines and heptathlon combines 7 combined disciplines."
+    "answerIndex": 1,
+    "explanation: "Decathlon मा १० ट्र्याक तथा फिल्ड विधा र heptathlon मा ७ संयुक्त विधा जोडिन्छन्।"
   },
   {
-    id: "spt-014",
-    question: "Standard marathon race distance kati hunchha?",
-    options: [
-      "42.195 km (26 miles 385 yards)",
-      "10.000 km",
-      "100.000 km",
-      "21.0975 km (which is a half marathon)"
+    "id": "spt-014",
+    "question": "मानक म्याराथन दौडको दूरी कति हुन्छ?",
+    "options": [
+      "१०.००० किमी",
+      "१००.००० किमी",
+      "४२.१९५ किमी (२६ माइल ३८५ यार्ड)",
+      "२१.०९७५ किमी (जुन हाफ म्याराथन हो)"
     ],
-    answerIndex: 0,
-    explanation: "The official marathon distance is 42.195 km (standardized following the 1908 London Olympics course)."
+    "answerIndex": 2,
+    "explanation: "आधिकारिक म्याराथन दूरी ४२.१९५ किमी हो (१९०८ लन्डन ओलम्पिक मार्गपछि मानकीकृत गरिएको)।"
   },
   {
-    id: "spt-015",
-    question: "Badminton ma 'rally scoring' (21-point system) ma game winning condition kasto hunchha?",
-    options: [
-      "First to 21 points wins a game, provided they lead by at least 2 points (extending up to 29-29, with point 30 winning if tied at 29-all)",
-      "First player to reach 7 points wins regardless of margin",
-      "Points are scored only when serving like old-school scoring without any 2-point lead rule",
-      "Matches last 90 minutes with a running clock"
+    "id": "spt-015",
+    "question": "ब्याडमिन्टनमा 'rally scoring' (२१-अङ्क प्रणाली) मा खेल जित्ने अवस्था कस्तो हुन्छ?",
+    "options": [
+      "अङ्कको अन्तर जस्तोसुकै भए पनि पहिले ७ अङ्क पुर्‍याउने जित्छ",
+      "पुरानो प्रणालीजस्तै सर्भिस गर्दा मात्र अङ्क पाइन्छ र २-अङ्क अग्रता नियम हुँदैन",
+      "खेल ९० मिनेट चल्छ र घडी चलिरहन्छ",
+      "कम्तीमा २ अङ्कले अगाडि रहे पहिले २१ अङ्क पुर्‍याउनेले सेट जित्छ (२९-२९ सम्म बढ्न सक्छ र २९-२९ भए ३०औँ अङ्क जित्ने हुन्छ)"
     ],
-    answerIndex: 0,
-    explanation: "Standard badminton rally scoring plays to 21 with a 2-point margin requirement, capped at 30 (at 29-29, the 30th point wins)."
+    "answerIndex": 3,
+    "explanation: "मानक ब्याडमिन्टन rally scoring २१ सम्म २-अङ्क अन्तरको नियममा खेलिन्छ र ३० मा सीमित हुन्छ (२९-२९ मा ३०औँ अङ्कले जित्छ)।"
   },
   {
-    id: "spt-016",
-    question: "Table tennis ma standard game point target ra service alternation rule kasto hunchha?",
-    options: [
-      "First to 11 points (must win by at least 2 points after 10-10 deuce), with players/pairs alternating serve every 2 points (every 1 point from 10-10 onward or during expedite)",
-      "First to 50 points with serve changing only once per hour",
-      "Played on a 50-meter grass court with a heavy leather ball",
-      "No deuce rule—10-10 ends in a draw always"
+    "id": "spt-016",
+    "question": "टेबल टेनिसमा मानक सेट अङ्क लक्ष्य र सर्भिस फेरबदल नियम कस्तो हुन्छ?",
+    "options": [
+      "कम्तीमा २ अङ्कले जित्नुपर्ने गरी पहिले ११ अङ्क (१०-१० deuce पछि), खेलाडी वा जोडीले हरेक २ अङ्कमा सर्भिस फेर्ने (१०-१० पछि वा expedite बेला हरेक १ अङ्कमा)",
+      "हरेक घण्टा एकपटक मात्र सर्भिस फेरिने गरी पहिले ५० अङ्क",
+      "५०-मिटर घाँसे कोर्टमा गह्रौँ छालाको बलले खेलिने",
+      "Deuce नियम हुँदैन—१०-१० सधैँ बराबरीमा सकिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "ITTF table tennis games are played to 11 points (win by 2) with two serves per player until deuce/expedite."
+    "answerIndex": 0,
+    "explanation: "ITTF टेबल टेनिस सेट ११ अङ्क (२ अङ्कले जित) सम्म खेलिन्छ र deuce वा expedite बाहेक प्रति खेलाडी दुई सर्भिस हुन्छन्।"
   },
   {
-    id: "spt-017",
-    question: "Volleyball ma 'libero' player ko distinctive role/rule ma k feature prominent cha?",
-    options: [
-      "Defensive specialist wearing a contrasting jersey who cannot attack/hit the ball above net height from anywhere if the ball is completely above the top of the net, cannot serve (in standard rules), and can substitute freely in back row",
-      "Tallest center whose sole job is blocking at the net for 5 sets nonstop",
-      "Referee who signals net faults from a tower",
-      "Player allowed to carry/hold the ball for 10 seconds"
+    "id": "spt-017",
+    "question": "भलिबलमा 'libero' खेलाडीको विशिष्ट भूमिका वा नियममा कुन विशेषता प्रमुख छ?",
+    "options": [
+      "पाँच सेटसम्म निरन्तर नेटमा ब्लक मात्र गर्ने सबैभन्दा अग्लो सेन्टर",
+      "फरक जर्सी लगाउने रक्षात्मक विशेषज्ञ जसले बल पूर्ण रूपमा नेटको माथिल्लो किनाराभन्दा माथि हुँदा कतैबाट पनि नेटको उचाइभन्दा माथि आक्रमण वा प्रहार गर्न सक्दैन, (मानक नियममा) सर्भिस गर्न सक्दैन र पछाडिको पङ्क्तिमा स्वतन्त्र रूपमा साटिन सक्छ",
+      "टावरबाट नेट फल्टको सङ्केत दिने रेफ्री",
+      "१० सेकेन्डसम्म बल समात्न वा बोक्न पाउने खेलाडी"
     ],
-    answerIndex: 0,
-    explanation: "The libero specializes in back-row defense/reception in a distinct jersey under special substitution and net-attack restrictions."
+    "answerIndex": 1,
+    "explanation: "Libero ले फरक जर्सीमा पछाडिको पङ्क्तिको रक्षा र रिसिभ सम्हाल्छ र विशेष प्रतिस्थापन तथा नेट-आक्रमण प्रतिबन्धमा रहन्छ।"
   },
   {
-    id: "spt-018",
-    question: "Formula 1 (F1) racing ma standard 'Grand Prix' race distance kati hunchha?",
-    options: [
-      "Shortest full number of laps exceeding 305 km (except Monaco, which runs a shorter minimum distance), subject to overall race time limits",
-      "Exact 5 laps around a 100-meter oval track",
-      "24 hours continuous driving with 10 drivers per car",
-      "10 km cross-country running"
+    "id": "spt-018",
+    "question": "Formula १ (F१) रेसिङमा मानक 'Grand Prix' दौडको दूरी कति हुन्छ?",
+    "options": [
+      "१००-मिटर अण्डाकार ट्र्याकमा ठीक ५ फन्का",
+      "१० चालक प्रति कारसहित २४ घण्टा निरन्तर ड्राइभिङ",
+      "३०५ किमी नाघ्ने सबैभन्दा थोरै पूरा फन्का (Monaco बाहेक, जहाँ न्यूनतम दूरी छोटो हुन्छ), कुल दौड समय सीमाको अधीनमा",
+      "१० किमी क्रस-कन्ट्री दौड"
     ],
-    answerIndex: 0,
-    explanation: "Standard F1 Grands Prix cover the fewest full laps exceeding 305 km (with Monaco as the classic exception)."
+    "answerIndex": 2,
+    "explanation: "मानक F१ Grand Prix ले ३०५ किमी नाघ्ने सबैभन्दा थोरै पूरा फन्का पूरा गर्छ (Monaco यसको परम्परागत अपवाद हो)।"
   },
   {
-    id: "spt-019",
-    question: "Formula 1 ma 'DRS (Drag Reduction System)' ko racing purpose k ho?",
-    options: [
-      "Opens a flap on the rear wing within designated DRS zones when a trailing car is within ~1 second of the car ahead, reducing aerodynamic drag and boosting straight-line speed to aid overtaking",
-      "Deploys an anchor parachute to brake inside corners",
-      "Increases tire pressure to 200 psi automatically",
-      "Turns off the hybrid engine for 3 laps"
+    "id": "spt-019",
+    "question": "Formula १ मा 'DRS (Drag Reduction System)' को रेसिङ उद्देश्य के हो?",
+    "options": [
+      "मोड़भित्र ब्रेक लगाउन पछाडि प्यारासुट खसाल्छ",
+      "टायरको चाप स्वतः २०० psi पुर्‍याउँछ",
+      "३ फन्कासम्म हाइब्रिड इन्जिन बन्द गर्छ",
+      "निर्धारित DRS क्षेत्रभित्र पछाडिको कार अगाडिको कारभन्दा लगभग १ सेकेन्डभित्र हुँदा पछाडिको विङको flap खोली aerodynamic drag घटाउँछ र सिधा गति बढाएर उछिन्न सघाउँछ"
     ],
-    answerIndex: 0,
-    explanation: "DRS lowers rear-wing drag in designated zones when within detection range to assist passing."
+    "answerIndex": 3,
+    "explanation: "DRS ले detection दायराभित्र हुँदा तोकिएका क्षेत्रमा पछाडिको विङको drag घटाई उछिन्न मद्दत गर्छ।"
   },
   {
-    id: "spt-020",
-    question: "Chess ma 'stalemate' ko game outcome k hunchha?",
-    options: [
-      "Draw—when the player whose turn it is to move has no legal move available AND their king is NOT currently in check",
-      "Immediate win for the player with fewer pawns",
-      "Immediate loss for whichever player made the last move",
-      "Game restarts from move 1"
+    "id": "spt-020",
+    "question": "चेसमा 'stalemate' को खेल नतिजा के हुन्छ?",
+    "options": [
+      "बराबरी (Draw)—जुन खेलाडीको चाल पालो छ उसँग कुनै वैध चाल बाँकी छैन र उसको राजा अहिले check मा पनि छैन",
+      "कम प्यादा भएको खेलाडीको तुरुन्त जित",
+      "अन्तिम चाल चलाउने खेलाडीको तुरुन्त हार",
+      "खेल पहिलो चालबाट फेरि सुरु हुन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Stalemate occurs when a side has no legal move and its king is not in check, resulting in a draw."
+    "answerIndex": 0,
+    "explanation: "कुनै वैध चाल नभएको र राजा check मा नभएको अवस्थामा stalemate भई खेल बराबरी हुन्छ।"
   },
   {
-    id: "spt-021",
-    question: "Chess ma 'en passant' special pawn capture kun situation ma legal hunchha?",
-    options: [
-      "Immediately on the very next move after an enemy pawn advances two squares from its starting rank past a square controlled by your pawn—allowing your pawn to capture it as if it had moved only one square",
-      "Whenever a queen jumps over two rooks in one turn",
-      "Only during the first move of the game by White",
-      "Whenever a king captures a knight diagonally"
+    "id": "spt-021",
+    "question": "चेसमा 'en passant' विशेष प्यादा खानु कुन अवस्थामा वैध हुन्छ?",
+    "options": [
+      "एउटै पालोमा रानीले दुई हात्तीमाथि उफ्रँदा",
+      "विपक्षी प्यादा सुरुआती पङ्क्तिबाट दुई कोठा अगाडि बढेर तपाईंको प्यादाले नियन्त्रण गरेको कोठा पार गरे लगत्तैको अर्को चालमा—तपाईंको प्यादाले त्यो एक कोठा मात्र चलेझैँ गरी खान सक्छ",
+      "खेलको पहिलो चालमा सेतोको मात्र",
+      "राजाले घोडा छड्के खाँदा"
     ],
-    answerIndex: 0,
-    explanation: "En passant is a time-sensitive special pawn capture available only immediately after a two-square pawn advance beside your pawn."
+    "answerIndex": 1,
+    "explanation: "En passant समय-संवेदनशील विशेष प्यादा चाल हो जुन तपाईंको प्यादा छेउमा विपक्षी प्यादा दुई कोठा अघि बढे लगत्तै मात्र सम्भव हुन्छ।"
   },
   {
-    id: "spt-022",
-    question: "Swimming ma 'medley' individual/relay events ma four strokes kun order ma swim garinchhan?",
-    options: [
-      "Butterfly, Backstroke, Breaststroke, Freestyle (in individual medley; relay medley starts with Backstroke, then Breaststroke, Butterfly, Freestyle)",
-      "Freestyle first, then Butterfly, Breaststroke, Backstroke",
-      "All four legs use breaststroke only",
-      "Backstroke last in every medley"
+    "id": "spt-022",
+    "question": "पौडीको 'medley' एकल वा रिले स्पर्धामा चार शैली कुन क्रममा पौडिन्छन्?",
+    "options": [
+      "पहिले Freestyle, अनि Butterfly, Breaststroke, Backstroke",
+      "चारै चरणमा Breaststroke मात्र",
+      "हरेक medley मा Backstroke अन्तिममा",
+      "Butterfly, Backstroke, Breaststroke, Freestyle (एकल medley मा; रिले medley मा Backstroke बाट सुरु भई Breaststroke, Butterfly, Freestyle हुन्छ)"
     ],
-    answerIndex: 0,
-    explanation: "Individual medley swims Butterfly -> Backstroke -> Breaststroke -> Freestyle; medley relay starts with Backstroke for balance/start rules."
+    "answerIndex": 3,
+    "explanation: "एकल medley मा Butterfly -> Backstroke -> Breaststroke -> Freestyle पौडिन्छ; रिले medley मा सुरुआत र सन्तुलनका लागि Backstroke पहिले हुन्छ।"
   },
   {
-    id: "spt-023",
-    question: "Boxing ma 'knockout (KO)' vs 'technical knockout (TKO)' ko practical difference k ho?",
-    options: [
-      "KO: boxer is down and unable to rise/resume within the count (typically 10 seconds); TKO: referee (or corner/doctor) stops the bout because a boxer cannot safely continue or is outmatched/injured even if still standing",
-      "TKO happens only after 20 rounds; KO happens only outside the ring",
-      "Both mean a tie score after the bell",
-      "KO awards points only for headbutts"
+    "id": "spt-023",
+    "question": "बक्सिङमा 'knockout (KO)' र 'technical knockout (TKO)' को व्यावहारिक भिन्नता के हो?",
+    "options": [
+      "KO: बक्सर ढल्छ र गणनाभित्र (सामान्यतः १० सेकेन्ड) उठ्न वा पुनः खेल्न सक्दैन; TKO: बक्सर सुरक्षित रूपमा खेल्न नसक्ने वा घाइते वा धेरै पछि परेको अवस्थामा उभिएकै भए पनि रेफ्री (वा कर्नर वा डाक्टर) ले खेल रोक्छ",
+      "TKO २० राउन्डपछि मात्र हुन्छ; KO रिङबाहिर मात्र",
+      "दुवैको अर्थ घण्टी बजेपछि अङ्क बराबरी हुनु हो",
+      "KO मा टाउकोले ठोक्दा मात्र अङ्क दिइन्छ"
     ],
-    answerIndex: 0,
-    explanation: "TKO halts a bout for safety/inability to continue without requiring a full 10-count after a knockdown."
+    "answerIndex": 0,
+    "explanation: "TKO ले ढलेपछि १०-गणना पूरा नभई नै सुरक्षा वा निरन्तरता असम्भव हुँदा खेल रोक्छ।"
   },
   {
-    id: "spt-024",
-    question: "Golf ma 'par', 'birdie', 'eagle', ra 'bogey' ko score relative to hole par kasto hunchha?",
-    options: [
-      "Par: even with par (0); birdie: 1 under par (-1); eagle: 2 under par (-2); bogey: 1 over par (+1)",
-      "Bogey is 2 under par; eagle is 3 over par",
-      "All four mean taking 10 strokes on every hole",
-      "Birdie means hitting a bird in mid-air"
+    "id": "spt-024",
+    "question": "गल्फमा 'par', 'birdie', 'eagle' र 'bogey' को स्कोर होल par को तुलनामा कस्तो हुन्छ?",
+    "options": [
+      "Bogey par भन्दा २ कम; eagle par भन्दा ३ बढी",
+      "Par: par बराबर (०); birdie: par भन्दा १ कम (-१); eagle: par भन्दा २ कम (-२); bogey: par भन्दा १ बढी (+१)",
+      "चारैको अर्थ हरेक होलमा १० प्रहार गर्नु हो",
+      "Birdie को अर्थ हावामा चरा हिर्काउनु हो"
     ],
-    answerIndex: 0,
-    explanation: "Golf scores are measured relative to par (-1 birdie, -2 eagle, +1 bogey)."
+    "answerIndex": 1,
+    "explanation: "गल्फ स्कोर par को सापेक्ष नापिन्छ (-१ birdie, -२ eagle, +१ bogey)।"
   },
   {
-    id: "spt-025",
-    question: "Archer's target / archery ma 'Recurve bow' vs 'Compound bow' ko equipment difference k ho?",
-    options: [
-      "Recurve limbs curve away from the archer at the tips (used in Olympic archery); compound bows use cams/pulleys and cables to provide mechanical leverage/let-off",
-      "Compound bow is made of a single straight twig with no string",
-      "Recurve bow shoots fireballs only",
-      "Both have identical pulleys and sight scopes in all divisions"
+    "id": "spt-025",
+    "question": "तीरन्दाजीमा 'Recurve bow' र 'Compound bow' को उपकरण भिन्नता के हो?",
+    "options": [
+      "Compound bow डोरी नभएको एउटै सीधा काठको हुन्छ",
+      "Recurve bow ले आगोका गोला मात्र हान्छ",
+      "Recurve का टुप्पा धनुर्धारीबाट टाढा बाङ्गा हुन्छन् (ओलम्पिक तीरन्दाजीमा प्रयोग); compound bow मा यान्त्रिक सहजता र let-off का लागि cam, pulley र केबल हुन्छन्",
+      "सबै वर्गमा दुवैमा उही pulley र sight scope हुन्छन्"
     ],
-    answerIndex: 0,
-    explanation: "Recurve bows have tip-curving limbs without cam pulleys, while compound bows use cam/pulley systems."
+    "answerIndex": 2,
+    "explanation: "Recurve धनुषमा pulley बिना टुप्पा बाङ्गा limbs हुन्छन्, जबकि compound धनुषमा cam र pulley प्रणाली हुन्छ।"
   },
   {
-    id: "spt-026",
-    question: "Rowing vs canoe/kayak sprint ma athlete seating/facing direction ko contrast kasto cha?",
-    options: [
-      "In rowing (sweep or sculling), rowers sit facing backward toward the stern with oars fixed/pivoting in oarlocks; in kayaking/canoeing, paddlers generally face forward with paddles not fixed to the boat hull",
-      "Rowers face forward using jet skis; kayakers sit backward inside a submarine",
-      "Both use fixed steering wheels like cars",
-      "Neither uses oars or paddles"
+    "id": "spt-026",
+    "question": "Rowing र canoe वा kayak sprint मा खेलाडी बस्ने वा फर्कने दिशाको भिन्नता कस्तो छ?",
+    "options": [
+      "Rowers ले jet ski चलाई अगाडि हेर्छन्; kayakers पनडुब्बीभित्र पछाडि फर्कन्छन्",
+      "दुवैमा कारजस्तै स्थिर स्टेयरिङ ह्विल हुन्छ",
+      "कसैले पनि चप्पु प्रयोग गर्दैन",
+      "Rowing (sweep वा sculling) मा खेलाडी डुङ्गाको पछाडितिर फर्किएर oarlock मा अडिएका चप्पु चलाउँछन्; kayaking वा canoeing मा खेलाडी प्रायः अगाडि फर्किएर डुङ्गामा नबाँधिएका चप्पु चलाउँछन्"
     ],
-    answerIndex: 0,
-    explanation: "Facing backward with oarlocks characterizes rowing, whereas forward-facing paddling characterizes canoe/kayak."
+    "answerIndex": 3,
+    "explanation: "पछाडि फर्किएर oarlock सहित चप्पु चलाउनु rowing को विशेषता हो, जबकि अगाडि फर्किएर चप्पु चलाउनु canoe वा kayak को हो।"
   },
   {
-    id: "spt-027",
-    question: "Field hockey ma 'penalty corner' kaha/when award hunchha, ra attacking team ko typical setup kasto hunchha?",
-    options: [
-      "Awarded for defensive fouls inside the shooting circle (or intentional fouls outside by defenders that would likely have resulted in a penalty corner/goal); attackers typically push/inject from the backline while defenders rush from the goal line",
-      "Awarded only if the ball leaves the stadium roof",
-      "Played with a round inflated soccer ball on ice",
-      "Gives the attacking team 5 free goals immediately"
+    "id": "spt-027",
+    "question": "फिल्ड हक्कीमा 'penalty corner' कहाँ वा कहिले दिइन्छ, र आक्रमणकारी टोलीको सामान्य संरचना कस्तो हुन्छ?",
+    "options": [
+      "शूटिङ सर्कलभित्र रक्षकले फल गर्दा (वा सर्कलबाहिर रक्षकले जानीजानी फल गर्दा जसले penalty corner वा गोल हुन सक्थ्यो); आक्रमणकारी प्रायः backline बाट push वा inject गर्छन् र रक्षक गोल लाइनबाट दौडिन्छन्",
+      "बल रङ्गशालाको छत नाघे मात्र दिइन्छ",
+      "बरफमा फुलाइएको गोल फुटबलले खेलिन्छ",
+      "आक्रमणकारी टोलीलाई तुरुन्त ५ सित्तैँ गोल दिइन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Penalty corners in field hockey are key set-piece opportunities earned from defensive circle infractions or intentional defensive fouls."
+    "answerIndex": 0,
+    "explanation: "फिल्ड हक्कीमा सर्कलभित्रको रक्षक अपराध वा जानीजानी गरिएको रक्षात्मक फलबाट penalty corner मिल्छ।"
   },
   {
-    id: "spt-028",
-    question: "Rugby union ma 'try' ko standard point value kati hunchha (before conversion kick)?",
-    options: [
-      "5 points (with a subsequent conversion kick worth 2 points, and penalty/drop goals worth 3 points)",
-      "1 point",
-      "10 points",
-      "50 points"
+    "id": "spt-028",
+    "question": "Rugby union मा 'try' को मानक अङ्क मान कति हुन्छ (conversion kick अघि)?",
+    "options": [
+      "१ अङ्क",
+      "५ अङ्क (पछि conversion kick २ अङ्कको हुन्छ, र penalty वा drop goal ३ अङ्कको)",
+      "१० अङ्क",
+      "५० अङ्क"
     ],
-    answerIndex: 0,
-    explanation: "In rugby union, a try scores 5 points, a conversion adds 2 points, and a penalty or drop goal scores 3 points."
+    "answerIndex": 1,
+    "explanation: "Rugby union मा try ले ५ अङ्क, conversion ले २ अङ्क र penalty वा drop goal ले ३ अङ्क दिन्छ।"
   },
   {
-    id: "spt-029",
-    question: "American football ma offense ko 'downs' system ma team lai new set of four downs pauna kati yards gain garnu parchha?",
-    options: [
-      "10 yards (within four consecutive plays/downs, otherwise turnover on downs unless kicking/scoring)",
-      "100 yards on a single play always",
-      "1 inch",
-      "500 yards"
+    "id": "spt-029",
+    "question": "American football मा आक्रमणकारी टोलीले नयाँ चार down पाउन कति यार्ड कमाउनुपर्छ?",
+    "options": [
+      "हरेक खेलमा एकै चालमा १०० यार्ड",
+      "१ इन्च",
+      "१० यार्ड (लगातार चार चाल वा down भित्र, नत्र kick वा scoring नगरे down मा turnover हुन्छ)",
+      "५०० यार्ड"
     ],
-    answerIndex: 0,
-    explanation: "Offenses have four downs to gain at least 10 yards for a fresh set of four downs."
+    "answerIndex": 2,
+    "explanation: "आक्रमणकारी टोलीले नयाँ चार down पाउन चार चालभित्र कम्तीमा १० यार्ड अगाडि बढ्नुपर्छ।"
   },
   {
-    id: "spt-030",
-    question: "Baseball ma 'three strikes and you're out' ra 'four balls' ko batter outcome k ho?",
-    options: [
-      "Three strikes (swinging misses, called strikes in zone, or certain bunt/foul rules) strike out the batter; four balls (pitches outside the strike zone not swung at) earn a 'walk' (base on balls) to first base",
-      "Four balls means the batter is out; three strikes awards a home run",
-      "Baseball uses 10 balls and 1 strike",
-      "A walk sends the batter directly to home plate for 4 runs"
+    "id": "spt-030",
+    "question": "बेसबलमा 'three strikes and you're out' र 'four balls' मा ब्याटरको नतिजा के हुन्छ?",
+    "options": [
+      "Four balls मा ब्याटर आउट हुन्छ; three strikes मा home run मिल्छ",
+      "बेसबलमा १० बल र १ strike हुन्छ",
+      "Walk ले ब्याटरलाई ४ रनका लागि सिधै home plate पठाउँछ",
+      "Three strikes (swinging miss, zone भित्र called strike, वा निश्चित bunt वा foul नियम) मा ब्याटर strike out हुन्छ; four balls (strike zone बाहिरको बल नहिर्काउँदा) मा 'walk' (base on balls) पाई पहिलो base पुग्छ"
     ],
-    answerIndex: 0,
-    explanation: "Three strikes record a strikeout; four balls award first base via a walk."
+    "answerIndex": 3,
+    "explanation: "Three strikes मा strikeout हुन्छ; four balls मा walk बाट पहिलो base मिल्छ।"
   },
   {
-    id: "spt-031",
-    question: "Ice hockey ma standard game ma each team ko kati players on the ice at one time in normal strength play?",
-    options: [
-      "Six players per side (typically one goaltender and five skaters)",
-      "Eleven players per side",
-      "Two players per side",
-      "Fifteen players per side"
+    "id": "spt-031",
+    "question": "Ice hockey को मानक खेलमा सामान्य शक्तिमा खेल्दा प्रत्येक टोलीका कति खेलाडी बरफमा हुन्छन्?",
+    "options": [
+      "प्रति पक्ष छ खेलाडी (सामान्यतः एक goaltender र पाँच skater)",
+      "प्रति पक्ष एघार खेलाडी",
+      "प्रति पक्ष दुई खेलाडी",
+      "प्रति पक्ष पन्ध्र खेलाडी"
     ],
-    answerIndex: 0,
-    explanation: "Standard full-strength ice hockey features six players per side on the ice (one goalie plus five skaters)."
+    "answerIndex": 0,
+    "explanation: "पूर्ण शक्तिको मानक ice hockey मा बरफमा प्रति टोली छ खेलाडी हुन्छन् (एक goalie र पाँच skater)।"
   },
   {
-    id: "spt-032",
-    question: "Fencing ma kun tin weapons use garinchhan?",
-    options: [
-      "Foil, épée, and sabre",
-      "Katana, nunchaku, and crossbow",
-      "Lance, halberd, and mace",
-      "Dagger, boomerang, and slingshot"
+    "id": "spt-032",
+    "question": "Fencing मा कुन तीन हतियार प्रयोग गरिन्छन्?",
+    "options": [
+      "Katana, nunchaku र crossbow",
+      "Foil, épée र sabre",
+      "Lance, halberd र mace",
+      "Dagger, boomerang र slingshot"
     ],
-    answerIndex: 0,
-    explanation: "Olympic fencing features foil, épée, and sabre, each with distinct target areas and right-of-way/touch rules."
+    "answerIndex": 1,
+    "explanation: "ओलम्पिक fencing मा foil, épée र sabre प्रयोग हुन्छन्, हरेकको छुट्टै लक्ष्य क्षेत्र र नियम हुन्छन्।"
   },
   {
-    id: "spt-033",
-    question: "Judo vs taekwondo ko Olympic combat-sport identity ma k distinction cha?",
-    options: [
-      "Judo emphasizes throws, takedowns, pins, and grappling/submissions (with grip/jacket mechanics); taekwondo is a martial art/combat sport known especially for dynamic kicking techniques and scoring kicks/punches",
-      "Taekwondo is played on horseback with mallets; judo is a swimming relay",
-      "Both are identical table-tennis variants",
-      "Neither has weight classes"
+    "id": "spt-033",
+    "question": "Judo र taekwondo को ओलम्पिक लडाकु-खेल पहिचानमा के भिन्नता छ?",
+    "options": [
+      "Taekwondo घोडामा चढेर mallet ले खेलिन्छ; judo पौडी रिले हो",
+      "दुवै एउटै टेबल-टेनिस रूप हुन्",
+      "Judo मा throw, takedown, pin र grappling वा submission (grip वा ज्याकेट नियमसहित) मा जोड हुन्छ; taekwondo विशेषतः गतिशील लात प्रविधि र लात वा मुक्का अङ्कका लागि चिनिन्छ",
+      "दुवैमा तौल वर्ग हुँदैन"
     ],
-    answerIndex: 0,
-    explanation: "Judo centers on throws/grappling control, whereas taekwondo highlights kicking and striking rules."
+    "answerIndex": 2,
+    "explanation: "Judo मा throw र grappling नियन्त्रण केन्द्रमा रहन्छ, जबकि taekwondo मा लात र प्रहार नियम प्रमुख हुन्छन्।"
   },
   {
-    id: "spt-034",
-    question: "Gymnastics ma 'vault', 'uneven bars', 'balance beam', ra 'floor exercise' kun apparatus set sanga jorinchha?",
-    options: [
-      "Women's artistic gymnastics",
-      "Men's ice hockey",
+    "id": "spt-034",
+    "question": "Gymnastics मा 'vault', 'uneven bars', 'balance beam' र 'floor exercise' कुन उपकरण समूहसँग जोडिन्छ?",
+    "options": [
+      "पुरुष ice hockey",
       "Synchronized diving",
-      "Marathon cycling"
+      "Marathon cycling",
+      "महिला artistic gymnastics"
     ],
-    answerIndex: 0,
-    explanation: "Vault, uneven bars, balance beam, and floor exercise are the four apparatuses of women's artistic gymnastics."
+    "answerIndex": 3,
+    "explanation: "Vault, uneven bars, balance beam र floor exercise महिला artistic gymnastics का चार उपकरण हुन्।"
   },
   {
-    id: "spt-035",
-    question: "Men's artistic gymnastics ma 'pommel horse', 'still rings', 'parallel bars', ra 'high bar (horizontal bar)' jasta apparatuses k sanga jorinchhan?",
-    options: [
-      "Men's artistic gymnastics (alongside floor exercise and vault)",
+    "id": "spt-035",
+    "question": "पुरुष artistic gymnastics मा 'pommel horse', 'still rings', 'parallel bars' र 'high bar (horizontal bar)' जस्ता उपकरण केसँग जोडिन्छन्?",
+    "options": [
+      "पुरुष artistic gymnastics (floor exercise र vault सहित)",
       "Curling",
       "Dressage",
       "Triathlon"
     ],
-    answerIndex: 0,
-    explanation: "Men's artistic gymnastics comprises six apparatuses: floor exercise, pommel horse, still rings, vault, parallel bars, and horizontal bar."
+    "answerIndex": 0,
+    "explanation: "पुरुष artistic gymnastics मा छ उपकरण हुन्छन्: floor exercise, pommel horse, still rings, vault, parallel bars र horizontal bar।"
   },
   {
-    id: "spt-036",
-    question: "Triathlon ko standard Olympic distance ma kun tin sports ra unko order hunchha?",
-    options: [
-      "Swimming first, then cycling, then running",
-      "Running first, then swimming, then cycling",
-      "Cycling first, then archery, then rowing",
-      "Swimming only for 100 meters"
+    "id": "spt-036",
+    "question": "Triathlon को मानक ओलम्पिक दूरीमा कुन तीन खेल र तिनको क्रम हुन्छ?",
+    "options": [
+      "पहिले दौड, अनि पौडी, अनि साइक्लिङ",
+      "पहिले पौडी, अनि साइक्लिङ, अनि दौड",
+      "पहिले साइक्लिङ, अनि तीरन्दाजी, अनि rowing",
+      "१०० मिटरको पौडी मात्र"
     ],
-    answerIndex: 0,
-    explanation: "A triathlon progresses continuously through swimming, cycling, and running."
+    "answerIndex": 1,
+    "explanation: "Triathlon निरन्तर रूपमा पौडी, साइक्लिङ र दौडमार्फत अघि बढ्छ।"
   },
   {
-    id: "spt-037",
-    question: "Biathlon ko Winter Olympic format ma kun duita skills combine hunchhan?",
-    options: [
-      "Cross-country skiing and rifle shooting (with penalties/time added for missed targets)",
-      "Figure skating and curling",
-      "Ice hockey and ski jumping",
-      "Snowboarding and luge"
+    "id": "spt-037",
+    "question": "Biathlon को शीतकालीन ओलम्पिक ढाँचामा कुन दुई सीप जोडिन्छन्?",
+    "options": [
+      "Figure skating र curling",
+      "Ice hockey र ski jumping",
+      "Cross-country skiing र rifle shooting (लक्ष्य चुके पेनाल्टी वा समय थपिने)",
+      "Snowboarding र luge"
     ],
-    answerIndex: 0,
-    explanation: "Biathlon blends endurance cross-country skiing with precision marksmanship under elevated heart rate."
+    "answerIndex": 2,
+    "explanation: "Biathlon मा सहनशील cross-country skiing र बढेको मुटुको गतिमा सटीक निसाना जोडिन्छ।"
   },
   {
-    id: "spt-038",
-    question: "Curling ma 'house', 'button', ra 'skip' ko meaning k ho?",
-    options: [
-      "House: concentric scoring target rings on the ice; button: center bullseye of the house; skip: team captain/strategist who usually calls shots and throws last stones",
-      "House: wooden cabin beside the rink; button: referee whistle; skip: spectator seat",
-      "Skip is the sliding stone itself",
-      "Button is a penalty card"
+    "id": "spt-038",
+    "question": "Curling मा 'house', 'button' र 'skip' को अर्थ के हो?",
+    "options": [
+      "House: रिङ्क छेउको काठको घर; button: रेफ्रीको सिठी; skip: दर्शक सिट",
+      "Skip चिप्लिने ढुङ्गा आफैँ हो",
+      "Button सजाय कार्ड हो",
+      "House: बरफमा अङ्क दिने सकेन्द्रित लक्ष्य वृत्त; button: house को बीचको केन्द्र; skip: टोली कप्तान वा रणनीतिकार जसले प्रायः शट निर्देशन दिई अन्तिम ढुङ्गा फाल्छ"
     ],
-    answerIndex: 0,
-    explanation: "In curling, stones are slid toward the house's center (the button), and the skip directs strategy and typically delivers final stones."
+    "answerIndex": 3,
+    "explanation: "Curling मा ढुङ्गा house को केन्द्र (button) तिर चिप्लाइन्छ र skip ले रणनीति तय गरी प्रायः अन्तिम ढुङ्गा खेल्छ।"
   },
   {
-    id: "spt-039",
-    question: "Tennis ma 'tiebreak' (standard 7-point tiebreak at 6-6 in a set, win by 2) ma scoring sequence kasto hunchha?",
-    options: [
-      "Counts sequentially as 1, 2, 3, ... (rather than 15, 30, 40) until a player reaches at least 7 points with a 2-point margin",
-      "Uses 100, 200, 300 points",
-      "Ends at 1-0 always",
-      "Replaces the ball with a shuttlecock"
+    "id": "spt-039",
+    "question": "टेनिसमा 'tiebreak' (सेटमा ६-६ हुँदा मानक ७-अङ्क tiebreak, २ अङ्कले जित) मा अङ्क क्रम कस्तो हुन्छ?",
+    "options": [
+      "(१५, ३०, ४० को साटो) १, २, ३... क्रमशः गनिन्छ र कम्तीमा ७ अङ्कमा २-अङ्क अन्तर पुगेपछि सकिन्छ",
+      "१००, २००, ३०० अङ्क प्रयोग हुन्छ",
+      "सधैँ १-० मा सकिन्छ",
+      "बलको सट्टा shuttlecock राखिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Tiebreaks count points numerically (1, 2, 3...) and require a 2-point lead at or above 7 points."
+    "answerIndex": 0,
+    "explanation: "Tiebreak मा अङ्क सङ्ख्यात्मक रूपमा (१, २, ३...) गनिन्छ र ७ वा सोभन्दा माथि २-अङ्क अग्रता चाहिन्छ।"
   },
   {
-    id: "spt-040",
-    question: "Football ma 'hat-trick' bhanna le k bujhinchha (and also used in cricket)?",
-    options: [
-      "In football, one player scoring three goals in a single match; in cricket, a bowler taking three wickets on three consecutive legal deliveries",
-      "Scoring zero goals in ten matches",
-      "Winning three red cards in one minute",
-      "Playing three matches on one single leg"
+    "id": "spt-040",
+    "question": "फुटबलमा 'hat-trick' भन्नाले के बुझिन्छ (र क्रिकेटमा पनि प्रयोग हुन्छ)?",
+    "options": [
+      "दस खेलमा शून्य गोल गर्नु",
+      "फुटबलमा एउटै खेलमा एक खेलाडीले तीन गोल गर्नु; क्रिकेटमा बलरले लगातार तीन वैध बलमा तीन विकेट लिनु",
+      "एक मिनेटमा तीन red card पाउनु",
+      "एउटै खुट्टाले एकैदिन तीन खेल खेल्नु"
     ],
-    answerIndex: 0,
-    explanation: "A hat-trick denotes three goals by one player in a football match (or three wickets in three consecutive legal balls by a bowler in cricket)."
+    "answerIndex": 1,
+    "explanation: "Hat-trick ले फुटबल खेलमा एक खेलाडीका तीन गोल (वा क्रिकेटमा बलरले लगातार तीन वैध बलमा लिएका तीन विकेट) जनाउँछ।"
   },
   {
-    id: "spt-041",
-    question: "Cricket ma 'maiden over' bhanna le k bujhinchha?",
-    options: [
-      "An over of six legal deliveries in which zero runs are scored off the bat (note: byes/leg-byes/wides/no-balls affect official maiden definitions depending on rules)",
-      "An over with 36 runs scored",
-      "An over bowled only by a wicketkeeper",
-      "The first over of a 5-year tournament"
+    "id": "spt-041",
+    "question": "क्रिकेटमा 'maiden over' भन्नाले के बुझिन्छ?",
+    "options": [
+      "३६ रन बनेको ओभर",
+      "५ वर्षे प्रतियोगिताको पहिलो ओभर",
+      "छ वैध बलको ओभर जसमा ब्याटबाट शून्य रन बन्छ (नोट: नियमअनुसार bye, leg-bye, wide वा no-ball ले आधिकारिक maiden परिभाषामा असर पार्न सक्छ)",
+      "विकेटकिपरले मात्र बलिङ गरेको ओभर"
     ],
-    answerIndex: 0,
-    explanation: "A maiden over yields no runs conceded off the bat across six legal balls."
+    "answerIndex": 2,
+    "explanation: "Maiden over मा छ वैध बलमा ब्याटबाट कुनै रन दिइँदैन।"
   },
   {
-    id: "spt-042",
-    question: "Cricket ma 'super over' (one-over eliminator) typically kun situation ma use garinchha?",
-    options: [
-      "To decide a tied match in limited-overs cricket (such as T20s or certain ODIs/knockouts) when both sides finish with equal runs",
-      "Whenever a bowler bowls faster than 100 mph",
-      "At the start of every Test match day",
-      "When rain stops play for 2 minutes"
+    "id": "spt-042",
+    "question": "क्रिकेटमा 'super over' (एक-ओभर एलिमिनेटर) सामान्यतः कुन अवस्थामा प्रयोग गरिन्छ?",
+    "options": [
+      "बलरले १०० mph भन्दा छिटो बल फाल्दा",
+      "हरेक Test खेलको दिन सुरु हुँदा",
+      "पानीले २ मिनेट खेल रोकिँदा",
+      "सीमित-ओभर क्रिकेटमा (जस्तै T२० वा केही ODI वा knockout मा) दुवै टोलीको रन बराबर हुँदा विजेता छान्न"
     ],
-    answerIndex: 0,
-    explanation: "Limited-overs matches often use a Super Over (or super-over sequence) to resolve tied scores."
+    "answerIndex": 3,
+    "explanation: "सीमित-ओभर खेलमा अङ्क बराबरी हुँदा नतिजा निकाल्न प्रायः Super Over प्रयोग हुन्छ।"
   },
   {
-    id: "spt-043",
-    question: "Football ma 'VAR (Video Assistant Referee)' ko role k ho?",
-    options: [
-      "Reviews key match-changing incidents (goals, penalty decisions, direct red cards, mistaken identity) to support the on-field referee against clear and obvious errors or serious missed incidents",
-      "Replaces the goalposts with wider nets every 10 minutes",
-      "Awards extra goals to whichever team has more possession at 30 minutes",
-      "Allows 20 players per team on the pitch"
+    "id": "spt-043",
+    "question": "फुटबलमा 'VAR (Video Assistant Referee)' को भूमिका के हो?",
+    "options": [
+      "स्पष्ट र गम्भीर त्रुटि वा छुटेका गम्भीर घटनामा मैदानका रेफ्रीलाई सघाउन निर्णायक घटना (गोल, पेनाल्टी निर्णय, प्रत्यक्ष red card, गलत पहिचान) पुनरावलोकन गर्छ",
+      "हरेक १० मिनेटमा गोलपोस्ट फराकिलो बनाउँछ",
+      "३० मिनेटमा बढी possession भएको टोलीलाई अतिरिक्त गोल दिन्छ",
+      "मैदानमा प्रति टोली २० खेलाडी राख्न दिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "VAR assists on-field officials on specific high-impact decisions without officiating every minor throw-in."
+    "answerIndex": 0,
+    "explanation: "VAR ले हरेक सानो throw-in नहेरी उच्च प्रभावका विशिष्ट निर्णयमा मैदानका अधिकारीलाई सघाउँछ।"
   },
   {
-    id: "spt-044",
-    question: "Olympic sports ma 'pentathlon' vs 'modern pentathlon' ko difference k ho?",
-    options: [
-      "Ancient pentathlon combined five track/field events (running, long jump, discus, javelin, wrestling); modern pentathlon (created by Coubertin) combines multi-discipline endurance/skill events (fencing, swimming, riding/obstacle depending on current Olympic format, laser-run shooting/running)",
-      "Modern pentathlon is chess, darts, table tennis, golf, and curling",
-      "Both consist solely of 100-meter freestyle swimming",
-      "Pentathlon has 100 events"
+    "id": "spt-044",
+    "question": "ओलम्पिक खेलमा 'pentathlon' र 'modern pentathlon' को भिन्नता के हो?",
+    "options": [
+      "Modern pentathlon भनेको चेस, डार्ट्स, टेबल टेनिस, गल्फ र curling हो",
+      "प्राचीन pentathlon मा पाँच ट्र्याक र फिल्ड स्पर्धा (दौड, लामो जम्प, discus, javelin, कुस्ती) थिए; Coubertin ले बनाएको modern pentathlon मा बहु-विधा सहनशीलता र सीप स्पर्धा (fencing, पौडी, हालको ओलम्पिक ढाँचाअनुसार riding वा obstacle, laser-run सुटिङ र दौड) जोडिन्छन्",
+      "दुवैमा १००-मिटर freestyle पौडी मात्र हुन्छ",
+      "Pentathlon मा १०० स्पर्धा हुन्छन्"
     ],
-    answerIndex: 0,
-    explanation: "Ancient pentathlon was an athletic five-event contest, whereas modern pentathlon was designed as a multi-skill modern Olympic discipline."
+    "answerIndex": 1,
+    "explanation: "प्राचीन pentathlon पाँच-स्पर्धा एथलेटिक्स प्रतियोगिता थियो, जबकि modern pentathlon आधुनिक ओलम्पिक बहु-सीप विधाका रूपमा बनाइएको हो।"
   },
   {
-    id: "spt-045",
-    question: "Track & field ma 'relay race' (such as 4x100m or 4x400m) ma 'baton' kaha pass garnu parchha?",
-    options: [
-      "Inside the designated takeover/exchange zone on the track (dropping the baton in a standard relay generally leads to disqualification if rules are breached)",
-      "Anywhere in the stadium stands",
-      "By throwing it over the finish line from 50 meters away",
-      "Only after the race finishes"
+    "id": "spt-045",
+    "question": "ट्र्याक र फिल्डमा 'relay race' (जस्तै ४x१०० मिटर वा ४x४०० मिटर) मा 'baton' कहाँ पास गर्नुपर्छ?",
+    "options": [
+      "रङ्गशालाका दर्शक बस्ने ठाउँमा जहाँसुकै",
+      "ट्र्याकमा तोकिएको takeover वा exchange क्षेत्रभित्र (मानक relay मा नियम उल्लङ्घन गरी baton खसे सामान्यतः अयोग्य ठहरिन सक्छ)",
+      "५० मिटर टाढाबाट finish लाइनपार फ्याँकेर",
+      "दौड सकिएपछि मात्र"
     ],
-    answerIndex: 0,
-    explanation: "Relay teams must exchange the baton within the designated exchange zone."
+    "answerIndex": 1,
+    "explanation: "Relay टोलीहरूले तोकिएको exchange क्षेत्रभित्रै baton आदानप्रदान गर्नुपर्छ।"
   },
   {
-    id: "spt-046",
-    question: "Athletics ma 'false start' rule modern sprint rules ma kasto hunchha?",
-    options: [
-      "In modern world-athletics sprint rules, a false start by a competitor typically results in immediate disqualification (after prior rule transitions from warning systems)",
-      "Gives the runner a 10-meter head start automatically",
-      "Adds 5 seconds to every other runner's time",
-      "Restarts the race 3 weeks later"
+    "id": "spt-046",
+    "question: "एथलेटिक्समा 'false start' नियम आधुनिक sprint नियममा कस्तो हुन्छ?",
+    "options": [
+      "हरेक अन्य धावकको समयमा ५ सेकेन्ड थपिन्छ",
+      "३ हप्तापछि दौड फेरि सुरु हुन्छ",
+      "आधुनिक World Athletics sprint नियमअनुसार प्रतिस्पर्धीको false start भए सामान्यतः तुरुन्त अयोग्यता (disqualification) हुन्छ (पहिलेको चेतावनी प्रणालीबाट बदलिएको नियमअनुसार)",
+      "धावकलाई स्वतः १० मिटर अगाडिको सुरुआत मिल्छ"
     ],
-    answerIndex: 0,
-    explanation: "Under modern World Athletics sprint regulations, a false start generally triggers disqualification."
+    "answerIndex": 2,
+    "explanation: "आधुनिक World Athletics sprint नियमअनुसार false start भए सामान्यतः अयोग्य घोषित गरिन्छ।"
   },
   {
-    id: "spt-047",
-    question: "Squash vs badminton ko court/equipment contrast kasto cha?",
-    options: [
-      "Squash is played in an enclosed four-wall indoor court using a hollow rubber ball and rackets; badminton is played across a net on a marked court using a feathered or synthetic shuttlecock and lighter rackets",
-      "Badminton uses a heavy solid iron ball on concrete walls",
-      "Squash uses a shuttlecock and a 2-meter net across the middle",
-      "Both are played on ice rinks"
+    "id": "spt-047",
+    "question": "Squash र badminton को कोर्ट तथा उपकरणबीच कस्तो भिन्नता छ?",
+    "options": [
+      "Badminton मा ठोस फलामको बल र कङ्क्रिट भित्ता प्रयोग हुन्छ",
+      "Squash मा shuttlecock र बीचमा २-मिटर नेट हुन्छ",
+      "दुवै बरफको रिङ्कमा खेलिन्छन्",
+      "Squash चारैतिर भित्ता भएको बन्द indoor कोर्टमा खोक्रो रबरको बल र र्‍याकेटले खेलिन्छ; badminton चिह्नित कोर्टमा नेटपार प्वाँख वा सिन्थेटिक shuttlecock र हलुका र्‍याकेटले खेलिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Enclosed four-wall rubber-ball play defines squash, whereas net play with a shuttlecock defines badminton."
+    "answerIndex": 3,
+    "explanation: "चार-भित्ते बन्द कोर्ट र रबरको बलले squash लाई चिनाउँछ भने नेट र shuttlecock ले badminton लाई चिनाउँछ।"
   },
   {
-    id: "spt-048",
-    question: "Basketball ma 'foul out' (personal foul limit) NBA vs FIBA ma kati personal fouls ma hunchha?",
-    options: [
-      "6 personal fouls in NBA (5 personal fouls in standard FIBA/college rules)",
-      "25 personal fouls in both",
-      "1 personal foul per game",
-      "Players never foul out in any basketball rules"
+    "id": "spt-048",
+    "question": "बास्केटबलमा 'foul out' (व्यक्तिगत फल सीमा) NBA र FIBA मा कति व्यक्तिगत फलमा हुन्छ?",
+    "options": [
+      "NBA मा ६ व्यक्तिगत फल (मानक FIBA वा कलेज नियममा ५ व्यक्तिगत फल)",
+      "दुवैमा २५ व्यक्तिगत फल",
+      "प्रति खेल १ व्यक्तिगत फल",
+      "कुनै पनि बास्केटबल नियममा खेलाडी foul out हुँदैनन्"
     ],
-    answerIndex: 0,
-    explanation: "Players foul out at 6 personal fouls in the NBA and 5 personal fouls under FIBA/standard international rules."
+    "answerIndex": 0,
+    "explanation: "NBA मा ६ व्यक्तिगत फल र FIBA वा मानक अन्तर्राष्ट्रिय नियममा ५ व्यक्तिगत फल पुगेपछि खेलाडी foul out हुन्छन्।"
   },
   {
-    id: "spt-049",
-    question: "Basketball ma 'shot clock' ko strategic purpose k ho?",
-    options: [
-      "Requires the team in possession to attempt a field goal (that hits the rim/goes in) within a set time limit (e.g., 24 seconds in NBA/FIBA), preventing indefinite stalling",
-      "Limits how long a player can blink",
-      "Counts down how many timeouts a coach has left in the year",
-      "Stops the ball from bouncing"
+    "id": "spt-049",
+    "question": "बास्केटबलमा 'shot clock' को रणनीतिक उद्देश्य के हो?",
+    "options": [
+      "कोचका वर्षभरि कति timeout बाँकी छन् भनेर गन्छ",
+      "बल नियन्त्रणमा राख्ने टोलीले तोकिएको समयभित्र (जस्तै NBA वा FIBA मा २४ सेकेन्ड) रिङ छुने वा छिर्ने field goal प्रयास गर्नुपर्ने बनाउँछ, जसले अनिश्चित समय रोक्ने (stalling) प्रवृत्ति रोक्छ",
+      "बल उफ्रिन रोक्छ",
+      "खेलाडी कति बेर आँखा झिम्क्याउन सक्छ भनेर सीमित गर्छ"
     ],
-    answerIndex: 0,
-    explanation: "A shot clock forces offensive pace and shot attempts rather than holding the ball indefinitely."
+    "answerIndex": 1,
+    "explanation: "Shot clock ले अनिश्चित रूपमा बल होल्ड नगरी आक्रमणको गति र शट प्रयास गर्न बाध्य बनाउँछ।"
   },
   {
-    id: "spt-050",
-    question: "Tennis ma 'love' scoring term ko meaning k ho?",
-    options: [
-      "Zero points (0)",
-      "40 points",
+    "id": "spt-050",
+    "question": "टेनिसमा 'love' स्कोर शब्दको अर्थ के हो?",
+    "options": [
+      "४० अङ्क",
       "Match point",
-      "A fault serve"
+      "शून्य अङ्क (०)",
+      "Fault serve"
     ],
-    answerIndex: 0,
-    explanation: "In tennis scoring, 'love' means zero."
+    "answerIndex": 2,
+    "explanation: "टेनिस अङ्क प्रणालीमा 'love' को अर्थ शून्य हुन्छ।"
   },
   {
-    id: "spt-051",
-    question: "Tennis ma 'deuce' kun score ma hunchha, ra 'advantage' rule le k garchha?",
-    options: [
-      "Deuce occurs at 40-40 (tied game score at/above 3 points each); winning the next point gives 'Advantage' (in/out), and winning two consecutive points from deuce wins the game",
-      "Deuce occurs at 0-0 at the start of every set",
-      "Advantage means a player gets 3 extra serves per point",
-      "Deuce ends the match immediately in a tie"
+    "id": "spt-051",
+    "question": "टेनिसमा 'deuce' कुन स्कोरमा हुन्छ, र 'advantage' नियमले के गर्छ?",
+    "options": [
+      "हरेक सेटको सुरुमा ०-० मा deuce हुन्छ",
+      "Advantage को अर्थ खेलाडीले प्रति अङ्क ३ अतिरिक्त सर्भिस पाउनु हो",
+      "Deuce ले खेल तुरुन्त बराबरीमा टुङ्ग्याउँछ",
+      "Deuce ४०-४० मा हुन्छ (प्रत्येकको ३ वा सोभन्दा बढी अङ्क बराबर हुँदा); अर्को अङ्क जित्दा 'Advantage' (in वा out) मिल्छ, र deuce बाट लगातार दुई अङ्क जित्नेले खेल जित्छ"
     ],
-    answerIndex: 0,
-    explanation: "At 40-40 (deuce), a player must win two consecutive points to take the game."
+    "answerIndex": 3,
+    "explanation: "४०-४० (deuce) मा खेल जित्न खेलाडीले लगातार दुई अङ्क जित्नुपर्छ।"
   },
   {
-    id: "spt-052",
-    question: "Football ma 'clean sheet' bhanna le k bujhinchha?",
-    options: [
-      "A goalkeeper or defending team completing a full match without conceding any goals",
-      "A referee wearing a clean white shirt",
-      "A player scoring 5 own goals in one half",
-      "A dry grass pitch with zero mud"
+    "id": "spt-052",
+    "question": "फुटबलमा 'clean sheet' भन्नाले के बुझिन्छ?",
+    "options": [
+      "गोलकिपर वा रक्षात्मक टोलीले कुनै पनि गोल नखाई पूरै खेल पूरा गर्नु",
+      "रेफ्रीले सफा सेतो सर्ट लगाउनु",
+      "एक खेलाडीले एक हाफमा ५ आत्मघाती गोल गर्नु",
+      "हिलो नभएको सुक्खा घाँसे मैदान"
     ],
-    answerIndex: 0,
-    explanation: "Keeping a clean sheet means conceding zero goals during a match."
+    "answerIndex": 0,
+    "explanation: "खेल अवधिभर शून्य गोल खानुलाई clean sheet राख्नु भनिन्छ।"
   },
   {
-    id: "spt-053",
-    question: "Football ma 'penalty shootout' vs 'extra time' knockout matches ma kasari kaam garchha?",
-    options: [
-      "When a knockout match is tied after regulation (90 min), competitions often play extra time (two 15-minute periods) and, if still level, decide progression via a penalty shootout (typically 5 kicks each, then sudden death)",
-      "Penalty shootouts happen before kickoff to pick which side of the field to use",
-      "Extra time lasts 4 hours with 22 extra players",
-      "Knockout ties end in a coin toss only without kicks"
+    "id": "spt-053",
+    "question": "फुटबलको knockout खेलमा 'penalty shootout' र 'extra time' कसरी काम गर्छन्?",
+    "options": [
+      "Kickoff अघि कुन साइड प्रयोग गर्ने भनेर छान्न penalty shootout हुन्छ",
+      "नियमित समय (९० मिनेट) पछि knockout खेल बराबरी भए प्रतियोगितामा प्रायः extra time (प्रत्येक १५ मिनेटका दुई अवधि) खेलिन्छ र अझै बराबरी रहे penalty shootout (सामान्यतः प्रत्येकले ५ प्रहार, अनि sudden death) बाट छिनोफानो गरिन्छ",
+      "Extra time ४ घण्टा चल्छ र २२ अतिरिक्त खेलाडी हुन्छन्",
+      "Knockout बराबरी प्रहार बिना सिक्का उछालेर मात्र टुङ्गिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Knockout ties commonly proceed to extra time and then penalty kicks if still level."
+    "answerIndex": 1,
+    "explanation: "Knockout बराबरीमा सामान्यतः extra time खेलिन्छ र बराबरी रहे penalty प्रहारबाट नतिजा निकालिन्छ।"
   },
   {
-    id: "spt-054",
-    question: "Cricket ma 'bouncer' vs 'yorker' delivery ko pitch/bounce characteristic k ho?",
-    options: [
-      "Bouncer is pitched short so it rises sharply toward chest/head height; yorker is pitched full/right around the batter's feet/blockhole/base of stumps",
-      "Yorker bounces 10 meters high; bouncer rolls slowly on the grass without bouncing",
-      "Both are bowled underarm from 50 meters away",
-      "Neither is a bowling delivery in cricket"
+    "id": "spt-054",
+    "question": "क्रिकेटमा 'bouncer' र 'yorker' बलको पिच तथा उछाल विशेषता के हो?",
+    "options": [
+      "Yorker १० मिटर माथि उफ्रिन्छ; bouncer नउफ्रिई घाँसमा बिस्तारै गुड्ने बल हो",
+      "दुवै ५० मिटर टाढाबाट underarm फालिन्छन्",
+      "Bouncer छोटो पिचमा फालिन्छ र तीव्र रूपमा छाती वा टाउकोको उचाइसम्म उठ्छ; yorker पूर्ण लम्बाइमा सिधै ब्याटरको खुट्टा, blockhole वा स्टम्पको फेदतिर पिच हुन्छ",
+      "दुवै क्रिकेटको बलिङ बल होइनन्"
     ],
-    answerIndex: 0,
-    explanation: "Short-pitched rising deliveries are bouncers, whereas full deliveries landing near the feet/stumps are yorkers."
+    "answerIndex": 2,
+    "explanation: "छोटो पिचबाट माथि उठ्ने बल bouncer हो भने खुट्टा वा स्टम्पको आधारतिर खस्ने पूर्ण बल yorker हो।"
   },
   {
-    id: "spt-055",
-    question: "Cricket ma 'powerplay' (in ODI / T20) ko fielding restriction purpose k ho?",
-    options: [
-      "Limits how many fielders can be outside the 30-yard inner circle during specified phases of the innings, encouraging attacking strokeplay and creating gaps in the field",
-      "Allows 25 fielders on the pitch at once",
-      "Bans spin bowlers from bowling completely",
-      "Doubles the length of the 22-yard pitch"
+    "id": "spt-055",
+    "question": "क्रिकेटमा 'powerplay' (ODI वा T२० मा) को फिल्डिङ प्रतिबन्ध उद्देश्य के हो?",
+    "options": [
+      "मैदानमा एकैपटक २५ फिल्डर राख्न दिन्छ",
+      "Spin बलरलाई बलिङ गर्न पूर्ण प्रतिबन्ध लगाउँछ",
+      "२२-यार्ड पिचको लम्बाइ दोब्बर बनाउँछ",
+      "इनिङ्सका तोकिएका चरणमा ३०-यार्ड भित्री वृत्तबाहिर कति फिल्डर राख्न पाउने भन्ने सीमित गर्छ, जसले आक्रामक ब्याटिङ र मैदानमा खाली ठाउँ बनाउन प्रोत्साहन दिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Powerplays restrict outer-circle fielders during designated overs to shape tactical risk and scoring."
+    "answerIndex": 3,
+    "explanation: "Powerplay ले तोकिएका ओभरमा बाहिरी वृत्तका फिल्डर सीमित गरी रणनीति र रन बनाउने सम्भावना आकार दिन्छ।"
   },
   {
-    id: "spt-056",
-    question: "Athletics ma 'high jump' ma 'Fosbury Flop' technique ko hallmark k ho?",
-    options: [
-      "Jumping backward over the bar head-first and shoulders-first with the back arched over the bar before landing on the mat",
-      "Jumping forward face-down like a dolphin",
-      "Using a 4-meter pole to vault over the bar",
-      "Hopping on one leg backward for 100 meters"
+    "id": "spt-056",
+    "question": "एथलेटिक्सको 'high jump' मा 'Fosbury Flop' प्रविधिको मुख्य विशेषता के हो?",
+    "options": [
+      "म्याटमा खस्नुअघि ढाड कमान बनाई टाउको र काँध पहिले पारेर बारमाथि पछाडिपट्टि उफ्रनु",
+      "डल्फिनजस्तै घोप्टो परेर अगाडि उफ्रनु",
+      "बार नाघ्न ४-मिटरको पोल प्रयोग गर्नु",
+      "१०० मिटरसम्म एक खुट्टाले पछाडि उफ्रँदै जानु"
     ],
-    answerIndex: 0,
-    explanation: "The Fosbury Flop clears the bar backward/head-first with an arched back, revolutionizing high jump."
+    "answerIndex": 0,
+    "explanation: "Fosbury Flop मा ढाड कमान बनाई पछाडि र टाउकोतिरबाट बार नाघिन्छ, जसले high jump मा क्रान्ति ल्यायो।"
   },
   {
-    id: "spt-057",
-    question: "Athletics ma 'shot put', 'discus throw', 'hammer throw', ra 'javelin throw' ma kun event ma implement is thrown from a throwing circle vs runway?",
-    options: [
-      "Shot put, discus, and hammer are thrown from a throwing circle; javelin is thrown along a straight runway behind a foul arc",
-      "All four are thrown from a swimming pool",
-      "Javelin is thrown from a tiny 10-cm circle",
-      "Shot put is kicked with the foot like a soccer ball"
+    "id": "spt-057",
+    "question": "एथलेटिक्सको 'shot put', 'discus throw', 'hammer throw' र 'javelin throw' मा कुन स्पर्धा फ्याँक्ने वृत्तबाट र कुन रनवेबाट फ्याँकिन्छ?",
+    "options": [
+      "चारै पौडी पोखरीबाट फ्याँकिन्छन्",
+      "Shot put, discus र hammer फ्याँक्ने वृत्त (throwing circle) बाट फ्याँकिन्छन्; javelin foul चापपछाडि सिधा रनवेबाट फ्याँकिन्छ",
+      "Javelin १०-सेमीको सानो वृत्तबाट फ्याँकिन्छ",
+      "Shot put फुटबलको बलजस्तै खुट्टाले हानिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Shot, discus, and hammer use throwing circles, while javelin uses a runway and scratch arc."
+    "answerIndex": 1,
+    "explanation: "Shot, discus र hammer मा throwing circle प्रयोग हुन्छ भने javelin मा रनवे र scratch चाप प्रयोग हुन्छ।"
   },
   {
-    id: "spt-058",
-    question: "Cycling ma 'Tour de France' ma overall race leader ko iconic jersey color kun ho?",
-    options: [
-      "Yellow jersey ('maillot jaune')",
-      "Pink jersey ('maglia rosa', iconic for Giro d'Italia)",
-      "White jersey with blue stars",
-      "Black and white checkered flag jersey"
+    "id": "spt-058",
+    "question": "साइक्लिङको 'Tour de France' मा समग्र दौड अगुवाको चिनिने जर्सी रङ कुन हो?",
+    "options": [
+      "गुलाबी जर्सी ('maglia rosa', Giro d'Italia को चिनारी)",
+      "नीला तारा भएको सेतो जर्सी",
+      "पहेंलो जर्सी ('maillot jaune')",
+      "कालो र सेतो checkered झन्डा जर्सी"
     ],
-    answerIndex: 0,
-    explanation: "The Tour de France general-classification leader wears the yellow jersey ('maillot jaune')."
+    "answerIndex": 2,
+    "explanation: "Tour de France को general classification अगुवाले पहेंलो जर्सी ('maillot jaune') लगाउँछन्।"
   },
   {
-    id: "spt-059",
-    question: "Rowing ma 'coxswain' ('cox') ko crew role k ho?",
-    options: [
-      "Steers the boat, calls tactical race pace/calls, and motivates/coordinates the rowers (while adding weight considerations in coxed boats)",
-      "Rows with two oars while standing on the bow",
-      "Acts as race starter with a pistol",
-      "Repairs oars mid-race with glue"
+    "id": "spt-059",
+    "question": "Rowing मा 'coxswain' ('cox') को टोली भूमिका के हो?",
+    "options": [
+      "डुङ्गाको अघिल्लो भागमा उभिएर दुई चप्पु चलाउँछ",
+      "पेस्तोल पड्काएर दौड सुरु गराउँछ",
+      "दौडबीच गोंदले चप्पु मर्मत गर्छ",
+      "डुङ्गा चलाउँछ, रणनीतिक गति र निर्देशन दिन्छ, तथा rowers लाई उत्प्रेरित र समन्वय गर्छ (coxed डुङ्गामा तौलको हिसाब पनि जोडिने)"
     ],
-    answerIndex: 0,
-    explanation: "In coxed rowing crews, the coxswain steers and directs race strategy and cadence."
+    "answerIndex": 3,
+    "explanation: "Coxed rowing टोलीमा coxswain ले डुङ्गाको दिशा, रणनीति र ताल निर्देशन गर्छ।"
   },
   {
-    id: "spt-060",
-    question: "Snooker vs pool (pocket billiards) ko table/ball characteristic ma k contrast cha?",
-    options: [
-      "Snooker is played on a larger baize table (typically 12 ft) with 22 balls (15 reds, 6 colors of different point values, and 1 cue ball); pool uses smaller tables and numbered object balls (such as 1–15 in 8-ball)",
-      "Snooker uses a 2-meter ice rink and hockey sticks",
-      "Pool uses 100 balls on a grass field",
-      "Both use only one single white ball with no pockets"
+    "id": "spt-060",
+    "question": "Snooker र pool (pocket billiards) को टेबल तथा बल विशेषतामा के भिन्नता छ?",
+    "options": [
+      "Snooker ठुलो baize टेबलमा (सामान्यतः १२ फिट) २२ बल (१५ राता, फरक अङ्क मान भएका ६ रङ्गीन र १ cue बल) ले खेलिन्छ; pool सानो टेबल र अङ्कित object बल (जस्तै 8-ball मा १–१५) ले खेलिन्छ",
+      "Snooker मा २-मिटरको बरफ रिङ्क र हक्की स्टिक हुन्छन्",
+      "Pool घाँसे मैदानमा १०० बलले खेलिन्छ",
+      "दुवैमा खल्ती नभएको एउटै सेतो बल मात्र हुन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Larger table dimensions, 15 red balls plus six colored balls with point values, and snooker rules distinguish snooker from standard pool."
+    "answerIndex": 0,
+    "explanation: "ठुलो टेबल, १५ राता र ६ रङ्गीन बल तथा snooker नियमले snooker लाई मानक pool भन्दा फरक बनाउँछन्।"
   },
   {
-    id: "spt-061",
-    question: "Olympics ma 'Paralympic Games' ko organizing body/focus k ho?",
-    options: [
-      "International Paralympic Committee (IPC), featuring elite competition across diverse physical, visual, and intellectual impairment sport classes",
-      "A separate tournament strictly for chess engines",
-      "Held only on Mars",
-      "Restricted exclusively to athletes over age 70"
+    "id": "spt-061",
+    "question": "ओलम्पिक सन्दर्भमा 'Paralympic Games' को आयोजक संस्था र केन्द्रबिन्दु के हो?",
+    "options": [
+      "चेस इन्जिनका लागि मात्र छुट्टै प्रतियोगिता",
+      "International Paralympic Committee (IPC), जसमा विविध शारीरिक, दृष्टि र बौद्धिक अपाङ्गता खेल वर्गमा उच्च-स्तरीय प्रतिस्पर्धा हुन्छ",
+      "मङ्गल ग्रहमा मात्र आयोजना हुने",
+      "७० वर्षभन्दा माथिका खेलाडीमा मात्र सीमित"
     ],
-    answerIndex: 0,
-    explanation: "The IPC oversees the Paralympic Games, grouping athletes into sport classes to ensure fair, competitive classification."
+    "answerIndex": 1,
+    "explanation: "IPC ले Paralympic Games सञ्चालन गर्छ र निष्पक्ष प्रतिस्पर्धाका लागि खेलाडीलाई खेल वर्गमा वर्गीकृत गर्छ।"
   },
   {
-    id: "spt-062",
-    question: "Football ma 'bicycle kick (overhead kick)' ko technical execution kasto hunchha?",
-    options: [
-      "Player propels body backward/upward into the air and strikes the ball overhead with a scissor/overhead leg motion while facing away from the goal/target direction",
-      "Kicking the ball while sitting in a chair on the sideline",
-      "Catching the ball with both hands like a goalkeeper outside the box",
-      "Rolling the ball with the nose along the grass"
+    "id": "spt-062",
+    "question": "फुटबलमा 'bicycle kick (overhead kick)' को प्राविधिक तरिका कस्तो हुन्छ?",
+    "options": [
+      "साइडलाइनको कुर्सीमा बसेर बल हान्नु",
+      "बक्सबाहिर गोलकिपरजस्तै दुवै हातले बल समात्नु",
+      "खेलाडीले शरीर पछाडि र माथितिर हावामा उफारी गोल वा लक्ष्यतर्फ पीठ फर्काएर कैँची वा माथिल्लो खुट्टा चालले टाउकोमाथि बल प्रहार गर्नु",
+      "घाँसमा नाकले बल गुडाउनु"
     ],
-    answerIndex: 0,
-    explanation: "An overhead/bicycle kick strikes an airborne ball above head height while airborne with body inverted/angled backward."
+    "answerIndex": 2,
+    "explanation: "Overhead वा bicycle kick मा खेलाडी हावामा उल्टो वा पछाडि ढल्किएको अवस्थामा टाउकोमाथि आएको बल प्रहार गर्छ।"
   },
   {
-    id: "spt-063",
-    question: "Football ma 'golden boot' vs 'golden ball' major tournament awards ma k farak cha?",
-    options: [
-      "Golden Boot typically awards top goalscorer(s) in the tournament; Golden Ball typically awards best overall player of the tournament",
-      "Golden Ball awards best goalkeeper; Golden Boot awards best stadium groundskeeper",
-      "Both are given only to the referee",
-      "Golden Boot is a shoe worn by the mascot"
+    "id": "spt-063",
+    "question": "फुटबलको प्रमुख प्रतियोगिता पुरस्कारमा 'golden boot' र 'golden ball' बीच के फरक छ?",
+    "options": [
+      "Golden Ball उत्कृष्ट गोलकिपरलाई दिइन्छ; Golden Boot रङ्गशाला मर्मतकर्तालाई",
+      "दुवै रेफ्रीलाई मात्र दिइन्छ",
+      "Golden Boot म्यास्कटले लगाउने जुत्ता हो",
+      "Golden Boot सामान्यतः प्रतियोगिताका सर्वाधिक गोलकर्तालाई दिइन्छ; Golden Ball सामान्यतः प्रतियोगिताको समग्र उत्कृष्ट खेलाडीलाई दिइन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Golden Boot recognizes top goalscoring, while Golden Ball recognizes top overall tournament player performance."
+    "answerIndex": 3,
+    "explanation: "Golden Boot सर्वाधिक गोलकर्ताका लागि र Golden Ball प्रतियोगिताको समग्र उत्कृष्ट खेलाडीका लागि दिइन्छ।"
   },
   {
-    id: "spt-064",
-    question: "Cricket ma 'googly' (wrong 'un) kun bowling style sanga jorinchha?",
-    options: [
-      "Wrist spin (leg-spin bowling)—where a leg-spinner disguises the action to spin the ball the opposite way (into a right-handed batter from off toward leg) rather than standard leg-break spin",
-      "Fast swing bowling from 150 km/h",
-      "Wicketkeeping behind the stumps",
-      "Batting reverse sweep only"
+    "id": "spt-064",
+    "question": "क्रिकेटमा 'googly' (wrong 'un) कुन बलिङ शैलीसँग जोडिन्छ?",
+    "options": [
+      "Wrist spin (leg-spin बलिङ)—जहाँ leg-spinner ले action लुकाएर सामान्य leg-break भन्दा विपरीत दिशामा बल घुमाउँछ (दायाँ हाते ब्याटरतर्फ off बाट leg तिर)",
+      "१५० किमी प्रति घण्टाको तीव्र swing बलिङ",
+      "स्टम्पपछाडि विकेटकिपिङ",
+      "Reverse sweep ब्याटिङ मात्र"
     ],
-    answerIndex: 0,
-    explanation: "A googly is a deceptive wrist-spin delivery that breaks in the opposite direction to a standard leg-break."
+    "answerIndex": 0,
+    "explanation: "Googly छक्याउने wrist-spin बल हो जुन सामान्य leg-break भन्दा उल्टो दिशामा घुम्छ।"
   },
   {
-    id: "spt-065",
-    question: "Cricket ma 'DRS (Decision Review System)' ma batter/captain le umpire ko decision challenge garda k review garinchha?",
-    options: [
-      "Reviews decisions such as LBW, caught behind/stumped, boundary/catch clarity, or no-ball/wide calls using ball-tracking, edge-detection/audio-snicko, and replay evidence",
-      "Allows a team to change the weather to sunshine",
-      "Lets a batter take 10 extra wickets",
-      "Cancels the match score completely"
+    "id": "spt-065",
+    "question": "क्रिकेटमा 'DRS (Decision Review System)' मा ब्याटर वा कप्तानले अम्पायरको निर्णय चुनौती दिँदा के पुनरावलोकन गरिन्छ?",
+    "options": [
+      "टोलीलाई मौसम घमाइलो बनाउन दिन्छ",
+      "Ball-tracking, edge-detection वा audio-snicko र replay प्रमाण प्रयोग गरी LBW, caught behind वा stumped, boundary वा catch स्पष्टता, वा no-ball वा wide निर्णय पुनरावलोकन गरिन्छ",
+      "ब्याटरलाई १० अतिरिक्त विकेट लिन दिन्छ",
+      "खेलको स्कोर पूरै रद्द गर्छ"
     ],
-    answerIndex: 0,
-    explanation: "Cricket's DRS combines television replays, ball-tracking projections, and edge/sound sensors to review eligible decisions."
+    "answerIndex": 1,
+    "explanation: "क्रिकेटको DRS ले योग्य निर्णय जाँच्न टेलिभिजन replay, ball-tracking र edge वा ध्वनि सेन्सर मिलाउँछ।"
   },
   {
-    id: "spt-066",
-    question: "Tennis ma 'ace' bhanna le k bujhinchha?",
-    options: [
-      "A legal serve that lands in the service box and is not touched/returned by the receiver, winning the point outright for the server",
-      "A double fault on second serve",
-      "Hitting the net cord and losing the game",
-      "Winning a set 6-0 in 10 minutes"
+    "id": "spt-066",
+    "question": "टेनिसमा 'ace' भन्नाले के बुझिन्छ?",
+    "options": [
+      "दोस्रो सर्भिसमा double fault हुनु",
+      "नेटको डोरी छोएर खेल हार्नु",
+      "वैध सर्भिस service box भित्र खस्छ र रिसिभरले छुँदैन वा फर्काउँदैन, जसले सर्भरलाई सिधै अङ्क दिलाउँछ",
+      "१० मिनेटमा ६-० ले सेट जित्नु"
     ],
-    answerIndex: 0,
-    explanation: "An ace is an untouched legal serve that scores an immediate point."
+    "answerIndex": 2,
+    "explanation: "Ace नछोइएको वैध सर्भिस हो जसले तुरुन्त अङ्क दिन्छ।"
   },
   {
-    id: "spt-067",
-    question: "Tennis ma 'double fault' huda k hunchha?",
-    options: [
-      "Server misses both first serve and second serve (faulting twice on the same point), losing that point to the receiver",
-      "Server wins two points at once",
-      "Ball bounces three times before crossing the net",
-      "Opponent gets a free coffee break"
+    "id": "spt-067",
+    "question": "टेनिसमा 'double fault' हुँदा के हुन्छ?",
+    "options": [
+      "सर्भरले एकैपटक दुई अङ्क जित्छ",
+      "बल नेट पार गर्नुअघि तीनपटक उफ्रिन्छ",
+      "विपक्षीले सित्तैँ कफी ब्रेक पाउँछ",
+      "सर्भरले पहिलो र दोस्रो दुवै सर्भिस गुमाउँछ (एउटै अङ्कमा दुईपटक fault), जसले त्यो अङ्क रिसिभरलाई जान्छ"
     ],
-    answerIndex: 0,
-    explanation: "Missing both first and second serves on a point is a double fault and concedes the point."
+    "answerIndex": 3,
+    "explanation: "एउटै अङ्कमा पहिलो र दोस्रो दुवै सर्भिस fault भए double fault भई अङ्क गुम्छ।"
   },
   {
-    id: "spt-068",
-    question: "Basketball ma 'traveling' violation kun action bata hunchha?",
-    options: [
-      "Moving the pivot foot illegally or taking excess steps with the ball without dribbling when required by rule",
-      "Shooting a three-pointer from 8 meters out",
-      "Passing the ball cleanly to a teammate",
-      "Calling a legal timeout"
+    "id": "spt-068",
+    "question": "बास्केटबलमा 'traveling' नियम उल्लङ्घन कुन कार्यले हुन्छ?",
+    "options": [
+      "नियमले आवश्यक हुँदा dribble नगरी pivot खुट्टा गलत तरिकाले सार्नु वा बलसहित बढी पाइला चाल्नु",
+      "८ मिटर टाढाबाट three-pointer हान्नु",
+      "सहकर्मीलाई सफा पास दिनु",
+      "वैध timeout माग्नु"
     ],
-    answerIndex: 0,
-    explanation: "Traveling occurs when a player with the ball moves illegally with respect to their pivot foot/steps."
+    "answerIndex": 0,
+    "explanation: "बल लिएको खेलाडीले pivot खुट्टा वा पाइलासम्बन्धी नियमविपरीत चाल्दा traveling हुन्छ।"
   },
   {
-    id: "spt-069",
-    question: "Basketball ma 'double dribble' violation kun action ma hunchha?",
-    options: [
-      "Dribbling with both hands simultaneously OR stopping a dribble and then starting a new dribble again with the same possession",
-      "Dribbling with the left hand only for 3 seconds",
-      "Dunking the ball with two hands",
-      "Rebounding a missed free throw"
+    "id": "spt-069",
+    "question": "बास्केटबलमा 'double dribble' नियम उल्लङ्घन कुन कार्यमा हुन्छ?",
+    "options": [
+      "बायाँ हातले मात्र ३ सेकेन्ड dribble गर्नु",
+      "दुवै हातले एकैपटक dribble गर्नु वा dribble रोकेर फेरि उही possession मा नयाँ dribble सुरु गर्नु",
+      "दुवै हातले dunk गर्नु",
+      "छुटेको free throw को rebound लिनु"
     ],
-    answerIndex: 0,
-    explanation: "Resuming a dribble after holding/stopping it (or illegal double-hand dribbling) is a double-dribble violation."
+    "answerIndex": 1,
+    "explanation: "बल समातेर वा रोकेर फेरि dribble सुरु गरे (वा दुवै हातले गैरकानुनी dribble गरे) double dribble हुन्छ।"
   },
   {
-    id: "spt-070",
-    question: "Volleyball ma standard match ma kati points ko set (and what about decisive final set)?",
-    options: [
-      "Standard sets are typically played to 25 points (must win by at least 2 points), while a decisive fifth/final set is typically played to 15 points (must win by at least 2 points)",
-      "Every set is played to 100 points with no deuce",
-      "Matches have only one 3-point set",
-      "Teams score points only by throwing the ball out of bounds"
+    "id": "spt-070",
+    "question": "भलिबलको मानक खेलमा सेट कति अङ्कको हुन्छ (र निर्णायक अन्तिम सेट के हुन्छ)?",
+    "options": [
+      "देउसे बिना हरेक सेट १०० अङ्कको हुन्छ",
+      "खेलमा ३-अङ्कको एक सेट मात्र हुन्छ",
+      "मानक सेट सामान्यतः २५ अङ्कको हुन्छ (कम्तीमा २ अङ्कले जित्नुपर्ने), जबकि निर्णायक पाँचौँ वा अन्तिम सेट सामान्यतः १५ अङ्कको हुन्छ (कम्तीमा २ अङ्कले जित्नुपर्ने)",
+      "बल बाहिर फ्याँकेर मात्र अङ्क पाइन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Standard indoor volleyball sets run to 25 (win by 2), with a deciding fifth set played to 15 (win by 2)."
+    "answerIndex": 2,
+    "explanation: "मानक indoor भलिबल सेट २५ अङ्क (२ अङ्कले जित) सम्म र निर्णायक पाँचौँ सेट १५ अङ्क (२ अङ्कले जित) सम्म खेलिन्छ।"
   },
   {
-    id: "spt-071",
-    question: "Badminton ma 'smash' shot ko main tactical feature k ho?",
-    options: [
-      "Hit hard and steeply downward over the net to create speed and a sharp downward trajectory that is difficult for the opponent to return cleanly",
-      "Hit gently high and slow to the back boundary like a clear",
-      "Hit behind the player's back while lying down",
-      "Hit only with the wooden handle"
+    "id": "spt-071",
+    "question": "ब्याडमिन्टनमा 'smash' प्रहारको मुख्य रणनीतिक विशेषता के हो?",
+    "options": [
+      "Clear जस्तै बिस्तारै उच्च र पछाडिको सीमातिर हान्नु",
+      "सुतेर खेलाडीको ढाडपछाडिबाट हान्नु",
+      "काठको बिँडले मात्र हान्नु",
+      "तीव्र गति र तीखो ओरालो मार्ग बनाउन नेटमाथि कडा र ठाडो तलतिर हान्नु, जसले विपक्षीलाई सफा फिर्ता गर्न कठिन बनाउँछ"
     ],
-    answerIndex: 0,
-    explanation: "A smash is a steep, high-velocity downward stroke aimed to win points or force weak returns."
+    "answerIndex": 3,
+    "explanation: "Smash अङ्क लिन वा कमजोर फिर्ता गराउन हानिने तीव्र र ठाडो तलतिरको प्रहार हो।"
   },
   {
-    id: "spt-072",
-    question: "Table tennis ma 'topspin' spin effect ball bounce pachi kasari behave garchha?",
-    options: [
-      "Topspin causes the ball to dip/curve downward in flight and kick forward/faster (and lower) after bouncing on the opponent's side",
-      "Topspin makes the ball float upward into the ceiling like a balloon",
-      "Topspin stops the ball dead in mid-air without gravity",
-      "Ball turns square upon hitting the table"
+    "id": "spt-072",
+    "question": "टेबल टेनिसमा 'topspin' घुमाइले बल उफ्रिएपछि कस्तो व्यवहार देखाउँछ?",
+    "options": [
+      "Topspin ले बललाई उडानमा तलतिर मोड्ने र विपक्षीपट्टि उफ्रिएपछि अगाडि र छिटो (तथा होचो) धकेल्ने बनाउँछ",
+      "Topspin ले बललाई बेलुनजस्तै छततिर उडाउँछ",
+      "Topspin ले गुरुत्व बिना बललाई हावामै रोक्छ",
+      "टेबलमा ठोक्किँदा बल वर्गाकार हुन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Topspin creates Magnus/aerodynamic downward lift in flight and forward kick off the table surface."
+    "answerIndex": 0,
+    "explanation: "Topspin ले उडानमा तलतिरको aerodynamic बल र टेबलबाट अगाडिको उछाल दिन्छ।"
   },
   {
-    id: "spt-073",
-    question: "Athletics ma 'hurdles' race ma knock-down of a hurdle k hunchha?",
-    options: [
-      "Knocking down a hurdle does not automatically disqualify a runner (unless done deliberately/illegally to obstruct or outside rules), though it slows momentum and costs time",
-      "Knocking one hurdle disqualifies the entire team immediately",
-      "Hurdlers must jump over 10-meter walls",
-      "Hurdlers run backward"
+    "id": "spt-073",
+    "question": "एथलेटिक्सको 'hurdles' दौडमा hurdle ढले के हुन्छ?",
+    "options": [
+      "एउटा hurdle ढल्दा पूरै टोली तुरुन्त अयोग्य हुन्छ",
+      "Hurdle ढल्दा धावक स्वतः अयोग्य हुँदैन (जानीजानी वा नियमविपरीत बाधा पुर्‍याएबाहेक), यद्यपि यसले गति र समय घटाउँछ",
+      "Hurdler हरू १०-मिटरका भित्तामाथि उफ्रिनुपर्छ",
+      "Hurdler हरू पछाडि दौडिन्छन्"
     ],
-    answerIndex: 0,
-    explanation: "Accidentally tipping a hurdle slows the runner without automatic disqualification under standard rules, provided it is not deliberate interference."
+    "answerIndex": 1,
+    "explanation: "जानीजानी बाधा नपुर्‍याएसम्म मानक नियमअनुसार hurdle नजानेर छुन वा ढाल्दा स्वतः अयोग्य हुँदैन तर समय गुम्छ।"
   },
   {
-    id: "spt-074",
-    question: "Athletics ma 'steeplechase' (such as 3000m steeplechase) ma hurdles sanga k distinct obstacle hunchha?",
-    options: [
-      "Includes a water jump (hurdle followed by a shallow water pit) in addition to standard hurdles",
-      "Includes swimming across a 50-meter deep pool with sharks",
-      "Includes riding a bicycle over snow",
-      "Has zero barriers or water"
+    "id": "spt-074",
+    "question": "एथलेटिक्सको 'steeplechase' (जस्तै ३००० मिटर steeplechase) मा hurdle सँगै कुन फरक अवरोध हुन्छ?",
+    "options": [
+      "शार्क भएको ५०-मिटर गहिरो पोखरी पार गरी पौडिनुपर्छ",
+      "हिउँमाथि साइकल चलाउनुपर्छ",
+      "मानक hurdle का अतिरिक्त पानी जम्प (hurdle पछि उथलो पानीको खाल्डो) हुन्छ",
+      "कुनै अवरोध वा पानी हुँदैन"
     ],
-    answerIndex: 0,
-    explanation: "The 3000m steeplechase combines fixed barriers with a water jump on each lap."
+    "answerIndex": 2,
+    "explanation: "३००० मिटर steeplechase मा स्थिर अवरोधसँगै हरेक फन्कामा पानी जम्प जोडिन्छ।"
   },
   {
-    id: "spt-075",
-    question: "Swimming ma 'flip turn (tumble turn)' freestyle and backstroke ma kin fast hunchha?",
-    options: [
-      "Allows swimmers to tuck/flip smoothly at the wall and push off strongly underwater in a streamlined glide rather than making a slow open turn",
-      "Lets swimmers walk across the bottom of the pool",
-      "Adds 10 seconds to every lap",
-      "Is forbidden in all freestyle events"
+    "id": "spt-075",
+    "question": "पौडीमा 'flip turn (tumble turn)' freestyle र backstroke मा किन छिटो हुन्छ?",
+    "options": [
+      "पौडीबाजलाई पोखरीको पिँधमा हिँड्न दिन्छ",
+      "हरेक फन्कामा १० सेकेन्ड थप्छ",
+      "सबै freestyle स्पर्धामा निषेधित छ",
+      "भित्तामा सहज रूपमा घुमेर पानीमुनि सुव्यवस्थित glide सहित बलियो धक्का लिन सघाउँछ, जुन ढिलो open turn भन्दा छिटो हुन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Flip turns enable rapid wall rotation and a powerful streamlined push-off."
+    "answerIndex": 3,
+    "explanation: "Flip turn ले भित्तामा छिटो घुम्न र सुव्यवस्थित बलियो धक्का लिन मद्दत गर्छ।"
   },
   {
-    id: "spt-076",
-    question: "Weightlifting (Olympic weightlifting) ma kun duita lifts compete garinchhan?",
-    options: [
-      "Snatch (one continuous motion from floor to overhead arm extension) and Clean & Jerk (lifting barbell to shoulders—clean—then driving it overhead—jerk)",
-      "Bench press and bicep curl",
-      "Deadlift and squat only",
-      "Pull-up and push-up"
+    "id": "spt-076",
+    "question": "भारोत्तोलनमा कुन दुई लिफ्टमा प्रतिस्पर्धा गरिन्छ?",
+    "options": [
+      "Snatch (भुइँदेखि टाउकोमाथि हात सीधा हुने गरी एउटै निरन्तर चाल) र Clean & Jerk (बार्बेल काँधमा ल्याउने—clean—अनि टाउकोमाथि उचाल्ने—jerk)",
+      "Bench press र bicep curl",
+      "Deadlift र squat मात्र",
+      "Pull-up र push-up"
     ],
-    answerIndex: 0,
-    explanation: "Olympic weightlifting contests consist of the Snatch and the Clean & Jerk."
+    "answerIndex": 0,
+    "explanation: "ओलम्पिक भारोत्तोलनमा Snatch र Clean & Jerk गरी दुई लिफ्ट हुन्छन्।"
   },
   {
-    id: "spt-077",
-    question: "Equestrianism ma 'dressage', 'show jumping', ra 'eventing' ko focus kasto hunchha?",
-    options: [
-      "Dressage: precision/harmony of horse movements/gaits to cues; show jumping: clearing fences/obstacles against time/faults; eventing: multi-phase test combining dressage, cross-country, and jumping",
-      "Horse racing with motorcycle engines",
-      "Polo played on ice skates",
-      "Jumping over cars without horses"
+    "id": "spt-077",
+    "question": "घोडचढीमा 'dressage', 'show jumping' र 'eventing' को केन्द्रबिन्दु कस्तो हुन्छ?",
+    "options": [
+      "मोटरसाइकल इन्जिनसहितको घोडा दौड",
+      "Dressage: सङ्केतअनुसार घोडाको चाल र तालको सटीकता तथा सामञ्जस्य; show jumping: समय र fault विरुद्ध बार वा अवरोध नाघ्नु; eventing: dressage, cross-country र jumping जोड्ने बहु-चरणीय परीक्षण",
+      "Ice skate लगाएर खेलिने polo",
+      "घोडा बिना कारमाथि उफ्रनु"
     ],
-    answerIndex: 0,
-    explanation: "Dressage focuses on controlled movement/training, show jumping on clear/fast rail navigation, and eventing combines multiple disciplines."
+    "answerIndex": 1,
+    "explanation: "Dressage नियन्त्रित चाल र तालिममा, show jumping सफा र छिटो बार पार गर्नेमा र eventing धेरै विधा जोड्नेमा केन्द्रित हुन्छन्।"
   },
   {
-    id: "spt-078",
-    question: "Diving ma 'springboard' vs 'platform' ko height/equipment contrast kasto cha?",
-    options: [
-      "Springboard uses a flexible board at standard heights (such as 1m or 3m); platform uses rigid non-springing platforms at greater heights (such as 10m in standard Olympic diving)",
-      "Springboard is 100 meters high; platform is at 0.1 meters under water",
-      "Both use rubber trampolines inside a gymnasium",
-      "Divers wear scuba tanks for 3 hours"
+    "id": "spt-078",
+    "question": "Diving मा 'springboard' र 'platform' को उचाइ तथा उपकरणबीच कस्तो भिन्नता छ?",
+    "options": [
+      "Springboard १०० मिटर अग्लो हुन्छ; platform पानीमुनि ०.१ मिटरमा हुन्छ",
+      "दुवै व्यायामशालाभित्र रबर trampoline प्रयोग गर्छन्",
+      "Springboard ले मानक उचाइमा (जस्तै १ मिटर वा ३ मिटर) लचिलो बोर्ड प्रयोग गर्छ; platform ले मानक ओलम्पिक diving जस्ता ठूला उचाइमा (जस्तै १० मिटर) कडा नउफ्रिने प्लेटफर्म प्रयोग गर्छ",
+      "गोताखोरले ३ घण्टा scuba tank लगाउँछन्"
     ],
-    answerIndex: 0,
-    explanation: "Flexible springboards (1m/3m) differ in rebound mechanics and height from rigid platforms (10m)."
+    "answerIndex": 2,
+    "explanation: "लचिलो springboard (१ वा ३ मिटर) को उछाल र उचाइ कडा platform (१० मिटर) भन्दा फरक हुन्छन्।"
   },
   {
-    id: "spt-079",
-    question: "Handball (team handball) ko basic court gameplay ma k rule distinctive cha?",
-    options: [
-      "Players pass, bounce/dribble, and throw a ball by hand toward a goal while restricted from entering/staying inside the goalkeeper's goal area crease (with exceptions on airborne shots)",
-      "Played on horseback with a wooden mallet",
-      "Uses a small heavy puck on ice with zero hands allowed",
-      "Each team has 50 players on a 100-meter grass pitch"
+    "id": "spt-079",
+    "question": "Handball को आधारभूत कोर्ट खेलमा कुन नियम विशिष्ट छ?",
+    "options": [
+      "घोडामा चढेर काठको mallet ले खेलिन्छ",
+      "बरफमा सानो गह्रौँ puck प्रयोग हुन्छ र हात छुन पाइँदैन",
+      "१००-मिटरको घाँसे मैदानमा प्रति टोली ५० खेलाडी हुन्छन्",
+      "खेलाडीहरूले हातले बल पास, dribble र गोलतर्फ फ्याँक्छन्, तर गोलकिपरको गोल क्षेत्र crease भित्र पस्न वा रहन प्रतिबन्ध हुन्छ (हावामा गरिएको शटजस्ता अपवादसहित)"
     ],
-    answerIndex: 0,
-    explanation: "Team handball is a fast-paced hand-passing/shooting court sport with crease restrictions around each goal."
+    "answerIndex": 3,
+    "explanation: "Team handball हातले पास र शट हान्ने तीव्र कोर्ट खेल हो जसमा गोल वरिपरि crease प्रतिबन्ध हुन्छ।"
   },
   {
-    id: "spt-080",
-    question: "Water polo ma 'treading water' vs touching the pool bottom/sides ko rule kasto hunchha?",
-    options: [
-      "Field players cannot stand on or push off the bottom/sides of the pool during play—they must stay afloat/move by swimming/treading water throughout the match",
-      "Players walk along the bottom of a 1-meter shallow kiddie pool",
-      "Players wear inflatable life jackets tied to the goal",
-      "Water polo is played in empty dry sand"
+    "id": "spt-080",
+    "question": "Water polo मा 'treading water' र पोखरीको पिँध वा भित्ता छुने नियम कस्तो हुन्छ?",
+    "options": [
+      "खेलका बेला फिल्ड खेलाडी पोखरीको पिँध वा भित्तामा उभिन वा धक्का दिन सक्दैनन्—खेलभरि पौडेर वा tread गरेर पानीमा तैरिरहनुपर्छ",
+      "खेलाडीहरू १-मिटरको उथलो पोखरीको पिँधमा हिँड्छन्",
+      "खेलाडीहरूले गोलमा बाँधिएको फुलाउने life jacket लगाउँछन्",
+      "Water polo खाली सुक्खा बालुवामा खेलिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "Water polo field players stay afloat by swimming/treading water without pushing off the pool floor or walls."
+    "answerIndex": 0,
+    "explanation: "Water polo का फिल्ड खेलाडी पोखरीको पिँध वा भित्ता नटेकी पौडेर वा tread गरेर पानीमा रहन्छन्।"
   },
   {
-    id: "spt-081",
-    question: "Archery ma 'bullseye / center gold' ring ma arrow lage typically kati points hunchha (standard target scoring)?",
-    options: [
-      "10 points (highest standard single-arrow ring score, with inner X-ring often used as a tiebreaker)",
-      "1 point",
-      "100 points",
-      "0 points"
+    "id": "spt-081",
+    "question": "Archery मा 'bullseye वा center gold' ring मा arrow लागे सामान्यतः कति points हुन्छन् (मानक target scoring)?",
+    "options": [
+      "१ point",
+      "१० points (मानक एकल-arrow ring स्कोरमध्ये सबैभन्दा बढी, जसमा भित्री X-ring प्रायः tiebreaker का रूपमा प्रयोग हुन्छ)",
+      "१०० points",
+      "० points"
     ],
-    answerIndex: 0,
-    explanation: "The center ring on standard archery targets scores 10 points."
+    "answerIndex": 1,
+    "explanation: "मानक archery target को बीचको ring मा १० points मिल्छ।"
   },
   {
-    id: "spt-082",
-    question: "Golf ma 'hole-in-one (ace)' bhanna le k bujhinchha?",
-    options: [
-      "Hitting the ball from the teeing ground directly into the hole on the very first stroke of that hole",
-      "Taking 12 strokes to finish a par-3 hole",
-      "Hitting the ball into a water hazard on the first swing",
-      "Completing 18 holes in 10 minutes"
+    "id": "spt-082",
+    "question": "गल्फमा 'hole-in-one (ace)' भन्नाले के बुझिन्छ?",
+    "options": [
+      "Par-३ होल पूरा गर्न १२ प्रहार गर्नु",
+      "Teeing ground बाट पहिलो प्रहारमै बल सिधै hole भित्र पुर्‍याउनु",
+      "पहिलो swing मा बल पानीको hazard मा खसाल्नु",
+      "१० मिनेटमा १८ होल पूरा गर्नु"
     ],
-    answerIndex: 0,
-    explanation: "A hole-in-one completes a hole in a single stroke from the tee."
+    "answerIndex": 1,
+    "explanation: "Tee बाट पहिलो प्रहारमै hole पूरा गर्नुलाई hole-in-one भनिन्छ।"
   },
   {
-    id: "spt-083",
-    question: "Golf ma standard championship round ma kati holes khelinchha?",
-    options: [
-      "18 holes",
-      "9 holes only in every major",
-      "36 holes per single hole",
-      "4 holes"
+    "id": "spt-083",
+    "question": "गल्फको मानक championship round मा कति holes खेलिन्छन्?",
+    "options": [
+      "हरेक major मा ९ holes मात्र",
+      "एकल hole मा ३६ holes",
+      "४ holes",
+      "१८ holes"
     ],
-    answerIndex: 0,
-    explanation: "Standard golf rounds consist of 18 holes (with major tournaments typically spanning four 18-hole rounds, i.e., 72 holes)."
+    "answerIndex": 3,
+    "explanation: "मानक गल्फ round मा १८ holes हुन्छन् (major प्रतियोगितामा सामान्यतः १८-hole का चार round गरी ७२ holes खेलिन्छन्)।"
   },
   {
-    id: "spt-084",
-    question: "Tennis ma 'grand slam' singles history ma Serena Williams ko Open Era women's singles count ra Margaret Court ko all-time count kati cha?",
-    options: [
-      "Serena Williams holds the Open Era women's singles record with 23 Grand Slam singles titles; Margaret Court holds 24 all-time Grand Slam women's singles titles (across amateur and Open eras)",
-      "Both hold 2 titles each",
-      "Serena Williams holds 50 titles; Margaret Court holds 1 title",
-      "Neither won any Grand Slam singles title"
+    "id": "spt-084",
+    "question": "टेनिसको 'grand slam' एकल इतिहासमा Serena Williams को Open Era महिला एकल सङ्ख्या र Margaret Court को सर्वकालीन सङ्ख्या कति छ?",
+    "options": [
+      "Serena Williams ले Open Era महिला एकलमा २३ Grand Slam उपाधि जितेकी छन्; Margaret Court ले सर्वकालीन रूपमा २४ Grand Slam महिला एकल उपाधि जितेकी छन् (शौकिया र Open दुवै युगमा)",
+      "दुवैसँग २-२ उपाधि मात्र छन्",
+      "Serena Williams सँग ५० उपाधि छन्; Margaret Court सँग १ उपाधि",
+      "कसैले पनि Grand Slam एकल उपाधि जितेका छैनन्"
     ],
-    answerIndex: 0,
-    explanation: "Serena Williams won 23 Grand Slam women's singles titles in the Open Era, while Margaret Court won 24 overall."
+    "answerIndex": 0,
+    "explanation: "Serena Williams ले Open Era मा २३ Grand Slam महिला एकल उपाधि र Margaret Court ले समग्रमा २४ उपाधि जितेकी छन्।"
   },
   {
-    id: "spt-085",
-    question: "Men's tennis Grand Slam singles titles ma Novak Djokovic, Rafael Nadal, ra Roger Federer ko count ma ko highest chha?",
-    options: [
-      "Novak Djokovic leads with 24 Grand Slam men's singles titles (ahead of Rafael Nadal's 22 and Roger Federer's 20)",
-      "Roger Federer has 35; Novak Djokovic has 5",
-      "Rafael Nadal has 40; Roger Federer has 2",
-      "All three are tied at 10 each"
+    "id": "spt-085",
+    "question": "पुरुष टेनिस Grand Slam एकल उपाधिमा Novak Djokovic, Rafael Nadal र Roger Federer को सङ्ख्यामा को शीर्षमा छन्?",
+    "options": [
+      "Roger Federer सँग ३५; Novak Djokovic सँग ५",
+      "Novak Djokovic २४ Grand Slam पुरुष एकल उपाधिसहित अगाडि छन् (Rafael Nadal को २२ र Roger Federer को २० भन्दा माथि)",
+      "Rafael Nadal सँग ४०; Roger Federer सँग २",
+      "तिनैजना १०-१० मा बराबरी छन्"
     ],
-    answerIndex: 0,
-    explanation: "Novak Djokovic holds the men's all-time Grand Slam singles record with 24 major titles."
+    "answerIndex": 1,
+    "explanation: "Novak Djokovic ले २४ प्रमुख उपाधिसहित पुरुष सर्वकालीन Grand Slam एकल कीर्तिमान राखेका छन्।"
   },
   {
-    id: "spt-086",
-    question: "Football ma 'FIFA World Cup' tournament typically kati years ko interval ma hunchha?",
-    options: [
-      "Every four years",
-      "Every year",
-      "Every ten years",
-      "Every twenty years"
+    "id": "spt-086",
+    "question": "फुटबलमा 'FIFA World Cup' प्रतियोगिता सामान्यतः कति वर्षको अन्तरालमा हुन्छ?",
+    "options": [
+      "हरेक वर्ष",
+      "हरेक दस वर्ष",
+      "हरेक चार वर्ष",
+      "हरेक बीस वर्ष"
     ],
-    answerIndex: 0,
-    explanation: "The FIFA World Cup is held on a four-year cycle."
+    "answerIndex": 2,
+    "explanation: "FIFA World Cup चार-वर्षे चक्रमा आयोजना हुन्छ।"
   },
   {
-    id: "spt-087",
-    question: "Football ma 'UEFA Champions League' ko iconic anthem/competition focus k ho?",
-    options: [
-      "Annual top-tier European club football competition organized by UEFA",
-      "International national-team ice hockey tournament in Canada",
-      "Annual college baseball tournament in Japan",
-      "Formula 1 street race in London"
+    "id": "spt-087",
+    "question": "फुटबलमा 'UEFA Champions League' को प्रतियोगिता केन्द्रबिन्दु के हो?",
+    "options": [
+      "क्यानडामा हुने अन्तर्राष्ट्रिय राष्ट्रिय-टोली ice hockey प्रतियोगिता",
+      "जापानमा हुने वार्षिक कलेज बेसबल प्रतियोगिता",
+      "लन्डनमा हुने Formula १ सडक दौड",
+      "UEFA ले आयोजना गर्ने वार्षिक शीर्ष-स्तरीय युरोपेली क्लब फुटबल प्रतियोगिता"
     ],
-    answerIndex: 0,
-    explanation: "The UEFA Champions League is Europe's premier annual club football tournament."
+    "answerIndex": 3,
+    "explanation: "UEFA Champions League युरोपको प्रमुख वार्षिक क्लब फुटबल प्रतियोगिता हो।"
   },
   {
-    id: "spt-088",
-    question: "Cricket ma 'hat-trick' in Test/ODI/T20 ma bowler le k accomplish garchha?",
-    options: [
-      "Dismisses three batters (takes three wickets) on three consecutive legal deliveries",
-      "Scores 100 runs in 10 balls",
-      "Catches three balls with one hand outside the boundary",
-      " bowls 20 overs in a single minute"
+    "id": "spt-088",
+    "question": "क्रिकेटको Test, ODI वा T२० मा 'hat-trick' मा बलरले के उपलब्धि हासिल गर्छ?",
+    "options": [
+      "लगातार तीन वैध बलमा तीन ब्याटरलाई आउट गर्छ (तीन विकेट लिन्छ)",
+      "१० बलमा १०० रन बनाउँछ",
+      "बाउन्ड्रीबाहिर एक हातले तीन बल समात्छ",
+      "एक मिनेटमा २० ओभर बलिङ गर्छ"
     ],
-    answerIndex: 0,
-    explanation: "Taking three wickets on three consecutive legal balls constitutes a hat-trick in cricket."
+    "answerIndex": 0,
+    "explanation: "लगातार तीन वैध बलमा तीन विकेट लिनु क्रिकेटमा hat-trick हो।"
   },
   {
-    id: "spt-089",
-    question: "Cricket ma 'duck' bhanna le k bujhinchha?",
-    options: [
-      "A batter getting dismissed (out) having scored zero (0) runs in that innings",
-      "A bowler taking 5 wickets in an over",
-      "A fielder dropping an easy catch",
-      "A team scoring 400 runs in 20 overs"
+    "id": "spt-089",
+    "question": "क्रिकेटमा 'duck' भन्नाले के बुझिन्छ?",
+    "options": [
+      "बलरले एकै ओभरमा ५ विकेट लिनु",
+      "त्यो इनिङ्समा शून्य (०) रन बनाएको अवस्थामा ब्याटर आउट हुनु",
+      "फिल्डरले सजिलो क्याच छोड्नु",
+      "टोलीले २० ओभरमा ४०० रन बनाउनु"
     ],
-    answerIndex: 0,
-    explanation: "Being dismissed for zero runs is called getting out for a 'duck'."
+    "answerIndex": 1,
+    "explanation: "शून्य रनमा आउट हुनुलाई 'duck' मा आउट भएको भनिन्छ।"
   },
   {
-    id: "spt-090",
-    question: "Athletics ma '400 meters hurdles' ma track distance kati hunchha?",
-    options: [
-      "400 meters (one full standard 400m outdoor track lap with ten hurdles spaced along the lap)",
-      "100 meters",
-      "10,000 meters",
-      "42.195 km"
+    "id": "spt-090",
+    "question": "एथलेटिक्सको '४०० मिटर hurdles' मा ट्र्याक दूरी कति हुन्छ?",
+    "options": [
+      "१०० मिटर",
+      "१०,००० मिटर",
+      "४०० मिटर (मानक ४०० मिटर बाहिरी ट्र्याकको एक पूरा फन्का र फन्काभरि राखिएका दस hurdles)",
+      "४२.१९५ किमी"
     ],
-    answerIndex: 0,
-    explanation: "The 400m hurdles covers one full lap around a standard 400m track while clearing ten hurdles."
+    "answerIndex": 2,
+    "explanation: "४०० मिटर hurdles मा मानक ४०० मिटर ट्र्याकको एक पूरा फन्कामा दस hurdles पार गरिन्छन्।"
   },
   {
-    id: "spt-091",
-    question: "Pole vault ma athlete le bar clear garda k equipment use garchha?",
-    options: [
-      "A flexible vaulting pole (typically fiberglass/carbon composite in modern sport) planted into a ground box to vault upward over a horizontal crossbar onto a landing mat",
-      "A wooden trampoline on roller skates",
-      "A parachute launched from a helicopter",
-      "Two short table-tennis paddles"
+    "id": "spt-091",
+    "question": "Pole vault मा खेलाडीले बार नाघ्दा कुन उपकरण प्रयोग गर्छ?",
+    "options": [
+      "Roller skate मा काठको trampoline",
+      "हेलिकप्टरबाट खसालिएको प्यारासुट",
+      "टेबल-टेनिसका दुई साना र्‍याकेट",
+      "भुइँको बक्समा अड्याई तेर्सो crossbar माथिबाट म्याटमा उफ्रिन प्रयोग गरिने लचिलो vaulting pole (आधुनिक खेलमा सामान्यतः fiberglass वा carbon composite)"
     ],
-    answerIndex: 0,
-    explanation: "Pole vaulters flex and recoil a vaulting pole to convert horizontal speed into upward height over the bar."
+    "answerIndex": 3,
+    "explanation: "Pole vaulter हरूले क्षैतिज गतिलाई तेर्सो बारमाथिको उचाइमा बदल्न लचिलो pole मोडेर उचाल्छन्।"
   },
   {
-    id: "spt-092",
-    question: "Sailing / regatta ma 'windward' vs 'leeward' ko nautical/sailing meaning k ho?",
-    options: [
-      "Windward is toward/into the direction from which the wind is blowing ('upwind'); leeward is away from the wind direction ('downwind')",
-      "Leeward means under water; windward means inside a cave",
-      "Both mean sailing strictly due south at midnight",
-      "Windward means zero wind everywhere"
+    "id": "spt-092",
+    "question": "Sailing वा regatta मा 'windward' र 'leeward' को अर्थ के हो?",
+    "options": [
+      "Windward भनेको हावा बहिरहेको दिशातिर वा भित्र ('upwind'); leeward भनेको हावा बग्ने दिशातिर वा टाढा ('downwind')",
+      "Leeward को अर्थ पानीमुनि; windward को अर्थ गुफाभित्र",
+      "दुवैको अर्थ मध्यरातमा ठीक दक्षिणतिर जानु हो",
+      "Windward को अर्थ चारैतिर शून्य हावा हुनु हो"
     ],
-    answerIndex: 0,
-    explanation: "In sailing and meteorology, windward is upwind toward the wind source and leeward is downwind."
+    "answerIndex": 0,
+    "explanation: "Sailing र मौसम विज्ञानमा windward हावाको स्रोततिर (upwind) र leeward हावा बग्ने दिशातिर (downwind) हो।"
   },
   {
-    id: "spt-093",
-    question: "Boxing ma 'southpaw' stance bhanna le k bujhinchha?",
-    options: [
-      "Boxer standing with right side/right hand forward and left side/left hand back (typical of many left-handed fighters, though orthodox vs southpaw is defined by lead side/stance)",
-      "Boxer fighting while sitting down",
-      "Boxer wearing two left shoes",
-      "Referee counting in Spanish"
+    "id": "spt-093",
+    "question": "बक्सिङमा 'southpaw' stance भन्नाले के बुझिन्छ?",
+    "options": [
+      "कुर्सीमा बसेर लड्ने बक्सर",
+      "दायाँ भाग वा दायाँ हात अगाडि र बायाँ भाग वा बायाँ हात पछाडि राखी उभिने बक्सर (धेरै बायाँ हाते लडाकुमा देखिन्छ, यद्यपि orthodox र southpaw अगाडिको भाग वा stance बाट परिभाषित हुन्छन्)",
+      "दुवै बायाँ जुत्ता लगाउने बक्सर",
+      "स्पेनी भाषामा गणना गर्ने रेफ्री"
     ],
-    answerIndex: 0,
-    explanation: "Orthodox stance typically leads with the left side forward, whereas a southpaw stance leads with the right side forward."
+    "answerIndex": 1,
+    "explanation: "Orthodox stance मा सामान्यतः बायाँ भाग अगाडि हुन्छ, जबकि southpaw stance मा दायाँ भाग अगाडि हुन्छ।"
   },
   {
-    id: "spt-094",
-    question: "Table tennis ma 'let' call huda k hunchha?",
-    options: [
-      "Point/serve is replayed without penalty—for example, when a legal service touches the top of the net assembly and still lands good in the receiver's court (in standard ITTF rules)",
-      "Server loses the entire match immediately",
-      "Receiver gets +5 bonus points",
-      "Game ends in a draw"
+    "id": "spt-094",
+    "question": "टेबल टेनिसमा 'let' call हुँदा के हुन्छ?",
+    "options": [
+      "सर्भर तुरुन्त पूरै खेल हार्छ",
+      "रिसिभरले +५ बोनस अङ्क पाउँछ",
+      "सजाय बिना अङ्क वा सर्भिस फेरि खेलिन्छ—उदाहरणका लागि, मानक ITTF नियममा वैध सर्भिसले नेटको माथिल्लो भाग छोए पनि रिसिभरको कोर्टमा सही खस्दा",
+      "खेल बराबरीमा सकिन्छ"
     ],
-    answerIndex: 0,
-    explanation: "A net-clipping legal serve that lands in the receiving side's court is typically a 'let' and replayed."
+    "answerIndex": 2,
+    "explanation: "नेट छोएर रिसिभरको कोर्टमा खस्ने वैध सर्भिस सामान्यतः 'let' मानिन्छ र फेरि खेलाइन्छ।"
   },
   {
-    id: "spt-095",
-    question: "Football ma 'corner kick' kun situation ma award hunchha?",
-    options: [
-      "When the ball wholly crosses the goal line (on the ground or in the air) having last been touched by a defending player, provided a goal is not scored",
-      "Whenever a player kicks the corner flag down intentionally",
-      "When the ball goes out over the side touchline",
-      "At the start of every second half"
+    "id": "spt-095",
+    "question": "फुटबलमा 'corner kick' कुन अवस्थामा दिइन्छ?",
+    "options": [
+      "खेलाडीले जानीजानी कर्नर झन्डा लडाउँदा",
+      "बल छेउको touchline बाहिर जाँदा",
+      "हरेक दोस्रो हाफ सुरु हुँदा",
+      "गोल नभई बल अन्तिमपटक रक्षात्मक खेलाडीले छोएर (भुइँमा वा हावामा) पूर्ण रूपमा goal line पार गर्दा"
     ],
-    answerIndex: 0,
-    explanation: "A defender last touching the ball across the goal line (without a goal) awards an attacking corner kick from that corner."
+    "answerIndex": 3,
+    "explanation: "गोल नभई रक्षकले अन्तिमपटक छोएर बल goal line नाघे त्यो छेउको कर्नरबाट आक्रमणकारी टोलीले corner kick पाउँछ।"
   },
   {
-    id: "spt-096",
-    question: "Football ma 'goal kick' kun situation ma award hunchha?",
-    options: [
-      "When the ball wholly crosses the goal line having last been touched by an attacking player, provided a goal is not scored",
-      "Whenever a goalkeeper scores from inside the opponent's net",
-      "Whenever a player commits a handball at midfield",
-      "After every offside call"
+    "id": "spt-096",
+    "question": "फुटबलमा 'goal kick' कुन अवस्थामा दिइन्छ?",
+    "options": [
+      "गोल नभई बल अन्तिमपटक आक्रमणकारी खेलाडीले छोएर पूर्ण रूपमा goal line पार गर्दा",
+      "गोलकिपरले विपक्षीको जालीभित्रबाट गोल गर्दा",
+      "खेलाडीले मध्यमैदानमा handball गर्दा",
+      "हरेक offside निर्णयपछि"
     ],
-    answerIndex: 0,
-    explanation: "If the ball crosses the goal line last touched by an attacker without a goal, the defending team takes a goal kick."
+    "answerIndex": 0,
+    "explanation: "गोल नभई आक्रमणकारीले अन्तिमपटक छोएर बल goal line नाघे रक्षात्मक टोलीले goal kick पाउँछ।"
   },
   {
-    id: "spt-097",
-    question: "Cricket ma 'boundary' hit garda k runs typically score hunchhan?",
-    options: [
-      "4 runs if the ball reaches/crosses the boundary after bouncing on the ground; 6 runs if the ball clears the boundary on the full (in the air) without touching the ground first",
-      "10 runs for a ground bounce; 1 run for clearing the boundary in the air",
-      "0 runs in all formats",
-      "50 runs in T20 only"
+    "id": "spt-097",
+    "question": "क्रिकेटमा 'boundary' हान्दा सामान्यतः कति रन बन्छन्?",
+    "options": [
+      "भुइँमा उफ्रिएर १० रन; हावामा नाघे १ रन",
+      "बल भुइँमा उफ्रिएर बाउन्ड्री पुगे वा नाघे ४ रन; भुइँ नछोई सिधै हावामा बाउन्ड्री नाघे ६ रन",
+      "सबै ढाँचामा ० रन",
+      "T२० मा मात्र ५० रन"
     ],
-    answerIndex: 0,
-    explanation: "A grounded boundary scores 4 runs, while an aerial boundary clearing the rope/fence without bouncing scores 6 runs."
+    "answerIndex": 1,
+    "explanation: "भुइँ छोएर बाउन्ड्री पुगे ४ रन र भुइँ नछोई हावामा बाउन्ड्री नाघे ६ रन मिल्छ।"
   },
   {
-    id: "spt-098",
-    question: "Basketball ma 'rebound' ('offensive rebound' vs 'defensive rebound') bhanna le k bujhinchha?",
-    options: [
-      "Retrieving/securing possession of the ball after an unsuccessful field-goal or free-throw attempt (offensive rebound by shooting team; defensive rebound by defending team)",
-      "Throwing the ball over the backboard out of bounds",
-      "Scoring a buzzer-beater from half-court",
-      "Calling a foul on the coach"
+    "id": "spt-098",
+    "question": "बास्केटबलमा 'rebound' ('offensive rebound' र 'defensive rebound') भन्नाले के बुझिन्छ?",
+    "options": [
+      "ब्याकबोर्डमाथिबाट बल बाहिर फ्याँक्नु",
+      "आधा कोर्टबाट buzzer-beater हान्नु",
+      "असफल field goal वा free throw प्रयासपछि बलको नियन्त्रण वा possession लिनु (शट हान्ने टोलीले लिए offensive rebound; रक्षात्मक टोलीले लिए defensive rebound)",
+      "कोचलाई फल गर्नु"
     ],
-    answerIndex: 0,
-    explanation: "Capturing a missed shot is a rebound—offensive if kept by the shooting side, defensive if gained by the opposing side."
+    "answerIndex": 2,
+    "explanation: "छुटेको शटको बल लिनु rebound हो—शट हान्ने टोलीले राखे offensive र विपक्षीले पाए defensive rebound हुन्छ।"
   },
   {
-    id: "spt-099",
-    question: "Cycling ma 'time trial (individual time trial — ITT)' ma drafting rule ko feature k ho?",
-    options: [
-      "Riders race individually against the clock and generally must ride on their own without drafting/slipstreaming behind other riders or vehicles",
-      "All 200 riders hold hands in one single chain",
-      "Riders pedal underwater with flippers",
-      "Points are awarded for artistic jumps off ramps"
+    "id": "spt-099",
+    "question": "साइक्लिङको 'time trial (individual time trial — ITT)' मा drafting नियमको विशेषता के हो?",
+    "options": [
+      "२०० चालकले एउटै साङ्लोजस्तै हात समात्छन्",
+      "चालकले flipper लगाएर पानीमुनि pedal चलाउँछन्",
+      "र्‍याम्पबाट कलात्मक उफ्राइमा अङ्क दिइन्छ",
+      "चालकहरू घडीविरुद्ध व्यक्तिगत रूपमा दौडिन्छन् र सामान्यतः अन्य चालक वा गाडीको पछाडि drafting वा slipstream नगरी एक्लै कुदाउनुपर्छ"
     ],
-    answerIndex: 0,
-    explanation: "Individual time trials test solo pace against the clock under strict non-drafting rules."
+    "answerIndex": 3,
+    "explanation: "Individual time trial मा कडा non-drafting नियमअन्तर्गत घडीविरुद्ध एक्लै गति परीक्षण गरिन्छ।"
   },
   {
-    id: "spt-100",
-    question: "Olympics ma 'host city' selection ma '2028 Summer Olympics' ra '2030 Winter Olympics' ko designated hosts kun kun chhan?",
-    options: [
-      "Los Angeles (United States) for the 2028 Summer Olympics; French Alps (France) for the 2030 Winter Olympics",
-      "London for 2028 Summer; Tokyo for 2030 Winter",
-      "Sydney for 2028 Summer; Oslo for 2030 Winter",
-      "Cairo for 2028 Summer; Rome for 2030 Winter"
+    "id": "spt-100",
+    "question": "ओलम्पिक आयोजक शहर छनोटमा '२०२८ ग्रीष्मकालीन ओलम्पिक' र '२०३० शीतकालीन ओलम्पिक' का तोकिएका आयोजक कुन-कुन हुन्?",
+    "options": [
+      "२०२८ ग्रीष्मकालीन ओलम्पिकका लागि Los Angeles (संयुक्त राज्य अमेरिका); २०३० शीतकालीन ओलम्पिकका लागि French Alps (फ्रान्स)",
+      "२०२८ ग्रीष्मकालीनका लागि London; २०३० शीतकालीनका लागि Tokyo",
+      "२०२८ ग्रीष्मकालीनका लागि Sydney; २०३० शीतकालीनका लागि Oslo",
+      "२०२८ ग्रीष्मकालीनका लागि Cairo; २०३० शीतकालीनका लागि Rome"
     ],
-    answerIndex: 0,
-    explanation: "Los Angeles is set to host the 2028 Summer Olympics and the French Alps are slated to host the 2030 Winter Olympics."
-  },
-
-  {
-    id: "sp-101",
-    question: "क्रिकेटमा 'LBW' (Leg Before Wicket) मा ब्याटर आउट हुन कुन सर्त महत्वपूर्ण मानिन्छ?",
-    options: ["बल पिच भई स्टम्प लाइनमा लाग्नु र ब्याट/प्याडको स्थिति", "बल बाउन्ड्री बाहिर जानु", "विकेटकिपरले स्टम्पिङ गर्नु", "रन आउट हुनु"],
-    answerIndex: 0,
-    explanation: "LBW मा बल पिचिंग, impact र hitting the wickets को नियमअनुसार बल स्टम्पमा लाग्ने अवस्था जाँचिन्छ।"
-  },
-  {
-    id: "sp-102",
-    question: "क्रिकेटको 'No-ball' मा ब्याटर कुन तरिकाले मात्र आउट हुन सक्छ?",
-    options: ["Run out, hit the ball twice वा obstructing the field", "Bowled वा Caught", "LBW वा Stumped", "Hit wicket"],
-    answerIndex: 0,
-    explanation: "No-ball मा ब्याटर run out, hit the ball twice वा obstructing the field बाहेक सामान्यतः bowled/caught/LBW/stumped हुँदैन।"
-  },
-  {
-    id: "sp-103",
-    question: "सीमित ओभरको क्रिकेटमा वर्षा वा अवरोधले लक्ष्य समायोजन गर्न कुन विधि प्रयोग गरिन्छ?",
-    options: ["DLS (Duckworth-Lewis-Stern) विधि", "Offside नियम", "Follow-on नियम", "Tie-breaker पेनाल्टी"],
-    answerIndex: 0,
-    explanation: "DLS method ले बाँकी ओभर र बाँकी विकेट (resources) का आधारमा संशोधित लक्ष्य निर्धारण गर्छ।"
-  },
-  {
-    id: "sp-104",
-    question: "T20 अन्तर्राष्ट्रिय (T20I) क्रिकेटमा 'Powerplay' सामान्यतः कुन ओभरहरूमा हुन्छ?",
-    options: ["ओभर १ देखि ६ सम्म", "ओभर ७ देखि १५ सम्म", "ओभर १६ देखि २० सम्म", "ओभर १० देखि २० सम्म"],
-    answerIndex: 0,
-    explanation: "T20I मा सुरुका ६ ओभर powerplay हुन्छन्, जसमा ३०-यार्ड सर्कलबाहिर बढीमा २ फिल्डर राख्न पाइन्छ।"
-  },
-  {
-    id: "sp-105",
-    question: "ODI क्रिकेटमा सुरुको पहिलो 'Powerplay' (ओभर १–१०) मा ३०-यार्ड सर्कलबाहिर कति फिल्डर राख्न पाइन्छ?",
-    options: ["बढीमा २ फिल्डर", "बढीमा ५ फिल्डर", "बढीमा ९ फिल्डर", "कुनै फिल्डर बाहिर हुँदैन"],
-    answerIndex: 0,
-    explanation: "ODI को ओभर १–१० मा ३०-यार्ड सर्कलबाहिर अधिकतम २ फिल्डर मात्र रहन सक्छन्।"
-  },
-  {
-    id: "sp-106",
-    question: "क्रिकेटमा 'Super Over' कहिले खेलाइन्छ?",
-    options: ["निर्धारित खेल बराबरी (tie) भए विजेता छान्न", "वर्षा सुरु हुँदा", "पावरप्ले सकिँदा", "इनिङ्स घोषणा गर्दा"],
-    answerIndex: 0,
-    explanation: "मैच tied भए ICC playing conditions अनुसार विजेता तय गर्न super over खेलाइन्छ।"
-  },
-  {
-    id: "sp-107",
-    question: "टेस्ट क्रिकेटमा 'Follow-on' कहिले लागू गर्न सकिन्छ?",
-    options: ["पहिलो ब्याटिङ गर्ने टोलीको अग्रता निश्चित रनभन्दा बढी भएमा", "खेल पहिलो दिनमै सकिँदा", "टीम अलआउट नभएमा", "टी-२० मा मात्र"],
-    answerIndex: 0,
-    explanation: "टेस्ट क्रिकेटमा पहिलो ब्याटिङ गर्ने टोलीले विपक्षीको स्कोरभन्दा ठूलो अग्रता लिएमा विपक्षीलाई तुरुन्तै दोस्रो इनिङ्स ब्याटिङ गराउन सकिन्छ।"
-  },
-  {
-    id: "sp-108",
-    question: "क्रिकेट पिचको स्टम्पहरूबीचको मानक दूरी (क्रीज-देखि-क्रीज) कति यार्ड (yards) हुन्छ?",
-    options: ["२२ यार्ड (22 yards)", "१८ यार्ड", "३० यार्ड", "५० यार्ड"],
-    answerIndex: 0,
-    explanation: "क्रिकेट पिचको लम्बाइ २२ यार्ड (करिब २०.१२ मिटर) हुन्छ।"
-  },
-  {
-    id: "sp-109",
-    question: "क्रिकेटमा 'Hat-trick' भन्नाले के बुझिन्छ?",
-    options: ["एकै बलरले लगातार तीन बलमा तीन विकेट लिनु", "तीन चौका हान्नु", "तीन ओभर मेडन फाल्नु", "तीन सय रन बनाउनु"],
-    answerIndex: 0,
-    explanation: "लगातार तीन डेलिभरीमा तीन विकेट लिँदा hat-trick मानिन्छ (कहिलेकाहीँ दुई इनिङ्स वा ओभरमा फैलिए पनि लगातार बलमा हुनुपर्छ)।"
-  },
-  {
-    id: "sp-110",
-    question: "क्रिकेटमा 'Maiden over' भनेको कस्तो ओभर हो?",
-    options: ["ब्याटरले बलबाट कुनै रन नबनाएको छ बलको वैध ओभर", "सात बलको ओभर", "दस रन गएको ओभर", "अन्तिम ओभर"],
-    answerIndex: 0,
-    explanation: "छवटा वैध बलमा ब्याटरको खातामा रन नआएको ओभरलाई maiden over भनिन्छ।"
-  },
-  {
-    id: "sp-111",
-    question: "क्रिकेटमा 'Googly' कुन बलिङ शैलीसँग सम्बन्धित छ?",
-    options: ["लेग-स्पिनरले औँला/नाडी घुमाई अफ-साइडतर्फ घुमाउने बल", "फास्ट बाउन्सर", "योर्कर", "स्लो अफ-कटर"],
-    answerIndex: 0,
-    explanation: "Leg-spinner ले leg-break को एक्शनमा ball लाई off-side/right-hander को भित्रतिर घुमाउने डेलिभरी googly (wrong 'un) हो।"
-  },
-  {
-    id: "sp-112",
-    question: "क्रिकेटमा 'Yorker' बल सामान्यतः कहाँ पिच गरिन्छ?",
-    options: ["ब्याटरको खुट्टा वा पपिङ क्रीज नजिकै", "ब्याटरको टाउकोमाथि", "स्लिप फिल्डरतर्फ", "क्रीजबाहिर"],
-    answerIndex: 0,
-    explanation: "Yorker बल ब्याटरको क्रीज/खुट्टाको नजिकै पिच भई ब्याट तल ल्याउन गाह्रो बनाउँछ।"
-  },
-  {
-    id: "sp-113",
-    question: "क्रिकेटमा 'Bouncer' बलको मुख्य विशेषता के हो?",
-    options: ["छोटो लेन्थमा पिच भई ब्याटरको काँध/छाती/टाउको उचाइतिर उछालिने बल", "नगुम्ने सिधा बल", "धेरै बिस्तारो बल", "वाइड बल सधैँ"],
-    answerIndex: 0,
-    explanation: "Short-pitched delivery उच्च उछालसहित ब्याटरको माथिल्लो शरीरतर्फ आउँदा bouncer भनिन्छ।"
-  },
-  {
-    id: "sp-114",
-    question: "क्रिकेटमा 'Silky / Silly point' वा 'Gully' केसँग सम्बन्धित छन्?",
-    options: ["फिल्डिङ पोजिसन (fielding positions)", "ब्याटको भाग", "अम्पायरको सिग्नल", "पिच रोलर"],
-    answerIndex: 0,
-    explanation: "Silly point र gully क्रिकेट मैदानका विशिष्ट फिल्डिङ क्षेत्र/पोजिसन हुन्।"
-  },
-  {
-    id: "sp-115",
-    question: "क्रिकेटमा 'Extra' रनअन्तर्गत कुन पर्दैन?",
-    options: ["ब्याटबाट हानिएको चौका (Boundary off bat)", "Wide", "No-ball", "Bye / Leg-bye"],
-    answerIndex: 0,
-    explanation: "ब्याटबाट बनेको रन ब्याटरको खातामा जान्छ; wide, no-ball, bye र leg-bye extras हुन्।"
-  },
-  {
-    id: "sp-116",
-    question: "क्रिकेटमा 'Bye' रन कहिले दिइन्छ?",
-    options: ["बल ब्याट वा शरीरमा नछोई क्रीज पार गर्दा ब्याटरले रन लिएमा", "बल प्याडमा छोएमा", "बल नो-बल भएमा", "बल हेलमेटमा लागेमा"],
-    answerIndex: 0,
-    explanation: "बल ब्याटरको bat वा body मा नछोई गएको अवस्थामा दौडेर लिइएको रन bye मानिन्छ।"
-  },
-  {
-    id: "sp-117",
-    question: "क्रिकेटमा 'Leg-bye' कहिले दिइन्छ?",
-    options: ["बल ब्याटमा नछोई ब्याटरको शरीर/प्याडमा छोई रन लिएमा (LBW नभएको अवस्थामा)", "बल स्टम्पमा लागेमा", "बल वाइड भएमा", "बल क्याच भएमा"],
-    answerIndex: 0,
-    explanation: "बल ब्याटमा नछोई शरीर/प्याडमा लागेर रन लिँदा (र LBW आउट नहुँदा) leg-bye रन गनिन्छ।"
-  },
-  {
-    id: "sp-118",
-    question: "क्रिकेटमा 'DRS' (Decision Review System) मा कुन प्रविधि/सहायता प्रयोग हुन्छ?",
-    options: ["Ball-tracking, UltraEdge/snickometer र टिभी अम्पायर", "GPS ट्र्याकर", "लुकस मापन", "थर्मल क्यामेरा"],
-    answerIndex: 0,
-    explanation: "DRS ले अम्पायरको निर्णय पुनरावलोकन गर्न ball tracking, edge detection र रिप्ले प्रयोग गर्छ।"
-  },
-  {
-    id: "sp-119",
-    question: "क्रिकेटमा 'Nightwatchman' को भूमिका के हो?",
-    options: ["दिनको अन्त्यतिर मुख्य ब्याटर जोगाउन माथिल्लो क्रममा पठाइने तल्लो क्रमको ब्याटर", "राति बलिङ गर्ने बलर", "अम्पायर", "विकेटकिपर"],
-    answerIndex: 0,
-    explanation: "टेस्ट खेलमा दिनको अन्तिम केही ओभरमा मुख्य ब्याटर आउट नहोस् भनेर nightwatchman पठाइन्छ।"
-  },
-  {
-    id: "sp-120",
-    question: "क्रिकेटमा 'Strike rate' (ब्याटिङ) सामान्यतः कसरी गणना गरिन्छ?",
-    options: ["(बनाइएका रन ÷ सामना गरिएका बल) × १००", "(विकेट ÷ रन) × १००", "(ओभर ÷ रन) × १००", "(रन ÷ इनिङ्स)"],
-    answerIndex: 0,
-    explanation: "Batting strike rate ले प्रति १०० बलमा औसत कति रन बनाइन्छ भन्ने देखाउँछ।"
-  },
-  {
-    id: "sp-121",
-    question: "क्रिकेटमा बलरको 'Economy rate' के जनाउँछ?",
-    options: ["प्रति ओभर औसत दिइएको रन", "प्रति बल विकेट", "कुल चौका संख्या", "स्ट्राइक गति"],
-    answerIndex: 0,
-    explanation: "Economy rate = कुल दिइएको रन ÷ बलिङ गरिएका ओभर हुन्छ।"
-  },
-  {
-    id: "sp-122",
-    question: "नेपाल राष्ट्रिय पुरुष क्रिकेट टोलीको लोकप्रिय उपनाम (nickname) के हो?",
-    options: ["The Rhinos", "The Lions", "The Eagles", "The Tigers"],
-    answerIndex: 0,
-    explanation: "नेपालको राष्ट्रिय पुरुष क्रिकेट टोलीलाई लोकप्रिय रूपमा 'The Rhinos' भनिन्छ।"
-  },
-  {
-    id: "sp-123",
-    question: "नेपालले आफ्नो पहिलो एकदिवसीय अन्तर्राष्ट्रिय (ODI) खेल कहिले र कसविरुद्ध खेलेको थियो?",
-    options: ["१ अगस्ट २०१८, नेदरल्यान्ड्सविरुद्ध (एम्स्टेलभिन)", "१६ मार्च २०१४, हङकङविरुद्ध", "२००७ मा भारतविरुद्ध", "२०२३ मा पाकिस्तानविरुद्ध"],
-    answerIndex: 0,
-    explanation: "नेपालले १ अगस्ट २०१८ मा नेदरल्यान्ड्सविरुद्ध एम्स्टेलभिनमा पहिलो आधिकारिक ODI खेलेको थियो।"
-  },
-  {
-    id: "sp-124",
-    question: "नेपालले आफ्नो पहिलो T20 अन्तर्राष्ट्रिय (T20I) खेल कहिले खेलेको थियो?",
-    options: ["१६ मार्च २०१४, हङकङविरुद्ध", "१ अगस्ट २०१८", "२९ मे १९५३", "२०१३ मा"],
-    answerIndex: 0,
-    explanation: "नेपालले १६ मार्च २०१४ मा चटगाउँमा हङकङविरुद्ध पहिलो T20I खेल खेलेको थियो।"
-  },
-  {
-    id: "sp-125",
-    question: "नेपालले ICC Men's T20 World Cup मा पहिलो पटक कुन वर्ष सहभागिता जनायो?",
-    options: ["२०१४", "१९९९", "२००३", "२००७"],
-    answerIndex: 0,
-    explanation: "नेपालले सन् २०१४ मा बंगलादेशमा भएको T20 World Cup बाट विश्वकपमा डेब्यु गरेको थियो।"
-  },
-  {
-    id: "sp-126",
-    question: "नेपालले ICC Men's T20 World Cup मा कुन-कुन संस्करण खेलेको अभिलेख छ?",
-    options: ["२०१४, २०२४ र २०२६", "२०१४ मात्र", "२०१९ र २०२३ मात्र", "कुनै होइन"],
-    answerIndex: 0,
-    explanation: "नेपालले सन् २०१४, २०२४ र २०२६ को ICC Men's T20 World Cup मा सहभागिता जनाएको छ।"
-  },
-  {
-    id: "sp-127",
-    question: "नेपालले ICC Men's Cricket World Cup League 2 (2024–2026) अन्तर्गत २०२६ मा कीर्तिपुरमा अमेरिकासँग कति रनले जित्यो?",
-    options: ["१२२ रनले (नेपाल ३१७/८, अमेरिका १९५)", "१ रनले", "१० विकेटले", "सुपर ओभरमा"],
-    answerIndex: 0,
-    explanation: "२२ मे २०२६ मा त्रिवि क्रिकेट मैदान कीर्तिपुरमा नेपालले ३१७/८ बनाउँदै अमेरिकालाई १२२ रनले हरायो।"
-  },
-  {
-    id: "sp-128",
-    question: "२०२६ को ACC Men's Premier Cup फाइनलमा नेपालले UAE लाई कति रनले हराएर उपाधि जित्यो?",
-    options: ["४४ रनले (नेपाल ३१३/९, UAE २६९)", "५ रनले", "१ विकेटले", "२ रनले"],
-    answerIndex: 0,
-    explanation: "१२ सेप्टेम्बर २०२६ को ACC Men's Premier Cup फाइनलमा नेपालले UAE लाई ४४ रनले हरायो।"
-  },
-  {
-    id: "sp-129",
-    question: "२०२६ को ACC Men's Premier Cup जितेसँगै नेपालले कुन प्रतियोगितामा स्थान सुरक्षित गर्यो?",
-    options: ["२०२७ एसिया कप (2027 Asia Cup)", "विश्व टेस्ट च्याम्पियनसिप फाइनल", "फिफा विश्वकप", "ओलम्पिक पौडी"],
-    answerIndex: 0,
-    explanation: "२०२६ ACC Men's Premier Cup उपाधिसँगै नेपालले २०२७ को Asia Cup मा स्थान पक्का गर्यो।"
-  },
-  {
-    id: "sp-130",
-    question: "डिसेम्बर २०२६ को ICC CWC Qualifiers Playoff मा नेपालले कुवेतलाई कीर्तिपुरमा कति रनले हरायो?",
-    options: ["२१० रनले (नेपाल २७९/६, कुवेत ६९)", "१ रनले", "२ विकेटले", "५ रनले"],
-    answerIndex: 0,
-    explanation: "२१ डिसेम्बर २०२६ मा कीर्तिपुरमा नेपालले २७९/६ बनाउँदै कुवेतलाई ६९ रनमा समेटेर २१० रनको जित निकाल्यो।"
-  },
-  {
-    id: "sp-131",
-    question: "मे २०२६ मा सिंगापुरमा भएको Men's T20I Asian Games Qualifier समूह चरणमा नेपालले चीनलाई कति रनले हरायो?",
-    options: ["२२१ रनले (नेपाल ३१३/२, चीन ९२)", "१० रनले", "३ विकेटले", "१ रनले"],
-    answerIndex: 0,
-    explanation: "३१ मे २०२६ मा नेपालले ३१३/२ को विशाल स्कोर बनाउँदै चीनलाई २२१ रनले पराजित गर्यो।"
-  },
-  {
-    id: "sp-132",
-    question: "सन् २०२५ मा शारजाहमा भएको तीन खेलको T20I शृङ्खलामा नेपालले वेस्ट इन्डिजविरुद्ध कस्तो ऐतिहासिक उपलब्धि हासिल गर्यो?",
-    options: ["२-१ ले शृङ्खला जित (पहिलो Test-playing nation विरुद्ध द्विपक्षीय शृङ्खला जित)", "३-० ले हार", "बराबरी", "पहिलो टेस्ट खेल"],
-    answerIndex: 0,
-    explanation: "सेप्टेम्बर २०२५ मा नेपालले वेस्ट इन्डिजविरुद्धको T20I शृङ्खला २-१ ले जित्दै ऐतिहासिक सफलता पायो।"
-  },
-  {
-    id: "sp-133",
-    question: "नेपालले सन् २०२३ मा पहिलो पटक कुन महादेशीय प्रतियोगितामा खेलेको थियो?",
-    options: ["एसिया कप (Asia Cup 2023)", "कोपा अमेरिका", "युरो कप", "विश्व टेस्ट च्याम्पियनसिप"],
-    answerIndex: 0,
-    explanation: "नेपालले सन् २०२३ मा पहिलो पटक Asia Cup मा सहभागिता जनायो।"
-  },
-  {
-    id: "sp-134",
-    question: "नेपालको अन्तर्राष्ट्रिय क्रिकेट नियामक संस्था कुन हो?",
-    options: ["क्यान (Cricket Association of Nepal — CAN)", "अखिल नेपाल फुटबल संघ", "नेपाल ओलम्पिक कमिटी मात्र", "नेपाल भलिबल संघ"],
-    answerIndex: 0,
-    explanation: "नेपालमा क्रिकेटको आधिकारिक नियामक संस्था Cricket Association of Nepal (CAN) हो।"
-  },
-  {
-    id: "sp-135",
-    question: "ICC मा नेपाल कस्तो प्रकारको सदस्य राष्ट्र (member status) हो?",
-    options: ["Associate Member", "Full Member मात्र", "Observer मात्र", "सदस्य होइन"],
-    answerIndex: 0,
-    explanation: "नेपाल ICC को Associate Member राष्ट्र हो (सन् १९९६ मा आबद्ध भएको अभिलेख छ)।"
-  },
-  {
-    id: "sp-136",
-    question: "त्रिभुवन विश्वविद्यालय अन्तर्राष्ट्रिय क्रिकेट मैदान (TU International Cricket Stadium) कहाँ अवस्थित छ?",
-    options: ["कीर्तिपुर (काठमाडौँ उपत्यका)", "पोखरा", "नेपालगन्ज", "विराटनगर"],
-    answerIndex: 0,
-    explanation: "कीर्तिपुरस्थित TU क्रिकेट मैदान नेपालको प्रमुख अन्तर्राष्ट्रिय क्रिकेट रंगशालाहरूमध्ये एक हो।"
-  },
-  {
-    id: "sp-137",
-    question: "मूलपानी क्रिकेट मैदान (Mulpani Cricket Stadium) कुन नगरपालिका/क्षेत्रमा पर्छ?",
-    options: ["गोकर्णेश्वर (काठमाडौँ)", "जनकपुर", "बुटवल", "धनगढी"],
-    answerIndex: 0,
-    explanation: "मूलपानी क्रिकेट मैदान काठमाडौँको गोकर्णेश्वर क्षेत्रमा अवस्थित छ।"
-  },
-  {
-    id: "sp-138",
-    question: "क्रिकेटमा 'Powerplay' अवधिमा ३०-यार्ड सर्कलभित्र कति फिल्डर रहन्छन्?",
-    options: ["सर्कलबाहिर कम फिल्डर हुने गरी क्षेत्र रक्षक प्रतिबन्ध लागू हुन्छ", "कुनै फिल्डर हुँदैन", "सबै फिल्डर बाहिर हुन्छन्", "अम्पायरले बलिङ गर्छ"],
-    answerIndex: 0,
-    explanation: "Powerplay मा boundary/30-yard circle बाहिर राख्न सकिने फिल्डरको संख्या सीमित हुन्छ।"
-  },
-  {
-    id: "sp-139",
-    question: "क्रिकेटमा 'Wide' बल फाल्दा बलिङ टोलीलाई कस्तो असर पर्छ?",
-    options: ["१ अतिरिक्त रन र ओभरको वैध बलमा नगणना हुने (थप एक बल फाल्नुपर्ने)", "विकेट आउने", "इनिङ्स सकिने", "६ रन थपिने"],
-    answerIndex: 0,
-    explanation: "Wide बलले extras रन दिन्छ र उक्त बल छ बलको कोटामा गनिँदैन।"
-  },
-  {
-    id: "sp-140",
-    question: "क्रिकेटमा 'Hit wicket' कसरी हुन्छ?",
-    options: ["बल खेल्दा वा रन लिन सुरु गर्दा ब्याटरको ब्याट वा शरीरले स्टम्प/बेल्स खसाएमा", "बल बाहिर गएमा", "अम्पायरले सिठी फुकेमा", "क्याच छुटेमा"],
-    answerIndex: 0,
-    explanation: "ब्याटरको ब्याट वा शरीर/कपडाले स्टम्प वा बेल्स खसाले hit wicket आउट मानिन सक्छ।"
-  },
-  {
-    id: "sp-141",
-    question: "क्रिकेटमा 'Timed out' नियमअनुसार नयाँ ब्याटर कति समयभित्र बल सामना गर्न तयार हुनुपर्छ?",
-    options: ["विकेट/रिटायरमेन्टपछि तोकिएको समयसीमा (सामान्यतः ३ मिनेट वा ICC नियमअनुसार)", "१ घण्टा", "२४ घण्टा", "१ सेकेन्ड"],
-    answerIndex: 0,
-    explanation: "क्रिकेटको नियमअनुसार विकेट झरेपछि incoming batter समयमै तयार हुनुपर्छ।"
-  },
-  {
-    id: "sp-142",
-    question: "क्रिकेटमा 'Overthrow' मा कस्ता रन गनिन्छन्?",
-    options: ["फिल्डरले स्टम्पतर्फ फ्याँक्दा/थ्रो गर्दा थप बनेका रन", "बल नचलाई दिइने बोनस", "वाइड बल मात्र", "अम्पायरको गल्ती"],
-    answerIndex: 0,
-    explanation: "स्टम्पतर्फ थ्रो/ओभरथ्रो हुँदा बल बाउन्ड्री पुगे वा ब्याटरले दौडिए अतिरिक्त रन जोडिन सक्छ।"
-  },
-  {
-    id: "sp-143",
-    question: "टेस्ट क्रिकेटमा एक दिनको खेल सामान्यतः कति ओभरको लक्ष्यमा आधारित हुन्छ?",
-    options: ["९० ओभर (खेल/मौसम/प्रकाशअनुसार समायोजन हुन सक्छ)", "२० ओभर", "५० ओभर", "५ ओभर"],
-    answerIndex: 0,
-    explanation: "टेस्ट क्रिकेटमा सामान्यतः प्रतिदिन ९० ओभरको खेल निर्धारित हुन्छ।"
-  },
-  {
-    id: "sp-144",
-    question: "ODI क्रिकेटमा प्रति टोली अधिकतम कति ओभरको इनिङ्स हुन्छ?",
-    options: ["५० ओभर", "२० ओभर", "१०० ओभर", "१० ओभर"],
-    answerIndex: 0,
-    explanation: "One Day International (ODI) मा सामान्यतः प्रति इनिङ्स ५० ओभर हुन्छ।"
-  },
-  {
-    id: "sp-145",
-    question: "T20 क्रिकेटमा प्रति टोली अधिकतम कति ओभरको इनिङ्स हुन्छ?",
-    options: ["२० ओभर", "५० ओभर", "६० ओभर", "१५ ओभर"],
-    answerIndex: 0,
-    explanation: "Twenty20 (T20) ढाँचामा प्रति इनिङ्स अधिकतम २० ओभर हुन्छ।"
-  },
-  {
-    id: "sp-146",
-    question: "क्रिकेटमा 'Bails' किन महत्त्वपूर्ण हुन्छन्?",
-    options: ["विकेट झरेको/हटेको निर्धारण गर्ने मुख्य संकेतका रूपमा", "ब्याटको ग्रिपका रूपमा", "बल तौलिन", "पिच नाप्न"],
-    answerIndex: 0,
-    explanation: "स्टम्पमाथि राखिएका bails दुवै वा कम्तीमा एउटा पूर्ण रूपमा खसे/हटे विकेट झरेको मानिन्छ।"
-  },
-  {
-    id: "sp-147",
-    question: "क्रिकेटमा 'Slip' फिल्डरहरू सामान्यतः कहाँ राखिन्छन्?",
-    options: ["विकेटकिपरको छेउमा अफ-साइडतर्फ ब्याटरको पछाडि", "डीप मिड-विकेटमा", "लङ-अन बाउन्ड्रीमा", "फाइनल लेग बाउन्ड्रीमा"],
-    answerIndex: 0,
-    explanation: "ब्याटको किनारा (edge) लागेका बल समात्न विकेटकिपरको नजिक slip पोजिसनमा फिल्डर राखिन्छ।"
-  },
-  {
-    id: "sp-148",
-    question: "क्रिकेटमा 'Reverse sweep' वा 'Switch hit' केसँग जोडिन्छ?",
-    options: ["आधुनिक ब्याटिङ स्ट्रोक/शट विविधता", "बलिङ एक्शन", "पिच मर्मत", "स्कोरबोर्ड"],
-    answerIndex: 0,
-    explanation: "यी ब्याटरले क्षेत्ररक्षकको स्थिति छक्याउन प्रयोग गर्ने विशेष ब्याटिङ शट हुन्।"
-  },
-  {
-    id: "sp-149",
-    question: "नेपाल महिला राष्ट्रिय क्रिकेट टोलीले २०२६ मा कीर्तिपुरमा भएको ICC Women's World Twenty20 Qualifier मा जिम्बाब्वेलाई कसरी हरायो?",
-    options: ["६ विकेटले (१२९/६ को लक्ष्य १९.३ ओभरमा १३३/४ बनाउँदै)", "१०० रनले", "१ रनले", "सुपर ओभरमा"],
-    answerIndex: 0,
-    explanation: "२४ जनवरी २०२६ मा नेपाल महिला टोलीले जिम्बाब्वेलाई ६ विकेटले पराजित गर्यो।"
-  },
-  {
-    id: "sp-150",
-    question: "नेपाल महिला क्रिकेट टोलीले २०२६ को ICC Women's T20I Challenge Trophy (किगाली, रुवान्डा) मा रुवान्डालाई कसरी हरायो?",
-    options: ["३८ रनले (नेपाल १०३/७, रुवान्डा ६५)", "१ विकेटले", "२०० रनले", "ड्रमा"],
-    answerIndex: 0,
-    explanation: "२८ अप्रिल २०२६ मा रुवान्डाविरुद्ध नेपाल महिला टोलीले ३८ रनको जित हात पार्यो।"
-  },
-
-  // --- GENERAL SPORTS (sp-151 to sp-200) ---
-  {
-    id: "sp-151",
-    question: "फुटबल (Association football) मा एक सामान्य खेल अवधि (अतिरिक्त समयबाहेक) कति मिनेटको हुन्छ?",
-    options: ["९० मिनेट (४५–४५ मिनेटका दुई हाफ)", "६० मिनेट", "८० मिनेट", "१२० मिनेट"],
-    answerIndex: 0,
-    explanation: "फुटबलको नियमित खेल समय ४५–४५ मिनेटका दुई हाफ गरी कुल ९० मिनेट हुन्छ।"
-  },
-  {
-    id: "sp-152",
-    question: "फुटबलमा 'Offside' नियमको मुख्य उद्देश्य के हो?",
-    options: ["आक्रमणकारी खेलाडीलाई विपक्षीको अन्तिम रक्षापंक्ति र गोलको पछाडि अनावश्यक रूपमा उभिएर लामो बल लिनबाट रोक्न", "कर्नर किक रोक्न", "थ्रो-इन लम्ब्याउन", "रेफ्रीको सिठी बचाउन"],
-    answerIndex: 0,
-    explanation: "Offside नियमले खेलको प्रवाह र स्थानिक सन्तुलन कायम राख्न मद्दत गर्छ।"
-  },
-  {
-    id: "sp-153",
-    question: "फुटबलमा 'Hat-trick' भन्नाले के बुझिन्छ?",
-    options: ["एकै खेलमा एकै खेलाडीले तीन गोल गर्नु", "तीन पहेँलो कार्ड पाउनु", "तीन पेनाल्टी मिस गर्नु", "तीन डिफेन्डर बदल्नु"],
-    answerIndex: 0,
-    explanation: "एकै म्याचमा एउटै खेलाडीले तीन गोल गरे hat-trick भनिन्छ।"
-  },
-  {
-    id: "sp-154",
-    question: "ओलम्पिक खेलकुदका पाँच चक्र (Olympic rings) ले केको प्रतीक बोक्छन्?",
-    options: ["विश्वका महादेशहरूको एकता र ओलम्पिक आन्दोलनको विश्वव्यापी भावना", "पाँच खेल मात्र", "पाँच देश मात्र", "पाँच धातु"],
-    answerIndex: 0,
-    explanation: "आपसमा जोडिएका पाँच रङका चक्रले ओलम्पिक आन्दोलनको विश्वव्यापीता र सहभागिता जनाउँछन्।"
-  },
-  {
-    id: "sp-155",
-    question: "आधुनिक ग्रीष्मकालीन ओलम्पिक खेलकुदको सुरुवात कुन सहरमा भएको थियो?",
-    options: ["एथेन्स (Athens, १८९६)", "पेरिस", "टोकियो", "लन्डन"],
-    answerIndex: 0,
-    explanation: "पहिलो आधुनिक ग्रीष्मकालीन ओलम्पिक सन् १८९६ मा ग्रीसको एथेन्समा आयोजना भएको थियो।"
-  },
-  {
-    id: "sp-156",
-    question: "बास्केटबल (FIBA/NBA मानक) मा कोर्टको रिङ/हुपको उचाइ जमीनबाट कति फिट हुन्छ?",
-    options: ["१० फिट (3.05 मिटर)", "८ फिट", "१२ फिट", "६ फिट"],
-    answerIndex: 0,
-    explanation: "बास्केटबलको रिङ जमीनबाट १० फिट (३.०५ मिटर) उचाइमा रहन्छ।"
-  },
-  {
-    id: "sp-157",
-    question: "बास्केटबलमा थ्री-पोइन्ट लाइनबाहिरबाट गरिएको सट सफल भए कति अंक दिइन्छ?",
-    options: ["३ अंक", "२ अंक", "१ अंक", "५ अंक"],
-    answerIndex: 0,
-    explanation: "थ्री-पोइन्ट रेखाबाहिरबाट गरिएको फील्ड गोलमा ३ अंक पाइन्छ।"
-  },
-  {
-    id: "sp-158",
-    question: "भलिबल (Volleyball) मा एक टोलीमा कोर्टभित्र सामान्यतः कति खेलाडी हुन्छन्?",
-    options: ["६ खेलाडी", "११ खेलाडी", "७ खेलाडी", "५ खेलाडी"],
-    answerIndex: 0,
-    explanation: "भलिबलमा एक पक्षबाट ६ जना खेलाडी कोर्टमा खेल्छन्।"
-  },
-  {
-    id: "sp-159",
-    question: "भलिबलमा रक्षात्मक विशेषज्ञ (defensive specialist) खेलाडीलाई के भनिन्छ?",
-    options: ["Libero (लिबेरो)", "Striker", "Goalkeeper", "Pitcher"],
-    answerIndex: 0,
-    explanation: "Libero विशेष जर्सीमा कोर्टको पछाडिको भागमा रक्षा र पास सुधारका लागि खेल्ने खेलाडी हो।"
-  },
-  {
-    id: "sp-160",
-    question: "टेनिसमा 'Grand Slam' भन्नाले कुन चार प्रमुख प्रतियोगितालाई बुझिन्छ?",
-    options: ["Australian Open, French Open, Wimbledon र US Open", "चार ओलम्पिक मात्र", "चार डेभिस कप", "चार एसिज"],
-    answerIndex: 0,
-    explanation: "टेनिसका चार Grand Slam प्रतियोगिता Australian Open, French Open, Wimbledon र US Open हुन्।"
-  },
-  {
-    id: "sp-161",
-    question: "टेनिसमा 'Love' शब्दले कस्तो स्कोर जनाउँछ?",
-    options: ["शून्य (0)", "१५", "३०", "४०"],
-    answerIndex: 0,
-    explanation: "टेनिस स्कोरिंगमा शून्य अंकलाई 'love' भनिन्छ।"
-  },
-  {
-    id: "sp-162",
-    question: "ब्याडमिन्टनमा 'Shuttlecock' मा सामान्यतः कति प्वाँख (feathers) प्रयोग गरिन्छ (परम्परागत/मानक feather shuttle)?",
-    options: ["१६ प्वाँख", "४ प्वाँख", "५० प्वाँख", "२ प्वाँख"],
-    answerIndex: 0,
-    explanation: "मानक feather shuttlecock मा सामान्यतः १६ प्वाँख कर्क आधारमा जडान गरिएका हुन्छन्।"
-  },
-  {
-    id: "sp-163",
-    question: "टेबल टेनिसमा खेलको मानक सेट सामान्यतः कति अंकमा पुग्दा सकिन्छ (२ अंकको अग्रता चाहिने नियमसहित)?",
-    options: ["११ अंक", "२१ अंक", "७ अंक", "५ अंक"],
-    answerIndex: 0,
-    explanation: "आधुनिक टेबल टेनिस नियमअनुसार सामान्यतः ११ अंकमा सेट सकिन्छ (१०-१० भए २ अंकको फरक चाहिन्छ)।"
-  },
-  {
-    id: "sp-164",
-    question: "एथलेटिक्समा 'Marathon' दौडको मानक दूरी कति हुन्छ?",
-    options: ["४२.१९५ किलोमिटर (२६ माइल ३८५ यार्ड)", "१० किलोमिटर", "५ किलोमिटर", "१०० किलोमिटर"],
-    answerIndex: 0,
-    explanation: "ओलम्पिक तथा विश्व एथलेटिक्सको मानक म्याराथन दूरी ४२.१९५ किमी छ।"
-  },
-  {
-    id: "sp-165",
-    question: "एथलेटिक्समा 'Decathlon' मा कतिवटा ट्र्याक र फिल्ड स्पर्धा समावेश हुन्छन्?",
-    options: ["१० स्पर्धा", "७ स्पर्धा", "५ स्पर्धा", "३ स्पर्धा"],
-    answerIndex: 0,
-    explanation: "Decathlon मा दुई दिनमा १० वटा एथलेटिक्स स्पर्धा समावेश हुन्छन् (महिलाको heptathlon मा ७ हुन्छन्)।"
-  },
-  {
-    id: "sp-166",
-    question: "आइस हकी (Ice hockey) मा एक टोलीमा गोलटेन्डरसहित कोर्ट/रिङ्कमा सामान्यतः कति खेलाडी हुन्छन्?",
-    options: ["६ खेलाडी", "११ खेलाडी", "९ खेलाडी", "४ खेलाडी"],
-    answerIndex: 0,
-    explanation: "आइस हकीमा गोलकिपरसहित ६ खेलाडी एकै समयमा आइसमा हुन्छन्।"
-  },
-  {
-    id: "sp-167",
-    question: "बेसबल (Baseball) मा एक इनिङ्समा प्रति टोली कति आउट भएपछि पालो फेरिन्छ?",
-    options: ["३ आउट", "१० आउट", "१ आउट", "६ आउट"],
-    answerIndex: 0,
-    explanation: "बेसबलमा डिफेन्डिङ टोलीले ३ आउट लिएपछि अर्को टोली ब्याटिङमा आउँछ।"
-  },
-  {
-    id: "sp-168",
-    question: "गल्फ (Golf) खेलमा 'Par' भन्नाले के बुझिन्छ?",
-    options: ["दक्ष खेलाडीले कुनै होल वा कोर्स पूरा गर्न अपेक्षित मानक स्ट्रोक संख्या", "सबैभन्दा लामो ड्राइभ", "बल हराउने नियम", "गल्फ क्लबको प्रकार"],
-    answerIndex: 0,
-    explanation: "Par ले होल वा पूरै कोर्सको कठिनाइअनुसार तय गरिएको मानक स्ट्रोक संख्या जनाउँछ।"
-  },
-  {
-    id: "sp-169",
-    question: "बक्सिङमा रिङको एक राउन्ड सामान्यतः कति मिनेटको हुन्छ (व्यावसायिक पुरुष राउन्डको सामान्य मानक)?",
-    options: ["३ मिनेट", "१० मिनेट", "१५ मिनेट", "३० सेकेन्ड"],
-    answerIndex: 0,
-    explanation: "व्यावसायिक बक्सिङमा सामान्यतः प्रति राउन्ड ३ मिनेट र राउन्डबीच १ मिनेट विश्राम हुन्छ।"
-  },
-  {
-    id: "sp-170",
-    question: "जुडो (Judo) र कराते (Karate) मा 'Ippon' शब्द केसँग जोडिन्छ?",
-    options: ["उच्च/निर्णायक अंक वा पूर्ण प्राविधिक सफलता", "रेफ्रीको सिठी", "म्याटको रङ", "वजन तौलने मेसिन"],
-    answerIndex: 0,
-    explanation: "जुडोमा पूर्ण प्रभावकारी प्रहार/नियन्त्रणबाट मिल्ने उच्चतम अङ्कलाई ippon भनिन्छ।"
-  },
-  {
-    id: "sp-171",
-    question: "चेस (Chess) मा 'Checkmate' हुँदा खेलको अवस्था के हुन्छ?",
-    options: ["राजा खतरा (check) मा छ र बचाउन वा भाग्न कुनै वैध चाल बाँकी छैन", "प्यादा अन्तिम लाइनमा पुग्यो", "घडी सकियो", "मोहोरा बराबर भए"],
-    answerIndex: 0,
-    explanation: "Checkmate मा राजामाथि आक्रमण भइरहेको हुन्छ र कुनै चालले पनि खतरा टार्न नसकिने भएकाले खेल समाप्त हुन्छ।"
-  },
-  {
-    id: "sp-172",
-    question: "चेस (Chess) मा 'Stalemate' हुँदा सामान्यतः नतिजा के हुन्छ?",
-    options: ["खेल बराबरी (draw)", "सेतोको जित", "कालोको जित", "अतिरिक्त समय"],
-    answerIndex: 0,
-    explanation: "बचाउ गर्ने खेलाडी check मा नभए पनि कुनै वैध चाल नहुँदा stalemate भई खेल सामान्यतः draw हुन्छ।"
-  },
-  {
-    id: "sp-173",
-    question: "पौडी (Swimming) मा 'Freestyle' स्पर्धामा पौडीबाजले के गर्न सक्छ?",
-    options: ["आफूलाई छिटो लाग्ने जुनसुकै शैली अपनाउन सक्छ (सामान्यतः front crawl प्रयोग हुन्छ)", "खुट्टा नचलाई तैरिने मात्र", "पानीमुनि मात्र बस्ने", "डाइभिङ बोर्ड नचढ्ने"],
-    answerIndex: 0,
-    explanation: "Freestyle मा नियमअनुसार कुनै पनि शैली प्रयोग गर्न सकिन्छ, र गति बढी हुने भएकाले front crawl अपनाइन्छ।"
-  },
-  {
-    id: "sp-174",
-    question: "आर्चरी (Archery) मा धनुषबाट बाण छोड्ने कला र खेलमा लक्ष्य बोर्डको केन्द्रलाई के भनिन्छ?",
-    options: ["Bullseye / Gold", "Pitch", "Goalpost", "Tee"],
-    answerIndex: 0,
-    explanation: "Archery target को सबैभन्दा भित्री/केन्द्रीय वृत्तलाई bullseye / gold भनिन्छ।"
-  },
-  {
-    id: "sp-175",
-    question: "साइकलिङमा 'Peloton' भन्नाले के बुझिन्छ?",
-    options: ["रोड साइकलिङ दौडमा हावाको प्रतिरोध घटाउन सँगै समूहमा गुड्ने राइडरहरूको मुख्य झुन्ड", "साइकलको ब्रेक", "हेलमेटको फित्ता", "पहाडी बाटो"],
-    answerIndex: 0,
-    explanation: "Peloton मा सँगै गुड्दा अगाडिका राइडरले हावा छेक्ने भएकाले पछाडिका राइडरको ऊर्जा बचत हुन सक्छ।"
-  },
-  {
-    id: "sp-176",
-    question: "फर्मुला वन (Formula 1) मोटर रेसिङमा 'Pit stop' किन गरिन्छ?",
-    options: ["टायर बदल्न, प्राविधिक जाँच वा फ्रन्ट विङ/क्षति मर्मत गर्न", "पेट्रोल भर्न सधैँ (हाल F1 मा refuelling प्रतिबन्धित छ)", "अम्पायर फेर्न", "रेस रोक्न"],
-    answerIndex: 0,
-    explanation: "Formula 1 मा टायर कम्पाउन्ड/घिसाइ व्यवस्थापन र द्रुत मर्मतका लागि pit lane मा pit stop गरिन्छ।"
-  },
-  {
-    id: "sp-177",
-    question: "कबड्डी (Kabaddi) मा 'Raid' गर्दा खेलाडीले निरन्तर के उच्चारण गर्नुपर्छ?",
-    options: ["'कबड्डी-कबड्डी' (एकै सासमा)", "हुर्रे", "स्टप", "आउट"],
-    answerIndex: 0,
-    explanation: "रेडरले विपक्षी कोर्टमा छिरेपछि एकै सासमा 'कबड्डी' दोहोर्याउँदै विपक्षी छोई फर्कनुपर्ने नियम हुन्छ।"
-  },
-  {
-    id: "sp-178",
-    question: "नेपालको राष्ट्रिय खेल (National game) कुन हो?",
-    options: ["भलिबल (Volleyball)", "क्रिकेट", "फुटबल", "बास्केटबल"],
-    answerIndex: 0,
-    explanation: "नेपाल सरकारले भलिबललाई नेपालको राष्ट्रिय खेलका रूपमा घोषणा गरेको छ।"
-  },
-  {
-    id: "sp-179",
-    question: "दक्षिण एसियाली खेलकुद (South Asian Games — SAG) को सुरुवात कुन सहरबाट भएको थियो?",
-    options: ["काठमाडौँ (सन् १९८४)", "इस्लामाबाद", "ढाका", "कोलम्बो"],
-    answerIndex: 0,
-    explanation: "पहिलो South Asian Games सन् १९८४ मा नेपालको काठमाडौँमा आयोजना भएको थियो।"
-  },
-  {
-    id: "sp-180",
-    question: "एसियाली खेलकुद (Asian Games) कुन संस्थाको तत्वावधानमा आयोजना हुन्छ?",
-    options: ["Olympic Council of Asia (OCA)", "FIFA", "ICC", "FIDE"],
-    answerIndex: 0,
-    explanation: "Asian Games को सञ्चालन/सुपरिवेक्षण Olympic Council of Asia (OCA) सँग जोडिन्छ।"
-  },
-  {
-    id: "sp-181",
-    question: "फिफा विश्वकप (FIFA World Cup) सामान्यतः कति वर्षको अन्तरालमा आयोजना हुन्छ?",
-    options: ["प्रत्येक ४ वर्षमा", "प्रत्येक वर्ष", "प्रत्येक २ वर्षमा", "प्रत्येक १० वर्षमा"],
-    answerIndex: 0,
-    explanation: "FIFA World Cup सामान्यतः चार वर्षको चक्रमा आयोजना हुन्छ।"
-  },
-  {
-    id: "sp-182",
-    question: "रग्बी युनियन (Rugby Union) मा गोलपोस्टबीचबाट बल किक गर्दा 'Try' पछि मिल्ने अतिरिक्त किकलाई के भनिन्छ?",
-    options: ["Conversion kick", "Corner", "Free hit", "Penalty stroke"],
-    answerIndex: 0,
-    explanation: "Try स्कोर गरेपछि गोलपोस्टको क्रसबारमाथि र खम्बाबीचबाट किक गरी अतिरिक्त अंक लिने प्रयासलाई conversion भनिन्छ।"
-  },
-  {
-    id: "sp-183",
-    question: "फिल्ड हकी (Field hockey) मा पेनाल्टी कर्नर (Penalty corner) कहिले दिइन्छ?",
-    options: ["रक्षात्मक टोलीले आफ्नो सर्कलभित्र गल्ती गरेमा वा नियतवश/असुरक्षित रूपमा बल बाहिर पठाएमा", "गोल भएपछि", "खेल सुरु हुँदा", "बल मैदानबाहिर जाँदा"],
-    answerIndex: 0,
-    explanation: "Shooting circle भित्रको नियम उल्लङ्घन वा रक्षात्मक कमजोरीमा आक्रमणकारी टोलीले penalty corner पाउँछ।"
-  },
-  {
-    id: "sp-184",
-    question: "खेलकुद विज्ञानमा 'VO₂ max' केको माप हो?",
-    options: ["तीव्र व्यायामका क्रममा शरीरले अधिकतम कति अक्सिजन लिन र उपयोग गर्न सक्छ भन्ने क्षमता", "रक्तचाप", "उचाइ", "शरीरको तौल"],
-    answerIndex: 0,
-    explanation: "VO₂ max सहनशीलता (cardiorespiratory endurance) को महत्त्वपूर्ण सूचक मानिन्छ।"
-  },
-  {
-    id: "sp-185",
-    question: "खेलकुदमा 'Periodization' भन्नाले के बुझिन्छ?",
-    options: ["प्रतियोगिताको तालिकाअनुसार प्रशिक्षणको भार, तीव्रता र आरामलाई चरणबद्ध रूपमा व्यवस्थित गर्नु", "खेलाडीको जर्सी फेर्नु", "रेफ्री छान्नु", "रंगशाला रङ्याउनु"],
-    answerIndex: 0,
-    explanation: "Periodization ले चोटपटक जोखिम घटाउँदै मुख्य प्रतियोगितामा उच्च प्रदर्शन (peak) पुर्याउन मद्दत गर्छ।"
-  },
-  {
-    id: "sp-186",
-    question: "डोपिंग विरोधी नियम (Anti-doping) र निष्पक्ष खेल (Fair play) मा कुन अन्तर्राष्ट्रिय एजेन्सी चिनिन्छ?",
-    options: ["WADA (World Anti-Doping Agency)", "WHO", "UNESCO", "WTO"],
-    answerIndex: 0,
-    explanation: "WADA ले विश्वव्यापी खेलकुदमा anti-doping मापदण्ड, अनुसन्धान र समन्वयमा प्रमुख भूमिका खेल्छ।"
-  },
-  {
-    id: "sp-187",
-    question: "पारा-ओलम्पिक (Paralympic Games) को मुख्य उद्देश्य के हो?",
-    options: ["शारीरिक, दृष्टि वा बौद्धिक अपाङ्गता भएका खेलाडीहरूलाई उच्चस्तरीय प्रतिस्पर्धाको मञ्च दिन", "केवल प्रदर्शनी खेल मात्र", "प्रशिक्षक तालिम मात्र", "रंगशाला निर्माण मात्र"],
-    answerIndex: 0,
-    explanation: "Paralympic Games अपाङ्गता भएका खेलाडीहरूको समावेशी र उच्चस्तरीय अन्तर्राष्ट्रिय खेल महोत्सव हो।"
-  },
-  {
-    id: "sp-188",
-    question: "निशानेबाजी (Shooting) मा 'Air rifle' वा 'Air pistol' सामान्यतः कुन दूरीमा खेलिन्छ?",
-    options: ["१० मिटर", "१०० मिटर", "१ किलोमिटर", "१ मिटर"],
-    answerIndex: 0,
-    explanation: "ओलम्पिक तथा ISSF air rifle र air pistol स्पर्धाको मानक दूरी १० मिटर हुन्छ।"
-  },
-  {
-    id: "sp-189",
-    question: "फुटबलमा 'VAR' (Video Assistant Referee) को मुख्य काम के हो?",
-    options: ["गोल, पेनाल्टी, रातो कार्ड र गलत पहिचान जस्ता स्पष्ट निर्णयहरूमा भिडियो सहायता दिने", "खेलाडी छान्ने", "समय थप्ने मात्र", "टिकट बेच्ने"],
-    answerIndex: 0,
-    explanation: "VAR ले मैदानको रेफ्रीलाई स्पष्ट तथा प्रत्यक्ष त्रुटि (clear and obvious error) वा गम्भीर घटना समीक्षा गर्न मद्दत गर्छ।"
-  },
-  {
-    id: "sp-190",
-    question: "फुटबलमा 'Yellow card' र 'Red card' के जनाउँछन्?",
-    options: ["Yellow ले चेतावनी/सावधानी; Red ले मैदानबाट निष्कासन (sending off)", "दुवै गोल जनाउँछन्", "Red ले अतिरिक्त समय", "Yellow ले प्रतिस्थापन"],
-    answerIndex: 0,
-    explanation: "अनुशासन उल्लङ्घनमा रेफ्रीले yellow card (चेतावनी) र गम्भीर वा दोस्रो yellow card मा red card देखाउँछन्।"
-  },
-  {
-    id: "sp-191",
-    question: "स्क्वास (Squash) र ब्याडमिन्टनमा कुन खेल बन्द कोठाका चार भित्ता प्रयोग गरी खेलिन्छ?",
-    options: ["स्क्वास (Squash)", "ब्याडमिन्टन", "क्रिकेट", "गल्फ"],
-    answerIndex: 0,
-    explanation: "Squash चार भित्ता भएको कोर्टमा र्‍याकेट र रबर बल प्रयोग गरी खेलिन्छ।"
-  },
-  {
-    id: "sp-192",
-    question: "रोइङ (Rowing) र क्यानोइङ/कायाकिङ (Canoeing/Kayaking) बीचको एक सामान्य भिन्नता के हो?",
-    options: ["Rowing मा नाउको किनारामा पिवट गरिएको oar बाट पछाडि फर्केर तानिन्छ; Paddle मा सिधै paddle प्रयोग हुन्छ", "दुवै एउटै हुन्", "Rowing हिउँमा हुन्छ", "Paddle आकाशमा हुन्छ"],
-    answerIndex: 0,
-    explanation: "Rowing मा oars नाउमा जडित हुन्छन् भने canoe/kayak मा हातले paddle चलाइन्छ।"
-  },
-  {
-    id: "sp-193",
-    question: "उच्च उचाइ (high altitude) मा तालिम गर्दा सुरुमा शरीरमा के अनुकूलन प्रतिक्रिया देखिन सक्छ?",
-    options: ["अक्सिजनको कम आंशिक चापका कारण श्वासप्रश्वास/मुटुको दर बढ्ने र समयसँगै रातो रक्तकोष/अक्सिजन ढुवानी क्षमता अनुकूलन हुने", "अक्सिजन बढ्ने", "गुरुत्वाकर्षण हराउने", "मांसपेशी हराउने"],
-    answerIndex: 0,
-    explanation: "High-altitude acclimatization मा शरीरले कम oxygen availability सँग तालमेल मिलाउने शारीरिक प्रक्रिया देखाउँछ।"
-  },
-  {
-    id: "sp-194",
-    question: "जिम्न्यास्टिक (Gymnastics) मा 'Pommel horse', 'Parallel bars' र 'Rings' कुन वर्गसँग बढी जोडिन्छन्?",
-    options: ["पुरुष कलात्मक जिम्न्यास्टिक (Men's Artistic Gymnastics)", "पौडी", "टेनिस", "हकी"],
-    answerIndex: 0,
-    explanation: "Pommel horse, still rings र parallel bars पुरुष artistic gymnastics का चिनिने उपकरण हुन्।"
-  },
-  {
-    id: "sp-195",
-    question: "फेन्सिङ (Fencing) मा प्रयोग हुने तीन प्रमुख हतियार कुन हुन्?",
-    options: ["Foil, Épée र Sabre", "Bat, Ball र Stump", "Cue, Chalk र Rack", "Shuttle, Net र Racket"],
-    answerIndex: 0,
-    explanation: "आधुनिक प्रतिस्पर्धी fencing मा foil, épée र sabre तीन हतियार प्रयोग हुन्छन्।"
-  },
-  {
-    id: "sp-196",
-    question: "ट्रायथलन (Triathlon) मा सामान्यतः कुन तीन खेल लगातार गरिन्छन्?",
-    options: ["पौडी (Swimming), साइकलिङ (Cycling) र दौड (Running)", "क्रिकेट, फुटबल र टेनिस", "चेस, बक्सिङ र गल्फ", "भलिबल, बास्केटबल र हकी"],
-    answerIndex: 0,
-    explanation: "Triathlon मा खेलाडीले क्रमशः पौडी, साइकलिङ र दौड पूरा गर्छन्।"
-  },
-  {
-    id: "sp-197",
-    question: "फुटबलमा 'Clean sheet' भन्नाले के बुझिन्छ?",
-    options: ["पूरा खेलमा विपक्षी टोलीलाई कुनै गोल गर्न नदिनु", "तीन गोल गर्नु", "रेफ्रीले कार्ड नदिनु", "वर्षा नहुनु"],
-    answerIndex: 0,
-    explanation: "गोलकिपर र रक्षापंक्तिले खेलभरि विपक्षीलाई शून्य गोलमा रोक्दा clean sheet मानिन्छ।"
-  },
-  {
-    id: "sp-198",
-    question: "क्रिकेटमा 'Powerplay' र 'Death overs' बीच के भिन्नता छ?",
-    options: ["Powerplay इनिङ्सको सुरु/निर्धारित खण्ड हो; Death overs इनिङ्सको अन्तिम ओभरहरू हुन्", "दुवै एउटै हुन्", "Death overs केवल टेस्टमा हुन्छ", "Powerplay बलिङ मात्र हो"],
-    answerIndex: 0,
-    explanation: "Death overs मा ब्याटरले छिटो रन बनाउन खोज्छन् र बलरले yorker/slow बल/फिल्डिङ रणनीति प्रयोग गर्छन्।"
-  },
-  {
-    id: "sp-199",
-    question: "खेलकुदमा 'Warm-up' र 'Cool-down' किन महत्त्वपूर्ण मानिन्छन्?",
-    options: ["मांसपेशी/हृदय-श्वास प्रणालीलाई बिस्तारै तयार पार्न, चोट जोखिम घटाउन र पुनःप्राप्ति (recovery) सहज बनाउन", "खेल लम्ब्याउन मात्र", "स्कोर बढाउन मात्र", "नियम बदल्न"],
-    answerIndex: 0,
-    explanation: "Warm-up ले गतिशीलता र रक्तसञ्चार बढाउँछ भने cool-down ले अभ्यासपछि बिस्तारै सामान्य अवस्थामा फर्काउन मद्दत गर्छ।"
-  },
-  {
-    id: "sp-200",
-    question: "खेलकुदमा 'Sportsmanship' (खेलाडी भावना) को मूल सार के हो?",
-    options: ["नियमको सम्मान, विपक्षी र निर्णायकप्रतिको आदर, निष्पक्षता र हार-जित दुवैमा मर्यादा", "जसरी पनि नियम मिचेर जित्नु", "विपक्षीलाई अपमान गर्नु", "खेल छाड्नु"],
-    answerIndex: 0,
-    explanation: "Sportsmanship ले प्रतिस्पर्धात्मक भावनासँगै निष्पक्षता, अनुशासन र सम्मानलाई प्राथमिकता दिन्छ।"
+    "answerIndex": 0,
+    "explanation: "Los Angeles २०२८ ग्रीष्मकालीन ओलम्पिक र French Alps २०३० शीतकालीन ओलम्पिकको आयोजकका रूपमा तय छन्।"
+  },
+  {
+    "id": "sp-101",
+    "question": "क्रिकेटमा 'LBW' (Leg Before Wicket) मा ब्याटर आउट हुन कुन सर्त महत्वपूर्ण मानिन्छ?",
+    "options": [
+      "बल बाउन्ड्री बाहिर जानु",
+      "बल पिच भई स्टम्प लाइनमा लाग्नु र ब्याट वा प्याडको स्थिति",
+      "विकेटकिपरले स्टम्पिङ गर्नु",
+      "रन आउट हुनु"
+    ],
+    "answerIndex": 1,
+    "explanation: "LBW मा बल पिचिङ, impact र hitting the wickets को नियमअनुसार बल स्टम्पमा लाग्ने अवस्था जाँचिन्छ।"
+  },
+  {
+    "id": "sp-102",
+    "question": "क्रिकेटको 'No-ball' मा ब्याटर कुन तरिकाले मात्र आउट हुन सक्छ?",
+    "options": [
+      "Bowled वा Caught",
+      "LBW वा Stumped",
+      "Run out, hit the ball twice वा obstructing the field",
+      "Hit wicket"
+    ],
+    "answerIndex": 2,
+    "explanation: "No-ball मा ब्याटर run out, hit the ball twice वा obstructing the field बाहेक सामान्यतः bowled, caught, LBW वा stumped हुँदैन।"
+  },
+  {
+    "id": "sp-103",
+    "question": "सीमित ओभरको क्रिकेटमा वर्षा वा अवरोधले लक्ष्य समायोजन गर्न कुन विधि प्रयोग गरिन्छ?",
+    "options": [
+      "Offside नियम",
+      "Follow-on नियम",
+      "Tie-breaker पेनाल्टी",
+      "DLS (Duckworth-Lewis-Stern) विधि"
+    ],
+    "answerIndex": 3,
+    "explanation: "DLS method ले बाँकी ओभर र बाँकी विकेट (resources) का आधारमा संशोधित लक्ष्य निर्धारण गर्छ।"
+  },
+  {
+    "id": "sp-104",
+    "question": "T२० अन्तर्राष्ट्रिय (T२०I) क्रिकेटमा 'Powerplay' सामान्यतः कुन ओभरहरूमा हुन्छ?",
+    "options": [
+      "ओभर १ देखि ६ सम्म",
+      "ओभर ७ देखि १५ सम्म",
+      "ओभर १६ देखि २० सम्म",
+      "ओभर १० देखि २० सम्म"
+    ],
+    "answerIndex": 0,
+    "explanation: "T२०I मा सुरुका ६ ओभर powerplay हुन्छन्, जसमा ३०-यार्ड सर्कलबाहिर बढीमा २ फिल्डर राख्न पाइन्छ।"
+  },
+  {
+    "id": "sp-105",
+    "question": "ODI क्रिकेटमा सुरुको पहिलो 'Powerplay' (ओभर १–१०) मा ३०-यार्ड सर्कलबाहिर कति फिल्डर राख्न पाइन्छ?",
+    "options": [
+      "बढीमा ५ फिल्डर",
+      "बढीमा २ फिल्डर",
+      "बढीमा ९ फिल्डर",
+      "कुनै फिल्डर बाहिर हुँदैन"
+    ],
+    "answerIndex": 1,
+    "explanation: "ODI को ओभर १–१० मा ३०-यार्ड सर्कलबाहिर अधिकतम २ फिल्डर मात्र रहन सक्छन्।"
+  },
+  {
+    "id": "sp-106",
+    "question": "क्रिकेटमा 'Super Over' कहिले खेलाइन्छ?",
+    "options": [
+      "वर्षा सुरु हुँदा",
+      "पावरप्ले सकिँदा",
+      "निर्धारित खेल बराबरी (tie) भए विजेता छान्न",
+      "इनिङ्स घोषणा गर्दा"
+    ],
+    "answerIndex": 2,
+    "explanation: "खेल tied भए ICC playing conditions अनुसार विजेता तय गर्न super over खेलाइन्छ।"
+  },
+  {
+    "id": "sp-107",
+    "question": "टेस्ट क्रिकेटमा 'Follow-on' कहिले लागू गर्न सकिन्छ?",
+    "options": [
+      "खेल पहिलो दिनमै सकिँदा",
+      "टीम अलआउट नभएमा",
+      "T२० मा मात्र",
+      "पहिलो ब्याटिङ गर्ने टोलीको अग्रता निश्चित रनभन्दा बढी भएमा"
+    ],
+    "answerIndex": 3,
+    "explanation: "टेस्ट क्रिकेटमा पहिलो ब्याटिङ गर्ने टोलीले विपक्षीको स्कोरभन्दा ठुलो अग्रता लिएमा विपक्षीलाई तुरुन्तै दोस्रो इनिङ्स ब्याटिङ गराउन सकिन्छ।"
+  },
+  {
+    "id": "sp-108",
+    "question": "क्रिकेट पिचको स्टम्पहरूबीचको मानक दूरी (क्रीज-देखि-क्रीज) कति यार्ड (yards) हुन्छ?",
+    "options": [
+      "२२ यार्ड (22 yards)",
+      "१८ यार्ड",
+      "३० यार्ड",
+      "५० यार्ड"
+    ],
+    "answerIndex": 0,
+    "explanation: "क्रिकेट पिचको लम्बाइ २२ यार्ड (करिब २०.१२ मिटर) हुन्छ।"
+  },
+  {
+    "id": "sp-109",
+    "question": "क्रिकेटमा 'Hat-trick' भन्नाले के बुझिन्छ?",
+    "options": [
+      "तीन चौका हान्नु",
+      "एकै बलरले लगातार तीन बलमा तीन विकेट लिनु",
+      "तीन ओभर मेडन फाल्नु",
+      "तीन सय रन बनाउनु"
+    ],
+    "answerIndex": 1,
+    "explanation: "लगातार तीन डेलिभरीमा तीन विकेट लिँदा hat-trick मानिन्छ (कहिलेकाहीँ दुई इनिङ्स वा ओभरमा फैलिए पनि लगातार बलमा हुनुपर्छ)।"
+  },
+  {
+    "id": "sp-110",
+    "question": "क्रिकेटमा 'Maiden over' भनेको कस्तो ओभर हो?",
+    "options": [
+      "सात बलको ओभर",
+      "दस रन गएको ओभर",
+      "ब्याटरले बलबाट कुनै रन नबनाएको छ बलको वैध ओभर",
+      "अन्तिम ओभर"
+    ],
+    "answerIndex": 2,
+    "explanation: "छवटा वैध बलमा ब्याटरको खातामा रन नआएको ओभरलाई maiden over भनिन्छ।"
+  },
+  {
+    "id": "sp-111",
+    "question": "क्रिकेटमा 'Googly' कुन बलिङ शैलीसँग सम्बन्धित छ?",
+    "options": [
+      "फास्ट बाउन्सर",
+      "लेग-स्पिनरले औँला वा नाडी घुमाई अफ-साइडतर्फ घुमाउने बल",
+      "योर्कर",
+      "स्लो अफ-कटर"
+    ],
+    "answerIndex": 1,
+    "explanation: "Leg-spinner ले leg-break को एक्शनमा बललाई off-side वा दायाँ हाते ब्याटरको भित्रतिर घुमाउने डेलिभरी googly (wrong 'un) हो।"
+  },
+  {
+    "id": "sp-112",
+    "question": "क्रिकेटमा 'Yorker' बल सामान्यतः कहाँ पिच गरिन्छ?",
+    "options": [
+      "ब्याटरको टाउकोमाथि",
+      "स्लिप फिल्डरतर्फ",
+      "ब्याटरको खुट्टा वा पपिङ क्रीज नजिकै",
+      "क्रीजबाहिर"
+    ],
+    "answerIndex": 2,
+    "explanation: "Yorker बल ब्याटरको क्रीज वा खुट्टाको नजिकै पिच भई ब्याट तल ल्याउन गाह्रो बनाउँछ।"
+  },
+  {
+    "id": "sp-113",
+    "question": "क्रिकेटमा 'Bouncer' बलको मुख्य विशेषता के हो?",
+    "options": [
+      "नगुम्ने सिधा बल",
+      "धेरै बिस्तारो बल",
+      "वाइड बल सधैँ",
+      "छोटो लेन्थमा पिच भई ब्याटरको काँध, छाती वा टाउको उचाइतिर उछालिने बल"
+    ],
+    "answerIndex": 3,
+    "explanation: "Short-pitched delivery उच्च उछालसहित ब्याटरको माथिल्लो शरीरतर्फ आउँदा bouncer भनिन्छ।"
+  },
+  {
+    "id": "sp-114",
+    "question": "क्रिकेटमा 'Silly point' वा 'Gully' केसँग सम्बन्धित छन्?",
+    "options": [
+      "फिल्डिङ पोजिसन",
+      "ब्याटको भाग",
+      "अम्पायरको सिग्नल",
+      "पिच रोलर"
+    ],
+    "answerIndex": 0,
+    "explanation: "Silly point र gully क्रिकेट मैदानका विशिष्ट फिल्डिङ क्षेत्र वा पोजिसन हुन्।"
+  },
+  {
+    "id": "sp-115",
+    "question": "क्रिकेटमा 'Extra' रनअन्तर्गत कुन पर्दैन?",
+    "options": [
+      "Wide",
+      "ब्याटबाट हानिएको चौका",
+      "No-ball",
+      "Bye वा Leg-bye"
+    ],
+    "answerIndex": 1,
+    "explanation: "ब्याटबाट बनेको रन ब्याटरको खातामा जान्छ; wide, no-ball, bye र leg-bye extras हुन्।"
+  },
+  {
+    "id": "sp-116",
+    "question": "क्रिकेटमा 'Bye' रन कहिले दिइन्छ?",
+    "options": [
+      "बल प्याडमा छोएमा",
+      "बल नो-बल भएमा",
+      "बल ब्याट वा शरीरमा नछोई क्रीज पार गर्दा ब्याटरले रन लिएमा",
+      "बल हेलमेटमा लागेमा"
+    ],
+    "answerIndex": 2,
+    "explanation: "बल ब्याटरको bat वा body मा नछोई गएको अवस्थामा दौडेर लिइएको रन bye मानिन्छ।"
+  },
+  {
+    "id": "sp-117",
+    "question": "क्रिकेटमा 'Leg-bye' कहिले दिइन्छ?",
+    "options": [
+      "बल स्टम्पमा लागेमा",
+      "बल वाइड भएमा",
+      "बल क्याच भएमा",
+      "बल ब्याटमा नछोई ब्याटरको शरीर वा प्याडमा छोई रन लिएमा (LBW नभएको अवस्थामा)"
+    ],
+    "answerIndex": 3,
+    "explanation: "बल ब्याटमा नछोई शरीर वा प्याडमा लागेर रन लिँदा (र LBW आउट नहुँदा) leg-bye रन गनिन्छ।"
+  },
+  {
+    "id": "sp-118",
+    "question": "क्रिकेटमा 'DRS' (Decision Review System) मा कुन प्रविधि वा सहायता प्रयोग हुन्छ?",
+    "options": [
+      "Ball-tracking, UltraEdge वा snickometer र टिभी अम्पायर",
+      "GPS ट्र्याकर",
+      "लक्स मापन",
+      "थर्मल क्यामेरा"
+    ],
+    "answerIndex": 0,
+    "explanation: "DRS ले अम्पायरको निर्णय पुनरावलोकन गर्न ball tracking, edge detection र रिप्ले प्रयोग गर्छ।"
+  },
+  {
+    "id": "sp-119",
+    "question": "क्रिकेटमा 'Nightwatchman' को भूमिका के हो?",
+    "options": [
+      "राति बलिङ गर्ने बलर",
+      "दिनको अन्त्यतिर मुख्य ब्याटर जोगाउन माथिल्लो क्रममा पठाइने तल्लो क्रमको ब्याटर",
+      "अम्पायर",
+      "विकेटकिपर"
+    ],
+    "answerIndex": 1,
+    "explanation: "टेस्ट खेलमा दिनको अन्तिम केही ओभरमा मुख्य ब्याटर आउट नहोस् भनेर nightwatchman पठाइन्छ।"
+  },
+  {
+    "id": "sp-120",
+    "question": "क्रिकेटमा 'Strike rate' (ब्याटिङ) सामान्यतः कसरी गणना गरिन्छ?",
+    "options": [
+      "(विकेट ÷ रन) × १००",
+      "(ओभर ÷ रन) × १००",
+      "(बनाइएका रन ÷ सामना गरिएका बल) × १००",
+      "(रन ÷ इनिङ्स)"
+    ],
+    "answerIndex": 2,
+    "explanation: "Batting strike rate ले प्रति १०० बलमा औसत कति रन बनाइन्छ भन्ने देखाउँछ।"
+  },
+  {
+    "id": "sp-121",
+    "question": "क्रिकेटमा बलरको 'Economy rate' के जनाउँछ?",
+    "options": [
+      "प्रति बल विकेट",
+      "कुल चौका सङ्ख्या",
+      "स्ट्राइक गति",
+      "प्रति ओभर औसत दिइएको रन"
+    ],
+    "answerIndex": 3,
+    "explanation: "Economy rate = कुल दिइएको रन ÷ बलिङ गरिएका ओभर हुन्छ।"
+  },
+  {
+    "id": "sp-122",
+    "question": "नेपाल राष्ट्रिय पुरुष क्रिकेट टोलीको लोकप्रिय उपनाम के हो?",
+    "options": [
+      "The Rhinos",
+      "The Lions",
+      "The Eagles",
+      "The Tigers"
+    ],
+    "answerIndex": 0,
+    "explanation: "नेपालको राष्ट्रिय पुरुष क्रिकेट टोलीलाई लोकप्रिय रूपमा 'The Rhinos' भनिन्छ।"
+  },
+  {
+    "id": "sp-123",
+    "question": "नेपालले आफ्नो पहिलो एकदिवसीय अन्तर्राष्ट्रिय (ODI) खेल कहिले र कसविरुद्ध खेलेको थियो?",
+    "options": [
+      "१६ मार्च २०१४, हङकङविरुद्ध",
+      "१ अगस्ट २०१८, नेदरल्यान्ड्सविरुद्ध (एम्स्टेलभिन)",
+      "२००७ मा भारतविरुद्ध",
+      "२०२३ मा पाकिस्तानविरुद्ध"
+    ],
+    "answerIndex": 1,
+    "explanation: "नेपालले १ अगस्ट २०१८ मा नेदरल्यान्ड्सविरुद्ध एम्स्टेलभिनमा पहिलो आधिकारिक ODI खेलेको थियो।"
+  },
+  {
+    "id": "sp-124",
+    "question": "नेपालले आफ्नो पहिलो T२० अन्तर्राष्ट्रिय (T२०I) खेल कहिले खेलेको थियो?",
+    "options": [
+      "१ अगस्ट २०१८",
+      "२९ मे १९५३",
+      "१६ मार्च २०१४, हङकङविरुद्ध",
+      "२०१३ मा"
+    ],
+    "answerIndex": 2,
+    "explanation: "नेपालले १६ मार्च २०१४ मा चटगाउँमा हङकङविरुद्ध पहिलो T२०I खेल खेलेको थियो।"
+  },
+  {
+    "id": "sp-125",
+    "question": "नेपालले ICC Men's T२० World Cup मा पहिलो पटक कुन वर्ष सहभागिता जनायो?",
+    "options": [
+      "१९९९",
+      "२००३",
+      "२००७",
+      "२०१४"
+    ],
+    "answerIndex": 3,
+    "explanation: "नेपालले सन् २०१४ मा बङ्गलादेशमा भएको T२० World Cup बाट विश्वकपमा डेब्यु गरेको थियो।"
+  },
+  {
+    "id": "sp-126",
+    "question": "नेपालले ICC Men's T२० World Cup मा कुन-कुन संस्करण खेलेको अभिलेख छ?",
+    "options": [
+      "२०१४, २०२४ र २०२६",
+      "२०१४ मात्र",
+      "२०१९ र २०२३ मात्र",
+      "कुनै होइन"
+    ],
+    "answerIndex": 0,
+    "explanation: "नेपालले सन् २०१४, २०२४ र २०२६ को ICC Men's T२० World Cup मा सहभागिता जनाएको छ।"
+  },
+  {
+    "id": "sp-127",
+    "question": "नेपालले ICC Men's Cricket World Cup League २ (२०२४–२०२६) अन्तर्गत २०२६ मा कीर्तिपुरमा अमेरिकासँग कति रनले जित्यो?",
+    "options": [
+      "१ रनले",
+      "१२२ रनले (नेपाल ३१७/८, अमेरिका १९५)",
+      "१० विकेटले",
+      "सुपर ओभरमा"
+    ],
+    "answerIndex": 1,
+    "explanation: "२२ मे २०२६ मा त्रिवि क्रिकेट मैदान कीर्तिपुरमा नेपालले ३१७/८ बनाउँदै अमेरिकालाई १२२ रनले हरायो।"
+  },
+  {
+    "id": "sp-128",
+    "question": "२०२६ को ACC Men's Premier Cup फाइनलमा नेपालले UAE लाई कति रनले हराएर उपाधि जित्यो?",
+    "options": [
+      "५ रनले",
+      "१ विकेटले",
+      "४४ रनले (नेपाल ३१३/९, UAE २६९)",
+      "२ रनले"
+    ],
+    "answerIndex": 2,
+    "explanation: "१२ सेप्टेम्बर २०२६ को ACC Men's Premier Cup फाइनलमा नेपालले UAE लाई ४४ रनले हरायो।"
+  },
+  {
+    "id": "sp-129",
+    "question": "२०२६ को ACC Men's Premier Cup जितेसँगै नेपालले कुन प्रतियोगितामा स्थान सुरक्षित गर्‍यो?",
+    "options": [
+      "विश्व टेस्ट च्याम्पियनसिप फाइनल",
+      "फिफा विश्वकप",
+      "ओलम्पिक पौडी",
+      "२०२७ एसिया कप (२०२७ Asia Cup)"
+    ],
+    "answerIndex": 3,
+    "explanation: "२०२६ ACC Men's Premier Cup उपाधिसँगै नेपालले २०२७ को Asia Cup मा स्थान पक्का गर्‍यो।"
+  },
+  {
+    "id": "sp-130",
+    "question": "डिसेम्बर २०२६ को ICC CWC Qualifiers Playoff मा नेपालले कुवेतलाई कीर्तिपुरमा कति रनले हरायो?",
+    "options": [
+      "२१० रनले (नेपाल २७९/६, कुवेत ६९)",
+      "१ रनले",
+      "२ विकेटले",
+      "५ रनले"
+    ],
+    "answerIndex": 0,
+    "explanation: "२१ डिसेम्बर २०२६ मा कीर्तिपुरमा नेपालले २७९/६ बनाउँदै कुवेतलाई ६९ रनमा समेटेर २१० रनको जित निकाल्यो।"
+  },
+  {
+    "id": "sp-131",
+    "question": "मे २०२६ मा सिङ्गापुरमा भएको Men's T२०I Asian Games Qualifier समूह चरणमा नेपालले चीनलाई कति रनले हरायो?",
+    "options": [
+      "१० रनले",
+      "२२१ रनले (नेपाल ३१३/२, चीन ९२)",
+      "३ विकेटले",
+      "१ रनले"
+    ],
+    "answerIndex": 1,
+    "explanation: "३१ मे २०२६ मा नेपालले ३१३/२ को विशाल स्कोर बनाउँदै चीनलाई २२१ रनले पराजित गर्‍यो।"
+  },
+  {
+    "id": "sp-132",
+    "question": "सन् २०२५ मा शारजाहमा भएको तीन खेलको T२०I शृङ्खलामा नेपालले वेस्ट इन्डिजविरुद्ध कस्तो ऐतिहासिक उपलब्धि हासिल गर्‍यो?",
+    "options": [
+      "३-० ले हार",
+      "बराबरी",
+      "२-१ ले शृङ्खला जित (पहिलो Test-playing nation विरुद्ध द्विपक्षीय शृङ्खला जित)",
+      "पहिलो टेस्ट खेल"
+    ],
+    "answerIndex": 2,
+    "explanation: "सेप्टेम्बर २०२५ मा नेपालले वेस्ट इन्डिजविरुद्धको T२०I शृङ्खला २-१ ले जित्दै ऐतिहासिक सफलता पायो।"
+  },
+  {
+    "id": "sp-133",
+    "question": "नेपालले सन् २०२३ मा पहिलो पटक कुन महादेशीय प्रतियोगितामा खेलेको थियो?",
+    "options": [
+      "कोपा अमेरिका",
+      "युरो कप",
+      "विश्व टेस्ट च्याम्पियनसिप",
+      "एसिया कप (Asia Cup २०२३)"
+    ],
+    "answerIndex": 3,
+    "explanation: "नेपालले सन् २०२३ मा पहिलो पटक Asia Cup मा सहभागिता जनायो।"
+  },
+  {
+    "id": "sp-134",
+    "question": "नेपालको अन्तर्राष्ट्रिय क्रिकेट नियामक संस्था कुन हो?",
+    "options": [
+      "क्यान (Cricket Association of Nepal — CAN)",
+      "अखिल नेपाल फुटबल सङ्घ",
+      "नेपाल ओलम्पिक कमिटी मात्र",
+      "नेपाल भलिबल सङ्घ"
+    ],
+    "answerIndex": 0,
+    "explanation: "नेपालमा क्रिकेटको आधिकारिक नियामक संस्था Cricket Association of Nepal (CAN) हो।"
+  },
+  {
+    "id": "sp-135",
+    "question": "ICC मा नेपाल कस्तो प्रकारको सदस्य राष्ट्र हो?",
+    "options": [
+      "Full Member मात्र",
+      "Associate Member",
+      "Observer मात्र",
+      "सदस्य होइन"
+    ],
+    "answerIndex": 1,
+    "explanation: "नेपाल ICC को Associate Member राष्ट्र हो (सन् १९९६ मा आबद्ध भएको अभिलेख छ)।"
+  },
+  {
+    "id": "sp-136",
+    "question": "त्रिभुवन विश्वविद्यालय अन्तर्राष्ट्रिय क्रिकेट मैदान कहाँ अवस्थित छ?",
+    "options": [
+      "पोखरा",
+      "नेपालगन्ज",
+      "कीर्तिपुर (काठमाडौँ उपत्यका)",
+      "विराटनगर"
+    ],
+    "answerIndex": 2,
+    "explanation: "कीर्तिपुरस्थित TU क्रिकेट मैदान नेपालको प्रमुख अन्तर्राष्ट्रिय क्रिकेट रङ्गशालाहरूमध्ये एक हो।"
+  },
+  {
+    "id": "sp-137",
+    "question": "मूलपानी क्रिकेट मैदान कुन नगरपालिका वा क्षेत्रमा पर्छ?",
+    "options": [
+      "जनकपुर",
+      "बुटवल",
+      "धनगढी",
+      "गोकर्णेश्वर (काठमाडौँ)"
+    ],
+    "answerIndex": 3,
+    "explanation: "मूलपानी क्रिकेट मैदान काठमाडौँको गोकर्णेश्वर क्षेत्रमा अवस्थित छ।"
+  },
+  {
+    "id": "sp-138",
+    "question": "क्रिकेटमा 'Powerplay' अवधिमा ३०-यार्ड सर्कलभित्र कति फिल्डर रहन्छन्?",
+    "options": [
+      "सर्कलबाहिर कम फिल्डर हुने गरी क्षेत्र रक्षक प्रतिबन्ध लागू हुन्छ",
+      "कुनै फिल्डर हुँदैन",
+      "सबै फिल्डर बाहिर हुन्छन्",
+      "अम्पायरले बलिङ गर्छ"
+    ],
+    "answerIndex": 0,
+    "explanation: "Powerplay मा boundary वा ३०-यार्ड circle बाहिर राख्न सकिने फिल्डरको सङ्ख्या सीमित हुन्छ।"
+  },
+  {
+    "id": "sp-139",
+    "question": "क्रिकेटमा 'Wide' बल फाल्दा बलिङ टोलीलाई कस्तो असर पर्छ?",
+    "options": [
+      "विकेट आउने",
+      "१ अतिरिक्त रन र ओभरको वैध बलमा नगणना हुने (थप एक बल फाल्नुपर्ने)",
+      "इनिङ्स सकिने",
+      "६ रन थपिने"
+    ],
+    "answerIndex": 1,
+    "explanation: "Wide बलले extras रन दिन्छ र उक्त बल छ बलको कोटामा गनिँदैन।"
+  },
+  {
+    "id": "sp-140",
+    "question": "क्रिकेटमा 'Hit wicket' कसरी हुन्छ?",
+    "options": [
+      "बल बाहिर गएमा",
+      "अम्पायरले सिठी फुकेमा",
+      "बल खेल्दा वा रन लिन सुरु गर्दा ब्याटरको ब्याट वा शरीरले स्टम्प वा बेल्स खसाएमा",
+      "क्याच छुटेमा"
+    ],
+    "answerIndex": 2,
+    "explanation: "ब्याटरको ब्याट वा शरीर वा कपडाले स्टम्प वा बेल्स खसाले hit wicket आउट मानिन सक्छ।"
+  },
+  {
+    "id": "sp-141",
+    "question": "क्रिकेटमा 'Timed out' नियमअनुसार नयाँ ब्याटर कति समयभित्र बल सामना गर्न तयार हुनुपर्छ?",
+    "options": [
+      "१ घण्टा",
+      "२४ घण्टा",
+      "१ सेकेन्ड",
+      "विकेट वा रिटायरमेन्टपछि तोकिएको समयसीमा (सामान्यतः ३ मिनेट वा ICC नियमअनुसार)"
+    ],
+    "answerIndex": 3,
+    "explanation: "क्रिकेटको नियमअनुसार विकेट झरेपछि incoming batter समयमै तयार हुनुपर्छ।"
+  },
+  {
+    "id": "sp-142",
+    "question": "क्रिकेटमा 'Overthrow' मा कस्ता रन गनिन्छन्?",
+    "options": [
+      "फिल्डरले स्टम्पतर्फ फ्याँक्दा वा थ्रो गर्दा थप बनेका रन",
+      "बल नचलाई दिइने बोनस",
+      "वाइड बल मात्र",
+      "अम्पायरको गल्ती"
+    ],
+    "answerIndex": 0,
+    "explanation: "स्टम्पतर्फ थ्रो वा ओभरथ्रो हुँदा बल बाउन्ड्री पुगे वा ब्याटरले दौडिए अतिरिक्त रन जोडिन सक्छ।"
+  },
+  {
+    "id": "sp-143",
+    "question": "टेस्ट क्रिकेटमा एक दिनको खेल सामान्यतः कति ओभरको लक्ष्यमा आधारित हुन्छ?",
+    "options": [
+      "२० ओभर",
+      "९० ओभर (खेल, मौसम वा प्रकाशअनुसार समायोजन हुन सक्छ)",
+      "५० ओभर",
+      "५ ओभर"
+    ],
+    "answerIndex": 1,
+    "explanation: "टेस्ट क्रिकेटमा सामान्यतः प्रतिदिन ९० ओभरको खेल निर्धारित हुन्छ।"
+  },
+  {
+    "id": "sp-144",
+    "question": "ODI क्रिकेटमा प्रति टोली अधिकतम कति ओभरको इनिङ्स हुन्छ?",
+    "options": [
+      "२० ओभर",
+      "१०० ओभर",
+      "५० ओभर",
+      "१० ओभर"
+    ],
+    "answerIndex": 2,
+    "explanation: "One Day International (ODI) मा सामान्यतः प्रति इनिङ्स ५० ओभर हुन्छ।"
+  },
+  {
+    "id": "sp-145",
+    "question": "T२० क्रिकेटमा प्रति टोली अधिकतम कति ओभरको इनिङ्स हुन्छ?",
+    "options": [
+      "५० ओभर",
+      "६० ओभर",
+      "१५ ओभर",
+      "२० ओभर"
+    ],
+    "answerIndex": 3,
+    "explanation: "Twenty२० (T२०) ढाँचामा प्रति इनिङ्स अधिकतम २० ओभर हुन्छ।"
+  },
+  {
+    "id": "sp-146",
+    "question": "क्रिकेटमा 'Bails' किन महत्त्वपूर्ण हुन्छन्?",
+    "options": [
+      "विकेट झरेको वा हटेको निर्धारण गर्ने मुख्य सङ्केतका रूपमा",
+      "ब्याटको ग्रिपका रूपमा",
+      "बल तौलिन",
+      "पिच नाप्न"
+    ],
+    "answerIndex": 0,
+    "explanation: "स्टम्पमाथि राखिएका bails दुवै वा कम्तीमा एउटा पूर्ण रूपमा खसे वा हटे विकेट झरेको मानिन्छ।"
+  },
+  {
+    "id": "sp-147",
+    "question": "क्रिकेटमा 'Slip' फिल्डरहरू सामान्यतः कहाँ राखिन्छन्?",
+    "options": [
+      "डीप मिड-विकेटमा",
+      "विकेटकिपरको छेउमा अफ-साइडतर्फ ब्याटरको पछाडि",
+      "लङ-अन बाउन्ड्रीमा",
+      "फाइनल लेग बाउन्ड्रीमा"
+    ],
+    "answerIndex": 1,
+    "explanation: "ब्याटको किनारा (edge) लागेका बल समात्न विकेटकिपरको नजिक slip पोजिसनमा फिल्डर राखिन्छ।"
+  },
+  {
+    "id": "sp-148",
+    "question": "क्रिकेटमा 'Reverse sweep' वा 'Switch hit' केसँग जोडिन्छ?",
+    "options": [
+      "बलिङ एक्शन",
+      "पिच मर्मत",
+      "आधुनिक ब्याटिङ स्ट्रोक वा शट विविधता",
+      "स्कोरबोर्ड"
+    ],
+    "answerIndex": 2,
+    "explanation: "यी ब्याटरले क्षेत्ररक्षकको स्थिति छक्याउन प्रयोग गर्ने विशेष ब्याटिङ शट हुन्।"
+  },
+  {
+    "id": "sp-149",
+    "question": "नेपाल महिला राष्ट्रिय क्रिकेट टोलीले २०२६ मा कीर्तिपुरमा भएको ICC Women's World Twenty२० Qualifier मा जिम्बाब्वेलाई कसरी हरायो?",
+    "options": [
+      "१०० रनले",
+      "१ रनले",
+      "सुपर ओभरमा",
+      "६ विकेटले (१२९/६ को लक्ष्य १९.३ ओभरमा १३३/४ बनाउँदै)"
+    ],
+    "answerIndex": 3,
+    "explanation: "२४ जनवरी २०२६ मा नेपाल महिला टोलीले जिम्बाब्वेलाई ६ विकेटले पराजित गर्‍यो।"
+  },
+  {
+    "id": "sp-150",
+    "question": "नेपाल महिला क्रिकेट टोलीले २०२६ को ICC Women's T२०I Challenge Trophy (किगाली, रुवान्डा) मा रुवान्डालाई कसरी हरायो?",
+    "options": [
+      "३८ रनले (नेपाल १०३/७, रुवान्डा ६५)",
+      "१ विकेटले",
+      "२०० रनले",
+      "ड्रमा"
+    ],
+    "answerIndex": 0,
+    "explanation: "२८ अप्रिल २०२६ मा रुवान्डाविरुद्ध नेपाल महिला टोलीले ३८ रनको जित हात पार्‍यो।"
+  },
+  {
+    "id": "sp-151",
+    "question": "फुटबलमा एक सामान्य खेल अवधि (अतिरिक्त समयबाहेक) कति मिनेटको हुन्छ?",
+    "options": [
+      "६० मिनेट",
+      "९० मिनेट (४५–४५ मिनेटका दुई हाफ)",
+      "८० मिनेट",
+      "१२० मिनेट"
+    ],
+    "answerIndex": 1,
+    "explanation: "फुटबलको नियमित खेल समय ४५–४५ मिनेटका दुई हाफ गरी कुल ९० मिनेट हुन्छ।"
+  },
+  {
+    "id": "sp-152",
+    "question": "फुटबलमा 'Offside' नियमको मुख्य उद्देश्य के हो?",
+    "options": [
+      "कर्नर किक रोक्न",
+      "थ्रो-इन लम्ब्याउन",
+      "आक्रमणकारी खेलाडीलाई विपक्षीको अन्तिम रक्षापङ्क्ति र गोलको पछाडि अनावश्यक रूपमा उभिएर लामो बल लिनबाट रोक्न",
+      "रेफ्रीको सिठी बचाउन"
+    ],
+    "answerIndex": 2,
+    "explanation: "Offside नियमले खेलको प्रवाह र स्थानिक सन्तुलन कायम राख्न मद्दत गर्छ।"
+  },
+  {
+    "id": "sp-153",
+    "question": "फुटबलमा 'Hat-trick' भन्नाले के बुझिन्छ?",
+    "options": [
+      "तीन पहेँलो कार्ड पाउनु",
+      "तीन पेनाल्टी मिस गर्नु",
+      "तीन डिफेन्डर बदल्नु",
+      "एकै खेलमा एकै खेलाडीले तीन गोल गर्नु"
+    ],
+    "answerIndex": 3,
+    "explanation: "एकै म्याचमा एउटै खेलाडीले तीन गोल गरे hat-trick भनिन्छ।"
+  },
+  {
+    "id": "sp-154",
+    "question": "ओलम्पिक खेलकुदका पाँच चक्रले केको प्रतीक बोक्छन्?",
+    "options": [
+      "विश्वका महादेशहरूको एकता र ओलम्पिक आन्दोलनको विश्वव्यापी भावना",
+      "पाँच खेल मात्र",
+      "पाँच देश मात्र",
+      "पाँच धातु"
+    ],
+    "answerIndex": 0,
+    "explanation: "आपसमा जोडिएका पाँच रङका चक्रले ओलम्पिक आन्दोलनको विश्वव्यापीता र सहभागिता जनाउँछन्।"
+  },
+  {
+    "id": "sp-155",
+    "question": "आधुनिक ग्रीष्मकालीन ओलम्पिक खेलकुदको सुरुवात कुन सहरमा भएको थियो?",
+    "options": [
+      "पेरिस",
+      "एथेन्स (Athens, १८९६)",
+      "टोकियो",
+      "लन्डन"
+    ],
+    "answerIndex": 1,
+    "explanation: "पहिलो आधुनिक ग्रीष्मकालीन ओलम्पिक सन् १८९६ मा ग्रीसको एथेन्समा आयोजना भएको थियो।"
+  },
+  {
+    "id": "sp-156",
+    "question": "बास्केटबल (FIBA वा NBA मानक) मा कोर्टको रिङ वा हुपको उचाइ जमीनबाट कति फिट हुन्छ?",
+    "options": [
+      "८ फिट",
+      "१२ फिट",
+      "१० फिट (३.०५ मिटर)",
+      "६ फिट"
+    ],
+    "answerIndex": 2,
+    "explanation: "बास्केटबलको रिङ जमीनबाट १० फिट (३.०५ मिटर) उचाइमा रहन्छ।"
+  },
+  {
+    "id": "sp-157",
+    "question": "बास्केटबलमा थ्री-पोइन्ट लाइनबाहिरबाट गरिएको सट सफल भए कति अङ्क दिइन्छ?",
+    "options": [
+      "२ अङ्क",
+      "१ अङ्क",
+      "५ अङ्क",
+      "३ अङ्क"
+    ],
+    "answerIndex": 3,
+    "explanation: "थ्री-पोइन्ट रेखाबाहिरबाट गरिएको फील्ड गोलमा ३ अङ्क पाइन्छ।"
+  },
+  {
+    "id": "sp-158",
+    "question": "भलिबलमा एक टोलीमा कोर्टभित्र सामान्यतः कति खेलाडी हुन्छन्?",
+    "options": [
+      "६ खेलाडी",
+      "११ खेलाडी",
+      "७ खेलाडी",
+      "५ खेलाडी"
+    ],
+    "answerIndex": 0,
+    "explanation: "भलिबलमा एक पक्षबाट ६ जना खेलाडी कोर्टमा खेल्छन्।"
+  },
+  {
+    "id": "sp-159",
+    "question": "भलिबलमा रक्षात्मक विशेषज्ञ खेलाडीलाई के भनिन्छ?",
+    "options": [
+      "Striker",
+      "Libero",
+      "Goalkeeper",
+      "Pitcher"
+    ],
+    "answerIndex": 1,
+    "explanation: "Libero विशेष जर्सीमा कोर्टको पछाडिको भागमा रक्षा र पास सुधारका लागि खेल्ने खेलाडी हो।"
+  },
+  {
+    "id": "sp-160",
+    "question": "टेनिसमा 'Grand Slam' भन्नाले कुन चार प्रमुख प्रतियोगितालाई बुझिन्छ?",
+    "options": [
+      "चार ओलम्पिक मात्र",
+      "चार डेभिस कप",
+      "Australian Open, French Open, Wimbledon र US Open",
+      "चार एसिज"
+    ],
+    "answerIndex": 2,
+    "explanation: "टेनिसका चार Grand Slam प्रतियोगिता Australian Open, French Open, Wimbledon र US Open हुन्।"
+  },
+ {
+    "id": "sp-161",
+    "question": "टेनिसमा 'Love' शब्दले कस्तो स्कोर जनाउँछ?",
+    "options": [
+      "१५",
+      "शून्य (०)",
+      "३०",
+      "४०"
+    ],
+    "answerIndex": 1,
+    "explanation: "टेनिस स्कोरिंगमा शून्य अङ्कलाई 'love' भनिन्छ।"
+  },
+  {
+    "id": "sp-162",
+    "question": "ब्याडमिन्टनमा 'Shuttlecock' मा सामान्यतः कति प्वाँख प्रयोग गरिन्छ (परम्परागत वा मानक feather shuttle)?",
+    "options": [
+      "४ प्वाँख",
+      "५० प्वाँख",
+      "१६ प्वाँख",
+      "२ प्वाँख"
+    ],
+    "answerIndex": 2,
+    "explanation: "मानक feather shuttlecock मा सामान्यतः १६ प्वाँख कर्क आधारमा जडान गरिएका हुन्छन्।"
+  },
+  {
+    "id": "sp-163",
+    "question": "टेबल टेनिसमा खेलको मानक सेट सामान्यतः कति अङ्कमा पुग्दा सकिन्छ (२ अङ्कको अग्रता चाहिने नियमसहित)?",
+    "options": [
+      "२१ अङ्क",
+      "७ अङ्क",
+      "५ अङ्क",
+      "११ अङ्क"
+    ],
+    "answerIndex": 3,
+    "explanation: "आधुनिक टेबल टेनिस नियमअनुसार सामान्यतः ११ अङ्कमा सेट सकिन्छ (१०-१० भए २ अङ्कको फरक चाहिन्छ)।"
+  },
+  {
+    "id": "sp-164",
+    "question": "एथलेटिक्समा 'Marathon' दौडको मानक दूरी कति हुन्छ?",
+    "options": [
+      "४२.१९५ किलोमिटर (२६ माइल ३८५ यार्ड)",
+      "१० किलोमिटर",
+      "५ किलोमिटर",
+      "१०० किलोमिटर"
+    ],
+    "answerIndex": 0,
+    "explanation: "ओलम्पिक तथा विश्व एथलेटिक्सको मानक म्याराथन दूरी ४२.१९५ किमी छ।"
+  },
+  {
+    "id": "sp-165",
+    "question": "एथलेटिक्समा 'Decathlon' मा कतिवटा ट्र्याक र फिल्ड स्पर्धा समावेश हुन्छन्?",
+    "options": [
+      "७ स्पर्धा",
+      "१० स्पर्धा",
+      "५ स्पर्धा",
+      "३ स्पर्धा"
+    ],
+    "answerIndex": 1,
+    "explanation: "Decathlon मा दुई दिनमा १० वटा एथलेटिक्स स्पर्धा समावेश हुन्छन् (महिलाको heptathlon मा ७ हुन्छन्)।"
+  },
+  {
+    "id": "sp-166",
+    "question": "आइस हकीमा एक टोलीमा गोलटेन्डरसहित रिङ्कमा सामान्यतः कति खेलाडी हुन्छन्?",
+    "options": [
+      "११ खेलाडी",
+      "९ खेलाडी",
+      "६ खेलाडी",
+      "४ खेलाडी"
+    ],
+    "answerIndex": 2,
+    "explanation: "आइस हकीमा गोलकिपरसहित ६ खेलाडी एकै समयमा आइसमा हुन्छन्।"
+  },
+  {
+    "id": "sp-167",
+    "question": "बेसबलमा एक इनिङ्समा प्रति टोली कति आउट भएपछि पालो फेरिन्छ?",
+    "options": [
+      "१० आउट",
+      "१ आउट",
+      "६ आउट",
+      "३ आउट"
+    ],
+    "answerIndex": 3,
+    "explanation: "बेसबलमा डिफेन्डिङ टोलीले ३ आउट लिएपछि अर्को टोली ब्याटिङमा आउँछ।"
+  },
+  {
+    "id": "sp-168",
+    "question": "गल्फ खेलमा 'Par' भन्नाले के बुझिन्छ?",
+    "options": [
+      "दक्ष खेलाडीले कुनै होल वा कोर्स पूरा गर्न अपेक्षित मानक स्ट्रोक सङ्ख्या",
+      "सबैभन्दा लामो ड्राइभ",
+      "बल हराउने नियम",
+      "गल्फ क्लबको प्रकार"
+    ],
+    "answerIndex": 0,
+    "explanation: "Par ले होल वा पूरै कोर्सको कठिनाइअनुसार तय गरिएको मानक स्ट्रोक सङ्ख्या जनाउँछ।"
+  },
+  {
+    "id": "sp-169",
+    "question": "बक्सिङमा रिङको एक राउन्ड सामान्यतः कति मिनेटको हुन्छ (व्यावसायिक पुरुष राउन्डको सामान्य मानक)?",
+    "options": [
+      "१० मिनेट",
+      "३ मिनेट",
+      "१५ मिनेट",
+      "३० सेकेन्ड"
+    ],
+    "answerIndex": 1,
+    "explanation: "व्यावसायिक बक्सिङमा सामान्यतः प्रति राउन्ड ३ मिनेट र राउन्डबीच १ मिनेट विश्राम हुन्छ।"
+  },
+  {
+    "id": "sp-170",
+    "question": "जुडो र करातेमा 'Ippon' शब्द केसँग जोडिन्छ?",
+    "options": [
+      "रेफ्रीको सिठी",
+      "म्याटको रङ",
+      "उच्च वा निर्णायक अङ्क वा पूर्ण प्राविधिक सफलता",
+      "तौल जोख्ने मेसिन"
+    ],
+    "answerIndex": 2,
+    "explanation: "जुडोमा पूर्ण प्रभावकारी प्रहार वा नियन्त्रणबाट मिल्ने उच्चतम अङ्कलाई ippon भनिन्छ।"
+  },
+  {
+    "id": "sp-171",
+    "question": "चेसमा 'Checkmate' हुँदा खेलको अवस्था के हुन्छ?",
+    "options": [
+      "प्यादा अन्तिम लाइनमा पुग्यो",
+      "घडी सकियो",
+      "मोहोरा बराबर भए",
+      "राजा खतरा (check) मा छ र बचाउन वा भाग्न कुनै वैध चाल बाँकी छैन"
+    ],
+    "answerIndex": 3,
+    "explanation: "Checkmate मा राजामाथि आक्रमण भइरहेको हुन्छ र कुनै चालले पनि खतरा टार्न नसकिने भएकाले खेल समाप्त हुन्छ।"
+  },
+  {
+    "id": "sp-172",
+    "question": "चेसमा 'Stalemate' हुँदा सामान्यतः नतिजा के हुन्छ?",
+    "options": [
+      "खेल बराबरी",
+      "सेतोको जित",
+      "कालोको जित",
+      "अतिरिक्त समय"
+    ],
+    "answerIndex": 0,
+    "explanation: "बचाउ गर्ने खेलाडी check मा नभए पनि कुनै वैध चाल नहुँदा stalemate भई खेल सामान्यतः बराबरी हुन्छ।"
+  },
+  {
+    "id": "sp-173",
+    "question": "पौडीमा 'Freestyle' स्पर्धामा पौडीबाजले के गर्न सक्छ?",
+    "options": [
+      "खुट्टा नचलाई तैरिने मात्र",
+      "आफूलाई छिटो लाग्ने जुनसुकै शैली अपनाउन सक्छ (सामान्यतः front crawl प्रयोग हुन्छ)",
+      "पानीमुनि मात्र बस्ने",
+      "डाइभिङ बोर्ड नचढ्ने"
+    ],
+    "answerIndex": 1,
+    "explanation: "Freestyle मा नियमअनुसार कुनै पनि शैली प्रयोग गर्न सकिन्छ, र गति बढी हुने भएकाले front crawl अपनाइन्छ।"
+  },
+  {
+    "id": "sp-174",
+    "question": "आर्चरीमा धनुषबाट बाण छोड्ने कला र खेलमा लक्ष्य बोर्डको केन्द्रलाई के भनिन्छ?",
+    "options": [
+      "Pitch",
+      "Goalpost",
+      "Bullseye वा Gold",
+      "Tee"
+    ],
+    "answerIndex": 2,
+    "explanation: "Archery target को सबैभन्दा भित्री वा केन्द्रीय वृत्तलाई bullseye वा gold भनिन्छ।"
+  },
+  {
+    "id": "sp-175",
+    "question": "साइकलिङमा 'Peloton' भन्नाले के बुझिन्छ?",
+    "options": [
+      "साइकलको ब्रेक",
+      "हेलमेटको फित्ता",
+      "पहाडी बाटो",
+      "रोड साइकलिङ दौडमा हावाको प्रतिरोध घटाउन सँगै समूहमा गुड्ने राइडरहरूको मुख्य झुन्ड"
+    ],
+    "answerIndex": 3,
+    "explanation: "Peloton मा सँगै गुड्दा अगाडिका राइडरले हावा छेक्ने भएकाले पछाडिका राइडरको ऊर्जा बचत हुन सक्छ।"
+  },
+  {
+    "id": "sp-176",
+    "question": "फर्मुला वन मोटर रेसिङमा 'Pit stop' किन गरिन्छ?",
+    "options": [
+      "टायर बदल्न, प्राविधिक जाँच वा फ्रन्ट विङ वा क्षति मर्मत गर्न",
+      "पेट्रोल भर्न सधैँ (हाल F१ मा refuelling प्रतिबन्धित छ)",
+      "अम्पायर फेर्न",
+      "रेस रोक्न"
+    ],
+    "answerIndex": 0,
+    "explanation: "Formula १ मा टायर कम्पाउन्ड वा घिसाइ व्यवस्थापन र द्रुत मर्मतका लागि pit lane मा pit stop गरिन्छ।"
+  },
+  {
+    "id": "sp-177",
+    "question": "कबड्डीमा 'Raid' गर्दा खेलाडीले निरन्तर के उच्चारण गर्नुपर्छ?",
+    "options": [
+      "हुर्रे",
+      "'कबड्डी-कबड्डी' (एकै सासमा)",
+      "स्टप",
+      "आउट"
+    ],
+    "answerIndex": 1,
+    "explanation: "रेडरले विपक्षी कोर्टमा छिरेपछि एकै सासमा 'कबड्डी' दोहोर्‍याउँदै विपक्षी छोई फर्कनुपर्ने नियम हुन्छ।"
+  },
+  {
+    "id": "sp-178",
+    "question": "नेपालको राष्ट्रिय खेल कुन हो?",
+    "options": [
+      "क्रिकेट",
+      "फुटबल",
+      "भलिबल",
+      "बास्केटबल"
+    ],
+    "answerIndex": 2,
+    "explanation: "नेपाल सरकारले भलिबललाई नेपालको राष्ट्रिय खेलका रूपमा घोषणा गरेको छ।"
+  },
+  {
+    "id": "sp-179",
+    "question": "दक्षिण एसियाली खेलकुद (South Asian Games — SAG) को सुरुवात कुन सहरबाट भएको थियो?",
+    "options": [
+      "इस्लामाबाद",
+      "ढाका",
+      "कोलम्बो",
+      "काठमाडौँ (सन् १९८४)"
+    ],
+    "answerIndex": 3,
+    "explanation: "पहिलो South Asian Games सन् १९८४ मा नेपालको काठमाडौँमा आयोजना भएको थियो।"
+  },
+  {
+    "id": "sp-180",
+    "question": "एसियाली खेलकुद कुन संस्थाको तत्वावधानमा आयोजना हुन्छ?",
+    "options": [
+      "Olympic Council of Asia (OCA)",
+      "FIFA",
+      "ICC",
+      "FIDE"
+    ],
+    "answerIndex": 0,
+    "explanation: "Asian Games को सञ्चालन वा सुपरिवेक्षण Olympic Council of Asia (OCA) सँग जोडिन्छ।"
+  },
+  {
+    "id": "sp-181",
+    "question": "फिफा विश्वकप सामान्यतः कति वर्षको अन्तरालमा आयोजना हुन्छ?",
+    "options": [
+      "प्रत्येक वर्ष",
+      "प्रत्येक ४ वर्षमा",
+      "प्रत्येक २ वर्षमा",
+      "प्रत्येक १० वर्षमा"
+    ],
+    "answerIndex": 1,
+    "explanation: "FIFA World Cup सामान्यतः चार वर्षको चक्रमा आयोजना हुन्छ।"
+  },
+  {
+    "id": "sp-182",
+    "question": "रग्बी युनियनमा गोलपोस्टबीचबाट बल किक गर्दा 'Try' पछि मिल्ने अतिरिक्त किकलाई के भनिन्छ?",
+    "options": [
+      "Corner",
+      "Free hit",
+      "Conversion kick",
+      "Penalty stroke"
+    ],
+    "answerIndex": 2,
+    "explanation: "Try स्कोर गरेपछि गोलपोस्टको क्रसबारमाथि र खम्बाबीचबाट किक गरी अतिरिक्त अङ्क लिने प्रयासलाई conversion भनिन्छ।"
+  },
+  {
+    "id": "sp-183",
+    "question": "फिल्ड हकीमा पेनाल्टी कर्नर कहिले दिइन्छ?",
+    "options": [
+      "गोल भएपछि",
+      "खेल सुरु हुँदा",
+      "बल मैदानबाहिर जाँदा",
+      "रक्षात्मक टोलीले आफ्नो सर्कलभित्र गल्ती गरेमा वा नियतवश वा असुरक्षित रूपमा बल बाहिर पठाएमा"
+    ],
+    "answerIndex": 3,
+    "explanation: "Shooting circle भित्रको नियम उल्लङ्घन वा रक्षात्मक कमजोरीमा आक्रमणकारी टोलीले penalty corner पाउँछ।"
+  },
+  {
+    "id": "sp-184",
+    "question": "खेलकुद विज्ञानमा 'VO₂ max' केको माप हो?",
+    "options": [
+      "तीव्र व्यायामका क्रममा शरीरले अधिकतम कति अक्सिजन लिन र उपयोग गर्न सक्छ भन्ने क्षमता",
+      "रक्तचाप",
+      "उचाइ",
+      "शरीरको तौल"
+    ],
+    "answerIndex": 0,
+    "explanation: "VO₂ max सहनशीलताको महत्त्वपूर्ण सूचक मानिन्छ।"
+  },
+  {
+    "id": "sp-185",
+    "question": "खेलकुदमा 'Periodization' भन्नाले के बुझिन्छ?",
+    "options": [
+      "खेलाडीको जर्सी फेर्नु",
+      "प्रतियोगिताको तालिकाअनुसार प्रशिक्षणको भार, तीव्रता र आरामलाई चरणबद्ध रूपमा व्यवस्थित गर्नु",
+      "रेफ्री छान्नु",
+      "रङ्गशाला रङ्याउनु"
+    ],
+    "answerIndex": 1,
+    "explanation: "Periodization ले चोटपटक जोखिम घटाउँदै मुख्य प्रतियोगितामा उच्च प्रदर्शन पुर्‍याउन मद्दत गर्छ।"
+  },
+  {
+    "id": "sp-186",
+    "question": "डोपिंग विरोधी नियम र निष्पक्ष खेलमा कुन अन्तर्राष्ट्रिय एजेन्सी चिनिन्छ?",
+    "options": [
+      "WHO",
+      "UNESCO",
+      "WADA (World Anti-Doping Agency)",
+      "WTO"
+    ],
+    "answerIndex": 2,
+    "explanation: "WADA ले विश्वव्यापी खेलकुदमा anti-doping मापदण्ड, अनुसन्धान र समन्वयमा प्रमुख भूमिका खेल्छ।"
+  },
+  {
+    "id": "sp-187",
+    "question": "पारा-ओलम्पिकको मुख्य उद्देश्य के हो?",
+    "options": [
+      "केवल प्रदर्शनी खेल मात्र",
+      "प्रशिक्षक तालिम मात्र",
+      "रङ्गशाला निर्माण मात्र",
+      "शारीरिक, दृष्टि वा बौद्धिक अपाङ्गता भएका खेलाडीहरूलाई उच्चस्तरीय प्रतिस्पर्धाको मञ्च दिन"
+    ],
+    "answerIndex": 3,
+    "explanation: "Paralympic Games अपाङ्गता भएका खेलाडीहरूको समावेशी र उच्चस्तरीय अन्तर्राष्ट्रिय खेल महोत्सव हो।"
+  },
+  {
+    "id": "sp-188",
+    "question": "निशानेबाजीमा 'Air rifle' वा 'Air pistol' सामान्यतः कुन दूरीमा खेलिन्छ?",
+    "options": [
+      "१० मिटर",
+      "१०० मिटर",
+      "१ किलोमिटर",
+      "१ मिटर"
+    ],
+    "answerIndex": 0,
+    "explanation: "ओलम्पिक तथा ISSF air rifle र air pistol स्पर्धाको मानक दूरी १० मिटर हुन्छ।"
+  },
+  {
+    "id": "sp-189",
+    "question": "फुटबलमा 'VAR' (Video Assistant Referee) को मुख्य काम के हो?",
+    "options": [
+      "खेलाडी छान्ने",
+      "गोल, पेनाल्टी, रातो कार्ड र गलत पहिचान जस्ता स्पष्ट निर्णयहरूमा भिडियो सहायता दिने",
+      "समय थप्ने मात्र",
+      "टिकट बेच्ने"
+    ],
+    "answerIndex": 1,
+    "explanation: "VAR ले मैदानको रेफ्रीलाई स्पष्ट तथा प्रत्यक्ष त्रुटि वा गम्भीर घटना समीक्षा गर्न मद्दत गर्छ।"
+  },
+  {
+    "id": "sp-190",
+    "question": "फुटबलमा 'Yellow card' र 'Red card' के जनाउँछन्?",
+    "options": [
+      "दुवै गोल जनाउँछन्",
+      "Red ले अतिरिक्त समय",
+      "Yellow ले चेतावनी वा सावधानी; Red ले मैदानबाट निष्कासन",
+      "Yellow ले प्रतिस्थापन"
+    ],
+    "answerIndex": 2,
+    "explanation: "अनुशासन उल्लङ्घनमा रेफ्रीले yellow card (चेतावनी) र गम्भीर वा दोस्रो yellow card मा red card देखाउँछन्।"
+  },
+  {
+    "id": "sp-191",
+    "question": "स्क्वास र ब्याडमिन्टनमा कुन खेल बन्द कोठाका चार भित्ता प्रयोग गरी खेलिन्छ?",
+    "options": [
+      "ब्याडमिन्टन",
+      "क्रिकेट",
+      "गल्फ",
+      "स्क्वास"
+    ],
+    "answerIndex": 3,
+    "explanation: "Squash चार भित्ता भएको कोर्टमा र्‍याकेट र रबर बल प्रयोग गरी खेलिन्छ।"
+  },
+  {
+    "id": "sp-192",
+    "question": "Rowing र canoeing वा kayaking बीचको एक सामान्य भिन्नता के हो?",
+    "options": [
+      "Rowing मा नाउको किनारामा pivot गरिएको oar बाट पछाडि फर्केर तानिन्छ; canoeing वा kayaking मा सिधै paddle प्रयोग हुन्छ",
+      "दुवै एउटै हुन्",
+      "Rowing हिउँमा हुन्छ",
+      "Canoeing आकाशमा हुन्छ"
+    ],
+    "answerIndex": 0,
+    "explanation: "Rowing मा oars नाउमा जडित हुन्छन् भने canoe वा kayak मा हातले paddle चलाइन्छ।"
+  },
+  {
+    "id": "sp-193",
+    "question": "उच्च उचाइमा तालिम गर्दा सुरुमा शरीरमा के अनुकूलन प्रतिक्रिया देखिन सक्छ?",
+    "options": [
+      "अक्सिजन बढ्ने",
+      "अक्सिजनको कम आंशिक चापका कारण श्वासप्रश्वास वा मुटुको दर बढ्ने र समयसँगै रातो रक्तकोष वा अक्सिजन ढुवानी क्षमता अनुकूलन हुने",
+      "गुरुत्वाकर्षण हराउने",
+      "मांसपेशी हराउने"
+    ],
+    "answerIndex": 1,
+    "explanation: "High-altitude acclimatization मा शरीरले कम oxygen availability सँग तालमेल मिलाउने शारीरिक प्रक्रिया देखाउँछ।"
+  },
+  {
+    "id": "sp-194",
+    "question": "जिम्न्यास्टिकमा 'Pommel horse', 'Parallel bars' र 'Rings' कुन वर्गसँग बढी जोडिन्छन्?",
+    "options": [
+      "पौडी",
+      "टेनिस",
+      "पुरुष कलात्मक जिम्न्यास्टिक",
+      "हकी"
+    ],
+    "answerIndex": 2,
+    "explanation: "Pommel horse, still rings र parallel bars पुरुष artistic gymnastics का चिनिने उपकरण हुन्।"
+  },
+  {
+    "id": "sp-195",
+    "question": "फेन्सिङमा प्रयोग हुने तीन प्रमुख हतियार कुन हुन्?",
+    "options": [
+      "Bat, Ball र Stump",
+      "Cue, Chalk र Rack",
+      "Shuttle, Net र Racket",
+      "Foil, Épée र Sabre"
+    ],
+    "answerIndex": 3,
+    "explanation: "आधुनिक प्रतिस्पर्धी fencing मा foil, épée र sabre तीन हतियार प्रयोग हुन्छन्।"
+  },
+  {
+    "id": "sp-196",
+    "question": "ट्रायथलनमा सामान्यतः कुन तीन खेल लगातार गरिन्छन्?",
+    "options": [
+      "पौडी, साइकलिङ र दौड",
+      "क्रिकेट, फुटबल र टेनिस",
+      "चेस, बक्सिङ र गल्फ",
+      "भलिबल, बास्केटबल र हकी"
+    ],
+    "answerIndex": 0,
+    "explanation: "Triathlon मा खेलाडीले क्रमशः पौडी, साइकलिङ र दौड पूरा गर्छन्।"
+  },
+  {
+    "id": "sp-197",
+    "question": "फुटबलमा 'Clean sheet' भन्नाले के बुझिन्छ?",
+    "options": [
+      "तीन गोल गर्नु",
+      "पूरा खेलमा विपक्षी टोलीलाई कुनै गोल गर्न नदिनु",
+      "रेफ्रीले कार्ड नदिनु",
+      "वर्षा नहुनु"
+    ],
+    "answerIndex": 1,
+    "explanation: "गोलकिपर र रक्षापङ्क्तिले खेलभरि विपक्षीलाई शून्य गोलमा रोक्दा clean sheet मानिन्छ।"
+  },
+  {
+    "id": "sp-198",
+    "question": "क्रिकेटमा 'Powerplay' र 'Death overs' बीच के भिन्नता छ?",
+    "options": [
+      "दुवै एउटै हुन्",
+      "Death overs केवल टेस्टमा हुन्छ",
+      "Powerplay इनिङ्सको सुरु वा निर्धारित खण्ड हो; Death overs इनिङ्सको अन्तिम ओभरहरू हुन्",
+      "Powerplay बलिङ मात्र हो"
+    ],
+    "answerIndex": 2,
+    "explanation: "Death overs मा ब्याटरले छिटो रन बनाउन खोज्छन् र बलरले yorker, slow बल वा फिल्डिङ रणनीति प्रयोग गर्छन्।"
+  },
+  {
+    "id": "sp-199",
+    "question": "खेलकुदमा 'Warm-up' र 'Cool-down' किन महत्त्वपूर्ण मानिन्छन्?",
+    "options": [
+      "खेल लम्ब्याउन मात्र",
+      "स्कोर बढाउन मात्र",
+      "नियम बदल्न",
+      "मांसपेशी वा हृदय-श्वास प्रणालीलाई बिस्तारै तयार पार्न, चोट जोखिम घटाउन र पुनःप्राप्ति सहज बनाउन"
+    ],
+    "answerIndex": 3,
+    "explanation: "Warm-up ले गतिशीलता र रक्तसञ्चार बढाउँछ भने cool-down ले अभ्यासपछि बिस्तारै सामान्य अवस्थामा फर्काउन मद्दत गर्छ।"
+  },
+  {
+    "id": "sp-200",
+    "question": "खेलकुदमा 'Sportsmanship' को मूल सार के हो?",
+    "options": [
+      "नियमको सम्मान, विपक्षी र निर्णायकप्रतिको आदर, निष्पक्षता र हार-जित दुवैमा मर्यादा",
+      "जसरी पनि नियम मिचेर जित्नु",
+      "विपक्षीलाई अपमान गर्नु",
+      "खेल छाड्नु"
+    ],
+    "answerIndex": 0,
+    "explanation: "Sportsmanship ले प्रतिस्पर्धात्मक भावनासँगै निष्पक्षता, अनुशासन र सम्मानलाई प्राथमिकता दिन्छ।"
   }
 ];

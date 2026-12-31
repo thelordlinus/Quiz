@@ -1,5 +1,5 @@
 /**
- * 40 unique higher-education questions for Computer Science.
+ * 1000 unique higher-education questions for Computer Science.
  * Covers DSA, Linux/Unix, macOS, Android, Windows, OS internals, bash scripting, languages, and systems.
  */
 export const questions = [
@@ -1492,7 +1492,7 @@ export const questions = [
   },
   {
     "id": "cs-182",
-    "question: "Authentication र Authorization बीचको मुख्य भिन्नता के हो?",
+    "question": "Authentication र Authorization बीचको मुख्य भिन्नता के हो?",
     "options": ["HTTP vs HTTPS", "RAM vs ROM", "पहिचान प्रमाणित गर्नु vs के गर्न अनुमति छ भन्ने तय गर्नु", "SQL vs HTML"],
     "answerIndex": 2,
     "explanation": "Authentication ले 'तपाईँ को हो?' जाँच्दछ; authorization ले 'तपाईँलाई के पहुँच/अधिकार छ?' तय गर्छ।"

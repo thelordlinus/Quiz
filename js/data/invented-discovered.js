@@ -1,5 +1,5 @@
 /**
- * 100 unique higher-education questions for Invented & Discovered By.
+ * 200 unique higher-education questions for Invented & Discovered By.
  * Style: Bilingual English-Nepali mix with natural English scientific/technical terms.
  */
 export const questions = [
@@ -869,7 +869,7 @@ export const questions = [
   },
   {
     "id": "inv-073",
-    "question: "Quarks (क्वार्क / proton र neutron का घटक, सन् १९६४) स्वतन्त्र रूपमा कसले प्रस्ताव गरे?",
+    "question": "Quarks (क्वार्क / proton र neutron का घटक, सन् १९६४) स्वतन्त्र रूपमा कसले प्रस्ताव गरे?",
     "options": [
       "आइन्स्टाइन र बोर",
       "रदरफोर्ड र च्याडविक",
@@ -881,7 +881,7 @@ export const questions = [
   },
   {
     "id": "inv-074",
-    "question: "Higgs Mechanism / Boson (सन् १९६४) को सैद्धान्तिक काममा को प्रमुख छन्?",
+    "question": "Higgs Mechanism / Boson (सन् १९६४) को सैद्धान्तिक काममा को प्रमुख छन्?",
     "options": [
       "पिटर हिग्स र फ्रान्स्वा एङ्गलर्ट",
       "ग्यालिलियो र केप्लर",
@@ -893,7 +893,7 @@ export const questions = [
   },
   {
     "id": "inv-075",
-    "question: "First Operational Optical Laser (लेजर, ruby laser, सन् १९६०) कसले बनाएका थिए?",
+    "question": "First Operational Optical Laser (लेजर, ruby laser, सन् १९६०) कसले बनाएका थिए?",
     "options": [
       "थोमस एडिसन",
       "थियोडोर मेम्यान",
@@ -905,7 +905,7 @@ export const questions = [
   },
   {
     "id": "inv-076",
-    "question: "Fiber-Optic Telecommunications को low-loss glass fiber सफलता कोसँग जोडिन्छ?",
+    "question": "Fiber-Optic Telecommunications को low-loss glass fiber सफलता कोसँग जोडिन्छ?",
     "options": [
       "ग्रेगर मेन्डल",
       "आइज्याक न्युटन",
@@ -917,7 +917,7 @@ export const questions = [
   },
   {
     "id": "inv-077",
-    "question: "Relational Database Model (tables, keys, सन् १९७०) कसले प्रस्ताव गरेका थिए?",
+    "question": "Relational Database Model (tables, keys, सन् १९७०) कसले प्रस्ताव गरेका थिए?",
     "options": [
       "एडा लभलेस",
       "ग्रेस हपर",
@@ -929,7 +929,7 @@ export const questions = [
   },
   {
     "id": "inv-078",
-    "question: "Compiler र high-level programming pioneer 'Grace Hopper' को मुख्य योगदान के हो?",
+    "question": "Compiler र high-level programming pioneer 'Grace Hopper' को मुख्य योगदान के हो?",
     "options": [
       "Compilers/linkers र COBOL जस्ता भाषा",
       "सन् १६०८ मा दूरबिन आविष्कार",
@@ -941,7 +941,7 @@ export const questions = [
   },
   {
     "id": "inv-079",
-    "question: "RSA Public-Key Cryptosystem (सन् १९७७) मा कुन तिकडी प्रसिद्ध छ?",
+    "question": "RSA Public-Key Cryptosystem (सन् १९७७) मा कुन तिकडी प्रसिद्ध छ?",
     "options": [
       "वाट्सन, क्रिक र विल्किन्स",
       "रिभेस्ट, शामिर र एडलम्यान",
@@ -953,7 +953,7 @@ export const questions = [
   },
   {
     "id": "inv-080",
-    "question: "Git Distributed Version Control System (सन् २००५) कसले बनाएका थिए?",
+    "question": "Git Distributed Version Control System (सन् २००५) कसले बनाएका थिए?",
     "options": [
       "डेनिस रिची",
       "टिम बर्नर्स-ली",
@@ -965,7 +965,7 @@ export const questions = [
   },
   {
     "id": "inv-081",
-    "question: "Python Programming Language कसले बनाएका थिए?",
+    "question": "Python Programming Language कसले बनाएका थिए?",
     "options": [
       "ब्यार्ने स्ट्राउस्ट्रप",
       "जेम्स गोस्लिङ",
@@ -977,7 +977,7 @@ export const questions = [
   },
   {
     "id": "inv-082",
-    "question: "JavaScript Language (Netscape, सन् १९९५) कसले विकास गरेका थिए?",
+    "question": "JavaScript Language (Netscape, सन् १९९५) कसले विकास गरेका थिए?",
     "options": [
       "ब्रेन्डन आइक",
       "टिम बर्नर्स-ली",
@@ -989,7 +989,7 @@ export const questions = [
   },
   {
     "id": "inv-083",
-    "question: "Decimal Place-Value System र शून्य (zero) को गणितीय प्रयोगको महत्त्व के हो?",
+    "question": "Decimal Place-Value System र शून्य (zero) को गणितीय प्रयोगको महत्त्व के हो?",
     "options": [
       "रोमन अङ्कमा मात्र सीमित राख्यो",
       "Positional arithmetic र गणितीय उन्नति",
@@ -1001,7 +1001,7 @@ export const questions = [
   },
   {
     "id": "inv-084",
-    "question: "Algorithmic Algebra ('al-jabr') को शास्त्रीय ग्रन्थमा कुन विद्वान्को नाम जोडिन्छ?",
+    "question": "Algorithmic Algebra ('al-jabr') को शास्त्रीय ग्रन्थमा कुन विद्वान्को नाम जोडिन्छ?",
     "options": [
       "आइज्याक न्युटन",
       "चार्ल्स डार्विन",
@@ -1013,7 +1013,7 @@ export const questions = [
   },
   {
     "id": "inv-085",
-    "question: "Pascal's Principle (तरल चाप प्रसारण) र Pascaline calculator कोसँग जोडिन्छ?",
+    "question": "Pascal's Principle (तरल चाप प्रसारण) र Pascaline calculator कोसँग जोडिन्छ?",
     "options": [
       "आइज्याक न्युटन",
       "ग्यालिलियो ग्यालिली",
@@ -1025,7 +1025,7 @@ export const questions = [
   },
   {
     "id": "inv-086",
-    "question: "Boyle's Law (स्थिर तापमा ग्यासको चाप र आयतनको सम्बन्ध) कोसँग जोडिन्छ?",
+    "question": "Boyle's Law (स्थिर तापमा ग्यासको चाप र आयतनको सम्बन्ध) कोसँग जोडिन्छ?",
     "options": [
       "रोबर्ट बोयल",
       "लुई पास्चर",
@@ -1037,7 +1037,7 @@ export const questions = [
   },
   {
     "id": "inv-087",
-    "question: "Kelvin Thermodynamic Temperature Scale (० K = absolute zero) कुन भौतिकशास्त्रीसँग जोडिन्छ?",
+    "question": "Kelvin Thermodynamic Temperature Scale (० K = absolute zero) कुन भौतिकशास्त्रीसँग जोडिन्छ?",
     "options": [
       "एन्डर्स सेल्सियस",
       "लर्ड केल्भिन (विलियम थम्सन)",
@@ -1049,7 +1049,7 @@ export const questions = [
   },
   {
     "id": "inv-088",
-    "question: "Entropy ('S') को अवधारणामा को प्रमुख छन्?",
+    "question": "Entropy ('S') को अवधारणामा को प्रमुख छन्?",
     "options": [
       "मेन्डल र डार्विन",
       "जेनर र फ्लेमिङ",
@@ -1061,7 +1061,7 @@ export const questions = [
   },
   {
     "id": "inv-089",
-    "question: "Electromagnetic Waves को प्रयोगात्मक पुष्टि (सन् १८८० को अन्त्य) कसले गरेका थिए?",
+    "question": "Electromagnetic Waves को प्रयोगात्मक पुष्टि (सन् १८८० को अन्त्य) कसले गरेका थिए?",
     "options": [
       "आइज्याक न्युटन",
       "चार्ल्स डार्विन",
@@ -1073,7 +1073,7 @@ export const questions = [
   },
   {
     "id": "inv-090",
-    "question: "Piezoelectricity Effect (क्रिस्टलमा, सन् १८८०) को खोज कोसँग जोडिन्छ?",
+    "question": "Piezoelectricity Effect (क्रिस्टलमा, सन् १८८०) को खोज कोसँग जोडिन्छ?",
     "options": [
       "पियरे र ज्याक क्युरी",
       "न्युटन र हुक",
@@ -1085,7 +1085,7 @@ export const questions = [
   },
   {
     "id": "inv-091",
-    "question: "Raman Effect (प्रकाशको inelastic scattering, सन् १९२८) कसले पत्ता लगाएका थिए?",
+    "question": "Raman Effect (प्रकाशको inelastic scattering, सन् १९२८) कसले पत्ता लगाएका थिए?",
     "options": [
       "श्रीनिवास रामानुजन",
       "सी. भी. रमन",
@@ -1097,7 +1097,7 @@ export const questions = [
   },
   {
     "id": "inv-092",
-    "question: "Chandrasekhar Limit (~१.४४ solar masses, white dwarf अधिकतम पिण्ड) कोसँग जोडिन्छ?",
+    "question": "Chandrasekhar Limit (~१.४४ solar masses, white dwarf अधिकतम पिण्ड) कोसँग जोडिन्छ?",
     "options": [
       "अल्बर्ट आइन्स्टाइन",
       "एडविन हबल",
@@ -1109,7 +1109,7 @@ export const questions = [
   },
   {
     "id": "inv-093",
-    "question: "Bose–Einstein Statistics / Condensate मा एस. एन. बोस र अल्बर्ट आइन्स्टाइनको सम्बन्ध के हो?",
+    "question": "Bose–Einstein Statistics / Condensate मा एस. एन. बोस र अल्बर्ट आइन्स्टाइनको सम्बन्ध के हो?",
     "options": [
       "सन् १९२८ मा penicillin पत्ता लगाए",
       "सन् १७०० मा बाफ रेल बनाए",
@@ -1121,7 +1121,7 @@ export const questions = [
   },
   {
     "id": "inv-094",
-    "question: "Nucleoside-Modified mRNA Platform को प्रमुख विकासमा को चर्चित छन्?",
+    "question": "Nucleoside-Modified mRNA Platform को प्रमुख विकासमा को चर्चित छन्?",
     "options": [
       "क्याटालिन कारिको र ड्रु भाइसम्यान",
       "मेन्डल र डार्विन",
@@ -1133,7 +1133,7 @@ export const questions = [
   },
   {
     "id": "inv-095",
-    "question: "Vulcanized Rubber (रबरलाई टिकाउ र लचिलो बनाउने प्रक्रिया) कोसँग जोडिन्छ?",
+    "question": "Vulcanized Rubber (रबरलाई टिकाउ र लचिलो बनाउने प्रक्रिया) कोसँग जोडिन्छ?",
     "options": [
       "लुई पास्चर",
       "चार्ल्स गुडइयर",
@@ -1145,7 +1145,7 @@ export const questions = [
   },
   {
     "id": "inv-096",
-    "question: "Braille (दृष्टिविहीनहरूका लागि स्पर्श लिपि) कसले विकास गरेका थिए?",
+    "question": "Braille (दृष्टिविहीनहरूका लागि स्पर्श लिपि) कसले विकास गरेका थिए?",
     "options": [
       "स्यामुएल मोर्स",
       "अलेक्ज्यान्डर ग्राहम बेल",
@@ -1157,7 +1157,7 @@ export const questions = [
   },
   {
     "id": "inv-097",
-    "question: "Morse Code (तार सञ्चारका लागि dots र dashes) कोसँग जोडिन्छ?",
+    "question": "Morse Code (तार सञ्चारका लागि dots र dashes) कोसँग जोडिन्छ?",
     "options": [
       "गुग्लिएल्मो मार्कोनी",
       "थोमस एडिसन",
@@ -1169,7 +1169,7 @@ export const questions = [
   },
   {
     "id": "inv-098",
-    "question: "Barometer (वायुमण्डलीय चाप नाप्ने यन्त्र, सन् १६४३) कसले आविष्कार गरे?",
+    "question": "Barometer (वायुमण्डलीय चाप नाप्ने यन्त्र, सन् १६४३) कसले आविष्कार गरे?",
     "options": [
       "इभान्जेलिस्टा टोरिसेली",
       "आइज्याक न्युटन",
@@ -1181,7 +1181,7 @@ export const questions = [
   },
   {
     "id": "inv-099",
-    "question: "Pendulum Clock (पेन्डुलम घडी, १७औँ शताब्दी) को विकास कोसँग जोडिन्छ?",
+    "question": "Pendulum Clock (पेन्डुलम घडी, १७औँ शताब्दी) को विकास कोसँग जोडिन्छ?",
     "options": [
       "एडवर्ड जेनर",
       "क्रिस्टियान हाइगेन्स",
@@ -1193,7 +1193,7 @@ export const questions = [
   },
   {
     "id": "inv-100",
-    "question: "Electrolysis मार्फत धेरै तत्त्व (potassium, sodium, calcium आदि) छुट्याउन हम्फ्री डेभीको योगदान के हो?",
+    "question": "Electrolysis मार्फत धेरै तत्त्व (potassium, sodium, calcium आदि) छुट्याउन हम्फ्री डेभीको योगदान के हो?",
     "options": [
       "सन् १९५० मा smartphone touchscreen बनाए",
       "सन् १९५३ मा DNA double helix पत्ता लगाए",
@@ -1218,7 +1218,7 @@ export const questions = [
   },
   {
     "id": "inv-102",
-    "question: "Electron (इलेक्ट्रोन) को प्रयोगशाला पहिचान/खोज (१८९७) कसले गरेका थिए?",
+    "question": "Electron (इलेक्ट्रोन) को प्रयोगशाला पहिचान/खोज (१८९७) कसले गरेका थिए?",
     "options": [
       "अर्नेस्ट रदरफोर्ड",
       "जेम्स च्याडविक",
@@ -1230,7 +1230,7 @@ export const questions = [
   },
   {
     "id": "inv-103",
-    "question: "Atomic Nucleus (परमाणु नाभिक) को खोज gold-foil प्रयोगबाट कसले गरे?",
+    "question": "Atomic Nucleus (परमाणु नाभिक) को खोज gold-foil प्रयोगबाट कसले गरे?",
     "options": [
       "जे. जे. थमसन",
       "निल्स बोर",
@@ -1242,7 +1242,7 @@ export const questions = [
   },
   {
     "id": "inv-104",
-    "question: "Neutron (न्यूट्रोन) को खोज (१९३२) कसले गरेका थिए?",
+    "question": "Neutron (न्यूट्रोन) को खोज (१९३२) कसले गरेका थिए?",
     "options": [
       "जेम्स च्याडविक",
       "अल्बर्ट आइन्स्टाइन",
@@ -1254,7 +1254,7 @@ export const questions = [
   },
   {
     "id": "inv-105",
-    "question: "X-rays (एक्स-रे) को खोज (१८९५) कसले गरेका थिए?",
+    "question": "X-rays (एक्स-रे) को खोज (१८९५) कसले गरेका थिए?",
     "options": [
       "मेरी क्युरी",
       "अलेक्जेन्डर फ्लेमिङ",
@@ -1266,7 +1266,7 @@ export const questions = [
   },
   {
     "id": "inv-106",
-    "question: "Radioactivity (रेडियोधर्मिता) को प्रारम्भिक खोज कोसँग जोडिन्छ?",
+    "question": "Radioactivity (रेडियोधर्मिता) को प्रारम्भिक खोज कोसँग जोडिन्छ?",
     "options": [
       "आइज्याक न्युटन",
       "हेनरी बेक्वेरेल",
@@ -1278,7 +1278,7 @@ export const questions = [
   },
   {
     "id": "inv-107",
-    "question: "Polonium र Radium तत्व पत्ता लगाउने काम कोसँग जोडिन्छ?",
+    "question": "Polonium र Radium तत्व पत्ता लगाउने काम कोसँग जोडिन्छ?",
     "options": [
       "रोबर्ट हुक",
       "लुई पाश्चर",
@@ -1290,7 +1290,7 @@ export const questions = [
   },
   {
     "id": "inv-108",
-    "question: "Electromagnetic Induction (विद्युतचुम्बकीय प्रेरण) को नियम कसले प्रतिपादन गरे?",
+    "question": "Electromagnetic Induction (विद्युतचुम्बकीय प्रेरण) को नियम कसले प्रतिपादन गरे?",
     "options": [
       "माइकल फ्याराडे",
       "जर्ज साइमन ओम",
@@ -1302,7 +1302,7 @@ export const questions = [
   },
   {
     "id": "inv-109",
-    "question: "विद्युत, चुम्बकत्व र प्रकाशलाई एकीकृत गर्ने Maxwell's Equations कसले संश्लेषण गरे?",
+    "question": "विद्युत, चुम्बकत्व र प्रकाशलाई एकीकृत गर्ने Maxwell's Equations कसले संश्लेषण गरे?",
     "options": [
       "निकोलस कोपर्निकस",
       "जेम्स क्लर्क म्याक्सवेल",
@@ -1314,7 +1314,7 @@ export const questions = [
   },
   {
     "id": "inv-110",
-    "question: "General Relativity (सामान्य सापेक्षतावाद) को सिद्धान्त कसले प्रस्तुत गरे?",
+    "question": "General Relativity (सामान्य सापेक्षतावाद) को सिद्धान्त कसले प्रस्तुत गरे?",
     "options": [
       "निल्स बोर",
       "आइज्याक न्युटन",
@@ -1326,7 +1326,7 @@ export const questions = [
   },
   {
     "id": "inv-111",
-    "question: "Photoelectric Effect को क्वाण्टम व्याख्या (१९०५) कसले गरेका थिए?",
+    "question": "Photoelectric Effect को क्वाण्टम व्याख्या (१९०५) कसले गरेका थिए?",
     "options": [
       "थामस एडिसन",
       "अलेक्जेन्डर ग्राहम बेल",
@@ -1338,7 +1338,7 @@ export const questions = [
   },
   {
     "id": "inv-112",
-    "question: "Uncertainty Principle (अनिश्चितता सिद्धान्त) को प्रतिपादन कोसँग जोडिन्छ?",
+    "question": "Uncertainty Principle (अनिश्चितता सिद्धान्त) को प्रतिपादन कोसँग जोडिन्छ?",
     "options": [
       "भर्नर हाइजेनबर्ग",
       "इर्विन श्रोडिङ्गर",
@@ -1350,7 +1350,7 @@ export const questions = [
   },
   {
     "id": "inv-113",
-    "question: "Penicillin (पेनिसिलिन) एन्टिबायोटिक को आविष्कार (१९२८) कसले गरेका थिए?",
+    "question": "Penicillin (पेनिसिलिन) एन्टिबायोटिक को आविष्कार (१९२८) कसले गरेका थिए?",
     "options": [
       "लुई पाश्चर",
       "अलेक्जेन्डर फ्लेमिङ",
@@ -1362,7 +1362,7 @@ export const questions = [
   },
   {
     "id": "inv-114",
-    "question: "Smallpox (बिफर) विरुद्ध खोपको प्रारम्भिक प्रयोग कोसँग जोडिन्छ?",
+    "question": "Smallpox (बिफर) विरुद्ध खोपको प्रारम्भिक प्रयोग कोसँग जोडिन्छ?",
     "options": [
       "लुई पाश्चर",
       "रबर्ट हुक",
@@ -1374,7 +1374,7 @@ export const questions = [
   },
   {
     "id": "inv-115",
-    "question: "Pasteurization र Germ Theory को विकासमा कसको योगदान अग्रणी मानिन्छ?",
+    "question": "Pasteurization र Germ Theory को विकासमा कसको योगदान अग्रणी मानिन्छ?",
     "options": [
       "ग्रेगर मेन्डल",
       "अल्फ्रेड वेगनर",
@@ -1386,7 +1386,7 @@ export const questions = [
   },
   {
     "id": "inv-116",
-    "question: "रक्तसञ्चार प्रणाली (blood circulation) को विस्तृत व्याख्या कसले गरे?",
+    "question": "रक्तसञ्चार प्रणाली (blood circulation) को विस्तृत व्याख्या कसले गरे?",
     "options": [
       "विलियम हार्भे",
       "एन्ड्रियास भेसेलियस",
@@ -1398,7 +1398,7 @@ export const questions = [
   },
   {
     "id": "inv-117",
-    "question: "मानव ABO रक्त समूह प्रणाली पत्ता लगाउने वैज्ञानिक को थिए?",
+    "question": "मानव ABO रक्त समूह प्रणाली पत्ता लगाउने वैज्ञानिक को थिए?",
     "options": [
       "अलेक्जेन्डर फ्लेमिङ",
       "कार्ल ल्यान्डस्टाइनर",
@@ -1410,7 +1410,7 @@ export const questions = [
   },
   {
     "id": "inv-118",
-    "question: "कोशिका (Cell) शब्द र कर्कमा कोशिका अवलोकन कोसँग जोडिन्छ?",
+    "question": "कोशिका (Cell) शब्द र कर्कमा कोशिका अवलोकन कोसँग जोडिन्छ?",
     "options": [
       "चार्ल्स डार्विन",
       "ग्रेगर मेन्डल",
@@ -1422,7 +1422,7 @@ export const questions = [
   },
   {
     "id": "inv-119",
-    "question: "एककोशिकीय सूक्ष्मजीव (bacteria/protozoa) पहिलो पटक स्पष्ट अवलोकन गर्ने को थिए?",
+    "question": "एककोशिकीय सूक्ष्मजीव (bacteria/protozoa) पहिलो पटक स्पष्ट अवलोकन गर्ने को थिए?",
     "options": [
       "रोबर्ट हुक",
       "लुई पाश्चर",
@@ -1434,7 +1434,7 @@ export const questions = [
   },
   {
     "id": "inv-120",
-    "question: "Binomial Nomenclature (द्विनाम नामकरण) प्रणाली कसले लोकप्रिय बनाए?",
+    "question": "Binomial Nomenclature (द्विनाम नामकरण) प्रणाली कसले लोकप्रिय बनाए?",
     "options": [
       "कार्ल लिनिअस",
       "चार्ल्स डार्विन",
@@ -1446,7 +1446,7 @@ export const questions = [
   },
   {
     "id": "inv-121",
-    "question: "Heliocentric (सूर्यकेन्द्रित) खगोलीय मोडेल अघि सार्ने को थिए?",
+    "question": "Heliocentric (सूर्यकेन्द्रित) खगोलीय मोडेल अघि सार्ने को थिए?",
     "options": [
       "टलेमी",
       "निकोलस कोपर्निकस",
@@ -1458,7 +1458,7 @@ export const questions = [
   },
   {
     "id": "inv-122",
-    "question: "बृहस्पतिका प्रमुख चार उपग्रह (Galilean moons) दूरबीनबाट कसले पत्ता लगाए?",
+    "question": "बृहस्पतिका प्रमुख चार उपग्रह (Galilean moons) दूरबीनबाट कसले पत्ता लगाए?",
     "options": [
       "जोहानेस केप्लर",
       "आइज्याक न्युटन",
@@ -1470,7 +1470,7 @@ export const questions = [
   },
   {
     "id": "inv-123",
-    "question: "ग्रहहरूको कक्षीय गतिका तीन नियम (Kepler's Laws) कसले प्रतिपादन गरे?",
+    "question": "ग्रहहरूको कक्षीय गतिका तीन नियम (Kepler's Laws) कसले प्रतिपादन गरे?",
     "options": [
       "ग्यालिलियो ग्यालिली",
       "टिको ब्राहे",
@@ -1482,7 +1482,7 @@ export const questions = [
   },
   {
     "id": "inv-124",
-    "question: "Universal Gravitation (सार्वत्रिक गुरुत्वाकर्षण) को नियम कसले दिए?",
+    "question": "Universal Gravitation (सार्वत्रिक गुरुत्वाकर्षण) को नियम कसले दिए?",
     "options": [
       "आइज्याक न्युटन",
       "ग्यालिलियो ग्यालिली",
@@ -1494,7 +1494,7 @@ export const questions = [
   },
   {
     "id": "inv-125",
-    "question: "ब्रह्माण्डको विस्तार र आकाशगङ्गा वेग-दूरी सम्बन्ध (Hubble's Law) कोसँग जोडिन्छ?",
+    "question": "ब्रह्माण्डको विस्तार र आकाशगङ्गा वेग-दूरी सम्बन्ध (Hubble's Law) कोसँग जोडिन्छ?",
     "options": [
       "निकोलस कोपर्निकस",
       "एडविन हबल",
@@ -1506,7 +1506,7 @@ export const questions = [
   },
   {
     "id": "inv-126",
-    "question: "अरुण (Uranus) ग्रहको खोज (१७८१) कसले गरेका थिए?",
+    "question": "अरुण (Uranus) ग्रहको खोज (१७८१) कसले गरेका थिए?",
     "options": [
       "ग्यालिलियो ग्यालिली",
       "आइज्याक न्युटन",
@@ -1518,7 +1518,7 @@ export const questions = [
   },
   {
     "id": "inv-127",
-    "question: "World Wide Web (WWW) र HTTP/HTML संरचना कोसँग जोडिन्छ?",
+    "question": "World Wide Web (WWW) र HTTP/HTML संरचना कोसँग जोडिन्छ?",
     "options": [
       "डेनिस रिची",
       "लिनस टोरभाल्ड्स",
@@ -1530,7 +1530,7 @@ export const questions = [
   },
   {
     "id": "inv-128",
-    "question: "C Programming भाषाको विकासमा को अग्रणी थिए?",
+    "question": "C Programming भाषाको विकासमा को अग्रणी थिए?",
     "options": [
       "डेनिस रिची",
       "ग्वीडो भान रोसम",
@@ -1542,7 +1542,7 @@ export const questions = [
   },
   {
     "id": "inv-129",
-    "question: "Linux Kernel को सुरुवात (१९९१) कसले गरेका थिए?",
+    "question": "Linux Kernel को सुरुवात (१९९१) कसले गरेका थिए?",
     "options": [
       "टिम बर्नर्स-ली",
       "लिनस टोरभाल्ड्स",
@@ -1554,7 +1554,7 @@ export const questions = [
   },
   {
     "id": "inv-130",
-    "question: "Python Programming भाषाका मुख्य स्रष्टा को हुन्?",
+    "question": "Python Programming भाषाका मुख्य स्रष्टा को हुन्?",
     "options": [
       "डेनिस रिची",
       "केन थम्प्सन",
@@ -1566,7 +1566,7 @@ export const questions = [
   },
   {
     "id": "inv-131",
-    "question: "JavaScript भाषा प्रारम्भिक रूपमा कसले सिर्जना गरेका थिए?",
+    "question": "JavaScript भाषा प्रारम्भिक रूपमा कसले सिर्जना गरेका थिए?",
     "options": [
       "लिनस टोरभाल्ड्स",
       "टिम बर्नर्स-ली",
@@ -1578,7 +1578,7 @@ export const questions = [
   },
   {
     "id": "inv-132",
-    "question: "Git Distributed Version Control प्रणाली कोसँग जोडिन्छ?",
+    "question": "Git Distributed Version Control प्रणाली कोसँग जोडिन्छ?",
     "options": [
       "लिनस टोरभाल्ड्स",
       "डेनिस रिची",
@@ -1590,7 +1590,7 @@ export const questions = [
   },
   {
     "id": "inv-133",
-    "question: "Information Theory (सूचना सिद्धान्त) का जनक भनेर कसलाई चिनिन्छ?",
+    "question": "Information Theory (सूचना सिद्धान्त) का जनक भनेर कसलाई चिनिन्छ?",
     "options": [
       "आइज्याक न्युटन",
       "क्लाउड श्यानन",
@@ -1602,7 +1602,7 @@ export const questions = [
   },
   {
     "id": "inv-134",
-    "question: "Turing Machine को सैद्धान्तिक मोडेल कसले दिएका थिए?",
+    "question": "Turing Machine को सैद्धान्तिक मोडेल कसले दिएका थिए?",
     "options": [
       "चार्ल्स ब्याबेज",
       "जर्ज बुल",
@@ -1614,7 +1614,7 @@ export const questions = [
   },
   {
     "id": "inv-135",
-    "question: "Analytical Engine को परिकल्पना गर्ने को थिए?",
+    "question": "Analytical Engine को परिकल्पना गर्ने को थिए?",
     "options": [
       "एलन ट्युरिङ",
       "टिम बर्नर्स-ली",
@@ -1626,7 +1626,7 @@ export const questions = [
   },
   {
     "id": "inv-136",
-    "question: "Analytical Engine का लागि नोट्स लेख्ने एडा लभलेसलाई कसरी सम्झिन्छ?",
+    "question": "Analytical Engine का लागि नोट्स लेख्ने एडा लभलेसलाई कसरी सम्झिन्छ?",
     "options": [
       "प्रारम्भिक प्रोग्रामिङ अग्रणी",
       "रेडियो आविष्कारक",
@@ -1638,7 +1638,7 @@ export const questions = [
   },
   {
     "id": "inv-137",
-    "question: "Transistor को आविष्कार (१९४७) Bell Labs मा कोसँग जोडिन्छ?",
+    "question": "Transistor को आविष्कार (१९४७) Bell Labs मा कोसँग जोडिन्छ?",
     "options": [
       "एडिसन, बेल र मार्कोनी",
       "बार्डिन, ब्राट्टेन र शकले",
@@ -1650,7 +1650,7 @@ export const questions = [
   },
   {
     "id": "inv-138",
-    "question: "Integrated Circuit (IC / microchip) को स्वतन्त्र विकाससँग को जोडिन्छन्?",
+    "question": "Integrated Circuit (IC / microchip) को स्वतन्त्र विकाससँग को जोडिन्छन्?",
     "options": [
       "न्युटन र ग्यालिलियो",
       "डार्विन र मेन्डल",
@@ -1662,7 +1662,7 @@ export const questions = [
   },
   {
     "id": "inv-139",
-    "question: "युरोपमा चल टाइप (movable-type printing press) को विकास कोसँग जोडिन्छ?",
+    "question": "युरोपमा चल टाइप (movable-type printing press) को विकास कोसँग जोडिन्छ?",
     "options": [
       "अलेक्जेन्डर बेल",
       "थामस एडिसन",
@@ -1674,7 +1674,7 @@ export const questions = [
   },
   {
     "id": "inv-140",
-    "question: "व्यावहारिक Telephone पेटेन्ट र विकाससँग कुन नाम जोडिएको छ?",
+    "question": "व्यावहारिक Telephone पेटेन्ट र विकाससँग कुन नाम जोडिएको छ?",
     "options": [
       "अलेक्जेन्डर ग्राहम बेल",
       "गुग्लिएल्मो मार्कोनी",
@@ -1686,7 +1686,7 @@ export const questions = [
   },
   {
     "id": "inv-141",
-    "question: "लामो दूरीको वायरलेस Radio सञ्चारको विकासमा को चिनिन्छन्?",
+    "question": "लामो दूरीको वायरलेस Radio सञ्चारको विकासमा को चिनिन्छन्?",
     "options": [
       "एडवर्ड जेनर",
       "गुग्लिएल्मो मार्कोनी",
@@ -1698,7 +1698,7 @@ export const questions = [
   },
   {
     "id": "inv-142",
-    "question: "सफल नियन्त्रित इन्जिन-चालित उडान (१९०३) को इतिहास कोसँग जोडिन्छ?",
+    "question": "सफल नियन्त्रित इन्जिन-चालित उडान (१९०३) को इतिहास कोसँग जोडिन्छ?",
     "options": [
       "ल्युमियर दाजुभाइ",
       "क्युरी दम्पती",
@@ -1710,7 +1710,7 @@ export const questions = [
   },
   {
     "id": "inv-143",
-    "question: "Morse Code को विकाससँग कुन नाम जोडिन्छ?",
+    "question": "Morse Code को विकाससँग कुन नाम जोडिन्छ?",
     "options": [
       "माइकल फ्याराडे",
       "अल्बर्ट आइन्स्टाइन",
@@ -1722,7 +1722,7 @@ export const questions = [
   },
   {
     "id": "inv-144",
-    "question: "Barometer को प्रारम्भिक विकास कसले गरेका थिए?",
+    "question": "Barometer को प्रारम्भिक विकास कसले गरेका थिए?",
     "options": [
       "इभान्जेलिस्टा टोरिसेली",
       "ग्यालिलियो ग्यालिली",
@@ -1734,7 +1734,7 @@ export const questions = [
   },
   {
     "id": "inv-145",
-    "question: "Pendulum Clock को कार्य सिद्धान्त/डिजाइन कसले अघि बढाए?",
+    "question": "Pendulum Clock को कार्य सिद्धान्त/डिजाइन कसले अघि बढाए?",
     "options": [
       "मेरी क्युरी",
       "क्रिस्टियान ह्युजेन्स",
@@ -1746,7 +1746,7 @@ export const questions = [
   },
   {
     "id": "inv-146",
-    "question: "Vulcanized Rubber को प्रक्रिया कसले विकास गरेका थिए?",
+    "question": "Vulcanized Rubber को प्रक्रिया कसले विकास गरेका थिए?",
     "options": [
       "थामस एडिसन",
       "जर्ज साइमन ओम",
@@ -1758,7 +1758,7 @@ export const questions = [
   },
   {
     "id": "inv-147",
-    "question: "दृष्टिविहीनहरूका लागि स्पर्श लिपि (Braille) को विकास कसले गरेका थिए?",
+    "question": "दृष्टिविहीनहरूका लागि स्पर्श लिपि (Braille) को विकास कसले गरेका थिए?",
     "options": [
       "लुई पाश्चर",
       "टिम बर्नर्स-ली",
@@ -1770,7 +1770,7 @@ export const questions = [
   },
   {
     "id": "inv-148",
-    "question: "Radiocarbon Dating (Carbon-14) विधि कसले विकास गरेका थिए?",
+    "question": "Radiocarbon Dating (Carbon-14) विधि कसले विकास गरेका थिए?",
     "options": [
       "विलार्ड लिबी",
       "आइज्याक न्युटन",
@@ -1782,7 +1782,7 @@ export const questions = [
   },
   {
     "id": "inv-149",
-    "question: "Continental Drift (महाद्वीपीय विस्थापन) को अवधारणा अघि सार्ने को थिए?",
+    "question": "Continental Drift (महाद्वीपीय विस्थापन) को अवधारणा अघि सार्ने को थिए?",
     "options": [
       "ग्रेगर मेन्डल",
       "अल्फ्रेड वेगनर",
@@ -1794,7 +1794,7 @@ export const questions = [
   },
   {
     "id": "inv-150",
-    "question: "पहिलो कृत्रिम उपग्रह Sputnik 1 को प्रक्षेपण (१९५७) कुन देशसँग जोडिन्छ?",
+    "question": "पहिलो कृत्रिम उपग्रह Sputnik 1 को प्रक्षेपण (१९५७) कुन देशसँग जोडिन्छ?",
     "options": [
       "संयुक्त राज्य अमेरिका",
       "भारत",
@@ -1806,7 +1806,7 @@ export const questions = [
   },
   {
     "id": "inv-151",
-    "question: "प्रथम मानव अन्तरिक्षयात्री युरी गागारिन (१९६१) कुन देशबाट उडेका थिए?",
+    "question": "प्रथम मानव अन्तरिक्षयात्री युरी गागारिन (१९६१) कुन देशबाट उडेका थिए?",
     "options": [
       "संयुक्त राज्य अमेरिका",
       "फ्रान्स",
@@ -1818,7 +1818,7 @@ export const questions = [
   },
   {
     "id": "inv-152",
-    "question: "वायुमण्डलमा ओजोन क्षयसम्बन्धी प्रारम्भिक वातावरणीय अध्ययन कसले गरे?",
+    "question": "वायुमण्डलमा ओजोन क्षयसम्बन्धी प्रारम्भिक वातावरणीय अध्ययन कसले गरे?",
     "options": [
       "फार्म्यान, मोलिना र रोल्यान्ड",
       "न्युटन र केप्लर",
@@ -1830,7 +1830,7 @@ export const questions = [
   },
   {
     "id": "inv-153",
-    "question: "रसायनशास्त्रमा Mass Conservation (पिण्ड संरक्षण) को नियम सुदृढ गर्ने को हुन्?",
+    "question": "रसायनशास्त्रमा Mass Conservation (पिण्ड संरक्षण) को नियम सुदृढ गर्ने को हुन्?",
     "options": [
       "जोन डाल्टन",
       "एन्टोइन लाभ्वाजिए",
@@ -1842,7 +1842,7 @@ export const questions = [
   },
   {
     "id": "inv-154",
-    "question: "आधुनिक Atomic Theory को प्रारम्भिक रासायनिक रूप कोसँग जोडिन्छ?",
+    "question": "आधुनिक Atomic Theory को प्रारम्भिक रासायनिक रूप कोसँग जोडिन्छ?",
     "options": [
       "निल्स बोर",
       "जेम्स च्याडविक",
@@ -1854,7 +1854,7 @@ export const questions = [
   },
   {
     "id": "inv-155",
-    "question: "विद्युत प्रतिरोधको Ohm's Law कसले प्रतिपादन गरे?",
+    "question": "विद्युत प्रतिरोधको Ohm's Law कसले प्रतिपादन गरे?",
     "options": [
       "हेनरी बेक्वेरेल",
       "विल्हेल्म रोन्टजेन",
@@ -1866,7 +1866,7 @@ export const questions = [
   },
   {
     "id": "inv-156",
-    "question: "Buoyancy (उत्प्लावन बल) को प्रसिद्ध सिद्धान्त कोसँग जोडिन्छ?",
+    "question": "Buoyancy (उत्प्लावन बल) को प्रसिद्ध सिद्धान्त कोसँग जोडिन्छ?",
     "options": [
       "आर्किमिडिज",
       "आइज्याक न्युटन",
@@ -1878,7 +1878,7 @@ export const questions = [
   },
   {
     "id": "inv-157",
-    "question: "ब्याक्टेरियाको रोगजन्य भूमिका र अनुसन्धानमा को प्रख्यात छन्?",
+    "question": "ब्याक्टेरियाको रोगजन्य भूमिका र अनुसन्धानमा को प्रख्यात छन्?",
     "options": [
       "ग्रेगर मेन्डल",
       "रोबर्ट कोख",
@@ -1890,7 +1890,7 @@ export const questions = [
   },
   {
     "id": "inv-158",
-    "question: "डायबिटिज उपचारमा Insulin को पृथक्करण र प्रयोग (१९२१–२२) कोसँग जोडिन्छ?",
+    "question": "डायबिटिज उपचारमा Insulin को पृथक्करण र प्रयोग (१९२१–२२) कोसँग जोडिन्छ?",
     "options": [
       "अलेक्जेन्डर फ्लेमिङ",
       "एडवर्ड जेनर",
@@ -1902,7 +1902,7 @@ export const questions = [
   },
   {
     "id": "inv-159",
-    "question: "PCR (Polymerase Chain Reaction) प्रविधिको विकास कोसँग जोडिन्छ?",
+    "question": "PCR (Polymerase Chain Reaction) प्रविधिको विकास कोसँग जोडिन्छ?",
     "options": [
       "चार्ल्स डार्विन",
       "ग्रेगर मेन्डल",
@@ -1914,7 +1914,7 @@ export const questions = [
   },
   {
     "id": "inv-160",
-    "question: "Laser को सिद्धान्त र कार्यशील रूप कोसँग जोडिन्छ?",
+    "question": "Laser को सिद्धान्त र कार्यशील रूप कोसँग जोडिन्छ?",
     "options": [
       "टाउन्स, शावलो र माइमन",
       "न्युटन र हुक",
@@ -1938,7 +1938,7 @@ export const questions = [
   },
   {
     "id": "inv-162",
-    "question: "Pulsars (पल्सर तारा) को पहिलो रेडियो खगोलीय खोज (१९६७) कोसँग जोडिन्छ?",
+    "question": "Pulsars (पल्सर तारा) को पहिलो रेडियो खगोलीय खोज (१९६७) कोसँग जोडिन्छ?",
     "options": [
       "एडविन हबल",
       "निकोलस कोपर्निकस",
@@ -1950,7 +1950,7 @@ export const questions = [
   },
   {
     "id": "inv-163",
-    "question: "Cosmic Microwave Background (CMB) को प्रत्यक्ष अवलोकन (१९६४–६५) कोसँग जोडिन्छ?",
+    "question": "Cosmic Microwave Background (CMB) को प्रत्यक्ष अवलोकन (१९६४–६५) कोसँग जोडिन्छ?",
     "options": [
       "न्युटन र डार्विन",
       "मेन्डल र मोर्गन",
@@ -1962,7 +1962,7 @@ export const questions = [
   },
   {
     "id": "inv-164",
-    "question: "अवकलन र समाकलन कलन (Calculus) को विकासमा कुन दुई नाम अग्रणी मानिन्छन्?",
+    "question": "अवकलन र समाकलन कलन (Calculus) को विकासमा कुन दुई नाम अग्रणी मानिन्छन्?",
     "options": [
       "आइज्याक न्युटन र गोटफ्राइड लाइब्निज",
       "ग्यालिलियो र केप्लर",
@@ -1974,7 +1974,7 @@ export const questions = [
   },
   {
     "id": "inv-165",
-    "question: "Boolean Logic (बुलियन बीजगणित) का प्रवर्तक को हुन्?",
+    "question": "Boolean Logic (बुलियन बीजगणित) का प्रवर्तक को हुन्?",
     "options": [
       "एलन ट्युरिङ",
       "जर्ज बुल",
@@ -1986,7 +1986,7 @@ export const questions = [
   },
   {
     "id": "inv-166",
-    "question: "Relational Database Model को सैद्धान्तिक आधार (१९७०) कसले प्रस्तुत गरेका थिए?",
+    "question": "Relational Database Model को सैद्धान्तिक आधार (१९७०) कसले प्रस्तुत गरेका थिए?",
     "options": [
       "टिम बर्नर्स-ली",
       "डेनिस रिची",
@@ -1998,7 +1998,7 @@ export const questions = [
   },
   {
     "id": "inv-167",
-    "question: "RSA Public-Key Cryptography प्रणालीको नाम कोसँग जोडिन्छ?",
+    "question": "RSA Public-Key Cryptography प्रणालीको नाम कोसँग जोडिन्छ?",
     "options": [
       "वाट्सन, क्रिक र फ्र्याङ्कलिन",
       "बार्डिन, ब्राट्टेन र शकले",
@@ -2010,7 +2010,7 @@ export const questions = [
   },
   {
     "id": "inv-168",
-    "question: "Unix Operating System को प्रारम्भिक विकासमा कुन दुई नाम प्रमुख छन्?",
+    "question": "Unix Operating System को प्रारम्भिक विकासमा कुन दुई नाम प्रमुख छन्?",
     "options": [
       "केन थम्प्सन र डेनिस रिची",
       "ब्रेन्डन इच र ग्वीडो",
@@ -2022,7 +2022,7 @@ export const questions = [
   },
   {
     "id": "inv-169",
-    "question: "प्रथम पटक चन्द्रमाको सतहमा पाइला टेक्ने अन्तरिक्षयात्री को थिए?",
+    "question": "प्रथम पटक चन्द्रमाको सतहमा पाइला टेक्ने अन्तरिक्षयात्री को थिए?",
     "options": [
       "युरी गागारिन",
       "नील आर्मस्ट्रङ",
@@ -2034,7 +2034,7 @@ export const questions = [
   },
   {
     "id": "inv-170",
-    "question: "अन्तरिक्षमा पुग्ने पहिलो महिला अन्तरिक्षयात्री को थिइन्?",
+    "question": "अन्तरिक्षमा पुग्ने पहिलो महिला अन्तरिक्षयात्री को थिइन्?",
     "options": [
       "मेरी क्युरी",
       "रोजालिन्ड फ्र्याङ्कलिन",
@@ -2046,7 +2046,7 @@ export const questions = [
   },
   {
     "id": "inv-171",
-    "question: "सौर्य प्रणालीमा शुक्र को वायुमण्डल र सतह खोजमा कुन शृङ्खला जोडिन्छ?",
+    "question": "सौर्य प्रणालीमा शुक्र को वायुमण्डल र सतह खोजमा कुन शृङ्खला जोडिन्छ?",
     "options": [
       "अपोलो",
       "हबल",
@@ -2058,7 +2058,7 @@ export const questions = [
   },
   {
     "id": "inv-172",
-    "question: "बृहस्पति र शनि को नजिकबाट अध्ययन गर्ने प्रसिद्ध यानमध्ये कुन पर्छ?",
+    "question": "बृहस्पति र शनि को नजिकबाट अध्ययन गर्ने प्रसिद्ध यानमध्ये कुन पर्छ?",
     "options": [
       "Voyager 1 र 2",
       "स्पुतनिक १",
@@ -2070,7 +2070,7 @@ export const questions = [
   },
   {
     "id": "inv-173",
-    "question: "सूर्यको अत्यन्त नजिक पुगी कोरोना अध्ययन गर्ने नासा यान कुन हो?",
+    "question": "सूर्यको अत्यन्त नजिक पुगी कोरोना अध्ययन गर्ने नासा यान कुन हो?",
     "options": [
       "क्युरियोसिटी",
       "पार्कर सोलार प्रोब",
@@ -2082,7 +2082,7 @@ export const questions = [
   },
   {
     "id": "inv-174",
-    "question: "ब्ल्याक होलको छाया को पहिलो रेडियो इन्टरफेरोमेट्रिक छवि कोसँग जोडिन्छ?",
+    "question": "ब्ल्याक होलको छाया को पहिलो रेडियो इन्टरफेरोमेट्रिक छवि कोसँग जोडिन्छ?",
     "options": [
       "स्पुतनिक १",
       "ओम मिटर",
@@ -2094,7 +2094,7 @@ export const questions = [
   },
   {
     "id": "inv-175",
-    "question: "Dynamite को आविष्कारसँग कुन नाम जोडिन्छ?",
+    "question": "Dynamite को आविष्कारसँग कुन नाम जोडिन्छ?",
     "options": [
       "थामस एडिसन",
       "चार्ल्स गुडियर",
@@ -2106,7 +2106,7 @@ export const questions = [
   },
   {
     "id": "inv-176",
-    "question: "चिकित्सा इमेजिङमा भित्री तन्तुको विस्तृत छवि दिने प्रविधिमा कुन पर्छ?",
+    "question": "चिकित्सा इमेजिङमा भित्री तन्तुको विस्तृत छवि दिने प्रविधिमा कुन पर्छ?",
     "options": [
       "CT / MRI",
       "SONAR",
@@ -2118,7 +2118,7 @@ export const questions = [
   },
   {
     "id": "inv-177",
-    "question: "Thermodynamics को शून्यौँ नियम (Zeroth Law) मुख्यतः केसँग जोडिन्छ?",
+    "question": "Thermodynamics को शून्यौँ नियम (Zeroth Law) मुख्यतः केसँग जोडिन्छ?",
     "options": [
       "विद्युत प्रतिरोध",
       "तापीय सन्तुलन र तापक्रम",
@@ -2130,7 +2130,7 @@ export const questions = [
   },
   {
     "id": "inv-178",
-    "question: "Entropy र थर्मोडाइनामिक्सको दोस्रो नियमसँग को जोडिन्छन्?",
+    "question": "Entropy र थर्मोडाइनामिक्सको दोस्रो नियमसँग को जोडिन्छन्?",
     "options": [
       "ग्रेगर मेन्डल",
       "कार्ल लिनिअस",
@@ -2142,7 +2142,7 @@ export const questions = [
   },
   {
     "id": "inv-179",
-    "question: "कण भौतिकशास्त्रमा Higgs Boson को परिकल्पना (१९६४) सँग को जोडिन्छन्?",
+    "question": "कण भौतिकशास्त्रमा Higgs Boson को परिकल्पना (१९६४) सँग को जोडिन्छन्?",
     "options": [
       "आइज्याक न्युटन",
       "चार्ल्स डार्विन",
@@ -2154,7 +2154,7 @@ export const questions = [
   },
   {
     "id": "inv-180",
-    "question: "Quarks को प्रारम्भिक अवधारणा (१९६४) कोसँग जोडिन्छ?",
+    "question": "Quarks को प्रारम्भिक अवधारणा (१९६४) कोसँग जोडिन्छ?",
     "options": [
       "मरे गेल-म्यान र जर्ज ज्वाइग",
       "आइज्याक न्युटन",
@@ -2166,7 +2166,7 @@ export const questions = [
   },
   {
     "id": "inv-181",
-    "question: "सिन्थेटिक प्लास्टिक 'Bakelite' को आविष्कार (१९०७) कोसँग जोडिन्छ?",
+    "question": "सिन्थेटिक प्लास्टिक 'Bakelite' को आविष्कार (१९०७) कोसँग जोडिन्छ?",
     "options": [
       "अलेक्जेन्डर बेल",
       "लियो बेकल्यान्ड",
@@ -2178,7 +2178,7 @@ export const questions = [
   },
   {
     "id": "inv-182",
-    "question: "Optical Fiber Communications को विकासमा को चिनिन्छन्?",
+    "question": "Optical Fiber Communications को विकासमा को चिनिन्छन्?",
     "options": [
       "आर्किमिडिज",
       "जर्ज साइमन ओम",
@@ -2190,7 +2190,7 @@ export const questions = [
   },
   {
     "id": "inv-183",
-    "question: "डेटाबेसमा SQL को प्रारम्भिक विकास कोसँग जोडिन्छ?",
+    "question": "डेटाबेसमा SQL को प्रारम्भिक विकास कोसँग जोडिन्छ?",
     "options": [
       "लिनस टोरभाल्ड्स",
       "ब्रेन्डन इच",
@@ -2202,7 +2202,7 @@ export const questions = [
   },
   {
     "id": "inv-184",
-    "question: "पहिलो उच्च-स्तरीय वैज्ञानिक भाषा FORTRAN को विकास कोसँग जोडिन्छ?",
+    "question": "पहिलो उच्च-स्तरीय वैज्ञानिक भाषा FORTRAN को विकास कोसँग जोडिन्छ?",
     "options": [
       "जोन ब्याकस र IBM टोली",
       "ग्वीडो भान रोसम",
@@ -2214,7 +2214,7 @@ export const questions = [
   },
   {
     "id": "inv-185",
-    "question: "मलेरिया परजीवी र प्रसारण चक्र अनुसन्धानमा कसको योगदान प्रसिद्ध छ?",
+    "question": "मलेरिया परजीवी र प्रसारण चक्र अनुसन्धानमा कसको योगदान प्रसिद्ध छ?",
     "options": [
       "आइज्याक न्युटन",
       "रोनाल्ड रस र लाभेरान",
@@ -2226,7 +2226,7 @@ export const questions = [
   },
   {
     "id": "inv-186",
-    "question: "पोलियो खोप (Inactivated Polio Vaccine) विकासमा को अग्रणी मानिन्छन्?",
+    "question": "पोलियो खोप (Inactivated Polio Vaccine) विकासमा को अग्रणी मानिन्छन्?",
     "options": [
       "एडवर्ड जेनर",
       "लुई पाश्चर",
@@ -2238,7 +2238,7 @@ export const questions = [
   },
   {
     "id": "inv-187",
-    "question: "Vitamins को अवधारणा र नामकरण लोकप्रिय बनाउने को थिए?",
+    "question": "Vitamins को अवधारणा र नामकरण लोकप्रिय बनाउने को थिए?",
     "options": [
       "चार्ल्स डार्विन",
       "ग्रेगर मेन्डल",
@@ -2250,7 +2250,7 @@ export const questions = [
   },
   {
     "id": "inv-188",
-    "question: "प्रकाशको तरङ्ग सिद्धान्त (Wave Theory) को समर्थनमा को चिनिन्छन्?",
+    "question": "प्रकाशको तरङ्ग सिद्धान्त (Wave Theory) को समर्थनमा को चिनिन्छन्?",
     "options": [
       "क्रिस्टियान ह्युजेन्स",
       "मेरी क्युरी",
@@ -2262,7 +2262,7 @@ export const questions = [
   },
   {
     "id": "inv-189",
-    "question: "प्रकाशको व्यतिकरण (Interference) को डबल-स्लिट प्रयोग कसले गरेका थिए?",
+    "question": "प्रकाशको व्यतिकरण (Interference) को डबल-स्लिट प्रयोग कसले गरेका थिए?",
     "options": [
       "थामस एडिसन",
       "थामस योङ",
@@ -2274,7 +2274,7 @@ export const questions = [
   },
   {
     "id": "inv-190",
-    "question: "तापमान मापनमा Kelvin स्केलको नाम कोसँग जोडिन्छ?",
+    "question": "तापमान मापनमा Kelvin स्केलको नाम कोसँग जोडिन्छ?",
     "options": [
       "एन्डर्स सेल्सियस",
       "ड्यानियल फरेनहाइट",
@@ -2286,7 +2286,7 @@ export const questions = [
   },
   {
     "id": "inv-191",
-    "question: "Celsius तापक्रम स्केल कोसँग जोडिन्छ?",
+    "question": "Celsius तापक्रम स्केल कोसँग जोडिन्छ?",
     "options": [
       "ड्यानियल फरेनहाइट",
       "लर्ड केल्भिन",
@@ -2298,7 +2298,7 @@ export const questions = [
   },
   {
     "id": "inv-192",
-    "question: "Fahrenheit तापक्रम स्केलको विकास कोसँग जोडिन्छ?",
+    "question": "Fahrenheit तापक्रम स्केलको विकास कोसँग जोडिन्छ?",
     "options": [
       "ड्यानियल ग्याब्रियल फरेनहाइट",
       "एन्डर्स सेल्सियस",
@@ -2310,7 +2310,7 @@ export const questions = [
   },
   {
     "id": "inv-193",
-    "question: "भूकम्पको परिमाण (Magnitude) मापन स्केलको विकास कसले गरे?",
+    "question": "भूकम्पको परिमाण (Magnitude) मापन स्केलको विकास कसले गरे?",
     "options": [
       "अल्फ्रेड वेगनर",
       "चार्ल्स फ्रान्सिस रिक्टर",
@@ -2322,7 +2322,7 @@ export const questions = [
   },
   {
     "id": "inv-194",
-    "question: "उच्च-सटीकता भएको आधुनिक समय मापनमा कुन प्रविधिले क्रान्ति ल्यायो?",
+    "question": "उच्च-सटीकता भएको आधुनिक समय मापनमा कुन प्रविधिले क्रान्ति ल्यायो?",
     "options": [
       "बालुवा घडी",
       "घाम घडी",
@@ -2334,7 +2334,7 @@ export const questions = [
   },
   {
     "id": "inv-195",
-    "question: "Photosynthesis (प्रकाशसंश्लेषण) को मूल वैज्ञानिक प्रक्रिया के हो?",
+    "question": "Photosynthesis (प्रकाशसंश्लेषण) को मूल वैज्ञानिक प्रक्रिया के हो?",
     "options": [
       "अँध्यारोमा मात्र हुने",
       "अक्सिजन मात्र खपत हुने",
@@ -2346,7 +2346,7 @@ export const questions = [
   },
   {
     "id": "inv-196",
-    "question: "प्रतिरक्षा विज्ञानमा Immunology को जग बलियो पार्ने प्रारम्भिक कार्य कोसँग जोडिन्छ?",
+    "question": "प्रतिरक्षा विज्ञानमा Immunology को जग बलियो पार्ने प्रारम्भिक कार्य कोसँग जोडिन्छ?",
     "options": [
       "एडवर्ड जेनर र लुई पाश्चर",
       "न्युटन र केप्लर",
@@ -2358,7 +2358,7 @@ export const questions = [
   },
   {
     "id": "inv-197",
-    "question: "Hubble Space Telescope को नाम कोसँग राखिएको हो?",
+    "question": "Hubble Space Telescope को नाम कोसँग राखिएको हो?",
     "options": [
       "ग्यालिलियो ग्यालिली",
       "एडविन हबल",
@@ -2370,7 +2370,7 @@ export const questions = [
   },
   {
     "id": "inv-198",
-    "question: "सौर्य प्रणालीमा Ceres को पहिलो खगोलीय खोज (१८०१) कोसँग जोडिन्छ?",
+    "question": "सौर्य प्रणालीमा Ceres को पहिलो खगोलीय खोज (१८०१) कोसँग जोडिन्छ?",
     "options": [
       "विलियम हर्सल",
       "एडविन हबल",
@@ -2382,7 +2382,7 @@ export const questions = [
   },
   {
     "id": "inv-199",
-    "question: "Nuclear Fusion/Fission प्रतिक्रियाको सैद्धान्तिक आधार केसँग जोडिन्छ?",
+    "question": "Nuclear Fusion/Fission प्रतिक्रियाको सैद्धान्तिक आधार केसँग जोडिन्छ?",
     "options": [
       "साधारण घर्षण",
       "समुद्री लवणता",
@@ -2394,7 +2394,7 @@ export const questions = [
   },
   {
     "id": "inv-200",
-    "question: "Scientific Method (वैज्ञानिक विधि) को मुख्य सार के हो?",
+    "question": "Scientific Method (वैज्ञानिक विधि) को मुख्य सार के हो?",
     "options": [
       "अवलोकन, परिकल्पना, प्रयोग र परीक्षण",
       "अनुमान मात्र",

@@ -25,11 +25,11 @@ export const questions = [
       "'Mundus' (अर्थ 'विश्व')"
     ],
     "answerIndex": 2,
-    "explanation: "IOC ले २०२१ मा 'Citius, Altius, Fortius' सँग 'Communiter' ('सँगै') थप्यो।"
+    "explanation": "IOC ले २०२१ मा 'Citius, Altius, Fortius' सँग 'Communiter' ('सँगै') थप्यो।"
   },
   {
     "id": "spt-003",
-    "question: "सर्वकालीन व्यक्तिगत ओलम्पिक पदक सङ्ख्या (२८ पदक, २३ स्वर्णसहित) मा कुन खेलाडी शीर्षमा छन्?",
+    "question": "सर्वकालीन व्यक्तिगत ओलम्पिक पदक सङ्ख्या (२८ पदक, २३ स्वर्णसहित) मा कुन खेलाडी शीर्षमा छन्?",
     "options": [
       "Usain Bolt (दौड)",
       "Simone Biles (जिम्न्यास्टिक्स)",
@@ -37,7 +37,7 @@ export const questions = [
       "Michael Phelps (पौडी)"
     ],
     "answerIndex": 3,
-    "explanation: "अमेरिकी पौडीबाज Michael Phelps ले २८ पदक (२३ स्वर्ण) सहित सर्वकालीन व्यक्तिगत ओलम्पिक कीर्तिमान राखेका छन्।"
+    "explanation": "अमेरिकी पौडीबाज Michael Phelps ले २८ पदक (२३ स्वर्ण) सहित सर्वकालीन व्यक्तिगत ओलम्पिक कीर्तिमान राखेका छन्।"
   },
   {
     "id": "spt-004",
@@ -49,7 +49,7 @@ export const questions = [
       "Skateboarding"
     ],
     "answerIndex": 0,
-    "explanation: "Ski mountaineering ले Milano Cortina २०२६ मा शीतकालीन ओलम्पिक पदार्पण गर्‍यो।"
+    "explanation": "Ski mountaineering ले Milano Cortina २०२६ मा शीतकालीन ओलम्पिक पदार्पण गर्‍यो।"
   },
   {
     "id": "spt-005",
@@ -61,7 +61,7 @@ export const questions = [
       "जम्मा ९० मिनेट र कहिल्यै अतिरिक्त वा stoppage समय नथपिने"
     ],
     "answerIndex": 1,
-    "explanation: "Association football मा दुई ४५-मिनेट हाफ र थप समय हुन्छ, र offside अपराध सहकर्मीले बल खेल्दाको दोस्रो-अन्तिम विपक्षी वा बलको सापेक्ष स्थिति तथा सक्रिय संलग्नतामा निर्भर गर्छ।"
+    "explanation": "Association football मा दुई ४५-मिनेट हाफ र थप समय हुन्छ, र offside अपराध सहकर्मीले बल खेल्दाको दोस्रो-अन्तिम विपक्षी वा बलको सापेक्ष स्थिति तथा सक्रिय संलग्नतामा निर्भर गर्छ।"
   },
   {
     "id": "spt-006",
@@ -73,7 +73,7 @@ export const questions = [
       "दुवैको अर्थ टोली स्वतः forfeit बाट विजयी हुनु हो"
     ],
     "answerIndex": 2,
-    "explanation: "चेतावनी yellow card मार्फत देखाइन्छ र निष्कासन red card मार्फत (दोस्रो yellow बाट हुने निष्कासनसहित) गरिन्छ।"
+    "explanation": "चेतावनी yellow card मार्फत देखाइन्छ र निष्कासन red card मार्फत (दोस्रो yellow बाट हुने निष्कासनसहित) गरिन्छ।"
   },
   {
     "id": "spt-007",
@@ -85,7 +85,7 @@ export const questions = [
       "Test: पाँच दिनसम्म र प्रति टोली दुई इनिङ्ससम्म (प्रति इनिङ्स असीमित ओभर, सामान्यतः दैनिक ९० ओभर लक्ष्य); ODI: सामान्यतः प्रति टोली प्रति इनिङ्स ५० ओभर; T२०: सामान्यतः प्रति टोली प्रति इनिङ्स २० ओभर"
     ],
     "answerIndex": 3,
-    "explanation: "Test क्रिकेट बहु-दिवसीय दुई-इनिङ्स ढाँचा हो, जबकि ODI (५० ओभर) र T२० (२० ओभर) सीमित-ओभर ढाँचा हुन्।"
+    "explanation": "Test क्रिकेट बहु-दिवसीय दुई-इनिङ्स ढाँचा हो, जबकि ODI (५० ओभर) र T२० (२० ओभर) सीमित-ओभर ढाँचा हुन्।"
   },
   {
     "id": "spt-008",
@@ -97,7 +97,7 @@ export const questions = [
       "बलरले popping crease २ मिटर नाघ्दा"
     ],
     "answerIndex": 0,
-    "explanation: "LBW मा पिचिङ, प्रभाव लाइन, शट वा बिना-शट नियम र स्टम्पतर्फको अनुमानित गति पथ जोडिन्छन्।"
+    "explanation": "LBW मा पिचिङ, प्रभाव लाइन, शट वा बिना-शट नियम र स्टम्पतर्फको अनुमानित गति पथ जोडिन्छन्।"
   },
   {
     "id": "spt-009",
@@ -109,7 +109,7 @@ export const questions = [
       "सबै फिल्डर ५ मिनेट मैदानबाहिर जानुपर्छ"
     ],
     "answerIndex": 1,
-    "explanation: "No-ball ले बलिङ टोलीलाई अतिरिक्त रनको सजाय दिन्छ, त्यो बल फेरि फाल्नुपर्छ र ODI वा T२० नियममा free hit दिन्छ।"
+    "explanation": "No-ball ले बलिङ टोलीलाई अतिरिक्त रनको सजाय दिन्छ, त्यो बल फेरि फाल्नुपर्छ र ODI वा T२० नियममा free hit दिन्छ।"
   },
   {
     "id": "spt-010",
@@ -121,7 +121,7 @@ export const questions = [
       "Tokyo Open, Rome Open, Doha Open र Basel Open"
     ],
     "answerIndex": 2,
-    "explanation: "चार Grand Slam मेजर प्रतियोगिता Australian Open, French Open (Roland Garros), Wimbledon र US Open हुन्।"
+    "explanation": "चार Grand Slam मेजर प्रतियोगिता Australian Open, French Open (Roland Garros), Wimbledon र US Open हुन्।"
   },
   {
     "id": "spt-011",
@@ -133,7 +133,7 @@ export const questions = [
       "Career Grand Slam: करिअरमा कम्तीमा एकपटक चारै Grand Slam एकल उपाधि जित्नु; Golden Slam: चारै Grand Slam उपाधिसहित ओलम्पिक स्वर्ण पदक (एकलमा) पनि जित्नु"
     ],
     "answerIndex": 3,
-    "explanation: "चारै Grand Slam एकल उपाधिसँगै ओलम्पिक एकल स्वर्ण पदक थपे Golden Slam पूरा हुन्छ।"
+    "explanation": "चारै Grand Slam एकल उपाधिसँगै ओलम्पिक एकल स्वर्ण पदक थपे Golden Slam पूरा हुन्छ।"
   },
   {
     "id": "spt-012",
@@ -145,7 +145,7 @@ export const questions = [
       "Three-pointer फुटबलमा मात्र हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "बास्केटबलको अङ्क गणनाअनुसार free throw मा १, चापभित्रको field goal मा २ र चापबाहिरको field goal मा ३ अङ्क मिल्छ।"
+    "explanation": "बास्केटबलको अङ्क गणनाअनुसार free throw मा १, चापभित्रको field goal मा २ र चापबाहिरको field goal मा ३ अङ्क मिल्छ।"
   },
   {
     "id": "spt-013",
@@ -157,7 +157,7 @@ export const questions = [
       "Decathlon पौडी मात्रको स्पर्धा हो"
     ],
     "answerIndex": 1,
-    "explanation: "Decathlon मा १० ट्र्याक तथा फिल्ड विधा र heptathlon मा ७ संयुक्त विधा जोडिन्छन्।"
+    "explanation": "Decathlon मा १० ट्र्याक तथा फिल्ड विधा र heptathlon मा ७ संयुक्त विधा जोडिन्छन्।"
   },
   {
     "id": "spt-014",
@@ -169,7 +169,7 @@ export const questions = [
       "२१.०९७५ किमी (जुन हाफ म्याराथन हो)"
     ],
     "answerIndex": 2,
-    "explanation: "आधिकारिक म्याराथन दूरी ४२.१९५ किमी हो (१९०८ लन्डन ओलम्पिक मार्गपछि मानकीकृत गरिएको)।"
+    "explanation": "आधिकारिक म्याराथन दूरी ४२.१९५ किमी हो (१९०८ लन्डन ओलम्पिक मार्गपछि मानकीकृत गरिएको)।"
   },
   {
     "id": "spt-015",
@@ -181,7 +181,7 @@ export const questions = [
       "कम्तीमा २ अङ्कले अगाडि रहे पहिले २१ अङ्क पुर्‍याउनेले सेट जित्छ (२९-२९ सम्म बढ्न सक्छ र २९-२९ भए ३०औँ अङ्क जित्ने हुन्छ)"
     ],
     "answerIndex": 3,
-    "explanation: "मानक ब्याडमिन्टन rally scoring २१ सम्म २-अङ्क अन्तरको नियममा खेलिन्छ र ३० मा सीमित हुन्छ (२९-२९ मा ३०औँ अङ्कले जित्छ)।"
+    "explanation": "मानक ब्याडमिन्टन rally scoring २१ सम्म २-अङ्क अन्तरको नियममा खेलिन्छ र ३० मा सीमित हुन्छ (२९-२९ मा ३०औँ अङ्कले जित्छ)।"
   },
   {
     "id": "spt-016",
@@ -193,7 +193,7 @@ export const questions = [
       "Deuce नियम हुँदैन—१०-१० सधैँ बराबरीमा सकिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "ITTF टेबल टेनिस सेट ११ अङ्क (२ अङ्कले जित) सम्म खेलिन्छ र deuce वा expedite बाहेक प्रति खेलाडी दुई सर्भिस हुन्छन्।"
+    "explanation": "ITTF टेबल टेनिस सेट ११ अङ्क (२ अङ्कले जित) सम्म खेलिन्छ र deuce वा expedite बाहेक प्रति खेलाडी दुई सर्भिस हुन्छन्।"
   },
   {
     "id": "spt-017",
@@ -205,7 +205,7 @@ export const questions = [
       "१० सेकेन्डसम्म बल समात्न वा बोक्न पाउने खेलाडी"
     ],
     "answerIndex": 1,
-    "explanation: "Libero ले फरक जर्सीमा पछाडिको पङ्क्तिको रक्षा र रिसिभ सम्हाल्छ र विशेष प्रतिस्थापन तथा नेट-आक्रमण प्रतिबन्धमा रहन्छ।"
+    "explanation": "Libero ले फरक जर्सीमा पछाडिको पङ्क्तिको रक्षा र रिसिभ सम्हाल्छ र विशेष प्रतिस्थापन तथा नेट-आक्रमण प्रतिबन्धमा रहन्छ।"
   },
   {
     "id": "spt-018",
@@ -217,7 +217,7 @@ export const questions = [
       "१० किमी क्रस-कन्ट्री दौड"
     ],
     "answerIndex": 2,
-    "explanation: "मानक F१ Grand Prix ले ३०५ किमी नाघ्ने सबैभन्दा थोरै पूरा फन्का पूरा गर्छ (Monaco यसको परम्परागत अपवाद हो)।"
+    "explanation": "मानक F१ Grand Prix ले ३०५ किमी नाघ्ने सबैभन्दा थोरै पूरा फन्का पूरा गर्छ (Monaco यसको परम्परागत अपवाद हो)।"
   },
   {
     "id": "spt-019",
@@ -229,7 +229,7 @@ export const questions = [
       "निर्धारित DRS क्षेत्रभित्र पछाडिको कार अगाडिको कारभन्दा लगभग १ सेकेन्डभित्र हुँदा पछाडिको विङको flap खोली aerodynamic drag घटाउँछ र सिधा गति बढाएर उछिन्न सघाउँछ"
     ],
     "answerIndex": 3,
-    "explanation: "DRS ले detection दायराभित्र हुँदा तोकिएका क्षेत्रमा पछाडिको विङको drag घटाई उछिन्न मद्दत गर्छ।"
+    "explanation": "DRS ले detection दायराभित्र हुँदा तोकिएका क्षेत्रमा पछाडिको विङको drag घटाई उछिन्न मद्दत गर्छ।"
   },
   {
     "id": "spt-020",
@@ -241,7 +241,7 @@ export const questions = [
       "खेल पहिलो चालबाट फेरि सुरु हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "कुनै वैध चाल नभएको र राजा check मा नभएको अवस्थामा stalemate भई खेल बराबरी हुन्छ।"
+    "explanation": "कुनै वैध चाल नभएको र राजा check मा नभएको अवस्थामा stalemate भई खेल बराबरी हुन्छ।"
   },
   {
     "id": "spt-021",
@@ -253,7 +253,7 @@ export const questions = [
       "राजाले घोडा छड्के खाँदा"
     ],
     "answerIndex": 1,
-    "explanation: "En passant समय-संवेदनशील विशेष प्यादा चाल हो जुन तपाईंको प्यादा छेउमा विपक्षी प्यादा दुई कोठा अघि बढे लगत्तै मात्र सम्भव हुन्छ।"
+    "explanation": "En passant समय-संवेदनशील विशेष प्यादा चाल हो जुन तपाईंको प्यादा छेउमा विपक्षी प्यादा दुई कोठा अघि बढे लगत्तै मात्र सम्भव हुन्छ।"
   },
   {
     "id": "spt-022",
@@ -265,7 +265,7 @@ export const questions = [
       "Butterfly, Backstroke, Breaststroke, Freestyle (एकल medley मा; रिले medley मा Backstroke बाट सुरु भई Breaststroke, Butterfly, Freestyle हुन्छ)"
     ],
     "answerIndex": 3,
-    "explanation: "एकल medley मा Butterfly -> Backstroke -> Breaststroke -> Freestyle पौडिन्छ; रिले medley मा सुरुआत र सन्तुलनका लागि Backstroke पहिले हुन्छ।"
+    "explanation": "एकल medley मा Butterfly -> Backstroke -> Breaststroke -> Freestyle पौडिन्छ; रिले medley मा सुरुआत र सन्तुलनका लागि Backstroke पहिले हुन्छ।"
   },
   {
     "id": "spt-023",
@@ -277,7 +277,7 @@ export const questions = [
       "KO मा टाउकोले ठोक्दा मात्र अङ्क दिइन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "TKO ले ढलेपछि १०-गणना पूरा नभई नै सुरक्षा वा निरन्तरता असम्भव हुँदा खेल रोक्छ।"
+    "explanation": "TKO ले ढलेपछि १०-गणना पूरा नभई नै सुरक्षा वा निरन्तरता असम्भव हुँदा खेल रोक्छ।"
   },
   {
     "id": "spt-024",
@@ -289,7 +289,7 @@ export const questions = [
       "Birdie को अर्थ हावामा चरा हिर्काउनु हो"
     ],
     "answerIndex": 1,
-    "explanation: "गल्फ स्कोर par को सापेक्ष नापिन्छ (-१ birdie, -२ eagle, +१ bogey)।"
+    "explanation": "गल्फ स्कोर par को सापेक्ष नापिन्छ (-१ birdie, -२ eagle, +१ bogey)।"
   },
   {
     "id": "spt-025",
@@ -301,7 +301,7 @@ export const questions = [
       "सबै वर्गमा दुवैमा उही pulley र sight scope हुन्छन्"
     ],
     "answerIndex": 2,
-    "explanation: "Recurve धनुषमा pulley बिना टुप्पा बाङ्गा limbs हुन्छन्, जबकि compound धनुषमा cam र pulley प्रणाली हुन्छ।"
+    "explanation": "Recurve धनुषमा pulley बिना टुप्पा बाङ्गा limbs हुन्छन्, जबकि compound धनुषमा cam र pulley प्रणाली हुन्छ।"
   },
   {
     "id": "spt-026",
@@ -313,7 +313,7 @@ export const questions = [
       "Rowing (sweep वा sculling) मा खेलाडी डुङ्गाको पछाडितिर फर्किएर oarlock मा अडिएका चप्पु चलाउँछन्; kayaking वा canoeing मा खेलाडी प्रायः अगाडि फर्किएर डुङ्गामा नबाँधिएका चप्पु चलाउँछन्"
     ],
     "answerIndex": 3,
-    "explanation: "पछाडि फर्किएर oarlock सहित चप्पु चलाउनु rowing को विशेषता हो, जबकि अगाडि फर्किएर चप्पु चलाउनु canoe वा kayak को हो।"
+    "explanation": "पछाडि फर्किएर oarlock सहित चप्पु चलाउनु rowing को विशेषता हो, जबकि अगाडि फर्किएर चप्पु चलाउनु canoe वा kayak को हो।"
   },
   {
     "id": "spt-027",
@@ -325,7 +325,7 @@ export const questions = [
       "आक्रमणकारी टोलीलाई तुरुन्त ५ सित्तैँ गोल दिइन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "फिल्ड हक्कीमा सर्कलभित्रको रक्षक अपराध वा जानीजानी गरिएको रक्षात्मक फलबाट penalty corner मिल्छ।"
+    "explanation": "फिल्ड हक्कीमा सर्कलभित्रको रक्षक अपराध वा जानीजानी गरिएको रक्षात्मक फलबाट penalty corner मिल्छ।"
   },
   {
     "id": "spt-028",
@@ -337,7 +337,7 @@ export const questions = [
       "५० अङ्क"
     ],
     "answerIndex": 1,
-    "explanation: "Rugby union मा try ले ५ अङ्क, conversion ले २ अङ्क र penalty वा drop goal ले ३ अङ्क दिन्छ।"
+    "explanation": "Rugby union मा try ले ५ अङ्क, conversion ले २ अङ्क र penalty वा drop goal ले ३ अङ्क दिन्छ।"
   },
   {
     "id": "spt-029",
@@ -349,7 +349,7 @@ export const questions = [
       "५०० यार्ड"
     ],
     "answerIndex": 2,
-    "explanation: "आक्रमणकारी टोलीले नयाँ चार down पाउन चार चालभित्र कम्तीमा १० यार्ड अगाडि बढ्नुपर्छ।"
+    "explanation": "आक्रमणकारी टोलीले नयाँ चार down पाउन चार चालभित्र कम्तीमा १० यार्ड अगाडि बढ्नुपर्छ।"
   },
   {
     "id": "spt-030",
@@ -361,7 +361,7 @@ export const questions = [
       "Three strikes (swinging miss, zone भित्र called strike, वा निश्चित bunt वा foul नियम) मा ब्याटर strike out हुन्छ; four balls (strike zone बाहिरको बल नहिर्काउँदा) मा 'walk' (base on balls) पाई पहिलो base पुग्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Three strikes मा strikeout हुन्छ; four balls मा walk बाट पहिलो base मिल्छ।"
+    "explanation": "Three strikes मा strikeout हुन्छ; four balls मा walk बाट पहिलो base मिल्छ।"
   },
   {
     "id": "spt-031",
@@ -373,7 +373,7 @@ export const questions = [
       "प्रति पक्ष पन्ध्र खेलाडी"
     ],
     "answerIndex": 0,
-    "explanation: "पूर्ण शक्तिको मानक ice hockey मा बरफमा प्रति टोली छ खेलाडी हुन्छन् (एक goalie र पाँच skater)।"
+    "explanation": "पूर्ण शक्तिको मानक ice hockey मा बरफमा प्रति टोली छ खेलाडी हुन्छन् (एक goalie र पाँच skater)।"
   },
   {
     "id": "spt-032",
@@ -385,7 +385,7 @@ export const questions = [
       "Dagger, boomerang र slingshot"
     ],
     "answerIndex": 1,
-    "explanation: "ओलम्पिक fencing मा foil, épée र sabre प्रयोग हुन्छन्, हरेकको छुट्टै लक्ष्य क्षेत्र र नियम हुन्छन्।"
+    "explanation": "ओलम्पिक fencing मा foil, épée र sabre प्रयोग हुन्छन्, हरेकको छुट्टै लक्ष्य क्षेत्र र नियम हुन्छन्।"
   },
   {
     "id": "spt-033",
@@ -397,7 +397,7 @@ export const questions = [
       "दुवैमा तौल वर्ग हुँदैन"
     ],
     "answerIndex": 2,
-    "explanation: "Judo मा throw र grappling नियन्त्रण केन्द्रमा रहन्छ, जबकि taekwondo मा लात र प्रहार नियम प्रमुख हुन्छन्।"
+    "explanation": "Judo मा throw र grappling नियन्त्रण केन्द्रमा रहन्छ, जबकि taekwondo मा लात र प्रहार नियम प्रमुख हुन्छन्।"
   },
   {
     "id": "spt-034",
@@ -409,7 +409,7 @@ export const questions = [
       "महिला artistic gymnastics"
     ],
     "answerIndex": 3,
-    "explanation: "Vault, uneven bars, balance beam र floor exercise महिला artistic gymnastics का चार उपकरण हुन्।"
+    "explanation": "Vault, uneven bars, balance beam र floor exercise महिला artistic gymnastics का चार उपकरण हुन्।"
   },
   {
     "id": "spt-035",
@@ -421,7 +421,7 @@ export const questions = [
       "Triathlon"
     ],
     "answerIndex": 0,
-    "explanation: "पुरुष artistic gymnastics मा छ उपकरण हुन्छन्: floor exercise, pommel horse, still rings, vault, parallel bars र horizontal bar।"
+    "explanation": "पुरुष artistic gymnastics मा छ उपकरण हुन्छन्: floor exercise, pommel horse, still rings, vault, parallel bars र horizontal bar।"
   },
   {
     "id": "spt-036",
@@ -433,7 +433,7 @@ export const questions = [
       "१०० मिटरको पौडी मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Triathlon निरन्तर रूपमा पौडी, साइक्लिङ र दौडमार्फत अघि बढ्छ।"
+    "explanation": "Triathlon निरन्तर रूपमा पौडी, साइक्लिङ र दौडमार्फत अघि बढ्छ।"
   },
   {
     "id": "spt-037",
@@ -445,7 +445,7 @@ export const questions = [
       "Snowboarding र luge"
     ],
     "answerIndex": 2,
-    "explanation: "Biathlon मा सहनशील cross-country skiing र बढेको मुटुको गतिमा सटीक निसाना जोडिन्छ।"
+    "explanation": "Biathlon मा सहनशील cross-country skiing र बढेको मुटुको गतिमा सटीक निसाना जोडिन्छ।"
   },
   {
     "id": "spt-038",
@@ -457,7 +457,7 @@ export const questions = [
       "House: बरफमा अङ्क दिने सकेन्द्रित लक्ष्य वृत्त; button: house को बीचको केन्द्र; skip: टोली कप्तान वा रणनीतिकार जसले प्रायः शट निर्देशन दिई अन्तिम ढुङ्गा फाल्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Curling मा ढुङ्गा house को केन्द्र (button) तिर चिप्लाइन्छ र skip ले रणनीति तय गरी प्रायः अन्तिम ढुङ्गा खेल्छ।"
+    "explanation": "Curling मा ढुङ्गा house को केन्द्र (button) तिर चिप्लाइन्छ र skip ले रणनीति तय गरी प्रायः अन्तिम ढुङ्गा खेल्छ।"
   },
   {
     "id": "spt-039",
@@ -469,7 +469,7 @@ export const questions = [
       "बलको सट्टा shuttlecock राखिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Tiebreak मा अङ्क सङ्ख्यात्मक रूपमा (१, २, ३...) गनिन्छ र ७ वा सोभन्दा माथि २-अङ्क अग्रता चाहिन्छ।"
+    "explanation": "Tiebreak मा अङ्क सङ्ख्यात्मक रूपमा (१, २, ३...) गनिन्छ र ७ वा सोभन्दा माथि २-अङ्क अग्रता चाहिन्छ।"
   },
   {
     "id": "spt-040",
@@ -481,7 +481,7 @@ export const questions = [
       "एउटै खुट्टाले एकैदिन तीन खेल खेल्नु"
     ],
     "answerIndex": 1,
-    "explanation: "Hat-trick ले फुटबल खेलमा एक खेलाडीका तीन गोल (वा क्रिकेटमा बलरले लगातार तीन वैध बलमा लिएका तीन विकेट) जनाउँछ।"
+    "explanation": "Hat-trick ले फुटबल खेलमा एक खेलाडीका तीन गोल (वा क्रिकेटमा बलरले लगातार तीन वैध बलमा लिएका तीन विकेट) जनाउँछ।"
   },
   {
     "id": "spt-041",
@@ -493,7 +493,7 @@ export const questions = [
       "विकेटकिपरले मात्र बलिङ गरेको ओभर"
     ],
     "answerIndex": 2,
-    "explanation: "Maiden over मा छ वैध बलमा ब्याटबाट कुनै रन दिइँदैन।"
+    "explanation": "Maiden over मा छ वैध बलमा ब्याटबाट कुनै रन दिइँदैन।"
   },
   {
     "id": "spt-042",
@@ -505,7 +505,7 @@ export const questions = [
       "सीमित-ओभर क्रिकेटमा (जस्तै T२० वा केही ODI वा knockout मा) दुवै टोलीको रन बराबर हुँदा विजेता छान्न"
     ],
     "answerIndex": 3,
-    "explanation: "सीमित-ओभर खेलमा अङ्क बराबरी हुँदा नतिजा निकाल्न प्रायः Super Over प्रयोग हुन्छ।"
+    "explanation": "सीमित-ओभर खेलमा अङ्क बराबरी हुँदा नतिजा निकाल्न प्रायः Super Over प्रयोग हुन्छ।"
   },
   {
     "id": "spt-043",
@@ -517,7 +517,7 @@ export const questions = [
       "मैदानमा प्रति टोली २० खेलाडी राख्न दिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "VAR ले हरेक सानो throw-in नहेरी उच्च प्रभावका विशिष्ट निर्णयमा मैदानका अधिकारीलाई सघाउँछ।"
+    "explanation": "VAR ले हरेक सानो throw-in नहेरी उच्च प्रभावका विशिष्ट निर्णयमा मैदानका अधिकारीलाई सघाउँछ।"
   },
   {
     "id": "spt-044",
@@ -529,7 +529,7 @@ export const questions = [
       "Pentathlon मा १०० स्पर्धा हुन्छन्"
     ],
     "answerIndex": 1,
-    "explanation: "प्राचीन pentathlon पाँच-स्पर्धा एथलेटिक्स प्रतियोगिता थियो, जबकि modern pentathlon आधुनिक ओलम्पिक बहु-सीप विधाका रूपमा बनाइएको हो।"
+    "explanation": "प्राचीन pentathlon पाँच-स्पर्धा एथलेटिक्स प्रतियोगिता थियो, जबकि modern pentathlon आधुनिक ओलम्पिक बहु-सीप विधाका रूपमा बनाइएको हो।"
   },
   {
     "id": "spt-045",
@@ -541,11 +541,11 @@ export const questions = [
       "दौड सकिएपछि मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Relay टोलीहरूले तोकिएको exchange क्षेत्रभित्रै baton आदानप्रदान गर्नुपर्छ।"
+    "explanation": "Relay टोलीहरूले तोकिएको exchange क्षेत्रभित्रै baton आदानप्रदान गर्नुपर्छ।"
   },
   {
     "id": "spt-046",
-    "question: "एथलेटिक्समा 'false start' नियम आधुनिक sprint नियममा कस्तो हुन्छ?",
+    "question": "एथलेटिक्समा 'false start' नियम आधुनिक sprint नियममा कस्तो हुन्छ?",
     "options": [
       "हरेक अन्य धावकको समयमा ५ सेकेन्ड थपिन्छ",
       "३ हप्तापछि दौड फेरि सुरु हुन्छ",
@@ -553,7 +553,7 @@ export const questions = [
       "धावकलाई स्वतः १० मिटर अगाडिको सुरुआत मिल्छ"
     ],
     "answerIndex": 2,
-    "explanation: "आधुनिक World Athletics sprint नियमअनुसार false start भए सामान्यतः अयोग्य घोषित गरिन्छ।"
+    "explanation": "आधुनिक World Athletics sprint नियमअनुसार false start भए सामान्यतः अयोग्य घोषित गरिन्छ।"
   },
   {
     "id": "spt-047",
@@ -565,7 +565,7 @@ export const questions = [
       "Squash चारैतिर भित्ता भएको बन्द indoor कोर्टमा खोक्रो रबरको बल र र्‍याकेटले खेलिन्छ; badminton चिह्नित कोर्टमा नेटपार प्वाँख वा सिन्थेटिक shuttlecock र हलुका र्‍याकेटले खेलिन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "चार-भित्ते बन्द कोर्ट र रबरको बलले squash लाई चिनाउँछ भने नेट र shuttlecock ले badminton लाई चिनाउँछ।"
+    "explanation": "चार-भित्ते बन्द कोर्ट र रबरको बलले squash लाई चिनाउँछ भने नेट र shuttlecock ले badminton लाई चिनाउँछ।"
   },
   {
     "id": "spt-048",
@@ -577,7 +577,7 @@ export const questions = [
       "कुनै पनि बास्केटबल नियममा खेलाडी foul out हुँदैनन्"
     ],
     "answerIndex": 0,
-    "explanation: "NBA मा ६ व्यक्तिगत फल र FIBA वा मानक अन्तर्राष्ट्रिय नियममा ५ व्यक्तिगत फल पुगेपछि खेलाडी foul out हुन्छन्।"
+    "explanation": "NBA मा ६ व्यक्तिगत फल र FIBA वा मानक अन्तर्राष्ट्रिय नियममा ५ व्यक्तिगत फल पुगेपछि खेलाडी foul out हुन्छन्।"
   },
   {
     "id": "spt-049",
@@ -589,7 +589,7 @@ export const questions = [
       "खेलाडी कति बेर आँखा झिम्क्याउन सक्छ भनेर सीमित गर्छ"
     ],
     "answerIndex": 1,
-    "explanation: "Shot clock ले अनिश्चित रूपमा बल होल्ड नगरी आक्रमणको गति र शट प्रयास गर्न बाध्य बनाउँछ।"
+    "explanation": "Shot clock ले अनिश्चित रूपमा बल होल्ड नगरी आक्रमणको गति र शट प्रयास गर्न बाध्य बनाउँछ।"
   },
   {
     "id": "spt-050",
@@ -601,7 +601,7 @@ export const questions = [
       "Fault serve"
     ],
     "answerIndex": 2,
-    "explanation: "टेनिस अङ्क प्रणालीमा 'love' को अर्थ शून्य हुन्छ।"
+    "explanation": "टेनिस अङ्क प्रणालीमा 'love' को अर्थ शून्य हुन्छ।"
   },
   {
     "id": "spt-051",
@@ -613,7 +613,7 @@ export const questions = [
       "Deuce ४०-४० मा हुन्छ (प्रत्येकको ३ वा सोभन्दा बढी अङ्क बराबर हुँदा); अर्को अङ्क जित्दा 'Advantage' (in वा out) मिल्छ, र deuce बाट लगातार दुई अङ्क जित्नेले खेल जित्छ"
     ],
     "answerIndex": 3,
-    "explanation: "४०-४० (deuce) मा खेल जित्न खेलाडीले लगातार दुई अङ्क जित्नुपर्छ।"
+    "explanation": "४०-४० (deuce) मा खेल जित्न खेलाडीले लगातार दुई अङ्क जित्नुपर्छ।"
   },
   {
     "id": "spt-052",
@@ -625,7 +625,7 @@ export const questions = [
       "हिलो नभएको सुक्खा घाँसे मैदान"
     ],
     "answerIndex": 0,
-    "explanation: "खेल अवधिभर शून्य गोल खानुलाई clean sheet राख्नु भनिन्छ।"
+    "explanation": "खेल अवधिभर शून्य गोल खानुलाई clean sheet राख्नु भनिन्छ।"
   },
   {
     "id": "spt-053",
@@ -637,7 +637,7 @@ export const questions = [
       "Knockout बराबरी प्रहार बिना सिक्का उछालेर मात्र टुङ्गिन्छ"
     ],
     "answerIndex": 1,
-    "explanation: "Knockout बराबरीमा सामान्यतः extra time खेलिन्छ र बराबरी रहे penalty प्रहारबाट नतिजा निकालिन्छ।"
+    "explanation": "Knockout बराबरीमा सामान्यतः extra time खेलिन्छ र बराबरी रहे penalty प्रहारबाट नतिजा निकालिन्छ।"
   },
   {
     "id": "spt-054",
@@ -649,7 +649,7 @@ export const questions = [
       "दुवै क्रिकेटको बलिङ बल होइनन्"
     ],
     "answerIndex": 2,
-    "explanation: "छोटो पिचबाट माथि उठ्ने बल bouncer हो भने खुट्टा वा स्टम्पको आधारतिर खस्ने पूर्ण बल yorker हो।"
+    "explanation": "छोटो पिचबाट माथि उठ्ने बल bouncer हो भने खुट्टा वा स्टम्पको आधारतिर खस्ने पूर्ण बल yorker हो।"
   },
   {
     "id": "spt-055",
@@ -661,7 +661,7 @@ export const questions = [
       "इनिङ्सका तोकिएका चरणमा ३०-यार्ड भित्री वृत्तबाहिर कति फिल्डर राख्न पाउने भन्ने सीमित गर्छ, जसले आक्रामक ब्याटिङ र मैदानमा खाली ठाउँ बनाउन प्रोत्साहन दिन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Powerplay ले तोकिएका ओभरमा बाहिरी वृत्तका फिल्डर सीमित गरी रणनीति र रन बनाउने सम्भावना आकार दिन्छ।"
+    "explanation": "Powerplay ले तोकिएका ओभरमा बाहिरी वृत्तका फिल्डर सीमित गरी रणनीति र रन बनाउने सम्भावना आकार दिन्छ।"
   },
   {
     "id": "spt-056",
@@ -673,7 +673,7 @@ export const questions = [
       "१०० मिटरसम्म एक खुट्टाले पछाडि उफ्रँदै जानु"
     ],
     "answerIndex": 0,
-    "explanation: "Fosbury Flop मा ढाड कमान बनाई पछाडि र टाउकोतिरबाट बार नाघिन्छ, जसले high jump मा क्रान्ति ल्यायो।"
+    "explanation": "Fosbury Flop मा ढाड कमान बनाई पछाडि र टाउकोतिरबाट बार नाघिन्छ, जसले high jump मा क्रान्ति ल्यायो।"
   },
   {
     "id": "spt-057",
@@ -685,7 +685,7 @@ export const questions = [
       "Shot put फुटबलको बलजस्तै खुट्टाले हानिन्छ"
     ],
     "answerIndex": 1,
-    "explanation: "Shot, discus र hammer मा throwing circle प्रयोग हुन्छ भने javelin मा रनवे र scratch चाप प्रयोग हुन्छ।"
+    "explanation": "Shot, discus र hammer मा throwing circle प्रयोग हुन्छ भने javelin मा रनवे र scratch चाप प्रयोग हुन्छ।"
   },
   {
     "id": "spt-058",
@@ -697,7 +697,7 @@ export const questions = [
       "कालो र सेतो checkered झन्डा जर्सी"
     ],
     "answerIndex": 2,
-    "explanation: "Tour de France को general classification अगुवाले पहेंलो जर्सी ('maillot jaune') लगाउँछन्।"
+    "explanation": "Tour de France को general classification अगुवाले पहेंलो जर्सी ('maillot jaune') लगाउँछन्।"
   },
   {
     "id": "spt-059",
@@ -709,7 +709,7 @@ export const questions = [
       "डुङ्गा चलाउँछ, रणनीतिक गति र निर्देशन दिन्छ, तथा rowers लाई उत्प्रेरित र समन्वय गर्छ (coxed डुङ्गामा तौलको हिसाब पनि जोडिने)"
     ],
     "answerIndex": 3,
-    "explanation: "Coxed rowing टोलीमा coxswain ले डुङ्गाको दिशा, रणनीति र ताल निर्देशन गर्छ।"
+    "explanation": "Coxed rowing टोलीमा coxswain ले डुङ्गाको दिशा, रणनीति र ताल निर्देशन गर्छ।"
   },
   {
     "id": "spt-060",
@@ -721,7 +721,7 @@ export const questions = [
       "दुवैमा खल्ती नभएको एउटै सेतो बल मात्र हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "ठुलो टेबल, १५ राता र ६ रङ्गीन बल तथा snooker नियमले snooker लाई मानक pool भन्दा फरक बनाउँछन्।"
+    "explanation": "ठुलो टेबल, १५ राता र ६ रङ्गीन बल तथा snooker नियमले snooker लाई मानक pool भन्दा फरक बनाउँछन्।"
   },
   {
     "id": "spt-061",
@@ -733,7 +733,7 @@ export const questions = [
       "७० वर्षभन्दा माथिका खेलाडीमा मात्र सीमित"
     ],
     "answerIndex": 1,
-    "explanation: "IPC ले Paralympic Games सञ्चालन गर्छ र निष्पक्ष प्रतिस्पर्धाका लागि खेलाडीलाई खेल वर्गमा वर्गीकृत गर्छ।"
+    "explanation": "IPC ले Paralympic Games सञ्चालन गर्छ र निष्पक्ष प्रतिस्पर्धाका लागि खेलाडीलाई खेल वर्गमा वर्गीकृत गर्छ।"
   },
   {
     "id": "spt-062",
@@ -745,7 +745,7 @@ export const questions = [
       "घाँसमा नाकले बल गुडाउनु"
     ],
     "answerIndex": 2,
-    "explanation: "Overhead वा bicycle kick मा खेलाडी हावामा उल्टो वा पछाडि ढल्किएको अवस्थामा टाउकोमाथि आएको बल प्रहार गर्छ।"
+    "explanation": "Overhead वा bicycle kick मा खेलाडी हावामा उल्टो वा पछाडि ढल्किएको अवस्थामा टाउकोमाथि आएको बल प्रहार गर्छ।"
   },
   {
     "id": "spt-063",
@@ -757,7 +757,7 @@ export const questions = [
       "Golden Boot सामान्यतः प्रतियोगिताका सर्वाधिक गोलकर्तालाई दिइन्छ; Golden Ball सामान्यतः प्रतियोगिताको समग्र उत्कृष्ट खेलाडीलाई दिइन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Golden Boot सर्वाधिक गोलकर्ताका लागि र Golden Ball प्रतियोगिताको समग्र उत्कृष्ट खेलाडीका लागि दिइन्छ।"
+    "explanation": "Golden Boot सर्वाधिक गोलकर्ताका लागि र Golden Ball प्रतियोगिताको समग्र उत्कृष्ट खेलाडीका लागि दिइन्छ।"
   },
   {
     "id": "spt-064",
@@ -769,7 +769,7 @@ export const questions = [
       "Reverse sweep ब्याटिङ मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "Googly छक्याउने wrist-spin बल हो जुन सामान्य leg-break भन्दा उल्टो दिशामा घुम्छ।"
+    "explanation": "Googly छक्याउने wrist-spin बल हो जुन सामान्य leg-break भन्दा उल्टो दिशामा घुम्छ।"
   },
   {
     "id": "spt-065",
@@ -781,7 +781,7 @@ export const questions = [
       "खेलको स्कोर पूरै रद्द गर्छ"
     ],
     "answerIndex": 1,
-    "explanation: "क्रिकेटको DRS ले योग्य निर्णय जाँच्न टेलिभिजन replay, ball-tracking र edge वा ध्वनि सेन्सर मिलाउँछ।"
+    "explanation": "क्रिकेटको DRS ले योग्य निर्णय जाँच्न टेलिभिजन replay, ball-tracking र edge वा ध्वनि सेन्सर मिलाउँछ।"
   },
   {
     "id": "spt-066",
@@ -793,7 +793,7 @@ export const questions = [
       "१० मिनेटमा ६-० ले सेट जित्नु"
     ],
     "answerIndex": 2,
-    "explanation: "Ace नछोइएको वैध सर्भिस हो जसले तुरुन्त अङ्क दिन्छ।"
+    "explanation": "Ace नछोइएको वैध सर्भिस हो जसले तुरुन्त अङ्क दिन्छ।"
   },
   {
     "id": "spt-067",
@@ -805,7 +805,7 @@ export const questions = [
       "सर्भरले पहिलो र दोस्रो दुवै सर्भिस गुमाउँछ (एउटै अङ्कमा दुईपटक fault), जसले त्यो अङ्क रिसिभरलाई जान्छ"
     ],
     "answerIndex": 3,
-    "explanation: "एउटै अङ्कमा पहिलो र दोस्रो दुवै सर्भिस fault भए double fault भई अङ्क गुम्छ।"
+    "explanation": "एउटै अङ्कमा पहिलो र दोस्रो दुवै सर्भिस fault भए double fault भई अङ्क गुम्छ।"
   },
   {
     "id": "spt-068",
@@ -817,7 +817,7 @@ export const questions = [
       "वैध timeout माग्नु"
     ],
     "answerIndex": 0,
-    "explanation: "बल लिएको खेलाडीले pivot खुट्टा वा पाइलासम्बन्धी नियमविपरीत चाल्दा traveling हुन्छ।"
+    "explanation": "बल लिएको खेलाडीले pivot खुट्टा वा पाइलासम्बन्धी नियमविपरीत चाल्दा traveling हुन्छ।"
   },
   {
     "id": "spt-069",
@@ -829,7 +829,7 @@ export const questions = [
       "छुटेको free throw को rebound लिनु"
     ],
     "answerIndex": 1,
-    "explanation: "बल समातेर वा रोकेर फेरि dribble सुरु गरे (वा दुवै हातले गैरकानुनी dribble गरे) double dribble हुन्छ।"
+    "explanation": "बल समातेर वा रोकेर फेरि dribble सुरु गरे (वा दुवै हातले गैरकानुनी dribble गरे) double dribble हुन्छ।"
   },
   {
     "id": "spt-070",
@@ -841,7 +841,7 @@ export const questions = [
       "बल बाहिर फ्याँकेर मात्र अङ्क पाइन्छ"
     ],
     "answerIndex": 2,
-    "explanation: "मानक indoor भलिबल सेट २५ अङ्क (२ अङ्कले जित) सम्म र निर्णायक पाँचौँ सेट १५ अङ्क (२ अङ्कले जित) सम्म खेलिन्छ।"
+    "explanation": "मानक indoor भलिबल सेट २५ अङ्क (२ अङ्कले जित) सम्म र निर्णायक पाँचौँ सेट १५ अङ्क (२ अङ्कले जित) सम्म खेलिन्छ।"
   },
   {
     "id": "spt-071",
@@ -853,7 +853,7 @@ export const questions = [
       "तीव्र गति र तीखो ओरालो मार्ग बनाउन नेटमाथि कडा र ठाडो तलतिर हान्नु, जसले विपक्षीलाई सफा फिर्ता गर्न कठिन बनाउँछ"
     ],
     "answerIndex": 3,
-    "explanation: "Smash अङ्क लिन वा कमजोर फिर्ता गराउन हानिने तीव्र र ठाडो तलतिरको प्रहार हो।"
+    "explanation": "Smash अङ्क लिन वा कमजोर फिर्ता गराउन हानिने तीव्र र ठाडो तलतिरको प्रहार हो।"
   },
   {
     "id": "spt-072",
@@ -865,7 +865,7 @@ export const questions = [
       "टेबलमा ठोक्किँदा बल वर्गाकार हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Topspin ले उडानमा तलतिरको aerodynamic बल र टेबलबाट अगाडिको उछाल दिन्छ।"
+    "explanation": "Topspin ले उडानमा तलतिरको aerodynamic बल र टेबलबाट अगाडिको उछाल दिन्छ।"
   },
   {
     "id": "spt-073",
@@ -877,7 +877,7 @@ export const questions = [
       "Hurdler हरू पछाडि दौडिन्छन्"
     ],
     "answerIndex": 1,
-    "explanation: "जानीजानी बाधा नपुर्‍याएसम्म मानक नियमअनुसार hurdle नजानेर छुन वा ढाल्दा स्वतः अयोग्य हुँदैन तर समय गुम्छ।"
+    "explanation": "जानीजानी बाधा नपुर्‍याएसम्म मानक नियमअनुसार hurdle नजानेर छुन वा ढाल्दा स्वतः अयोग्य हुँदैन तर समय गुम्छ।"
   },
   {
     "id": "spt-074",
@@ -889,7 +889,7 @@ export const questions = [
       "कुनै अवरोध वा पानी हुँदैन"
     ],
     "answerIndex": 2,
-    "explanation: "३००० मिटर steeplechase मा स्थिर अवरोधसँगै हरेक फन्कामा पानी जम्प जोडिन्छ।"
+    "explanation": "३००० मिटर steeplechase मा स्थिर अवरोधसँगै हरेक फन्कामा पानी जम्प जोडिन्छ।"
   },
   {
     "id": "spt-075",
@@ -901,7 +901,7 @@ export const questions = [
       "भित्तामा सहज रूपमा घुमेर पानीमुनि सुव्यवस्थित glide सहित बलियो धक्का लिन सघाउँछ, जुन ढिलो open turn भन्दा छिटो हुन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Flip turn ले भित्तामा छिटो घुम्न र सुव्यवस्थित बलियो धक्का लिन मद्दत गर्छ।"
+    "explanation": "Flip turn ले भित्तामा छिटो घुम्न र सुव्यवस्थित बलियो धक्का लिन मद्दत गर्छ।"
   },
   {
     "id": "spt-076",
@@ -913,7 +913,7 @@ export const questions = [
       "Pull-up र push-up"
     ],
     "answerIndex": 0,
-    "explanation: "ओलम्पिक भारोत्तोलनमा Snatch र Clean & Jerk गरी दुई लिफ्ट हुन्छन्।"
+    "explanation": "ओलम्पिक भारोत्तोलनमा Snatch र Clean & Jerk गरी दुई लिफ्ट हुन्छन्।"
   },
   {
     "id": "spt-077",
@@ -925,7 +925,7 @@ export const questions = [
       "घोडा बिना कारमाथि उफ्रनु"
     ],
     "answerIndex": 1,
-    "explanation: "Dressage नियन्त्रित चाल र तालिममा, show jumping सफा र छिटो बार पार गर्नेमा र eventing धेरै विधा जोड्नेमा केन्द्रित हुन्छन्।"
+    "explanation": "Dressage नियन्त्रित चाल र तालिममा, show jumping सफा र छिटो बार पार गर्नेमा र eventing धेरै विधा जोड्नेमा केन्द्रित हुन्छन्।"
   },
   {
     "id": "spt-078",
@@ -937,7 +937,7 @@ export const questions = [
       "गोताखोरले ३ घण्टा scuba tank लगाउँछन्"
     ],
     "answerIndex": 2,
-    "explanation: "लचिलो springboard (१ वा ३ मिटर) को उछाल र उचाइ कडा platform (१० मिटर) भन्दा फरक हुन्छन्।"
+    "explanation": "लचिलो springboard (१ वा ३ मिटर) को उछाल र उचाइ कडा platform (१० मिटर) भन्दा फरक हुन्छन्।"
   },
   {
     "id": "spt-079",
@@ -949,7 +949,7 @@ export const questions = [
       "खेलाडीहरूले हातले बल पास, dribble र गोलतर्फ फ्याँक्छन्, तर गोलकिपरको गोल क्षेत्र crease भित्र पस्न वा रहन प्रतिबन्ध हुन्छ (हावामा गरिएको शटजस्ता अपवादसहित)"
     ],
     "answerIndex": 3,
-    "explanation: "Team handball हातले पास र शट हान्ने तीव्र कोर्ट खेल हो जसमा गोल वरिपरि crease प्रतिबन्ध हुन्छ।"
+    "explanation": "Team handball हातले पास र शट हान्ने तीव्र कोर्ट खेल हो जसमा गोल वरिपरि crease प्रतिबन्ध हुन्छ।"
   },
   {
     "id": "spt-080",
@@ -961,7 +961,7 @@ export const questions = [
       "Water polo खाली सुक्खा बालुवामा खेलिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Water polo का फिल्ड खेलाडी पोखरीको पिँध वा भित्ता नटेकी पौडेर वा tread गरेर पानीमा रहन्छन्।"
+    "explanation": "Water polo का फिल्ड खेलाडी पोखरीको पिँध वा भित्ता नटेकी पौडेर वा tread गरेर पानीमा रहन्छन्।"
   },
   {
     "id": "spt-081",
@@ -973,7 +973,7 @@ export const questions = [
       "० points"
     ],
     "answerIndex": 1,
-    "explanation: "मानक archery target को बीचको ring मा १० points मिल्छ।"
+    "explanation": "मानक archery target को बीचको ring मा १० points मिल्छ।"
   },
   {
     "id": "spt-082",
@@ -985,7 +985,7 @@ export const questions = [
       "१० मिनेटमा १८ होल पूरा गर्नु"
     ],
     "answerIndex": 1,
-    "explanation: "Tee बाट पहिलो प्रहारमै hole पूरा गर्नुलाई hole-in-one भनिन्छ।"
+    "explanation": "Tee बाट पहिलो प्रहारमै hole पूरा गर्नुलाई hole-in-one भनिन्छ।"
   },
   {
     "id": "spt-083",
@@ -997,7 +997,7 @@ export const questions = [
       "१८ holes"
     ],
     "answerIndex": 3,
-    "explanation: "मानक गल्फ round मा १८ holes हुन्छन् (major प्रतियोगितामा सामान्यतः १८-hole का चार round गरी ७२ holes खेलिन्छन्)।"
+    "explanation": "मानक गल्फ round मा १८ holes हुन्छन् (major प्रतियोगितामा सामान्यतः १८-hole का चार round गरी ७२ holes खेलिन्छन्)।"
   },
   {
     "id": "spt-084",
@@ -1009,7 +1009,7 @@ export const questions = [
       "कसैले पनि Grand Slam एकल उपाधि जितेका छैनन्"
     ],
     "answerIndex": 0,
-    "explanation: "Serena Williams ले Open Era मा २३ Grand Slam महिला एकल उपाधि र Margaret Court ले समग्रमा २४ उपाधि जितेकी छन्।"
+    "explanation": "Serena Williams ले Open Era मा २३ Grand Slam महिला एकल उपाधि र Margaret Court ले समग्रमा २४ उपाधि जितेकी छन्।"
   },
   {
     "id": "spt-085",
@@ -1021,7 +1021,7 @@ export const questions = [
       "तिनैजना १०-१० मा बराबरी छन्"
     ],
     "answerIndex": 1,
-    "explanation: "Novak Djokovic ले २४ प्रमुख उपाधिसहित पुरुष सर्वकालीन Grand Slam एकल कीर्तिमान राखेका छन्।"
+    "explanation": "Novak Djokovic ले २४ प्रमुख उपाधिसहित पुरुष सर्वकालीन Grand Slam एकल कीर्तिमान राखेका छन्।"
   },
   {
     "id": "spt-086",
@@ -1033,7 +1033,7 @@ export const questions = [
       "हरेक बीस वर्ष"
     ],
     "answerIndex": 2,
-    "explanation: "FIFA World Cup चार-वर्षे चक्रमा आयोजना हुन्छ।"
+    "explanation": "FIFA World Cup चार-वर्षे चक्रमा आयोजना हुन्छ।"
   },
   {
     "id": "spt-087",
@@ -1045,7 +1045,7 @@ export const questions = [
       "UEFA ले आयोजना गर्ने वार्षिक शीर्ष-स्तरीय युरोपेली क्लब फुटबल प्रतियोगिता"
     ],
     "answerIndex": 3,
-    "explanation: "UEFA Champions League युरोपको प्रमुख वार्षिक क्लब फुटबल प्रतियोगिता हो।"
+    "explanation": "UEFA Champions League युरोपको प्रमुख वार्षिक क्लब फुटबल प्रतियोगिता हो।"
   },
   {
     "id": "spt-088",
@@ -1057,7 +1057,7 @@ export const questions = [
       "एक मिनेटमा २० ओभर बलिङ गर्छ"
     ],
     "answerIndex": 0,
-    "explanation: "लगातार तीन वैध बलमा तीन विकेट लिनु क्रिकेटमा hat-trick हो।"
+    "explanation": "लगातार तीन वैध बलमा तीन विकेट लिनु क्रिकेटमा hat-trick हो।"
   },
   {
     "id": "spt-089",
@@ -1069,7 +1069,7 @@ export const questions = [
       "टोलीले २० ओभरमा ४०० रन बनाउनु"
     ],
     "answerIndex": 1,
-    "explanation: "शून्य रनमा आउट हुनुलाई 'duck' मा आउट भएको भनिन्छ।"
+    "explanation": "शून्य रनमा आउट हुनुलाई 'duck' मा आउट भएको भनिन्छ।"
   },
   {
     "id": "spt-090",
@@ -1081,7 +1081,7 @@ export const questions = [
       "४२.१९५ किमी"
     ],
     "answerIndex": 2,
-    "explanation: "४०० मिटर hurdles मा मानक ४०० मिटर ट्र्याकको एक पूरा फन्कामा दस hurdles पार गरिन्छन्।"
+    "explanation": "४०० मिटर hurdles मा मानक ४०० मिटर ट्र्याकको एक पूरा फन्कामा दस hurdles पार गरिन्छन्।"
   },
   {
     "id": "spt-091",
@@ -1093,7 +1093,7 @@ export const questions = [
       "भुइँको बक्समा अड्याई तेर्सो crossbar माथिबाट म्याटमा उफ्रिन प्रयोग गरिने लचिलो vaulting pole (आधुनिक खेलमा सामान्यतः fiberglass वा carbon composite)"
     ],
     "answerIndex": 3,
-    "explanation: "Pole vaulter हरूले क्षैतिज गतिलाई तेर्सो बारमाथिको उचाइमा बदल्न लचिलो pole मोडेर उचाल्छन्।"
+    "explanation": "Pole vaulter हरूले क्षैतिज गतिलाई तेर्सो बारमाथिको उचाइमा बदल्न लचिलो pole मोडेर उचाल्छन्।"
   },
   {
     "id": "spt-092",
@@ -1105,7 +1105,7 @@ export const questions = [
       "Windward को अर्थ चारैतिर शून्य हावा हुनु हो"
     ],
     "answerIndex": 0,
-    "explanation: "Sailing र मौसम विज्ञानमा windward हावाको स्रोततिर (upwind) र leeward हावा बग्ने दिशातिर (downwind) हो।"
+    "explanation": "Sailing र मौसम विज्ञानमा windward हावाको स्रोततिर (upwind) र leeward हावा बग्ने दिशातिर (downwind) हो।"
   },
   {
     "id": "spt-093",
@@ -1117,7 +1117,7 @@ export const questions = [
       "स्पेनी भाषामा गणना गर्ने रेफ्री"
     ],
     "answerIndex": 1,
-    "explanation: "Orthodox stance मा सामान्यतः बायाँ भाग अगाडि हुन्छ, जबकि southpaw stance मा दायाँ भाग अगाडि हुन्छ।"
+    "explanation": "Orthodox stance मा सामान्यतः बायाँ भाग अगाडि हुन्छ, जबकि southpaw stance मा दायाँ भाग अगाडि हुन्छ।"
   },
   {
     "id": "spt-094",
@@ -1129,7 +1129,7 @@ export const questions = [
       "खेल बराबरीमा सकिन्छ"
     ],
     "answerIndex": 2,
-    "explanation: "नेट छोएर रिसिभरको कोर्टमा खस्ने वैध सर्भिस सामान्यतः 'let' मानिन्छ र फेरि खेलाइन्छ।"
+    "explanation": "नेट छोएर रिसिभरको कोर्टमा खस्ने वैध सर्भिस सामान्यतः 'let' मानिन्छ र फेरि खेलाइन्छ।"
   },
   {
     "id": "spt-095",
@@ -1141,7 +1141,7 @@ export const questions = [
       "गोल नभई बल अन्तिमपटक रक्षात्मक खेलाडीले छोएर (भुइँमा वा हावामा) पूर्ण रूपमा goal line पार गर्दा"
     ],
     "answerIndex": 3,
-    "explanation: "गोल नभई रक्षकले अन्तिमपटक छोएर बल goal line नाघे त्यो छेउको कर्नरबाट आक्रमणकारी टोलीले corner kick पाउँछ।"
+    "explanation": "गोल नभई रक्षकले अन्तिमपटक छोएर बल goal line नाघे त्यो छेउको कर्नरबाट आक्रमणकारी टोलीले corner kick पाउँछ।"
   },
   {
     "id": "spt-096",
@@ -1153,7 +1153,7 @@ export const questions = [
       "हरेक offside निर्णयपछि"
     ],
     "answerIndex": 0,
-    "explanation: "गोल नभई आक्रमणकारीले अन्तिमपटक छोएर बल goal line नाघे रक्षात्मक टोलीले goal kick पाउँछ।"
+    "explanation": "गोल नभई आक्रमणकारीले अन्तिमपटक छोएर बल goal line नाघे रक्षात्मक टोलीले goal kick पाउँछ।"
   },
   {
     "id": "spt-097",
@@ -1165,7 +1165,7 @@ export const questions = [
       "T२० मा मात्र ५० रन"
     ],
     "answerIndex": 1,
-    "explanation: "भुइँ छोएर बाउन्ड्री पुगे ४ रन र भुइँ नछोई हावामा बाउन्ड्री नाघे ६ रन मिल्छ।"
+    "explanation": "भुइँ छोएर बाउन्ड्री पुगे ४ रन र भुइँ नछोई हावामा बाउन्ड्री नाघे ६ रन मिल्छ।"
   },
   {
     "id": "spt-098",
@@ -1177,7 +1177,7 @@ export const questions = [
       "कोचलाई फल गर्नु"
     ],
     "answerIndex": 2,
-    "explanation: "छुटेको शटको बल लिनु rebound हो—शट हान्ने टोलीले राखे offensive र विपक्षीले पाए defensive rebound हुन्छ।"
+    "explanation": "छुटेको शटको बल लिनु rebound हो—शट हान्ने टोलीले राखे offensive र विपक्षीले पाए defensive rebound हुन्छ।"
   },
   {
     "id": "spt-099",
@@ -1189,7 +1189,7 @@ export const questions = [
       "चालकहरू घडीविरुद्ध व्यक्तिगत रूपमा दौडिन्छन् र सामान्यतः अन्य चालक वा गाडीको पछाडि drafting वा slipstream नगरी एक्लै कुदाउनुपर्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Individual time trial मा कडा non-drafting नियमअन्तर्गत घडीविरुद्ध एक्लै गति परीक्षण गरिन्छ।"
+    "explanation": "Individual time trial मा कडा non-drafting नियमअन्तर्गत घडीविरुद्ध एक्लै गति परीक्षण गरिन्छ।"
   },
   {
     "id": "spt-100",
@@ -1201,7 +1201,7 @@ export const questions = [
       "२०२८ ग्रीष्मकालीनका लागि Cairo; २०३० शीतकालीनका लागि Rome"
     ],
     "answerIndex": 0,
-    "explanation: "Los Angeles २०२८ ग्रीष्मकालीन ओलम्पिक र French Alps २०३० शीतकालीन ओलम्पिकको आयोजकका रूपमा तय छन्।"
+    "explanation": "Los Angeles २०२८ ग्रीष्मकालीन ओलम्पिक र French Alps २०३० शीतकालीन ओलम्पिकको आयोजकका रूपमा तय छन्।"
   },
   {
     "id": "sp-101",
@@ -1213,7 +1213,7 @@ export const questions = [
       "रन आउट हुनु"
     ],
     "answerIndex": 1,
-    "explanation: "LBW मा बल पिचिङ, impact र hitting the wickets को नियमअनुसार बल स्टम्पमा लाग्ने अवस्था जाँचिन्छ।"
+    "explanation": "LBW मा बल पिचिङ, impact र hitting the wickets को नियमअनुसार बल स्टम्पमा लाग्ने अवस्था जाँचिन्छ।"
   },
   {
     "id": "sp-102",
@@ -1225,7 +1225,7 @@ export const questions = [
       "Hit wicket"
     ],
     "answerIndex": 2,
-    "explanation: "No-ball मा ब्याटर run out, hit the ball twice वा obstructing the field बाहेक सामान्यतः bowled, caught, LBW वा stumped हुँदैन।"
+    "explanation": "No-ball मा ब्याटर run out, hit the ball twice वा obstructing the field बाहेक सामान्यतः bowled, caught, LBW वा stumped हुँदैन।"
   },
   {
     "id": "sp-103",
@@ -1237,7 +1237,7 @@ export const questions = [
       "DLS (Duckworth-Lewis-Stern) विधि"
     ],
     "answerIndex": 3,
-    "explanation: "DLS method ले बाँकी ओभर र बाँकी विकेट (resources) का आधारमा संशोधित लक्ष्य निर्धारण गर्छ।"
+    "explanation": "DLS method ले बाँकी ओभर र बाँकी विकेट (resources) का आधारमा संशोधित लक्ष्य निर्धारण गर्छ।"
   },
   {
     "id": "sp-104",
@@ -1249,7 +1249,7 @@ export const questions = [
       "ओभर १० देखि २० सम्म"
     ],
     "answerIndex": 0,
-    "explanation: "T२०I मा सुरुका ६ ओभर powerplay हुन्छन्, जसमा ३०-यार्ड सर्कलबाहिर बढीमा २ फिल्डर राख्न पाइन्छ।"
+    "explanation": "T२०I मा सुरुका ६ ओभर powerplay हुन्छन्, जसमा ३०-यार्ड सर्कलबाहिर बढीमा २ फिल्डर राख्न पाइन्छ।"
   },
   {
     "id": "sp-105",
@@ -1261,7 +1261,7 @@ export const questions = [
       "कुनै फिल्डर बाहिर हुँदैन"
     ],
     "answerIndex": 1,
-    "explanation: "ODI को ओभर १–१० मा ३०-यार्ड सर्कलबाहिर अधिकतम २ फिल्डर मात्र रहन सक्छन्।"
+    "explanation": "ODI को ओभर १–१० मा ३०-यार्ड सर्कलबाहिर अधिकतम २ फिल्डर मात्र रहन सक्छन्।"
   },
   {
     "id": "sp-106",
@@ -1273,7 +1273,7 @@ export const questions = [
       "इनिङ्स घोषणा गर्दा"
     ],
     "answerIndex": 2,
-    "explanation: "खेल tied भए ICC playing conditions अनुसार विजेता तय गर्न super over खेलाइन्छ।"
+    "explanation": "खेल tied भए ICC playing conditions अनुसार विजेता तय गर्न super over खेलाइन्छ।"
   },
   {
     "id": "sp-107",
@@ -1285,7 +1285,7 @@ export const questions = [
       "पहिलो ब्याटिङ गर्ने टोलीको अग्रता निश्चित रनभन्दा बढी भएमा"
     ],
     "answerIndex": 3,
-    "explanation: "टेस्ट क्रिकेटमा पहिलो ब्याटिङ गर्ने टोलीले विपक्षीको स्कोरभन्दा ठुलो अग्रता लिएमा विपक्षीलाई तुरुन्तै दोस्रो इनिङ्स ब्याटिङ गराउन सकिन्छ।"
+    "explanation": "टेस्ट क्रिकेटमा पहिलो ब्याटिङ गर्ने टोलीले विपक्षीको स्कोरभन्दा ठुलो अग्रता लिएमा विपक्षीलाई तुरुन्तै दोस्रो इनिङ्स ब्याटिङ गराउन सकिन्छ।"
   },
   {
     "id": "sp-108",
@@ -1297,7 +1297,7 @@ export const questions = [
       "५० यार्ड"
     ],
     "answerIndex": 0,
-    "explanation: "क्रिकेट पिचको लम्बाइ २२ यार्ड (करिब २०.१२ मिटर) हुन्छ।"
+    "explanation": "क्रिकेट पिचको लम्बाइ २२ यार्ड (करिब २०.१२ मिटर) हुन्छ।"
   },
   {
     "id": "sp-109",
@@ -1309,7 +1309,7 @@ export const questions = [
       "तीन सय रन बनाउनु"
     ],
     "answerIndex": 1,
-    "explanation: "लगातार तीन डेलिभरीमा तीन विकेट लिँदा hat-trick मानिन्छ (कहिलेकाहीँ दुई इनिङ्स वा ओभरमा फैलिए पनि लगातार बलमा हुनुपर्छ)।"
+    "explanation": "लगातार तीन डेलिभरीमा तीन विकेट लिँदा hat-trick मानिन्छ (कहिलेकाहीँ दुई इनिङ्स वा ओभरमा फैलिए पनि लगातार बलमा हुनुपर्छ)।"
   },
   {
     "id": "sp-110",
@@ -1321,7 +1321,7 @@ export const questions = [
       "अन्तिम ओभर"
     ],
     "answerIndex": 2,
-    "explanation: "छवटा वैध बलमा ब्याटरको खातामा रन नआएको ओभरलाई maiden over भनिन्छ।"
+    "explanation": "छवटा वैध बलमा ब्याटरको खातामा रन नआएको ओभरलाई maiden over भनिन्छ।"
   },
   {
     "id": "sp-111",
@@ -1333,7 +1333,7 @@ export const questions = [
       "स्लो अफ-कटर"
     ],
     "answerIndex": 1,
-    "explanation: "Leg-spinner ले leg-break को एक्शनमा बललाई off-side वा दायाँ हाते ब्याटरको भित्रतिर घुमाउने डेलिभरी googly (wrong 'un) हो।"
+    "explanation": "Leg-spinner ले leg-break को एक्शनमा बललाई off-side वा दायाँ हाते ब्याटरको भित्रतिर घुमाउने डेलिभरी googly (wrong 'un) हो।"
   },
   {
     "id": "sp-112",
@@ -1345,7 +1345,7 @@ export const questions = [
       "क्रीजबाहिर"
     ],
     "answerIndex": 2,
-    "explanation: "Yorker बल ब्याटरको क्रीज वा खुट्टाको नजिकै पिच भई ब्याट तल ल्याउन गाह्रो बनाउँछ।"
+    "explanation": "Yorker बल ब्याटरको क्रीज वा खुट्टाको नजिकै पिच भई ब्याट तल ल्याउन गाह्रो बनाउँछ।"
   },
   {
     "id": "sp-113",
@@ -1357,7 +1357,7 @@ export const questions = [
       "छोटो लेन्थमा पिच भई ब्याटरको काँध, छाती वा टाउको उचाइतिर उछालिने बल"
     ],
     "answerIndex": 3,
-    "explanation: "Short-pitched delivery उच्च उछालसहित ब्याटरको माथिल्लो शरीरतर्फ आउँदा bouncer भनिन्छ।"
+    "explanation": "Short-pitched delivery उच्च उछालसहित ब्याटरको माथिल्लो शरीरतर्फ आउँदा bouncer भनिन्छ।"
   },
   {
     "id": "sp-114",
@@ -1369,7 +1369,7 @@ export const questions = [
       "पिच रोलर"
     ],
     "answerIndex": 0,
-    "explanation: "Silly point र gully क्रिकेट मैदानका विशिष्ट फिल्डिङ क्षेत्र वा पोजिसन हुन्।"
+    "explanation": "Silly point र gully क्रिकेट मैदानका विशिष्ट फिल्डिङ क्षेत्र वा पोजिसन हुन्।"
   },
   {
     "id": "sp-115",
@@ -1381,7 +1381,7 @@ export const questions = [
       "Bye वा Leg-bye"
     ],
     "answerIndex": 1,
-    "explanation: "ब्याटबाट बनेको रन ब्याटरको खातामा जान्छ; wide, no-ball, bye र leg-bye extras हुन्।"
+    "explanation": "ब्याटबाट बनेको रन ब्याटरको खातामा जान्छ; wide, no-ball, bye र leg-bye extras हुन्।"
   },
   {
     "id": "sp-116",
@@ -1393,7 +1393,7 @@ export const questions = [
       "बल हेलमेटमा लागेमा"
     ],
     "answerIndex": 2,
-    "explanation: "बल ब्याटरको bat वा body मा नछोई गएको अवस्थामा दौडेर लिइएको रन bye मानिन्छ।"
+    "explanation": "बल ब्याटरको bat वा body मा नछोई गएको अवस्थामा दौडेर लिइएको रन bye मानिन्छ।"
   },
   {
     "id": "sp-117",
@@ -1405,7 +1405,7 @@ export const questions = [
       "बल ब्याटमा नछोई ब्याटरको शरीर वा प्याडमा छोई रन लिएमा (LBW नभएको अवस्थामा)"
     ],
     "answerIndex": 3,
-    "explanation: "बल ब्याटमा नछोई शरीर वा प्याडमा लागेर रन लिँदा (र LBW आउट नहुँदा) leg-bye रन गनिन्छ।"
+    "explanation": "बल ब्याटमा नछोई शरीर वा प्याडमा लागेर रन लिँदा (र LBW आउट नहुँदा) leg-bye रन गनिन्छ।"
   },
   {
     "id": "sp-118",
@@ -1417,7 +1417,7 @@ export const questions = [
       "थर्मल क्यामेरा"
     ],
     "answerIndex": 0,
-    "explanation: "DRS ले अम्पायरको निर्णय पुनरावलोकन गर्न ball tracking, edge detection र रिप्ले प्रयोग गर्छ।"
+    "explanation": "DRS ले अम्पायरको निर्णय पुनरावलोकन गर्न ball tracking, edge detection र रिप्ले प्रयोग गर्छ।"
   },
   {
     "id": "sp-119",
@@ -1429,7 +1429,7 @@ export const questions = [
       "विकेटकिपर"
     ],
     "answerIndex": 1,
-    "explanation: "टेस्ट खेलमा दिनको अन्तिम केही ओभरमा मुख्य ब्याटर आउट नहोस् भनेर nightwatchman पठाइन्छ।"
+    "explanation": "टेस्ट खेलमा दिनको अन्तिम केही ओभरमा मुख्य ब्याटर आउट नहोस् भनेर nightwatchman पठाइन्छ।"
   },
   {
     "id": "sp-120",
@@ -1441,7 +1441,7 @@ export const questions = [
       "(रन ÷ इनिङ्स)"
     ],
     "answerIndex": 2,
-    "explanation: "Batting strike rate ले प्रति १०० बलमा औसत कति रन बनाइन्छ भन्ने देखाउँछ।"
+    "explanation": "Batting strike rate ले प्रति १०० बलमा औसत कति रन बनाइन्छ भन्ने देखाउँछ।"
   },
   {
     "id": "sp-121",
@@ -1453,7 +1453,7 @@ export const questions = [
       "प्रति ओभर औसत दिइएको रन"
     ],
     "answerIndex": 3,
-    "explanation: "Economy rate = कुल दिइएको रन ÷ बलिङ गरिएका ओभर हुन्छ।"
+    "explanation": "Economy rate = कुल दिइएको रन ÷ बलिङ गरिएका ओभर हुन्छ।"
   },
   {
     "id": "sp-122",
@@ -1465,7 +1465,7 @@ export const questions = [
       "The Tigers"
     ],
     "answerIndex": 0,
-    "explanation: "नेपालको राष्ट्रिय पुरुष क्रिकेट टोलीलाई लोकप्रिय रूपमा 'The Rhinos' भनिन्छ।"
+    "explanation": "नेपालको राष्ट्रिय पुरुष क्रिकेट टोलीलाई लोकप्रिय रूपमा 'The Rhinos' भनिन्छ।"
   },
   {
     "id": "sp-123",
@@ -1477,7 +1477,7 @@ export const questions = [
       "२०२३ मा पाकिस्तानविरुद्ध"
     ],
     "answerIndex": 1,
-    "explanation: "नेपालले १ अगस्ट २०१८ मा नेदरल्यान्ड्सविरुद्ध एम्स्टेलभिनमा पहिलो आधिकारिक ODI खेलेको थियो।"
+    "explanation": "नेपालले १ अगस्ट २०१८ मा नेदरल्यान्ड्सविरुद्ध एम्स्टेलभिनमा पहिलो आधिकारिक ODI खेलेको थियो।"
   },
   {
     "id": "sp-124",
@@ -1489,7 +1489,7 @@ export const questions = [
       "२०१३ मा"
     ],
     "answerIndex": 2,
-    "explanation: "नेपालले १६ मार्च २०१४ मा चटगाउँमा हङकङविरुद्ध पहिलो T२०I खेल खेलेको थियो।"
+    "explanation": "नेपालले १६ मार्च २०१४ मा चटगाउँमा हङकङविरुद्ध पहिलो T२०I खेल खेलेको थियो।"
   },
   {
     "id": "sp-125",
@@ -1501,7 +1501,7 @@ export const questions = [
       "२०१४"
     ],
     "answerIndex": 3,
-    "explanation: "नेपालले सन् २०१४ मा बङ्गलादेशमा भएको T२० World Cup बाट विश्वकपमा डेब्यु गरेको थियो।"
+    "explanation": "नेपालले सन् २०१४ मा बङ्गलादेशमा भएको T२० World Cup बाट विश्वकपमा डेब्यु गरेको थियो।"
   },
   {
     "id": "sp-126",
@@ -1513,7 +1513,7 @@ export const questions = [
       "कुनै होइन"
     ],
     "answerIndex": 0,
-    "explanation: "नेपालले सन् २०१४, २०२४ र २०२६ को ICC Men's T२० World Cup मा सहभागिता जनाएको छ।"
+    "explanation": "नेपालले सन् २०१४, २०२४ र २०२६ को ICC Men's T२० World Cup मा सहभागिता जनाएको छ।"
   },
   {
     "id": "sp-127",
@@ -1525,7 +1525,7 @@ export const questions = [
       "सुपर ओभरमा"
     ],
     "answerIndex": 1,
-    "explanation: "२२ मे २०२६ मा त्रिवि क्रिकेट मैदान कीर्तिपुरमा नेपालले ३१७/८ बनाउँदै अमेरिकालाई १२२ रनले हरायो।"
+    "explanation": "२२ मे २०२६ मा त्रिवि क्रिकेट मैदान कीर्तिपुरमा नेपालले ३१७/८ बनाउँदै अमेरिकालाई १२२ रनले हरायो।"
   },
   {
     "id": "sp-128",
@@ -1537,7 +1537,7 @@ export const questions = [
       "२ रनले"
     ],
     "answerIndex": 2,
-    "explanation: "१२ सेप्टेम्बर २०२६ को ACC Men's Premier Cup फाइनलमा नेपालले UAE लाई ४४ रनले हरायो।"
+    "explanation": "१२ सेप्टेम्बर २०२६ को ACC Men's Premier Cup फाइनलमा नेपालले UAE लाई ४४ रनले हरायो।"
   },
   {
     "id": "sp-129",
@@ -1549,7 +1549,7 @@ export const questions = [
       "२०२७ एसिया कप (२०२७ Asia Cup)"
     ],
     "answerIndex": 3,
-    "explanation: "२०२६ ACC Men's Premier Cup उपाधिसँगै नेपालले २०२७ को Asia Cup मा स्थान पक्का गर्‍यो।"
+    "explanation": "२०२६ ACC Men's Premier Cup उपाधिसँगै नेपालले २०२७ को Asia Cup मा स्थान पक्का गर्‍यो।"
   },
   {
     "id": "sp-130",
@@ -1561,7 +1561,7 @@ export const questions = [
       "५ रनले"
     ],
     "answerIndex": 0,
-    "explanation: "२१ डिसेम्बर २०२६ मा कीर्तिपुरमा नेपालले २७९/६ बनाउँदै कुवेतलाई ६९ रनमा समेटेर २१० रनको जित निकाल्यो।"
+    "explanation": "२१ डिसेम्बर २०२६ मा कीर्तिपुरमा नेपालले २७९/६ बनाउँदै कुवेतलाई ६९ रनमा समेटेर २१० रनको जित निकाल्यो।"
   },
   {
     "id": "sp-131",
@@ -1573,7 +1573,7 @@ export const questions = [
       "१ रनले"
     ],
     "answerIndex": 1,
-    "explanation: "३१ मे २०२६ मा नेपालले ३१३/२ को विशाल स्कोर बनाउँदै चीनलाई २२१ रनले पराजित गर्‍यो।"
+    "explanation": "३१ मे २०२६ मा नेपालले ३१३/२ को विशाल स्कोर बनाउँदै चीनलाई २२१ रनले पराजित गर्‍यो।"
   },
   {
     "id": "sp-132",
@@ -1585,7 +1585,7 @@ export const questions = [
       "पहिलो टेस्ट खेल"
     ],
     "answerIndex": 2,
-    "explanation: "सेप्टेम्बर २०२५ मा नेपालले वेस्ट इन्डिजविरुद्धको T२०I शृङ्खला २-१ ले जित्दै ऐतिहासिक सफलता पायो।"
+    "explanation": "सेप्टेम्बर २०२५ मा नेपालले वेस्ट इन्डिजविरुद्धको T२०I शृङ्खला २-१ ले जित्दै ऐतिहासिक सफलता पायो।"
   },
   {
     "id": "sp-133",
@@ -1597,7 +1597,7 @@ export const questions = [
       "एसिया कप (Asia Cup २०२३)"
     ],
     "answerIndex": 3,
-    "explanation: "नेपालले सन् २०२३ मा पहिलो पटक Asia Cup मा सहभागिता जनायो।"
+    "explanation": "नेपालले सन् २०२३ मा पहिलो पटक Asia Cup मा सहभागिता जनायो।"
   },
   {
     "id": "sp-134",
@@ -1609,7 +1609,7 @@ export const questions = [
       "नेपाल भलिबल सङ्घ"
     ],
     "answerIndex": 0,
-    "explanation: "नेपालमा क्रिकेटको आधिकारिक नियामक संस्था Cricket Association of Nepal (CAN) हो।"
+    "explanation": "नेपालमा क्रिकेटको आधिकारिक नियामक संस्था Cricket Association of Nepal (CAN) हो।"
   },
   {
     "id": "sp-135",
@@ -1621,7 +1621,7 @@ export const questions = [
       "सदस्य होइन"
     ],
     "answerIndex": 1,
-    "explanation: "नेपाल ICC को Associate Member राष्ट्र हो (सन् १९९६ मा आबद्ध भएको अभिलेख छ)।"
+    "explanation": "नेपाल ICC को Associate Member राष्ट्र हो (सन् १९९६ मा आबद्ध भएको अभिलेख छ)।"
   },
   {
     "id": "sp-136",
@@ -1633,7 +1633,7 @@ export const questions = [
       "विराटनगर"
     ],
     "answerIndex": 2,
-    "explanation: "कीर्तिपुरस्थित TU क्रिकेट मैदान नेपालको प्रमुख अन्तर्राष्ट्रिय क्रिकेट रङ्गशालाहरूमध्ये एक हो।"
+    "explanation": "कीर्तिपुरस्थित TU क्रिकेट मैदान नेपालको प्रमुख अन्तर्राष्ट्रिय क्रिकेट रङ्गशालाहरूमध्ये एक हो।"
   },
   {
     "id": "sp-137",
@@ -1645,7 +1645,7 @@ export const questions = [
       "गोकर्णेश्वर (काठमाडौँ)"
     ],
     "answerIndex": 3,
-    "explanation: "मूलपानी क्रिकेट मैदान काठमाडौँको गोकर्णेश्वर क्षेत्रमा अवस्थित छ।"
+    "explanation": "मूलपानी क्रिकेट मैदान काठमाडौँको गोकर्णेश्वर क्षेत्रमा अवस्थित छ।"
   },
   {
     "id": "sp-138",
@@ -1657,7 +1657,7 @@ export const questions = [
       "अम्पायरले बलिङ गर्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Powerplay मा boundary वा ३०-यार्ड circle बाहिर राख्न सकिने फिल्डरको सङ्ख्या सीमित हुन्छ।"
+    "explanation": "Powerplay मा boundary वा ३०-यार्ड circle बाहिर राख्न सकिने फिल्डरको सङ्ख्या सीमित हुन्छ।"
   },
   {
     "id": "sp-139",
@@ -1669,7 +1669,7 @@ export const questions = [
       "६ रन थपिने"
     ],
     "answerIndex": 1,
-    "explanation: "Wide बलले extras रन दिन्छ र उक्त बल छ बलको कोटामा गनिँदैन।"
+    "explanation": "Wide बलले extras रन दिन्छ र उक्त बल छ बलको कोटामा गनिँदैन।"
   },
   {
     "id": "sp-140",
@@ -1681,7 +1681,7 @@ export const questions = [
       "क्याच छुटेमा"
     ],
     "answerIndex": 2,
-    "explanation: "ब्याटरको ब्याट वा शरीर वा कपडाले स्टम्प वा बेल्स खसाले hit wicket आउट मानिन सक्छ।"
+    "explanation": "ब्याटरको ब्याट वा शरीर वा कपडाले स्टम्प वा बेल्स खसाले hit wicket आउट मानिन सक्छ।"
   },
   {
     "id": "sp-141",
@@ -1693,7 +1693,7 @@ export const questions = [
       "विकेट वा रिटायरमेन्टपछि तोकिएको समयसीमा (सामान्यतः ३ मिनेट वा ICC नियमअनुसार)"
     ],
     "answerIndex": 3,
-    "explanation: "क्रिकेटको नियमअनुसार विकेट झरेपछि incoming batter समयमै तयार हुनुपर्छ।"
+    "explanation": "क्रिकेटको नियमअनुसार विकेट झरेपछि incoming batter समयमै तयार हुनुपर्छ।"
   },
   {
     "id": "sp-142",
@@ -1705,7 +1705,7 @@ export const questions = [
       "अम्पायरको गल्ती"
     ],
     "answerIndex": 0,
-    "explanation: "स्टम्पतर्फ थ्रो वा ओभरथ्रो हुँदा बल बाउन्ड्री पुगे वा ब्याटरले दौडिए अतिरिक्त रन जोडिन सक्छ।"
+    "explanation": "स्टम्पतर्फ थ्रो वा ओभरथ्रो हुँदा बल बाउन्ड्री पुगे वा ब्याटरले दौडिए अतिरिक्त रन जोडिन सक्छ।"
   },
   {
     "id": "sp-143",
@@ -1717,7 +1717,7 @@ export const questions = [
       "५ ओभर"
     ],
     "answerIndex": 1,
-    "explanation: "टेस्ट क्रिकेटमा सामान्यतः प्रतिदिन ९० ओभरको खेल निर्धारित हुन्छ।"
+    "explanation": "टेस्ट क्रिकेटमा सामान्यतः प्रतिदिन ९० ओभरको खेल निर्धारित हुन्छ।"
   },
   {
     "id": "sp-144",
@@ -1729,7 +1729,7 @@ export const questions = [
       "१० ओभर"
     ],
     "answerIndex": 2,
-    "explanation: "One Day International (ODI) मा सामान्यतः प्रति इनिङ्स ५० ओभर हुन्छ।"
+    "explanation": "One Day International (ODI) मा सामान्यतः प्रति इनिङ्स ५० ओभर हुन्छ।"
   },
   {
     "id": "sp-145",
@@ -1741,7 +1741,7 @@ export const questions = [
       "२० ओभर"
     ],
     "answerIndex": 3,
-    "explanation: "Twenty२० (T२०) ढाँचामा प्रति इनिङ्स अधिकतम २० ओभर हुन्छ।"
+    "explanation": "Twenty२० (T२०) ढाँचामा प्रति इनिङ्स अधिकतम २० ओभर हुन्छ।"
   },
   {
     "id": "sp-146",
@@ -1753,7 +1753,7 @@ export const questions = [
       "पिच नाप्न"
     ],
     "answerIndex": 0,
-    "explanation: "स्टम्पमाथि राखिएका bails दुवै वा कम्तीमा एउटा पूर्ण रूपमा खसे वा हटे विकेट झरेको मानिन्छ।"
+    "explanation": "स्टम्पमाथि राखिएका bails दुवै वा कम्तीमा एउटा पूर्ण रूपमा खसे वा हटे विकेट झरेको मानिन्छ।"
   },
   {
     "id": "sp-147",
@@ -1765,7 +1765,7 @@ export const questions = [
       "फाइनल लेग बाउन्ड्रीमा"
     ],
     "answerIndex": 1,
-    "explanation: "ब्याटको किनारा (edge) लागेका बल समात्न विकेटकिपरको नजिक slip पोजिसनमा फिल्डर राखिन्छ।"
+    "explanation": "ब्याटको किनारा (edge) लागेका बल समात्न विकेटकिपरको नजिक slip पोजिसनमा फिल्डर राखिन्छ।"
   },
   {
     "id": "sp-148",
@@ -1777,7 +1777,7 @@ export const questions = [
       "स्कोरबोर्ड"
     ],
     "answerIndex": 2,
-    "explanation: "यी ब्याटरले क्षेत्ररक्षकको स्थिति छक्याउन प्रयोग गर्ने विशेष ब्याटिङ शट हुन्।"
+    "explanation": "यी ब्याटरले क्षेत्ररक्षकको स्थिति छक्याउन प्रयोग गर्ने विशेष ब्याटिङ शट हुन्।"
   },
   {
     "id": "sp-149",
@@ -1789,7 +1789,7 @@ export const questions = [
       "६ विकेटले (१२९/६ को लक्ष्य १९.३ ओभरमा १३३/४ बनाउँदै)"
     ],
     "answerIndex": 3,
-    "explanation: "२४ जनवरी २०२६ मा नेपाल महिला टोलीले जिम्बाब्वेलाई ६ विकेटले पराजित गर्‍यो।"
+    "explanation": "२४ जनवरी २०२६ मा नेपाल महिला टोलीले जिम्बाब्वेलाई ६ विकेटले पराजित गर्‍यो।"
   },
   {
     "id": "sp-150",
@@ -1801,7 +1801,7 @@ export const questions = [
       "ड्रमा"
     ],
     "answerIndex": 0,
-    "explanation: "२८ अप्रिल २०२६ मा रुवान्डाविरुद्ध नेपाल महिला टोलीले ३८ रनको जित हात पार्‍यो।"
+    "explanation": "२८ अप्रिल २०२६ मा रुवान्डाविरुद्ध नेपाल महिला टोलीले ३८ रनको जित हात पार्‍यो।"
   },
   {
     "id": "sp-151",
@@ -1813,7 +1813,7 @@ export const questions = [
       "१२० मिनेट"
     ],
     "answerIndex": 1,
-    "explanation: "फुटबलको नियमित खेल समय ४५–४५ मिनेटका दुई हाफ गरी कुल ९० मिनेट हुन्छ।"
+    "explanation": "फुटबलको नियमित खेल समय ४५–४५ मिनेटका दुई हाफ गरी कुल ९० मिनेट हुन्छ।"
   },
   {
     "id": "sp-152",
@@ -1825,7 +1825,7 @@ export const questions = [
       "रेफ्रीको सिठी बचाउन"
     ],
     "answerIndex": 2,
-    "explanation: "Offside नियमले खेलको प्रवाह र स्थानिक सन्तुलन कायम राख्न मद्दत गर्छ।"
+    "explanation": "Offside नियमले खेलको प्रवाह र स्थानिक सन्तुलन कायम राख्न मद्दत गर्छ।"
   },
   {
     "id": "sp-153",
@@ -1837,7 +1837,7 @@ export const questions = [
       "एकै खेलमा एकै खेलाडीले तीन गोल गर्नु"
     ],
     "answerIndex": 3,
-    "explanation: "एकै म्याचमा एउटै खेलाडीले तीन गोल गरे hat-trick भनिन्छ।"
+    "explanation": "एकै म्याचमा एउटै खेलाडीले तीन गोल गरे hat-trick भनिन्छ।"
   },
   {
     "id": "sp-154",
@@ -1849,7 +1849,7 @@ export const questions = [
       "पाँच धातु"
     ],
     "answerIndex": 0,
-    "explanation: "आपसमा जोडिएका पाँच रङका चक्रले ओलम्पिक आन्दोलनको विश्वव्यापीता र सहभागिता जनाउँछन्।"
+    "explanation": "आपसमा जोडिएका पाँच रङका चक्रले ओलम्पिक आन्दोलनको विश्वव्यापीता र सहभागिता जनाउँछन्।"
   },
   {
     "id": "sp-155",
@@ -1861,7 +1861,7 @@ export const questions = [
       "लन्डन"
     ],
     "answerIndex": 1,
-    "explanation: "पहिलो आधुनिक ग्रीष्मकालीन ओलम्पिक सन् १८९६ मा ग्रीसको एथेन्समा आयोजना भएको थियो।"
+    "explanation": "पहिलो आधुनिक ग्रीष्मकालीन ओलम्पिक सन् १८९६ मा ग्रीसको एथेन्समा आयोजना भएको थियो।"
   },
   {
     "id": "sp-156",
@@ -1873,7 +1873,7 @@ export const questions = [
       "६ फिट"
     ],
     "answerIndex": 2,
-    "explanation: "बास्केटबलको रिङ जमीनबाट १० फिट (३.०५ मिटर) उचाइमा रहन्छ।"
+    "explanation": "बास्केटबलको रिङ जमीनबाट १० फिट (३.०५ मिटर) उचाइमा रहन्छ।"
   },
   {
     "id": "sp-157",
@@ -1885,7 +1885,7 @@ export const questions = [
       "३ अङ्क"
     ],
     "answerIndex": 3,
-    "explanation: "थ्री-पोइन्ट रेखाबाहिरबाट गरिएको फील्ड गोलमा ३ अङ्क पाइन्छ।"
+    "explanation": "थ्री-पोइन्ट रेखाबाहिरबाट गरिएको फील्ड गोलमा ३ अङ्क पाइन्छ।"
   },
   {
     "id": "sp-158",
@@ -1897,7 +1897,7 @@ export const questions = [
       "५ खेलाडी"
     ],
     "answerIndex": 0,
-    "explanation: "भलिबलमा एक पक्षबाट ६ जना खेलाडी कोर्टमा खेल्छन्।"
+    "explanation": "भलिबलमा एक पक्षबाट ६ जना खेलाडी कोर्टमा खेल्छन्।"
   },
   {
     "id": "sp-159",
@@ -1909,7 +1909,7 @@ export const questions = [
       "Pitcher"
     ],
     "answerIndex": 1,
-    "explanation: "Libero विशेष जर्सीमा कोर्टको पछाडिको भागमा रक्षा र पास सुधारका लागि खेल्ने खेलाडी हो।"
+    "explanation": "Libero विशेष जर्सीमा कोर्टको पछाडिको भागमा रक्षा र पास सुधारका लागि खेल्ने खेलाडी हो।"
   },
   {
     "id": "sp-160",
@@ -1921,7 +1921,7 @@ export const questions = [
       "चार एसिज"
     ],
     "answerIndex": 2,
-    "explanation: "टेनिसका चार Grand Slam प्रतियोगिता Australian Open, French Open, Wimbledon र US Open हुन्।"
+    "explanation": "टेनिसका चार Grand Slam प्रतियोगिता Australian Open, French Open, Wimbledon र US Open हुन्।"
   },
  {
     "id": "sp-161",
@@ -1933,7 +1933,7 @@ export const questions = [
       "४०"
     ],
     "answerIndex": 1,
-    "explanation: "टेनिस स्कोरिंगमा शून्य अङ्कलाई 'love' भनिन्छ।"
+    "explanation": "टेनिस स्कोरिंगमा शून्य अङ्कलाई 'love' भनिन्छ।"
   },
   {
     "id": "sp-162",
@@ -1945,7 +1945,7 @@ export const questions = [
       "२ प्वाँख"
     ],
     "answerIndex": 2,
-    "explanation: "मानक feather shuttlecock मा सामान्यतः १६ प्वाँख कर्क आधारमा जडान गरिएका हुन्छन्।"
+    "explanation": "मानक feather shuttlecock मा सामान्यतः १६ प्वाँख कर्क आधारमा जडान गरिएका हुन्छन्।"
   },
   {
     "id": "sp-163",
@@ -1957,7 +1957,7 @@ export const questions = [
       "११ अङ्क"
     ],
     "answerIndex": 3,
-    "explanation: "आधुनिक टेबल टेनिस नियमअनुसार सामान्यतः ११ अङ्कमा सेट सकिन्छ (१०-१० भए २ अङ्कको फरक चाहिन्छ)।"
+    "explanation": "आधुनिक टेबल टेनिस नियमअनुसार सामान्यतः ११ अङ्कमा सेट सकिन्छ (१०-१० भए २ अङ्कको फरक चाहिन्छ)।"
   },
   {
     "id": "sp-164",
@@ -1969,7 +1969,7 @@ export const questions = [
       "१०० किलोमिटर"
     ],
     "answerIndex": 0,
-    "explanation: "ओलम्पिक तथा विश्व एथलेटिक्सको मानक म्याराथन दूरी ४२.१९५ किमी छ।"
+    "explanation": "ओलम्पिक तथा विश्व एथलेटिक्सको मानक म्याराथन दूरी ४२.१९५ किमी छ।"
   },
   {
     "id": "sp-165",
@@ -1981,7 +1981,7 @@ export const questions = [
       "३ स्पर्धा"
     ],
     "answerIndex": 1,
-    "explanation: "Decathlon मा दुई दिनमा १० वटा एथलेटिक्स स्पर्धा समावेश हुन्छन् (महिलाको heptathlon मा ७ हुन्छन्)।"
+    "explanation": "Decathlon मा दुई दिनमा १० वटा एथलेटिक्स स्पर्धा समावेश हुन्छन् (महिलाको heptathlon मा ७ हुन्छन्)।"
   },
   {
     "id": "sp-166",
@@ -1993,7 +1993,7 @@ export const questions = [
       "४ खेलाडी"
     ],
     "answerIndex": 2,
-    "explanation: "आइस हकीमा गोलकिपरसहित ६ खेलाडी एकै समयमा आइसमा हुन्छन्।"
+    "explanation": "आइस हकीमा गोलकिपरसहित ६ खेलाडी एकै समयमा आइसमा हुन्छन्।"
   },
   {
     "id": "sp-167",
@@ -2005,7 +2005,7 @@ export const questions = [
       "३ आउट"
     ],
     "answerIndex": 3,
-    "explanation: "बेसबलमा डिफेन्डिङ टोलीले ३ आउट लिएपछि अर्को टोली ब्याटिङमा आउँछ।"
+    "explanation": "बेसबलमा डिफेन्डिङ टोलीले ३ आउट लिएपछि अर्को टोली ब्याटिङमा आउँछ।"
   },
   {
     "id": "sp-168",
@@ -2017,7 +2017,7 @@ export const questions = [
       "गल्फ क्लबको प्रकार"
     ],
     "answerIndex": 0,
-    "explanation: "Par ले होल वा पूरै कोर्सको कठिनाइअनुसार तय गरिएको मानक स्ट्रोक सङ्ख्या जनाउँछ।"
+    "explanation": "Par ले होल वा पूरै कोर्सको कठिनाइअनुसार तय गरिएको मानक स्ट्रोक सङ्ख्या जनाउँछ।"
   },
   {
     "id": "sp-169",
@@ -2029,7 +2029,7 @@ export const questions = [
       "३० सेकेन्ड"
     ],
     "answerIndex": 1,
-    "explanation: "व्यावसायिक बक्सिङमा सामान्यतः प्रति राउन्ड ३ मिनेट र राउन्डबीच १ मिनेट विश्राम हुन्छ।"
+    "explanation": "व्यावसायिक बक्सिङमा सामान्यतः प्रति राउन्ड ३ मिनेट र राउन्डबीच १ मिनेट विश्राम हुन्छ।"
   },
   {
     "id": "sp-170",
@@ -2041,7 +2041,7 @@ export const questions = [
       "तौल जोख्ने मेसिन"
     ],
     "answerIndex": 2,
-    "explanation: "जुडोमा पूर्ण प्रभावकारी प्रहार वा नियन्त्रणबाट मिल्ने उच्चतम अङ्कलाई ippon भनिन्छ।"
+    "explanation": "जुडोमा पूर्ण प्रभावकारी प्रहार वा नियन्त्रणबाट मिल्ने उच्चतम अङ्कलाई ippon भनिन्छ।"
   },
   {
     "id": "sp-171",
@@ -2053,7 +2053,7 @@ export const questions = [
       "राजा खतरा (check) मा छ र बचाउन वा भाग्न कुनै वैध चाल बाँकी छैन"
     ],
     "answerIndex": 3,
-    "explanation: "Checkmate मा राजामाथि आक्रमण भइरहेको हुन्छ र कुनै चालले पनि खतरा टार्न नसकिने भएकाले खेल समाप्त हुन्छ।"
+    "explanation": "Checkmate मा राजामाथि आक्रमण भइरहेको हुन्छ र कुनै चालले पनि खतरा टार्न नसकिने भएकाले खेल समाप्त हुन्छ।"
   },
   {
     "id": "sp-172",
@@ -2065,7 +2065,7 @@ export const questions = [
       "अतिरिक्त समय"
     ],
     "answerIndex": 0,
-    "explanation: "बचाउ गर्ने खेलाडी check मा नभए पनि कुनै वैध चाल नहुँदा stalemate भई खेल सामान्यतः बराबरी हुन्छ।"
+    "explanation": "बचाउ गर्ने खेलाडी check मा नभए पनि कुनै वैध चाल नहुँदा stalemate भई खेल सामान्यतः बराबरी हुन्छ।"
   },
   {
     "id": "sp-173",
@@ -2077,7 +2077,7 @@ export const questions = [
       "डाइभिङ बोर्ड नचढ्ने"
     ],
     "answerIndex": 1,
-    "explanation: "Freestyle मा नियमअनुसार कुनै पनि शैली प्रयोग गर्न सकिन्छ, र गति बढी हुने भएकाले front crawl अपनाइन्छ।"
+    "explanation": "Freestyle मा नियमअनुसार कुनै पनि शैली प्रयोग गर्न सकिन्छ, र गति बढी हुने भएकाले front crawl अपनाइन्छ।"
   },
   {
     "id": "sp-174",
@@ -2089,7 +2089,7 @@ export const questions = [
       "Tee"
     ],
     "answerIndex": 2,
-    "explanation: "Archery target को सबैभन्दा भित्री वा केन्द्रीय वृत्तलाई bullseye वा gold भनिन्छ।"
+    "explanation": "Archery target को सबैभन्दा भित्री वा केन्द्रीय वृत्तलाई bullseye वा gold भनिन्छ।"
   },
   {
     "id": "sp-175",
@@ -2101,7 +2101,7 @@ export const questions = [
       "रोड साइकलिङ दौडमा हावाको प्रतिरोध घटाउन सँगै समूहमा गुड्ने राइडरहरूको मुख्य झुन्ड"
     ],
     "answerIndex": 3,
-    "explanation: "Peloton मा सँगै गुड्दा अगाडिका राइडरले हावा छेक्ने भएकाले पछाडिका राइडरको ऊर्जा बचत हुन सक्छ।"
+    "explanation": "Peloton मा सँगै गुड्दा अगाडिका राइडरले हावा छेक्ने भएकाले पछाडिका राइडरको ऊर्जा बचत हुन सक्छ।"
   },
   {
     "id": "sp-176",
@@ -2113,7 +2113,7 @@ export const questions = [
       "रेस रोक्न"
     ],
     "answerIndex": 0,
-    "explanation: "Formula १ मा टायर कम्पाउन्ड वा घिसाइ व्यवस्थापन र द्रुत मर्मतका लागि pit lane मा pit stop गरिन्छ।"
+    "explanation": "Formula १ मा टायर कम्पाउन्ड वा घिसाइ व्यवस्थापन र द्रुत मर्मतका लागि pit lane मा pit stop गरिन्छ।"
   },
   {
     "id": "sp-177",
@@ -2125,7 +2125,7 @@ export const questions = [
       "आउट"
     ],
     "answerIndex": 1,
-    "explanation: "रेडरले विपक्षी कोर्टमा छिरेपछि एकै सासमा 'कबड्डी' दोहोर्‍याउँदै विपक्षी छोई फर्कनुपर्ने नियम हुन्छ।"
+    "explanation": "रेडरले विपक्षी कोर्टमा छिरेपछि एकै सासमा 'कबड्डी' दोहोर्‍याउँदै विपक्षी छोई फर्कनुपर्ने नियम हुन्छ।"
   },
   {
     "id": "sp-178",
@@ -2137,7 +2137,7 @@ export const questions = [
       "बास्केटबल"
     ],
     "answerIndex": 2,
-    "explanation: "नेपाल सरकारले भलिबललाई नेपालको राष्ट्रिय खेलका रूपमा घोषणा गरेको छ।"
+    "explanation": "नेपाल सरकारले भलिबललाई नेपालको राष्ट्रिय खेलका रूपमा घोषणा गरेको छ।"
   },
   {
     "id": "sp-179",
@@ -2149,7 +2149,7 @@ export const questions = [
       "काठमाडौँ (सन् १९८४)"
     ],
     "answerIndex": 3,
-    "explanation: "पहिलो South Asian Games सन् १९८४ मा नेपालको काठमाडौँमा आयोजना भएको थियो।"
+    "explanation": "पहिलो South Asian Games सन् १९८४ मा नेपालको काठमाडौँमा आयोजना भएको थियो।"
   },
   {
     "id": "sp-180",
@@ -2161,7 +2161,7 @@ export const questions = [
       "FIDE"
     ],
     "answerIndex": 0,
-    "explanation: "Asian Games को सञ्चालन वा सुपरिवेक्षण Olympic Council of Asia (OCA) सँग जोडिन्छ।"
+    "explanation": "Asian Games को सञ्चालन वा सुपरिवेक्षण Olympic Council of Asia (OCA) सँग जोडिन्छ।"
   },
   {
     "id": "sp-181",
@@ -2173,7 +2173,7 @@ export const questions = [
       "प्रत्येक १० वर्षमा"
     ],
     "answerIndex": 1,
-    "explanation: "FIFA World Cup सामान्यतः चार वर्षको चक्रमा आयोजना हुन्छ।"
+    "explanation": "FIFA World Cup सामान्यतः चार वर्षको चक्रमा आयोजना हुन्छ।"
   },
   {
     "id": "sp-182",
@@ -2185,7 +2185,7 @@ export const questions = [
       "Penalty stroke"
     ],
     "answerIndex": 2,
-    "explanation: "Try स्कोर गरेपछि गोलपोस्टको क्रसबारमाथि र खम्बाबीचबाट किक गरी अतिरिक्त अङ्क लिने प्रयासलाई conversion भनिन्छ।"
+    "explanation": "Try स्कोर गरेपछि गोलपोस्टको क्रसबारमाथि र खम्बाबीचबाट किक गरी अतिरिक्त अङ्क लिने प्रयासलाई conversion भनिन्छ।"
   },
   {
     "id": "sp-183",
@@ -2197,7 +2197,7 @@ export const questions = [
       "रक्षात्मक टोलीले आफ्नो सर्कलभित्र गल्ती गरेमा वा नियतवश वा असुरक्षित रूपमा बल बाहिर पठाएमा"
     ],
     "answerIndex": 3,
-    "explanation: "Shooting circle भित्रको नियम उल्लङ्घन वा रक्षात्मक कमजोरीमा आक्रमणकारी टोलीले penalty corner पाउँछ।"
+    "explanation": "Shooting circle भित्रको नियम उल्लङ्घन वा रक्षात्मक कमजोरीमा आक्रमणकारी टोलीले penalty corner पाउँछ।"
   },
   {
     "id": "sp-184",
@@ -2209,7 +2209,7 @@ export const questions = [
       "शरीरको तौल"
     ],
     "answerIndex": 0,
-    "explanation: "VO₂ max सहनशीलताको महत्त्वपूर्ण सूचक मानिन्छ।"
+    "explanation": "VO₂ max सहनशीलताको महत्त्वपूर्ण सूचक मानिन्छ।"
   },
   {
     "id": "sp-185",
@@ -2221,7 +2221,7 @@ export const questions = [
       "रङ्गशाला रङ्याउनु"
     ],
     "answerIndex": 1,
-    "explanation: "Periodization ले चोटपटक जोखिम घटाउँदै मुख्य प्रतियोगितामा उच्च प्रदर्शन पुर्‍याउन मद्दत गर्छ।"
+    "explanation": "Periodization ले चोटपटक जोखिम घटाउँदै मुख्य प्रतियोगितामा उच्च प्रदर्शन पुर्‍याउन मद्दत गर्छ।"
   },
   {
     "id": "sp-186",
@@ -2233,7 +2233,7 @@ export const questions = [
       "WTO"
     ],
     "answerIndex": 2,
-    "explanation: "WADA ले विश्वव्यापी खेलकुदमा anti-doping मापदण्ड, अनुसन्धान र समन्वयमा प्रमुख भूमिका खेल्छ।"
+    "explanation": "WADA ले विश्वव्यापी खेलकुदमा anti-doping मापदण्ड, अनुसन्धान र समन्वयमा प्रमुख भूमिका खेल्छ।"
   },
   {
     "id": "sp-187",
@@ -2245,7 +2245,7 @@ export const questions = [
       "शारीरिक, दृष्टि वा बौद्धिक अपाङ्गता भएका खेलाडीहरूलाई उच्चस्तरीय प्रतिस्पर्धाको मञ्च दिन"
     ],
     "answerIndex": 3,
-    "explanation: "Paralympic Games अपाङ्गता भएका खेलाडीहरूको समावेशी र उच्चस्तरीय अन्तर्राष्ट्रिय खेल महोत्सव हो।"
+    "explanation": "Paralympic Games अपाङ्गता भएका खेलाडीहरूको समावेशी र उच्चस्तरीय अन्तर्राष्ट्रिय खेल महोत्सव हो।"
   },
   {
     "id": "sp-188",
@@ -2257,7 +2257,7 @@ export const questions = [
       "१ मिटर"
     ],
     "answerIndex": 0,
-    "explanation: "ओलम्पिक तथा ISSF air rifle र air pistol स्पर्धाको मानक दूरी १० मिटर हुन्छ।"
+    "explanation": "ओलम्पिक तथा ISSF air rifle र air pistol स्पर्धाको मानक दूरी १० मिटर हुन्छ।"
   },
   {
     "id": "sp-189",
@@ -2269,7 +2269,7 @@ export const questions = [
       "टिकट बेच्ने"
     ],
     "answerIndex": 1,
-    "explanation: "VAR ले मैदानको रेफ्रीलाई स्पष्ट तथा प्रत्यक्ष त्रुटि वा गम्भीर घटना समीक्षा गर्न मद्दत गर्छ।"
+    "explanation": "VAR ले मैदानको रेफ्रीलाई स्पष्ट तथा प्रत्यक्ष त्रुटि वा गम्भीर घटना समीक्षा गर्न मद्दत गर्छ।"
   },
   {
     "id": "sp-190",
@@ -2281,7 +2281,7 @@ export const questions = [
       "Yellow ले प्रतिस्थापन"
     ],
     "answerIndex": 2,
-    "explanation: "अनुशासन उल्लङ्घनमा रेफ्रीले yellow card (चेतावनी) र गम्भीर वा दोस्रो yellow card मा red card देखाउँछन्।"
+    "explanation": "अनुशासन उल्लङ्घनमा रेफ्रीले yellow card (चेतावनी) र गम्भीर वा दोस्रो yellow card मा red card देखाउँछन्।"
   },
   {
     "id": "sp-191",
@@ -2293,7 +2293,7 @@ export const questions = [
       "स्क्वास"
     ],
     "answerIndex": 3,
-    "explanation: "Squash चार भित्ता भएको कोर्टमा र्‍याकेट र रबर बल प्रयोग गरी खेलिन्छ।"
+    "explanation": "Squash चार भित्ता भएको कोर्टमा र्‍याकेट र रबर बल प्रयोग गरी खेलिन्छ।"
   },
   {
     "id": "sp-192",
@@ -2305,7 +2305,7 @@ export const questions = [
       "Canoeing आकाशमा हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Rowing मा oars नाउमा जडित हुन्छन् भने canoe वा kayak मा हातले paddle चलाइन्छ।"
+    "explanation": "Rowing मा oars नाउमा जडित हुन्छन् भने canoe वा kayak मा हातले paddle चलाइन्छ।"
   },
   {
     "id": "sp-193",
@@ -2317,7 +2317,7 @@ export const questions = [
       "मांसपेशी हराउने"
     ],
     "answerIndex": 1,
-    "explanation: "High-altitude acclimatization मा शरीरले कम oxygen availability सँग तालमेल मिलाउने शारीरिक प्रक्रिया देखाउँछ।"
+    "explanation": "High-altitude acclimatization मा शरीरले कम oxygen availability सँग तालमेल मिलाउने शारीरिक प्रक्रिया देखाउँछ।"
   },
   {
     "id": "sp-194",
@@ -2329,7 +2329,7 @@ export const questions = [
       "हकी"
     ],
     "answerIndex": 2,
-    "explanation: "Pommel horse, still rings र parallel bars पुरुष artistic gymnastics का चिनिने उपकरण हुन्।"
+    "explanation": "Pommel horse, still rings र parallel bars पुरुष artistic gymnastics का चिनिने उपकरण हुन्।"
   },
   {
     "id": "sp-195",
@@ -2341,7 +2341,7 @@ export const questions = [
       "Foil, Épée र Sabre"
     ],
     "answerIndex": 3,
-    "explanation: "आधुनिक प्रतिस्पर्धी fencing मा foil, épée र sabre तीन हतियार प्रयोग हुन्छन्।"
+    "explanation": "आधुनिक प्रतिस्पर्धी fencing मा foil, épée र sabre तीन हतियार प्रयोग हुन्छन्।"
   },
   {
     "id": "sp-196",
@@ -2353,7 +2353,7 @@ export const questions = [
       "भलिबल, बास्केटबल र हकी"
     ],
     "answerIndex": 0,
-    "explanation: "Triathlon मा खेलाडीले क्रमशः पौडी, साइकलिङ र दौड पूरा गर्छन्।"
+    "explanation": "Triathlon मा खेलाडीले क्रमशः पौडी, साइकलिङ र दौड पूरा गर्छन्।"
   },
   {
     "id": "sp-197",
@@ -2365,7 +2365,7 @@ export const questions = [
       "वर्षा नहुनु"
     ],
     "answerIndex": 1,
-    "explanation: "गोलकिपर र रक्षापङ्क्तिले खेलभरि विपक्षीलाई शून्य गोलमा रोक्दा clean sheet मानिन्छ।"
+    "explanation": "गोलकिपर र रक्षापङ्क्तिले खेलभरि विपक्षीलाई शून्य गोलमा रोक्दा clean sheet मानिन्छ।"
   },
   {
     "id": "sp-198",
@@ -2377,7 +2377,7 @@ export const questions = [
       "Powerplay बलिङ मात्र हो"
     ],
     "answerIndex": 2,
-    "explanation: "Death overs मा ब्याटरले छिटो रन बनाउन खोज्छन् र बलरले yorker, slow बल वा फिल्डिङ रणनीति प्रयोग गर्छन्।"
+    "explanation": "Death overs मा ब्याटरले छिटो रन बनाउन खोज्छन् र बलरले yorker, slow बल वा फिल्डिङ रणनीति प्रयोग गर्छन्।"
   },
   {
     "id": "sp-199",
@@ -2389,7 +2389,7 @@ export const questions = [
       "मांसपेशी वा हृदय-श्वास प्रणालीलाई बिस्तारै तयार पार्न, चोट जोखिम घटाउन र पुनःप्राप्ति सहज बनाउन"
     ],
     "answerIndex": 3,
-    "explanation: "Warm-up ले गतिशीलता र रक्तसञ्चार बढाउँछ भने cool-down ले अभ्यासपछि बिस्तारै सामान्य अवस्थामा फर्काउन मद्दत गर्छ।"
+    "explanation": "Warm-up ले गतिशीलता र रक्तसञ्चार बढाउँछ भने cool-down ले अभ्यासपछि बिस्तारै सामान्य अवस्थामा फर्काउन मद्दत गर्छ।"
   },
   {
     "id": "sp-200",
@@ -2401,6 +2401,6 @@ export const questions = [
       "खेल छाड्नु"
     ],
     "answerIndex": 0,
-    "explanation: "Sportsmanship ले प्रतिस्पर्धात्मक भावनासँगै निष्पक्षता, अनुशासन र सम्मानलाई प्राथमिकता दिन्छ।"
+    "explanation": "Sportsmanship ले प्रतिस्पर्धात्मक भावनासँगै निष्पक्षता, अनुशासन र सम्मानलाई प्राथमिकता दिन्छ।"
   }
 ];

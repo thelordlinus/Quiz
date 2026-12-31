@@ -1,5 +1,5 @@
 /**
- * 100 unique higher-education questions for Cultivation, Crops & Resources.
+ * 600 unique higher-education questions for Cultivation, Crops & Resources.
  * Style: Bilingual English-Nepali mix with natural English agricultural/resource terms.
  */
 export const questions = [
@@ -85,7 +85,7 @@ export const questions = [
       "Rhizome rot गम्भीर माटो/बीउजन्य रोग हो; स्वस्थ बीउ, निकास र curing/सुकाइले गुणस्तर र भण्डारण क्षति घटाउँछ"
     ],
     "answerIndex": 3,
-    "explanation: "अदुवामा rhizome rot र भण्डारणमा तौल/गुणस्तर घट्ने समस्या रोक्न पानी निकास, स्वस्थ गानो र उचित curing आवश्यक पर्छ।"
+    "explanation": "अदुवामा rhizome rot र भण्डारणमा तौल/गुणस्तर घट्ने समस्या रोक्न पानी निकास, स्वस्थ गानो र उचित curing आवश्यक पर्छ।"
   },
   {
     "id": "culres-008",
@@ -97,7 +97,7 @@ export const questions = [
       "माघ महिनामा 40°C गर्मीमा स्याउ पाक्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Mustang को सुख्खा rain-shadow microclimate र चिसो हिउँद temperate स्याउका लागि उपयुक्त हुन्छ, यद्यपि सिँचाइ र असिना/तुसारो व्यवस्थापन चाहिन्छ।"
+    "explanation": "Mustang को सुख्खा rain-shadow microclimate र चिसो हिउँद temperate स्याउका लागि उपयुक्त हुन्छ, यद्यपि सिँचाइ र असिना/तुसारो व्यवस्थापन चाहिन्छ।"
   },
   {
     "id": "culres-009",
@@ -109,7 +109,7 @@ export const questions = [
       "रारा तालको गहिराइमा"
     ],
     "answerIndex": 1,
-    "explanation: "उखु न्यानो, घमाइलो तल्लो फाँटमा राम्रो फल्छ र नेपालका चिनी मिल तथा उखुजन्य प्रशोधन उद्योगको मुख्य आधार हो।"
+    "explanation": "उखु न्यानो, घमाइलो तल्लो फाँटमा राम्रो फल्छ र नेपालका चिनी मिल तथा उखुजन्य प्रशोधन उद्योगको मुख्य आधार हो।"
   },
   {
     "id": "culres-010",
@@ -121,7 +121,7 @@ export const questions = [
       "काठमाडौँका छतमा मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "Jute न्यानो र ओसिलो पूर्वी Tarai मा राम्रो फल्छ र ऐतिहासिक रूपमा विराटनगर/मोरङ–सुनसरीका jute mill सँग जोडिएको छ।"
+    "explanation": "Jute न्यानो र ओसिलो पूर्वी Tarai मा राम्रो फल्छ र ऐतिहासिक रूपमा विराटनगर/मोरङ–सुनसरीका jute mill सँग जोडिएको छ।"
   },
   {
     "id": "culres-011",
@@ -133,7 +133,7 @@ export const questions = [
       "राम्रो पानी निकास भएको मध्यपहाडी भिरालो (~९००m–१,५००m) मा, जहाँ पर्याप्त घाम र frost pocket बाट सुरक्षा हुन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "सुन्तलाका बिरुवालाई जरा कुहिन नदिन राम्रो drainage भएको माटो र उपयुक्त मध्यपहाडी तापक्रम चाहिन्छ।"
+    "explanation": "सुन्तलाका बिरुवालाई जरा कुहिन नदिन राम्रो drainage भएको माटो र उपयुक्त मध्यपहाडी तापक्रम चाहिन्छ।"
   },
   {
     "id": "culres-012",
@@ -145,7 +145,7 @@ export const questions = [
       "Fiji र Monaco धान उत्पादनमा अग्रणी छन्"
     ],
     "answerIndex": 0,
-    "explanation: "विशाल खेतीयोग्य क्षेत्र, सिँचाइ र प्रमुख खाद्यान्न प्रणालीका कारण China र India धान तथा गहुँ उत्पादनमा अग्रस्थानमा छन्।"
+    "explanation": "विशाल खेतीयोग्य क्षेत्र, सिँचाइ र प्रमुख खाद्यान्न प्रणालीका कारण China र India धान तथा गहुँ उत्पादनमा अग्रस्थानमा छन्।"
   },
   {
     "id": "culres-013",
@@ -157,7 +157,7 @@ export const questions = [
       "मकै ध्रुवीय हिउँमा मात्र फल्छ"
     ],
     "answerIndex": 1,
-    "explanation: "United States विश्वकै सबैभन्दा ठूलो मकै उत्पादक देश हो, जसपछि China र Brazil जस्ता ठूला उत्पादक आउँछन्।"
+    "explanation": "United States विश्वकै सबैभन्दा ठूलो मकै उत्पादक देश हो, जसपछि China र Brazil जस्ता ठूला उत्पादक आउँछन्।"
   },
   {
     "id": "culres-014",
@@ -169,7 +169,7 @@ export const questions = [
       "यी दुवै एउटै प्रजाति हुन् र उचाइ वा स्वादमा फरक हुँदैन"
     ],
     "answerIndex": 2,
-    "explanation: "Arabica र Robusta को पारिस्थितिक माग, रोग सहनशीलता, caffeine मात्रा र स्वाद प्रोफाइल फरक हुन्छ।"
+    "explanation": "Arabica र Robusta को पारिस्थितिक माग, रोग सहनशीलता, caffeine मात्रा र स्वाद प्रोफाइल फरक हुन्छ।"
   },
   {
     "id": "culres-015",
@@ -181,7 +181,7 @@ export const questions = [
       "China र India (त्यसपछि Kenya र Sri Lanka जस्ता प्रमुख निर्यातक)"
     ],
     "answerIndex": 3,
-    "explanation: "China र India विश्व चिया उत्पादनमा सबैभन्दा अगाडि छन्।"
+    "explanation": "China र India विश्व चिया उत्पादनमा सबैभन्दा अगाडि छन्।"
   },
   {
     "id": "culres-016",
@@ -193,7 +193,7 @@ export const questions = [
       "Oman र Kuwait"
     ],
     "answerIndex": 0,
-    "explanation: "Soybean विश्वको प्रमुख प्रोटिन meal र वनस्पति तेल बाली हो, जसमा Brazil, US र Argentina अग्रणी छन्।"
+    "explanation": "Soybean विश्वको प्रमुख प्रोटिन meal र वनस्पति तेल बाली हो, जसमा Brazil, US र Argentina अग्रणी छन्।"
   },
   {
     "id": "culres-017",
@@ -205,7 +205,7 @@ export const questions = [
       "सबै रुख काटेर concrete parking बनाउँछ"
     ],
     "answerIndex": 1,
-    "explanation: "नेपालको community forestry कार्यक्रम स्थानीय समुदायको सहभागितामा वन संरक्षण र दिगो उपयोगका लागि अन्तर्राष्ट्रिय रूपमा चर्चित छ।"
+    "explanation": "नेपालको community forestry कार्यक्रम स्थानीय समुदायको सहभागितामा वन संरक्षण र दिगो उपयोगका लागि अन्तर्राष्ट्रिय रूपमा चर्चित छ।"
   },
   {
     "id": "culres-018",
@@ -217,7 +217,7 @@ export const questions = [
       "कारखानामा बनाइने synthetic resin हो"
     ],
     "answerIndex": 2,
-    "explanation: "Yarsagumba नेपालको उच्च हिमाली भेगको बहुमूल्य जैविक स्रोत हो, जसको दिगो सङ्कलन र climate संवेदनशीलता मुख्य चासोमा छ।"
+    "explanation": "Yarsagumba नेपालको उच्च हिमाली भेगको बहुमूल्य जैविक स्रोत हो, जसको दिगो सङ्कलन र climate संवेदनशीलता मुख्य चासोमा छ।"
   },
   {
     "id": "culres-019",
@@ -229,7 +229,7 @@ export const questions = [
       "राप्ती उपत्यकाको धान, मकै र तेलहन खेतीसँगै व्यावसायिक poultry पालन तथा दाना आपूर्तिको प्रमुख केन्द्र हो"
     ],
     "answerIndex": 3,
-    "explanation: "Chitwan ले उर्वर भित्री Tarai कृषिसँगै ठूला स्तरको व्यावसायिक poultry र दाना उद्योगलाई जोडेको छ।"
+    "explanation": "Chitwan ले उर्वर भित्री Tarai कृषिसँगै ठूला स्तरको व्यावसायिक poultry र दाना उद्योगलाई जोडेको छ।"
   },
   {
     "id": "culres-020",
@@ -241,7 +241,7 @@ export const questions = [
       "NPK समुद्री coral reef मा मात्र चाहिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "NPK माटो व्यवस्थापन र मलका तीन प्राथमिक macronutrients हुन्।"
+    "explanation": "NPK माटो व्यवस्थापन र मलका तीन प्राथमिक macronutrients हुन्।"
   },
   {
     "id": "culres-021",
@@ -253,7 +253,7 @@ export const questions = [
       "फूलबाट methane ग्यास निकालेर"
     ],
     "answerIndex": 1,
-    "explanation: "Rhizobium र legume सहजीवनले माटोमा प्राकृतिक nitrogen थप्छ, जसले crop rotation मा फाइदा पुर्‍याउँछ।"
+    "explanation": "Rhizobium र legume सहजीवनले माटोमा प्राकृतिक nitrogen थप्छ, जसले crop rotation मा फाइदा पुर्‍याउँछ।"
   },
   {
     "id": "culres-022",
@@ -265,7 +265,7 @@ export const questions = [
       "दुवैको माटो सूक्ष्मजीव र pest मा एउटै प्रभाव पर्छ"
     ],
     "answerIndex": 2,
-    "explanation: "बाली विविधीकरण (crop rotation) ले माटोको स्वास्थ्य, पोषक चक्र र कीरा/रोग नियन्त्रणमा सन्तुलन कायम राख्छ।"
+    "explanation": "बाली विविधीकरण (crop rotation) ले माटोको स्वास्थ्य, पोषक चक्र र कीरा/रोग नियन्त्रणमा सन्तुलन कायम राख्छ।"
   },
   {
     "id": "culres-023",
@@ -277,7 +277,7 @@ export const questions = [
       "जराको क्षेत्रमा बिस्तारै सिधै पानी पुर्‍याउँछ, जसले evaporation र runoff घटाउँछ तथा fertigation सहज बनाउँछ"
     ],
     "answerIndex": 3,
-    "explanation: "Drip सिँचाइले सतही वाष्पीकरण र पानी चुहावट घटाउँछ, जुन पानीको कमी वा भिरालो/बागवानी क्षेत्रमा उपयोगी हुन्छ।"
+    "explanation": "Drip सिँचाइले सतही वाष्पीकरण र पानी चुहावट घटाउँछ, जुन पानीको कमी वा भिरालो/बागवानी क्षेत्रमा उपयोगी हुन्छ।"
   },
   {
     "id": "culres-024",
@@ -289,7 +289,7 @@ export const questions = [
       "नदी बहाव जस्तो भए पनि दुवैले सधैँ एउटै उत्पादन दिन्छन्"
     ],
     "answerIndex": 0,
-    "explanation: "हिमाली नदीमा मनसुन र सुख्खा यामको बहाव फरक हुने भएकाले RoR र reservoir आयोजनाको सन्तुलन महत्त्वपूर्ण हुन्छ।"
+    "explanation": "हिमाली नदीमा मनसुन र सुख्खा यामको बहाव फरक हुने भएकाले RoR र reservoir आयोजनाको सन्तुलन महत्त्वपूर्ण हुन्छ।"
   },
   {
     "id": "culres-025",
@@ -301,7 +301,7 @@ export const questions = [
       "५,५००m माथिका alpine हिउँमा"
     ],
     "answerIndex": 1,
-    "explanation: "प्राकृतिक रबर (Hevea brasiliensis) का रुखलाई न्यानो, तुसारोरहित र उच्च वर्षा हुने tropical हावापानी चाहिन्छ।"
+    "explanation": "प्राकृतिक रबर (Hevea brasiliensis) का रुखलाई न्यानो, तुसारोरहित र उच्च वर्षा हुने tropical हावापानी चाहिन्छ।"
   },
   {
     "id": "culres-026",
@@ -313,7 +313,7 @@ export const questions = [
       "Antarctica र Svalbard"
     ],
     "answerIndex": 2,
-    "explanation: "आलु र गोलभेँडा जस्ता प्रमुख तरकारी/कन्दमूल बालीको विश्व उत्पादनमा China अग्रस्थानमा छ।"
+    "explanation": "आलु र गोलभेँडा जस्ता प्रमुख तरकारी/कन्दमूल बालीको विश्व उत्पादनमा China अग्रस्थानमा छ।"
   },
   {
     "id": "culres-027",
@@ -325,7 +325,7 @@ export const questions = [
       "कम उर्वर, भिरालो वा चिसो पहाडी/हिमाली माटोमा फल्ने पौष्टिक अन्न हुन्, जसले खाद्य विविधता र climate resilience बढाउँछन्"
     ],
     "answerIndex": 3,
-    "explanation: "कोदो र फापर नेपालका परम्परागत बाली हुन्, जो कठिन पहाडी/हिमाली वातावरणमा टिक्न सक्ने र पोषणयुक्त मानिन्छन्।"
+    "explanation": "कोदो र फापर नेपालका परम्परागत बाली हुन्, जो कठिन पहाडी/हिमाली वातावरणमा टिक्न सक्ने र पोषणयुक्त मानिन्छन्।"
   },
   {
     "id": "culres-028",
@@ -337,7 +337,7 @@ export const questions = [
       "Switzerland र Austria"
     ],
     "answerIndex": 0,
-    "explanation: "विश्वको अधिकांश palm oil उत्पादन Indonesia र Malaysia बाट हुन्छ।"
+    "explanation": "विश्वको अधिकांश palm oil उत्पादन Indonesia र Malaysia बाट हुन्छ।"
   },
   {
     "id": "culres-029",
@@ -349,7 +349,7 @@ export const questions = [
       "भिरलाई समथर ice rink बनाउन"
     ],
     "answerIndex": 1,
-    "explanation: "गह्रा (terrace) ले बग्ने पानीको गति कम गरी soil erosion घटाउँछ, तर कमजोर drainage वा भारी मनसुनमा जोखिम अझै रहन सक्छ।"
+    "explanation": "गह्रा (terrace) ले बग्ने पानीको गति कम गरी soil erosion घटाउँछ, तर कमजोर drainage वा भारी मनसुनमा जोखिम अझै रहन सक्छ।"
   },
   {
     "id": "culres-030",
@@ -361,7 +361,7 @@ export const questions = [
       "मरुभूमिमा माछा पाल्नु"
     ],
     "answerIndex": 2,
-    "explanation: "Agroforestry ले रुख/झाडी र बाली वा पशुधनलाई सँगै व्यवस्थापन गरी microclimate, biodiversity र आम्दानी विविधता बढाउँछ।"
+    "explanation": "Agroforestry ले रुख/झाडी र बाली वा पशुधनलाई सँगै व्यवस्थापन गरी microclimate, biodiversity र आम्दानी विविधता बढाउँछ।"
   },
   {
     "id": "culres-031",
@@ -373,7 +373,7 @@ export const questions = [
       "India विश्वमा banana र mango दुवैको सबैभन्दा ठूलो उत्पादक हो"
     ],
     "answerIndex": 3,
-    "explanation: "केरा र आँपको विश्व उत्पादनमा India पहिलो स्थानमा पर्छ।"
+    "explanation": "केरा र आँपको विश्व उत्पादनमा India पहिलो स्थानमा पर्छ।"
   },
   {
     "id": "culres-032",
@@ -385,7 +385,7 @@ export const questions = [
       "यी भण्डारण वा ढुवानी गर्न सकिँदैनन्"
     ],
     "answerIndex": 0,
-    "explanation: "भैँसीको दूधमा चिल्लो र solids बढी हुने भएकाले नेपालमा churpi, khuwa, घिउ र paneer जस्ता परम्परागत dairy उत्पादन फस्टाएका छन्।"
+    "explanation": "भैँसीको दूधमा चिल्लो र solids बढी हुने भएकाले नेपालमा churpi, khuwa, घिउ र paneer जस्ता परम्परागत dairy उत्पादन फस्टाएका छन्।"
   },
   {
     "id": "culres-033",
@@ -397,7 +397,7 @@ export const questions = [
       "उत्तरी Greenland का मरुभूमिमा"
     ],
     "answerIndex": 1,
-    "explanation: "Sal (Shorea robusta) नेपालको तल्लो भेग र चुरेको प्रमुख hardwood प्रजाति हो, जुन निर्माण तथा संरचनात्मक काठका लागि चिनिन्छ।"
+    "explanation": "Sal (Shorea robusta) नेपालको तल्लो भेग र चुरेको प्रमुख hardwood प्रजाति हो, जुन निर्माण तथा संरचनात्मक काठका लागि चिनिन्छ।"
   },
   {
     "id": "culres-034",
@@ -409,7 +409,7 @@ export const questions = [
       "समुद्री सतहका नुनिला दलदलमा"
     ],
     "answerIndex": 2,
-    "explanation: "लालीगुराँस (Rhododendron) नेपालका temperate र sub-alpine वनहरूमा फल्छ र वसन्त ऋतुमा फुल्छ।"
+    "explanation": "लालीगुराँस (Rhododendron) नेपालका temperate र sub-alpine वनहरूमा फल्छ र वसन्त ऋतुमा फुल्छ।"
   },
   {
     "id": "culres-035",
@@ -421,7 +421,7 @@ export const questions = [
       "Ukraine, Russia, EU र Argentina sunflower मा; Canada, EU, China र India rapeseed/canola मा प्रमुख छन्"
     ],
     "answerIndex": 3,
-    "explanation: "विश्व तेलहन आपूर्ति Black Sea क्षेत्र, South America, North America तथा South/East Asia का केही भेगमा केन्द्रित छ।"
+    "explanation": "विश्व तेलहन आपूर्ति Black Sea क्षेत्र, South America, North America तथा South/East Asia का केही भेगमा केन्द्रित छ।"
   },
   {
     "id": "culres-036",
@@ -433,7 +433,7 @@ export const questions = [
       "१२ महिना निरन्तर हिउँ चाहिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "तोरी नेपालको मुख्य तेलहन बाली हो, जुन शरद/हिउँद/वसन्त चक्रमा फाँट र उपत्यकाहरूमा खेती गरिन्छ।"
+    "explanation": "तोरी नेपालको मुख्य तेलहन बाली हो, जुन शरद/हिउँद/वसन्त चक्रमा फाँट र उपत्यकाहरूमा खेती गरिन्छ।"
   },
   {
     "id": "culres-037",
@@ -445,7 +445,7 @@ export const questions = [
       "माटोलाई -50°C मा जमाउँदा"
     ],
     "answerIndex": 1,
-    "explanation: "उचित drainage र leaching नहुँदा वाष्पीकरणले माटोमा नुन जम्मा गर्छ, जसले बालीलाई osmotic र ion तनाव दिन्छ।"
+    "explanation": "उचित drainage र leaching नहुँदा वाष्पीकरणले माटोमा नुन जम्मा गर्छ, जसले बालीलाई osmotic र ion तनाव दिन्छ।"
   },
   {
     "id": "culres-038",
@@ -457,7 +457,7 @@ export const questions = [
       "जमिनमुनिका गुफामा"
     ],
     "answerIndex": 2,
-    "explanation: "Kailali र Kanchanpur सुदूरपश्चिमका प्रमुख Tarai कृषि क्षेत्र हुन्, जहाँ अन्न र नगदे बालीको ठूलो उत्पादन हुन्छ।"
+    "explanation": "Kailali र Kanchanpur सुदूरपश्चिमका प्रमुख Tarai कृषि क्षेत्र हुन्, जहाँ अन्न र नगदे बालीको ठूलो उत्पादन हुन्छ।"
   },
   {
     "id": "culres-039",
@@ -469,7 +469,7 @@ export const questions = [
       "न्यानो तल्लो पानीमा सजिलै पाइने animal protein, छोटो उत्पादन चक्र र आम्दानी विविधीकरण दिन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Tarai र भित्री Tarai को warm-water पोखरी aquaculture ले protein आपूर्ति र ग्रामीण जीविकोपार्जनमा टेवा दिन्छ।"
+    "explanation": "Tarai र भित्री Tarai को warm-water पोखरी aquaculture ले protein आपूर्ति र ग्रामीण जीविकोपार्जनमा टेवा दिन्छ।"
   },
   {
     "id": "culres-040",
@@ -481,7 +481,7 @@ export const questions = [
       "Mongolia र Kazakhstan"
     ],
     "answerIndex": 0,
-    "explanation: "विश्वको सबैभन्दा ठूलो हिस्सा cocoa bean उत्पादन Cote d'Ivoire र Ghana बाट हुन्छ।"
+    "explanation": "विश्वको सबैभन्दा ठूलो हिस्सा cocoa bean उत्पादन Cote d'Ivoire र Ghana बाट हुन्छ।"
   },
   {
     "id": "culres-041",
@@ -493,7 +493,7 @@ export const questions = [
       "मरुभूमिका नुनिला फाँटमा"
     ],
     "answerIndex": 1,
-    "explanation: "स्याउ जस्ता temperate फलफूल हिउँदको पर्याप्त चिसो र उपयुक्त उचाइ भएका पहाडी/हिमाली भेगमा विस्तार भइरहेका छन्।"
+    "explanation": "स्याउ जस्ता temperate फलफूल हिउँदको पर्याप्त चिसो र उपयुक्त उचाइ भएका पहाडी/हिमाली भेगमा विस्तार भइरहेका छन्।"
   },
   {
     "id": "culres-042",
@@ -505,7 +505,7 @@ export const questions = [
       "बाली हुर्कँदा कहिल्यै निरीक्षण नगर्नु"
     ],
     "answerIndex": 2,
-    "explanation: "IPM ले पारिस्थितिक सन्तुलन, आर्थिक threshold र विषादी अवशेष तथा प्रतिरोध जोखिम घटाउन जोड दिन्छ।"
+    "explanation": "IPM ले पारिस्थितिक सन्तुलन, आर्थिक threshold र विषादी अवशेष तथा प्रतिरोध जोखिम घटाउन जोड दिन्छ।"
   },
   {
     "id": "culres-043",
@@ -517,7 +517,7 @@ export const questions = [
       "Brazil र India प्रमुख sugarcane उत्पादक हुन्; sugar beet चाहिँ Russia, EU र US जस्ता temperate क्षेत्रमा प्रमुख छ"
     ],
     "answerIndex": 3,
-    "explanation: "उष्ण/उपोष्ण क्षेत्रमा sugarcane र temperate क्षेत्रमा sugar beet बाट चिनी बन्छ, जसमा Brazil र India प्रमुख हुन्।"
+    "explanation": "उष्ण/उपोष्ण क्षेत्रमा sugarcane र temperate क्षेत्रमा sugar beet बाट चिनी बन्छ, जसमा Brazil र India प्रमुख हुन्।"
   },
   {
     "id": "culres-044",
@@ -529,7 +529,7 @@ export const questions = [
       "सुख्खा बालुवा मरुभूमि हो"
     ],
     "answerIndex": 0,
-    "explanation: "काभ्रेपलाञ्चोकको Panchkhal काठमाडौँ उपत्यका बजारलाई ताजा तरकारी र नगदे बाली आपूर्ति गर्ने प्रमुख क्षेत्रमध्ये पर्छ।"
+    "explanation": "काभ्रेपलाञ्चोकको Panchkhal काठमाडौँ उपत्यका बजारलाई ताजा तरकारी र नगदे बाली आपूर्ति गर्ने प्रमुख क्षेत्रमध्ये पर्छ।"
   },
  {
     "id": "culres-045",
@@ -565,7 +565,7 @@ export const questions = [
       "बजारयोग्य कुचो, पौष्टिक पशु आहार (fodder) र गहिरा जराबाट भिरालो/बिग्रिएको जमिन अड्याउन उपयोगी हुन्छ"
     ],
     "answerIndex": 3,
-    "explanation: "नेपालका पहाडी भिरालामा amriso ले कुचो र पशु आहारबाट आम्दानी दिनुका साथै soil conservation मा सघाउँछ।"
+    "explanation": "नेपालका पहाडी भिरालामा amriso ले कुचो र पशु आहारबाट आम्दानी दिनुका साथै soil conservation मा सघाउँछ।"
   },
   {
     "id": "culres-048",
@@ -577,7 +577,7 @@ export const questions = [
       "Maldives र Monaco"
     ],
     "answerIndex": 0,
-    "explanation: "Cotton एक प्रमुख प्राकृतिक fiber बाली हो, जसको विश्व उत्पादनमा China, India, US र Brazil अगाडि छन्।"
+    "explanation": "Cotton एक प्रमुख प्राकृतिक fiber बाली हो, जसको विश्व उत्पादनमा China, India, US र Brazil अगाडि छन्।"
   },
   {
     "id": "culres-049",
@@ -589,7 +589,7 @@ export const questions = [
       "Hydroponics प्रकाशबिना मात्र चल्छ"
     ],
     "answerIndex": 1,
-    "explanation: "Hydroponics मा घुलेका nutrients सिधै जरामा पुर्‍याइन्छ र पानी पुनः प्रयोग गर्न सकिन्छ, तर लागत र बाली उपयुक्तता फरक हुन्छ।"
+    "explanation": "Hydroponics मा घुलेका nutrients सिधै जरामा पुर्‍याइन्छ र पानी पुनः प्रयोग गर्न सकिन्छ, तर लागत र बाली उपयुक्तता फरक हुन्छ।"
   },
   {
     "id": "culres-050",
@@ -601,7 +601,7 @@ export const questions = [
       "Saltwater fjord हो"
     ],
     "answerIndex": 2,
-    "explanation: "Jhapa, Morang र Sunsari नेपालको अन्न तथा व्यावसायिक बाली उत्पादनमा महत्त्वपूर्ण योगदान दिने पूर्वी Tarai जिल्ला हुन्।"
+    "explanation": "Jhapa, Morang र Sunsari नेपालको अन्न तथा व्यावसायिक बाली उत्पादनमा महत्त्वपूर्ण योगदान दिने पूर्वी Tarai जिल्ला हुन्।"
   },
   {
     "id": "culres-051",
@@ -613,7 +613,7 @@ export const questions = [
       "वर्षाको थोपा र हावाको erosion बाट topsoil जोगाउँछ, झारपात दबाउँछ, organic matter बढाउँछ र बाँकी nutrients सोस्छ"
     ],
     "answerIndex": 3,
-    "explanation: "बालीबीचको समयमा जीवित जरा र सतह ढाक्ने बाली राख्दा erosion घट्छ र माटोको संरचना सुधारिन्छ।"
+    "explanation": "बालीबीचको समयमा जीवित जरा र सतह ढाक्ने बाली राख्दा erosion घट्छ र माटोको संरचना सुधारिन्छ।"
   },
   {
     "id": "culres-052",
@@ -625,7 +625,7 @@ export const questions = [
       "Alaska को Arctic tundra"
     ],
     "answerIndex": 0,
-    "explanation: "Olive का रुख Mediterranean हावापानीमा फल्छन् र विश्व olive तथा olive oil उत्पादनको मुख्य हिस्सा त्यहीँ हुन्छ।"
+    "explanation": "Olive का रुख Mediterranean हावापानीमा फल्छन् र विश्व olive तथा olive oil उत्पादनको मुख्य हिस्सा त्यहीँ हुन्छ।"
   },
   {
     "id": "culres-053",
@@ -636,8 +636,8 @@ export const questions = [
       "माटोबिना ठाडा भिरमा मात्र उम्रन्छन्",
       "कारका tire बनाउन मात्र प्रयोग हुन्छन्"
     ],
-    "answerIndex: 1,
-    "explanation: "Lentils लगायत गेडागुडी पोषण र nitrogen-fixing crop rotation दुवैका लागि महत्त्वपूर्ण छन्।"
+    "answerIndex": 1,
+    "explanation": "Lentils लगायत गेडागुडी पोषण र nitrogen-fixing crop rotation दुवैका लागि महत्त्वपूर्ण छन्।"
   },
   {
     "id": "culres-054",
@@ -648,8 +648,8 @@ export const questions = [
       "तरकारी, फलफूल र dairy छिटो बिग्रन सक्छन्; तापक्रम, चिस्यान र ढुवानी नियन्त्रण नगरे खाद्य, आम्दानी र स्रोत खेर जान्छ",
       "ढुवानी ढिलाइले नाशवान बालीलाई असर गर्दैन"
     ],
-    "answerIndex: 2,
-    "explanation: "Curing, packaging, cold chain र बजार पहुँच सुधारेर post-harvest loss घटाउँदा थप जमिन नमासी खाद्य उपलब्धता बढ्छ।"
+    "answerIndex": 2,
+    "explanation": "Curing, packaging, cold chain र बजार पहुँच सुधारेर post-harvest loss घटाउँदा थप जमिन नमासी खाद्य उपलब्धता बढ्छ।"
   },
   {
     "id": "culres-055",
@@ -660,8 +660,8 @@ export const questions = [
       "Mongolia",
       "Mexico"
     ],
-    "answerIndex: 3,
-    "explanation: "Mexico विश्वको सबैभन्दा ठूलो avocado उत्पादक राष्ट्र हो।"
+    "answerIndex": 3,
+    "explanation": "Mexico विश्वको सबैभन्दा ठूलो avocado उत्पादक राष्ट्र हो।"
   },
   {
     "id": "culres-056",
@@ -672,8 +672,8 @@ export const questions = [
       "बालुवाको मरुभूमि हो",
       "समुद्री coral atoll हो"
     ],
-    "answerIndex: 0,
-    "explanation: "Rupandehi उर्वर Tarai क्षेत्रमा पर्छ र Lumbini Province को अन्न उत्पादनको प्रमुख आधारमध्ये एक हो।"
+    "answerIndex": 0,
+    "explanation": "Rupandehi उर्वर Tarai क्षेत्रमा पर्छ र Lumbini Province को अन्न उत्पादनको प्रमुख आधारमध्ये एक हो।"
   },
   {
     "id": "culres-057",
@@ -684,8 +684,8 @@ export const questions = [
       "दिउँसो आकाशको रङ बदल्छ",
       "बिरुवाको जरा वा माटो रसायनमा कुनै असर गर्दैन"
     ],
-    "answerIndex: 1,
-    "explanation: "धेरैजसो बालीलाई neutral देखि अलि acidic pH उपयुक्त हुन्छ; चरम pH ले पोषक तत्व उपलब्धता घटाउन वा विषाक्तता बढाउन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "धेरैजसो बालीलाई neutral देखि अलि acidic pH उपयुक्त हुन्छ; चरम pH ले पोषक तत्व उपलब्धता घटाउन वा विषाक्तता बढाउन सक्छ।"
   },
   {
     "id": "culres-058",
@@ -696,8 +696,8 @@ export const questions = [
       "औषधीय, मसला र herbal extract बजारमा—जसका लागि जरा उखेल्ने सट्टा दिगो सङ्कलन र खेती चाहिन्छ",
       "Silicon microchip बनाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "Chiraito र timur नेपालका पहाड तथा हिमालका मूल्यवान non-timber forest products (NTFPs) र औषधीय/मसला स्रोत हुन्।"
+    "answerIndex": 2,
+    "explanation": "Chiraito र timur नेपालका पहाड तथा हिमालका मूल्यवान non-timber forest products (NTFPs) र औषधीय/मसला स्रोत हुन्।"
   },
   {
     "id": "culres-059",
@@ -708,8 +708,8 @@ export const questions = [
       "नुनिलो coral lagoon मा",
       "Temperate र cool/subarctic कृषि क्षेत्रहरूमा (जस्तै Europe, Russia, Australia, North America का भाग)"
     ],
-    "answerIndex: 3,
-    "explanation: "Barley र oats चिसो मौसम मन पराउने cereals हुन्, जो temperate र उत्तरी/उच्च भूभागमा राम्रो फल्छन्।"
+    "answerIndex": 3,
+    "explanation": "Barley र oats चिसो मौसम मन पराउने cereals हुन्, जो temperate र उत्तरी/उच्च भूभागमा राम्रो फल्छन्।"
   },
   {
     "id": "culres-060",
@@ -720,8 +720,8 @@ export const questions = [
       "Watershed चन्द्रमामा मात्र हुन्छ",
       "वनले तल्लो क्षेत्रमा sediment १००% बढाउँछ"
     ],
-    "answerIndex: 0,
-    "explanation: "Watershed एक एकीकृत hydrological प्रणाली हो; माथिल्लो भिरालो बिग्रँदा erosion बढ्छ र तल्लो जलाशय/ताल पुरिन सक्छ।"
+    "answerIndex": 0,
+    "explanation": "Watershed एक एकीकृत hydrological प्रणाली हो; माथिल्लो भिरालो बिग्रँदा erosion बढ्छ र तल्लो जलाशय/ताल पुरिन सक्छ।"
   },
   {
     "id": "culres-061",
@@ -732,8 +732,8 @@ export const questions = [
       "५,०००m माथिको yak चरिचरन",
       "समुद्री kelp सङ्कलन"
     ],
-    "answerIndex: 1,
-    "explanation: "Sarlahi र Mahottari Madhesh को alluvial फाँटमा पर्छन् र sugarcane, अन्नबाली तथा मैदानी कृषिका लागि चिनिन्छन्।"
+    "answerIndex": 1,
+    "explanation": "Sarlahi र Mahottari Madhesh को alluvial फाँटमा पर्छन् र sugarcane, अन्नबाली तथा मैदानी कृषिका लागि चिनिन्छन्।"
   },
   {
     "id": "culres-062",
@@ -744,8 +744,8 @@ export const questions = [
       "Aerobic सूक्ष्मजीवले जैविक पदार्थ (carbon युक्त 'browns' र nitrogen युक्त 'greens' लाई चिस्यान र oxygen सँग मिलाई) स्थिर humus मा बदल्छन्",
       "सुख्खा बालुवामा शुद्ध hydrochloric acid मिसाएर"
     ],
-    "answerIndex: 2,
-    "explanation: "Aerobic composting ले जैविक अवशेषलाई स्थिर बनाई गन्ध/आयतन घटाउँछ र माटोको संरचना सुधार्ने humus दिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Aerobic composting ले जैविक अवशेषलाई स्थिर बनाई गन्ध/आयतन घटाउँछ र माटोको संरचना सुधार्ने humus दिन्छ।"
   },
   {
     "id": "culres-063",
@@ -756,8 +756,8 @@ export const questions = [
       "Mongolia र Yemen",
       "China अङ्गुर उत्पादनमा शीर्षमा छ; Italy, France र Spain प्रमुख wine उत्पादक देश हुन्"
     ],
-    "answerIndex: 3,
-    "explanation: "अङ्गुर खेती खाने अङ्गुर, किसमिस र wine उत्पादनमा फैलिएको छ, जसमा Europe, China र Americas प्रमुख छन्।"
+    "answerIndex": 3,
+    "explanation": "अङ्गुर खेती खाने अङ्गुर, किसमिस र wine उत्पादनमा फैलिएको छ, जसमा Europe, China र Americas प्रमुख छन्।"
   },
   {
     "id": "culres-064",
@@ -768,8 +768,8 @@ export const questions = [
       "बाख्राले steel का ball bearing मात्र खान्छन्",
       "बाख्रा नेपालका पहाड वा Tarai मा बाँच्न सक्दैनन्"
     ],
-    "answerIndex: 0,
-    "explanation: "पहाड र Tarai दुवैमा बाख्रापालन साना किसान परिवारका लागि लचिलो आम्दानी र protein स्रोत बनेको छ।"
+    "answerIndex": 0,
+    "explanation": "पहाड र Tarai दुवैमा बाख्रापालन साना किसान परिवारका लागि लचिलो आम्दानी र protein स्रोत बनेको छ।"
   },
   {
     "id": "culres-065",
@@ -780,8 +780,8 @@ export const questions = [
       "हरेक खेतलाई nuclear power plant बनाउँछन्",
       "Internet गति 0 bps हुँदा मात्र काम गर्छन्"
     ],
-    "answerIndex: 1,
-    "explanation: "डेटामा आधारित agronomy ले खेतभित्रको स्थान र समयअनुसारको भिन्नता पहिचान गरी inputs र उत्पादन स्थिरता सुधार्छ।"
+    "answerIndex": 1,
+    "explanation": "डेटामा आधारित agronomy ले खेतभित्रको स्थान र समयअनुसारको भिन्नता पहिचान गरी inputs र उत्पादन स्थिरता सुधार्छ।"
   },
   {
     "id": "culres-066",
@@ -792,8 +792,8 @@ export const questions = [
       "पूर्वी पहाड (जस्तै Ilam र छिमेकी पहाडी जिल्ला), जुन पिरोपन, सुगन्ध, अचार/paste प्रशोधन र बजार मागका लागि चिनिन्छ",
       "जमिनमुनिका गुफा"
     ],
-    "answerIndex: 2,
-    "explanation: "Ilam लगायत पूर्वी पहाडको Akabare खुर्सानी नेपालको उच्च मूल्यको मसला/नगदे बाली मानिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Ilam लगायत पूर्वी पहाडको Akabare खुर्सानी नेपालको उच्च मूल्यको मसला/नगदे बाली मानिन्छ।"
   },
   {
     "id": "culres-067",
@@ -804,8 +804,8 @@ export const questions = [
       "बीउ फलाउन सक्दैनन्",
       "सुख्खा, तातो वा कम उर्वर अवस्थामा पनि अनुकूलित हुन्छन् र semi-arid तथा वर्षा आधारित क्षेत्रमा खाद्य सुरक्षा दिन्छन्"
     ],
-    "answerIndex: 3,
-    "explanation: "Millet र sorghum सुख्खा तथा तातो मौसम सहन सक्ने पोषणयुक्त अन्न हुन्, जो वर्षा आधारित खेतीमा उपयोगी मानिन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Millet र sorghum सुख्खा तथा तातो मौसम सहन सक्ने पोषणयुक्त अन्न हुन्, जो वर्षा आधारित खेतीमा उपयोगी मानिन्छन्।"
   },
   {
     "id": "culres-068",
@@ -816,8 +816,8 @@ export const questions = [
       "पूरा ताललाई ठोस granite मा जमाउँछ",
       "Dissolved oxygen ५००% बढाउँछ"
     ],
-    "answerIndex: 0,
-    "explanation: "मल वा runoff बाट excess nutrients पस्दा algae अत्यधिक बढ्छन् र पछि विघटन हुँदा पानीमा oxygen घट्न सक्छ।"
+    "answerIndex": 0,
+    "explanation": "मल वा runoff बाट excess nutrients पस्दा algae अत्यधिक बढ्छन् र पछि विघटन हुँदा पानीमा oxygen घट्न सक्छ।"
   },
   {
     "id": "culres-069",
@@ -828,8 +828,8 @@ export const questions = [
       "Tropical coral reef",
       "Polar ice sheet"
     ],
-    "answerIndex: 1,
-    "explanation: "Dhankuta Koshi Province को चिनिएको पहाडी जिल्ला हो, जहाँ मध्यपहाडी बागवानी, तरकारी र कृषि बजार सक्रिय छन्।"
+    "answerIndex": 1,
+    "explanation": "Dhankuta Koshi Province को चिनिएको पहाडी जिल्ला हो, जहाँ मध्यपहाडी बागवानी, तरकारी र कृषि बजार सक्रिय छन्।"
   },
   {
     "id": "culres-070",
@@ -840,8 +840,8 @@ export const questions = [
       "विविध बाली जात, landrace र wild relatives जोगाउँछ—जसले रोग प्रतिरोध, climate सहनशीलता र भविष्यको breeding का लागि genetic गुण सुरक्षित राख्छ",
       "Motor oil भण्डारण गर्न मात्र उपयोगी हुन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Seed bank र खेतमा landrace संरक्षणले भविष्यमा रोग, कीरा र climate परिवर्तनविरुद्ध खाद्य सुरक्षा जोगाउन मद्दत गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Seed bank र खेतमा landrace संरक्षणले भविष्यमा रोग, कीरा र climate परिवर्तनविरुद्ध खाद्य सुरक्षा जोगाउन मद्दत गर्छ।"
   },
   {
     "id": "culres-071",
@@ -852,8 +852,8 @@ export const questions = [
       "New Zealand र Fiji",
       "India र China"
     ],
-    "answerIndex: 3,
-    "explanation: "प्याज र लसुन लगायत तरकारी बालीको विश्व उत्पादनमा China र India अग्रस्थानमा छन्।"
+    "answerIndex": 3,
+    "explanation": "प्याज र लसुन लगायत तरकारी बालीको विश्व उत्पादनमा China र India अग्रस्थानमा छन्।"
   },
   {
     "id": "culres-072",
@@ -864,8 +864,8 @@ export const questions = [
       "६,०००m माथिका glacial ice cap हुन्",
       "जमिनमुनिका कोइला खानी हुन्"
     ],
-    "answerIndex: 0,
-    "explanation: "Begnas र Rupa ताल Kaski का प्रमुख freshwater ताल हुन्, जसले स्थानीय जैविक विविधता, माछापालन, जल उपयोग र सौन्दर्यमा टेवा पुर्‍याउँछन्।"
+    "answerIndex": 0,
+    "explanation": "Begnas र Rupa ताल Kaski का प्रमुख freshwater ताल हुन्, जसले स्थानीय जैविक विविधता, माछापालन, जल उपयोग र सौन्दर्यमा टेवा पुर्‍याउँछन्।"
   },
   {
     "id": "culres-073",
@@ -876,8 +876,8 @@ export const questions = [
       "माटोलाई concrete बनाउँछ",
       "पातसम्म घाम पुग्नै दिँदैन"
     ],
-    "answerIndex: 1,
-    "explanation: "Mulching ले खाली माटो ढाकेर चिस्यान जोगाउँछ, झारपात नियन्त्रण गर्छ र जरा क्षेत्रको तापक्रम स्थिर राख्न सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Mulching ले खाली माटो ढाकेर चिस्यान जोगाउँछ, झारपात नियन्त्रण गर्छ र जरा क्षेत्रको तापक्रम स्थिर राख्न सघाउँछ।"
   },
   {
     "id": "culres-074",
@@ -888,8 +888,8 @@ export const questions = [
       "कमजोर माटो र अनियमित वर्षा सहने कन्दमूल बाली हो, जसले tropical Africa, Asia र Latin America मा मुख्य calorie दिन्छ",
       "धातुको मिश्रधातु (alloy) हो"
     ],
-    "answerIndex: 2,
-    "explanation: "Cassava कठिन माटो र वर्षा अवस्थामा पनि भरपर्दो carbohydrate calorie दिने उष्णकटिबन्धको महत्त्वपूर्ण बाली हो।"
+    "answerIndex": 2,
+    "explanation": "Cassava कठिन माटो र वर्षा अवस्थामा पनि भरपर्दो carbohydrate calorie दिने उष्णकटिबन्धको महत्त्वपूर्ण बाली हो।"
   },
   {
     "id": "culres-075",
@@ -900,8 +900,8 @@ export const questions = [
       "कुनै नदी वा खोला छैन",
       "उर्वर भित्री-Tarai/dun उपत्यका (Nawalpur) र दक्षिणी Tarai फाँट समेट्छ, जहाँ paddy, maize, केरा, mustard र sugarcane फल्छन्"
     ],
-    "answerIndex: 3,
-    "explanation: "East र West Nawalparasi ले भित्री-Tarai/dun तथा तल्लो Tarai फाँट समेट्दै विविध अन्न, फलफूल र नगदे बाली उत्पादन गर्छन्।"
+    "answerIndex": 3,
+    "explanation": "East र West Nawalparasi ले भित्री-Tarai/dun तथा तल्लो Tarai फाँट समेट्दै विविध अन्न, फलफूल र नगदे बाली उत्पादन गर्छन्।"
   },
   {
     "id": "culres-076",
@@ -912,8 +912,8 @@ export const questions = [
       "बिरुवाका जराले erosion तुरुन्तै तीव्र बनाउँछन्",
       "पृथ्वीमा soil erosion कहिल्यै हुँदैन"
     ],
-    "answerIndex: 0,
-    "explanation: "वनस्पति आवरण, contour/terrace अभ्यास र स्वस्थ माटो संरचनाले वर्षा तथा हावा दुवैको erosion बाट माटो जोगाउँछन्।"
+    "answerIndex": 0,
+    "explanation": "वनस्पति आवरण, contour/terrace अभ्यास र स्वस्थ माटो संरचनाले वर्षा तथा हावा दुवैको erosion बाट माटो जोगाउँछन्।"
   },
   {
     "id": "culres-077",
@@ -924,8 +924,8 @@ export const questions = [
       "Chad",
       "Bhutan"
     ],
-    "answerIndex: 1,
-    "explanation: "विश्व स्याउ उत्पादनमा China अन्य देशभन्दा निकै अगाडि छ।"
+    "answerIndex": 1,
+    "explanation": "विश्व स्याउ उत्पादनमा China अन्य देशभन्दा निकै अगाडि छ।"
   },
   {
     "id": "culres-078",
@@ -936,8 +936,8 @@ export const questions = [
       "छिमेकी क्षेत्रबाट पूर्ण रूपमा अलग रहनु",
       "कुनै नदी उपत्यका नहुनु"
     ],
-    "answerIndex: 2,
-    "explanation: "छोटो दूरीमै उचाइ र हावापानीमा आउने तीव्र परिवर्तनले नेपालमा उच्च पारिस्थितिक तथा agro-biodiversity बनाएको छ।"
+    "answerIndex": 2,
+    "explanation": "छोटो दूरीमै उचाइ र हावापानीमा आउने तीव्र परिवर्तनले नेपालमा उच्च पारिस्थितिक तथा agro-biodiversity बनाएको छ।"
   },
   {
     "id": "culres-079",
@@ -948,8 +948,8 @@ export const questions = [
       "बिरुवालाई photosynthesis गर्न दिँदैन",
       "प्रकाश/ठाउँ/स्रोतको उपयोग सुधार्न सक्छ, एउटा बाली बिग्रँदा कुल क्षति जोखिम घटाउँछ र केही झारपात/pest दबाउन सक्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "मिल्दो बाली (जस्तै maize सँग beans/legume) मिसाएर लगाउँदा स्रोत उपयोग सन्तुलित हुन र कृषि जोखिम बाँडिन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "मिल्दो बाली (जस्तै maize सँग beans/legume) मिसाएर लगाउँदा स्रोत उपयोग सन्तुलित हुन र कृषि जोखिम बाँडिन सक्छ।"
   },
   {
     "id": "culres-080",
@@ -960,8 +960,8 @@ export const questions = [
       "समुद्री coral reef हो",
       "Sub-zero polar tundra हो"
     ],
-    "answerIndex: 0,
-    "explanation: "Dang नेपालको सबैभन्दा ठूलो dun उपत्यका हो, जहाँ अन्नबाली, तेलहन र उपत्यका खेती उल्लेखनीय रूपमा हुन्छ।"
+    "answerIndex": 0,
+    "explanation": "Dang नेपालको सबैभन्दा ठूलो dun उपत्यका हो, जहाँ अन्नबाली, तेलहन र उपत्यका खेती उल्लेखनीय रूपमा हुन्छ।"
   },
 
 {
@@ -974,7 +974,7 @@ export const questions = [
       "Mongolia र Nepal"
     ],
     "answerIndex": 1,
-    "explanation: "Orange र citrus को विश्व उत्पादनमा Brazil र China प्रमुख अग्रणी देशहरूमा पर्छन्।"
+    "explanation": "Orange र citrus को विश्व उत्पादनमा Brazil र China प्रमुख अग्रणी देशहरूमा पर्छन्।"
   },
   {
     "id": "culres-082",
@@ -986,7 +986,7 @@ export const questions = [
       "सबै सिँचाइ नहर विस्थापित गर्छ"
     ],
     "answerIndex": 2,
-    "explanation: "Green manure बाली माटोमा मिलाउँदा मुख्य बालीअघि माटोमा organic matter र उपलब्ध nutrients बढ्छन्।"
+    "explanation": "Green manure बाली माटोमा मिलाउँदा मुख्य बालीअघि माटोमा organic matter र उपलब्ध nutrients बढ्छन्।"
   },
   {
     "id": "culres-083",
@@ -998,7 +998,7 @@ export const questions = [
       "Honey र beeswax दिन्छ; साथै मौरीले pollination गराई तोरी, फापर र फलफूल बालीको दाना/फल र गुणस्तर सुधार्न मद्दत गर्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Pollinator मौरीले बालीको pollination बढाउनुका साथै honey र मौरीजन्य उत्पादन दिन्छन्।"
+    "explanation": "Pollinator मौरीले बालीको pollination बढाउनुका साथै honey र मौरीजन्य उत्पादन दिन्छन्।"
   },
   {
     "id": "culres-084",
@@ -1010,7 +1010,7 @@ export const questions = [
       "San Marino"
     ],
     "answerIndex": 0,
-    "explanation: "विश्वको sweet potato उत्पादनको ठूलो हिस्सा China बाट हुन्छ।"
+    "explanation": "विश्वको sweet potato उत्पादनको ठूलो हिस्सा China बाट हुन्छ।"
   },
   {
     "id": "culres-085",
@@ -1022,7 +1022,7 @@ export const questions = [
       "समतल सिँचित फाँटमा drainage चाहिँदैन"
     ],
     "answerIndex": 1,
-    "explanation: "Drainage बिना अत्यधिक सिँचाइ गर्दा shallow water table उठेर waterlogging वा soil salinity हुन सक्छ।"
+    "explanation": "Drainage बिना अत्यधिक सिँचाइ गर्दा shallow water table उठेर waterlogging वा soil salinity हुन सक्छ।"
   },
   {
     "id": "culres-086",
@@ -1034,7 +1034,7 @@ export const questions = [
       "मरुभूमिको नुन खानी हो"
     ],
     "answerIndex": 2,
-    "explanation: "Morang र Sunsari पूर्वी Tarai को कृषि तथा औद्योगिक/व्यापारिक गतिविधिको मुख्य आधार हुन्।"
+    "explanation": "Morang र Sunsari पूर्वी Tarai को कृषि तथा औद्योगिक/व्यापारिक गतिविधिको मुख्य आधार हुन्।"
   },
   {
     "id": "culres-087",
@@ -1045,8 +1045,8 @@ export const questions = [
       "दुवै बादलभित्र मात्र हुन्छन्",
       "Evaporation माटो/पानी/भिजेको सतहबाट पानी उड्नु हो; transpiration बिरुवाका पातबाट मुख्यतया stomata मार्फत वाष्प बन्नु हो"
     ],
-    "answerIndex: 3,
-    "explanation: "Evapotranspiration (ET) मा माटो/सतहको evaporation र बिरुवाको transpiration जोडिन्छ, जसले सिँचाइ तालिका र जल सन्तुलनमा सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Evapotranspiration (ET) मा माटो/सतहको evaporation र बिरुवाको transpiration जोडिन्छ, जसले सिँचाइ तालिका र जल सन्तुलनमा सघाउँछ।"
   },
   {
     "id": "culres-088",
@@ -1057,8 +1057,8 @@ export const questions = [
       "Pulses ध्रुवीय हिउँमा मात्र फल्छन्",
       "Pulses नखाइने खनिज हुन्"
     ],
-    "answerIndex: 0,
-    "explanation: "South Asia मा pulses आहारको protein स्रोत र rotation बालीका रूपमा महत्त्वपूर्ण छन्।"
+    "answerIndex": 0,
+    "explanation": "South Asia मा pulses आहारको protein स्रोत र rotation बालीका रूपमा महत्त्वपूर्ण छन्।"
   },
   {
     "id": "culres-089",
@@ -1069,8 +1069,8 @@ export const questions = [
       "Tropical coral सङ्कलन",
       "मरुभूमि oasis मा date खेती"
     ],
-    "answerIndex: 1,
-    "explanation: "पश्चिमी मध्यपहाडी जिल्लामा उचाइ र सिँचाइअनुसार उपत्यका/गह्राका अन्नबाली, पशुधन र बागवानी/नगदे बाली हुन्छन्।"
+    "answerIndex": 1,
+    "explanation": "पश्चिमी मध्यपहाडी जिल्लामा उचाइ र सिँचाइअनुसार उपत्यका/गह्राका अन्नबाली, पशुधन र बागवानी/नगदे बाली हुन्छन्।"
   },
   {
     "id": "culres-090",
@@ -1081,8 +1081,8 @@ export const questions = [
       "Soil aggregation/porosity, water-holding capacity, सूक्ष्मजीव गतिविधि र बिस्तारै nutrients उपलब्ध गराउन मद्दत गर्छ",
       "पानी अड्याउने क्षमता वा सूक्ष्मजीवमा कुनै असर गर्दैन"
     ],
-    "answerIndex: 2,
-    "explanation: "Organic matter ले चिस्यान अड्याउने, सूक्ष्मजीवलाई बासस्थान दिने र nutrients भण्डारण तथा चक्र चलाउने काम गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Organic matter ले चिस्यान अड्याउने, सूक्ष्मजीवलाई बासस्थान दिने र nutrients भण्डारण तथा चक्र चलाउने काम गर्छ।"
   },
   {
     "id": "culres-091",
@@ -1093,8 +1093,8 @@ export const questions = [
       "सगरमाथाका हिउँ क्षेत्र",
       "उपयुक्त nut हावापानी भएका क्षेत्र—जस्तै almonds/walnuts का लागि California/Mediterranean र pistachios/cashews का लागि West/Central Asia वा tropical क्षेत्र"
     ],
-    "answerIndex: 3,
-    "explanation: "Tree nut बालीलाई प्रजातिअनुसार निश्चित चिसो, ताप र चिस्यान अवस्था आवश्यक पर्छ।"
+    "answerIndex": 3,
+    "explanation": "Tree nut बालीलाई प्रजातिअनुसार निश्चित चिसो, ताप र चिस्यान अवस्था आवश्यक पर्छ।"
   },
   {
     "id": "culres-092",
@@ -1105,8 +1105,8 @@ export const questions = [
       "Glacial lake basin हो",
       "Sub-zero polar desert हो"
     ],
-    "answerIndex: 0,
-    "explanation: "Bara र Parsa ले उर्वर Tarai कृषिसँगै प्रमुख दक्षिणी सीमा व्यापार/ढुवानी मार्गलाई जोडेका छन्।"
+    "answerIndex": 0,
+    "explanation": "Bara र Parsa ले उर्वर Tarai कृषिसँगै प्रमुख दक्षिणी सीमा व्यापार/ढुवानी मार्गलाई जोडेका छन्।"
   },
   {
     "id": "culres-093",
@@ -1117,8 +1117,8 @@ export const questions = [
       "गहुँको बीउ माटोमा छुनै दिँदैन",
       "ठाडो चट्टानी भिरमा मात्र काम गर्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Zero-tillage मा नजोती/अवशेषमै बीउ छरिन्छ, जसले छर्ने समय छिटो बनाउँछ र ऊर्जा तथा erosion घटाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Zero-tillage मा नजोती/अवशेषमै बीउ छरिन्छ, जसले छर्ने समय छिटो बनाउँछ र ऊर्जा तथा erosion घटाउँछ।"
   },
   {
     "id": "culres-094",
@@ -1129,8 +1129,8 @@ export const questions = [
       "Maldives",
       "Iceland"
     ],
-    "answerIndex: 1,
-    "explanation: "India विश्वको सबैभन्दा ठूलो दूध उत्पादक राष्ट्र हो, जसमा लाखौँ साना dairy किसानको योगदान छ।"
+    "answerIndex": 1,
+    "explanation": "India विश्वको सबैभन्दा ठूलो दूध उत्पादक राष्ट्र हो, जसमा लाखौँ साना dairy किसानको योगदान छ।"
   },
   {
     "id": "culres-095",
@@ -1141,8 +1141,8 @@ export const questions = [
       "केन्द्रित सहरी माग, mild उपत्यका हावापानी र बजार पहुँचले cut flower, सयपत्री/ornamental र nursery व्यवसायलाई टेवा दियो",
       "गहिरो समुद्री coral farm हुनु"
     ],
-    "answerIndex: 2,
-    "explanation: "सहरी माग, कार्यक्रम/चाडपर्व (जस्तै तिहारको सयपत्री) र बजार पहुँचले Kathmandu Valley वरिपरि व्यावसायिक floriculture बढाएको छ।"
+    "answerIndex": 2,
+    "explanation": "सहरी माग, कार्यक्रम/चाडपर्व (जस्तै तिहारको सयपत्री) र बजार पहुँचले Kathmandu Valley वरिपरि व्यावसायिक floriculture बढाएको छ।"
   },
   {
     "id": "culres-096",
@@ -1153,8 +1153,8 @@ export const questions = [
       "Temperature ले enzyme गतिविधिमा असर गर्दैन",
       "Water ले enzyme सक्रिय पार्छ र तन्तु भिजाउँछ, temperature ले जैविक रासायनिक गति नियन्त्रण गर्छ र oxygen ले वृद्धिमा aerobic respiration दिन्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "पानी सोस्ने (imbibition), oxygen चाहिने aerobic respiration र उपयुक्त तापक्रमले बीउ उम्रन (germination) चलाउँछन्।"
+    "answerIndex": 3,
+    "explanation": "पानी सोस्ने (imbibition), oxygen चाहिने aerobic respiration र उपयुक्त तापक्रमले बीउ उम्रन (germination) चलाउँछन्।"
   },
   {
     "id": "culres-097",
@@ -1165,8 +1165,8 @@ export const questions = [
       "Tree line माथिको alpine tundra हो",
       "समुद्री ocean trench हो"
     ],
-    "answerIndex: 0,
-    "explanation: "Siraha र Saptari पूर्वी Madhesh का फाँटमा पर्छन् र अन्नबाली, तेलहन तथा मैदानी बागवानीका लागि चिनिन्छन्।"
+    "answerIndex": 0,
+    "explanation": "Siraha र Saptari पूर्वी Madhesh का फाँटमा पर्छन् र अन्नबाली, तेलहन तथा मैदानी बागवानीका लागि चिनिन्छन्।"
   },
   {
     "id": "culres-098",
@@ -1177,8 +1177,8 @@ export const questions = [
       "माटोलाई sterilized बनाई सूक्ष्मजीव बाँच्न दिँदैनन्",
       "निर्जीव concrete का डल्ला हुन्"
     ],
-    "answerIndex: 1,
-    "explanation: "Biofertilizers ले सन्तुलित माटो व्यवस्थापनसँगै उपयोगी सूक्ष्मजीवमार्फत nutrient fixation वा solubilization मा सघाउँछन्।"
+    "answerIndex": 1,
+    "explanation": "Biofertilizers ले सन्तुलित माटो व्यवस्थापनसँगै उपयोगी सूक्ष्मजीवमार्फत nutrient fixation वा solubilization मा सघाउँछन्।"
   },
   {
     "id": "culres-099",
@@ -1189,8 +1189,8 @@ export const questions = [
       "China",
       "Greenland"
     ],
-    "answerIndex: 2,
-    "explanation: "विश्व egg उत्पादनमा China शीर्ष स्थानमा पर्छ।"
+    "answerIndex": 2,
+    "explanation": "विश्व egg उत्पादनमा China शीर्ष स्थानमा पर्छ।"
   },
   {
     "id": "culres-100",
@@ -1201,8 +1201,8 @@ export const questions = [
       "युवा बसाइँसराइले हरेक गह्रामा शारीरिक कृषि श्रम स्वचालित रूपमा ३ गुणा बढाउँछ",
       "बाह्रैमास irrigation र भण्डारण/ढुवानीले मौसम तथा बिग्रने जोखिम घटाउँछ, बजार पहुँचले आम्दानी सुधार्छ र बसाइँसराइले श्रम उपलब्धता बदल्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "नेपालमा subsistence बाट commercial खेतीमा जान भरपर्दो irrigation, inputs/credit, post-harvest/बजार पूर्वाधार र श्रम प्रवृत्ति मुख्य आधार हुन्।"
+    "answerIndex": 3,
+    "explanation": "नेपालमा subsistence बाट commercial खेतीमा जान भरपर्दो irrigation, inputs/credit, post-harvest/बजार पूर्वाधार र श्रम प्रवृत्ति मुख्य आधार हुन्।"
   },
 {
     "id": "clt-101",
@@ -1238,7 +1238,7 @@ export const questions = [
       "N, P, K (नाइट्रोजन, फस्फोरस, पोटासियम)"
     ],
     "answerIndex": 3,
-    "explanation: "Nitrogen (N), Phosphorus (P) र Potassium (K) बिरुवाका तीन मुख्य primary macronutrients हुन्।"
+    "explanation": "Nitrogen (N), Phosphorus (P) र Potassium (K) बिरुवाका तीन मुख्य primary macronutrients हुन्।"
   },
   {
     "id": "clt-104",
@@ -1250,7 +1250,7 @@ export const questions = [
       "फूल झर्ने मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "नाइट्रोजन बिरुवाभित्र चलायमान हुने भएकाले कमी हुँदा पुराना पात पहेंलिई वृद्धि घट्छ।"
+    "explanation": "नाइट्रोजन बिरुवाभित्र चलायमान हुने भएकाले कमी हुँदा पुराना पात पहेंलिई वृद्धि घट्छ।"
   },
   {
     "id": "clt-105",
@@ -1262,7 +1262,7 @@ export const questions = [
       "नेओन"
     ],
     "answerIndex": 1,
-    "explanation: "Phosphorus (P) ATP/न्यूक्लिक एसिड संरचना, जरा वृद्धि र परिपक्वतासँग जोडिन्छ।"
+    "explanation": "Phosphorus (P) ATP/न्यूक्लिक एसिड संरचना, जरा वृद्धि र परिपक्वतासँग जोडिन्छ।"
   },
   {
     "id": "clt-106",
@@ -1274,7 +1274,7 @@ export const questions = [
       "मर्करी"
     ],
     "answerIndex": 2,
-    "explanation: "Potassium (K) ले osmotic balance, enzyme activation र stomatal opening/closing मा भूमिका खेल्छ।"
+    "explanation": "Potassium (K) ले osmotic balance, enzyme activation र stomatal opening/closing मा भूमिका खेल्छ।"
   },
   {
     "id": "clt-107",
@@ -1286,7 +1286,7 @@ export const questions = [
       "जिङ्क (Zn) / फलाम (Fe) / बोरन (B)"
     ],
     "answerIndex": 3,
-    "explanation: "Fe, Mn, Zn, Cu, B, Mo र Cl बिरुवाका micronutrients मा पर्छन्।"
+    "explanation": "Fe, Mn, Zn, Cu, B, Mo र Cl बिरुवाका micronutrients मा पर्छन्।"
   },
   {
     "id": "clt-108",
@@ -1298,7 +1298,7 @@ export const questions = [
       "चट्टान बनाउने"
     ],
     "answerIndex": 0,
-    "explanation: "कम्पोस्ट वा गोबर मलले organic matter थपी soil tilth, aeration र moisture retention सुधार्छ।"
+    "explanation": "कम्पोस्ट वा गोबर मलले organic matter थपी soil tilth, aeration र moisture retention सुधार्छ।"
   },
   {
     "id": "clt-109",
@@ -1310,7 +1310,7 @@ export const questions = [
       "भ्यागुता"
     ],
     "answerIndex": 1,
-    "explanation: "गँड्यौलाको पाचन र गतिविधिबाट जैविक अवशेषलाई पोषकयुक्त vermicompost मा रूपान्तरण गरिन्छ।"
+    "explanation": "गँड्यौलाको पाचन र गतिविधिबाट जैविक अवशेषलाई पोषकयुक्त vermicompost मा रूपान्तरण गरिन्छ।"
   },
   {
     "id": "clt-110",
@@ -1322,7 +1322,7 @@ export const questions = [
       "प्लास्टिक"
     ],
     "answerIndex": 2,
-    "explanation: "ढैँचा वा कोसेबाली जस्ता बिरुवालाई हरियो अवस्थामै माटोमा जोती पोषक/जैविक पदार्थ थपिन्छ।"
+    "explanation": "ढैँचा वा कोसेबाली जस्ता बिरुवालाई हरियो अवस्थामै माटोमा जोती पोषक/जैविक पदार्थ थपिन्छ।"
   },
   {
     "id": "clt-111",
@@ -1334,7 +1334,7 @@ export const questions = [
       "माटोको उर्वरा र कीट/रोग चक्र नियन्त्रणमा सहयोग"
     ],
     "answerIndex": 3,
-    "explanation: "एउटै जग्गामा फरक बाली (जस्तै legume पछि cereal) लगाउँदा पोषक सन्तुलन र pest/disease व्यवस्थापन सहज हुन्छ।"
+    "explanation": "एउटै जग्गामा फरक बाली (जस्तै legume पछि cereal) लगाउँदा पोषक सन्तुलन र pest/disease व्यवस्थापन सहज हुन्छ।"
   },
   {
     "id": "clt-112",
@@ -1346,7 +1346,7 @@ export const questions = [
       "सिँचाइ नगर्नु"
     ],
     "answerIndex": 0,
-    "explanation: "Intercropping ले स्रोत/स्थानको सदुपयोग, जोखिम बाँडफाँट र झारपात नियन्त्रणमा सघाउन सक्छ।"
+    "explanation": "Intercropping ले स्रोत/स्थानको सदुपयोग, जोखिम बाँडफाँट र झारपात नियन्त्रणमा सघाउन सक्छ।"
   },
   {
     "id": "clt-113",
@@ -1358,7 +1358,7 @@ export const questions = [
       "सिमेन्ट"
     ],
     "answerIndex": 1,
-    "explanation: "Mulching ले वाष्पीकरण घटाई चिस्यान जोगाउँछ, झारपात दबाउँछ र माटो तापक्रम स्थिर राख्छ।"
+    "explanation": "Mulching ले वाष्पीकरण घटाई चिस्यान जोगाउँछ, झारपात दबाउँछ र माटो तापक्रम स्थिर राख्छ।"
   },
   {
     "id": "clt-114",
@@ -1370,7 +1370,7 @@ export const questions = [
       "पाती सडाउने"
     ],
     "answerIndex": 2,
-    "explanation: "Drip irrigation ले वाष्पीकरण र runoff घटाई उच्च water-use efficiency दिन्छ।"
+    "explanation": "Drip irrigation ले वाष्पीकरण र runoff घटाई उच्च water-use efficiency दिन्छ।"
   },
   {
     "id": "clt-115",
@@ -1382,7 +1382,7 @@ export const questions = [
       "दबाबमा पानी छर्केर कृत्रिम वर्षाझैँ सिँचाइ"
     ],
     "answerIndex": 3,
-    "explanation: "Nozzles मार्फत पानी छर्किने प्रणाली sprinkler irrigation हो, जुन असमान जमिनमा उपयोगी हुन्छ।"
+    "explanation": "Nozzles मार्फत पानी छर्किने प्रणाली sprinkler irrigation हो, जुन असमान जमिनमा उपयोगी हुन्छ।"
   },
   {
     "id": "clt-116",
@@ -1394,7 +1394,7 @@ export const questions = [
       "उचाइ बढाउने"
     ],
     "answerIndex": 0,
-    "explanation: "माटोका छिद्र पानीले भरिएपछि जराका कोषमा अक्सिजन (O2) कमी भई जरा कुहिने/घट्ने जोखिम बढ्छ।"
+    "explanation": "माटोका छिद्र पानीले भरिएपछि जराका कोषमा अक्सिजन (O2) कमी भई जरा कुहिने/घट्ने जोखिम बढ्छ।"
   },
   {
     "id": "clt-117",
@@ -1406,7 +1406,7 @@ export const questions = [
       "कुनै छैन"
     ],
     "answerIndex": 1,
-    "explanation: "नेपालमा अधिकांश धान (बर्खे धान) मनसुन वर्षा र सिँचाइको भरमा बर्खायाममा लगाइन्छ।"
+    "explanation": "नेपालमा अधिकांश धान (बर्खे धान) मनसुन वर्षा र सिँचाइको भरमा बर्खायाममा लगाइन्छ।"
   },
   {
     "id": "clt-118",
@@ -1418,7 +1418,7 @@ export const questions = [
       "समुद्री बाली"
     ],
     "answerIndex": 2,
-    "explanation: "गहुँ चिसो/हिउँदे मौसममा फस्टाउने प्रमुख खाद्यान्न बाली हो।"
+    "explanation": "गहुँ चिसो/हिउँदे मौसममा फस्टाउने प्रमुख खाद्यान्न बाली हो।"
   },
   {
     "id": "clt-119",
@@ -1430,7 +1430,7 @@ export const questions = [
       "पहाड र भित्री मधेस/तराई"
     ],
     "answerIndex": 3,
-    "explanation: "मकै पहाडी क्षेत्रको प्रमुख खाद्यान्न बाली हुनुका साथै तराई र भित्री मधेसमा पनि खेती हुन्छ।"
+    "explanation": "मकै पहाडी क्षेत्रको प्रमुख खाद्यान्न बाली हुनुका साथै तराई र भित्री मधेसमा पनि खेती हुन्छ।"
   },
   {
     "id": "clt-120",
@@ -1442,7 +1442,7 @@ export const questions = [
       "काठ मात्र दिने"
     ],
     "answerIndex": 0,
-    "explanation: "कोदो (finger millet) भिरालो/कम उर्वरा माटो र सुख्खा अवस्थासँग अनुकूल हुने पोषक बाली हो।"
+    "explanation": "कोदो (finger millet) भिरालो/कम उर्वरा माटो र सुख्खा अवस्थासँग अनुकूल हुने पोषक बाली हो।"
   },
   {
     "id": "clt-121",
@@ -1454,7 +1454,7 @@ export const questions = [
       "हिउँ चादर"
     ],
     "answerIndex": 1,
-    "explanation: "चियाले जरामा पानी नजम्ने, राम्रो निकास भएको र सामान्यतः अम्लीय माटो रुचाउँछ।"
+    "explanation": "चियाले जरामा पानी नजम्ने, राम्रो निकास भएको र सामान्यतः अम्लीय माटो रुचाउँछ।"
   },
   {
     "id": "clt-122",
@@ -1466,7 +1466,7 @@ export const questions = [
       "समुद्री तट"
     ],
     "answerIndex": 2,
-    "explanation: "ठूलो अलैँची (black cardamom) पहाडी खोल्सा/ओसिलो छहारीयुक्त क्षेत्रमा राम्रो फस्टाउँछ।"
+    "explanation": "ठूलो अलैँची (black cardamom) पहाडी खोल्सा/ओसिलो छहारीयुक्त क्षेत्रमा राम्रो फस्टाउँछ।"
   },
   {
     "id": "clt-123",
@@ -1478,7 +1478,7 @@ export const questions = [
       "राइजोम (Rhizome — भूमिगत काण्ड)"
     ],
     "answerIndex": 3,
-    "explanation: "अदुवा र बेसार पोषक भण्डारण गर्ने भूमिगत काण्ड (rhizomes) हुन्।"
+    "explanation": "अदुवा र बेसार पोषक भण्डारण गर्ने भूमिगत काण्ड (rhizomes) हुन्।"
   },
   {
     "id": "clt-124",
@@ -1490,7 +1490,7 @@ export const questions = [
       "बोक्रा मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "आलु भूमिगत रूपान्तरित काण्ड (tuber) हो, जसमा आँखा/नोडहरू हुन्छन्।"
+    "explanation": "आलु भूमिगत रूपान्तरित काण्ड (tuber) हो, जसमा आँखा/नोडहरू हुन्छन्।"
   },
   {
     "id": "clt-125",
@@ -1502,7 +1502,7 @@ export const questions = [
       "पशु मेटाउने"
     ],
     "answerIndex": 1,
-    "explanation: "IPM ले आर्थिक क्षति सीमा (ETL) हेरी वातावरण र लाभदायक कीरा जोगाउँदै कीट व्यवस्थापन गर्छ।"
+    "explanation": "IPM ले आर्थिक क्षति सीमा (ETL) हेरी वातावरण र लाभदायक कीरा जोगाउँदै कीट व्यवस्थापन गर्छ।"
   },
   {
     "id": "clt-126",
@@ -1514,7 +1514,7 @@ export const questions = [
       "पेट्रोल"
     ],
     "answerIndex": 2,
-    "explanation: "प्राकृतिक शत्रु वा सूक्ष्मजीव प्रयोग गरी हानिकारक कीट नियन्त्रण गर्नु biological control हो।"
+    "explanation": "प्राकृतिक शत्रु वा सूक्ष्मजीव प्रयोग गरी हानिकारक कीट नियन्त्रण गर्नु biological control हो।"
   },
   {
     "id": "clt-127",
@@ -1526,7 +1526,7 @@ export const questions = [
       "सूक्ष्मजीवको उपापचय र विघटन क्रियाबाट"
     ],
     "answerIndex": 3,
-    "explanation: "एरोबिक सूक्ष्मजीवले जैविक पदार्थ विघटन गर्दा ताप उत्पन्न भई थर्मोफिलिक चरण आउँछ।"
+    "explanation": "एरोबिक सूक्ष्मजीवले जैविक पदार्थ विघटन गर्दा ताप उत्पन्न भई थर्मोफिलिक चरण आउँछ।"
   },
   {
     "id": "clt-128",
@@ -1538,7 +1538,7 @@ export const questions = [
       "मल पगाल्न"
     ],
     "answerIndex": 0,
-    "explanation: "अङ्कुरण प्रतिशत कम भए सोहीअनुसार बीउ दर मिलाउन वा गुणस्तर सुधार गर्न सघाउँछ।"
+    "explanation": "अङ्कुरण प्रतिशत कम भए सोहीअनुसार बीउ दर मिलाउन वा गुणस्तर सुधार गर्न सघाउँछ।"
   },
   {
     "id": "clt-129",
@@ -1550,7 +1550,7 @@ export const questions = [
       "थ्रेसिङ"
     ],
     "answerIndex": 1,
-    "explanation: "खेतको बाहिरी घाम/हावा/पानी सन्तुलनमा बिरुवालाई क्रमशः अभ्यस्त गराउने प्रक्रिया hardening off हो।"
+    "explanation": "खेतको बाहिरी घाम/हावा/पानी सन्तुलनमा बिरुवालाई क्रमशः अभ्यस्त गराउने प्रक्रिया hardening off हो।"
   },
   {
     "id": "clt-130",
@@ -1562,7 +1562,7 @@ export const questions = [
       "सिस्मोग्राफ"
     ],
     "answerIndex": 2,
-    "explanation: "माटोको pH, organic matter र NPK/सूक्ष्म तत्त्व जाँचेर सन्तुलित मल सिफारिस गर्न सकिन्छ।"
+    "explanation": "माटोको pH, organic matter र NPK/सूक्ष्म तत्त्व जाँचेर सन्तुलित मल सिफारिस गर्न सकिन्छ।"
   },
   {
     "id": "clt-131",
@@ -1574,7 +1574,7 @@ export const questions = [
       "कन्टुर जोताइ (Contour farming)"
     ],
     "answerIndex": 3,
-    "explanation: "ढालको सिधा तल नजोती कन्टुर रेखामा जोत्दा पानीको बहाव सुस्त भई माटो क्षय घट्छ।"
+    "explanation": "ढालको सिधा तल नजोती कन्टुर रेखामा जोत्दा पानीको बहाव सुस्त भई माटो क्षय घट्छ।"
   },
   {
     "id": "clt-132",
@@ -1586,7 +1586,7 @@ export const questions = [
       "मोरिन"
     ],
     "answerIndex": 0,
-    "explanation: "Windbreaks वा shelterbelts ले हावाको गति घटाई माटो उड्ने र बालीमा हुने क्षति कम गर्छन्।"
+    "explanation": "Windbreaks वा shelterbelts ले हावाको गति घटाई माटो उड्ने र बालीमा हुने क्षति कम गर्छन्।"
   },
   {
     "id": "clt-133",
@@ -1598,7 +1598,7 @@ export const questions = [
       "सहरीकरण मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "एउटै जग्गामा रूख/काष्ठ बिरुवा र कृषि बाली वा पशुपालन एकीकृत गर्नु agroforestry हो।"
+    "explanation": "एउटै जग्गामा रूख/काष्ठ बिरुवा र कृषि बाली वा पशुपालन एकीकृत गर्नु agroforestry हो।"
   },
   {
     "id": "clt-134",
@@ -1610,7 +1610,7 @@ export const questions = [
       "अल्पाइन चराई"
     ],
     "answerIndex": 2,
-    "explanation: "Hydroponics मा जराको माध्यममा माटोको सट्टा खनिज-पोषक घोल (nutrient solution) प्रयोग गरिन्छ।"
+    "explanation": "Hydroponics मा जराको माध्यममा माटोको सट्टा खनिज-पोषक घोल (nutrient solution) प्रयोग गरिन्छ।"
   },
   {
     "id": "clt-135",
@@ -1622,7 +1622,7 @@ export const questions = [
       "एक्वापोनिक्स (Aquaponics)"
     ],
     "answerIndex": 3,
-    "explanation: "Aquaponics मा माछाको फोहोर/पोषक पानी बिरुवाले सोस्छ र छानिएको पानी माछातर्फ फर्किन्छ।"
+    "explanation": "Aquaponics मा माछाको फोहोर/पोषक पानी बिरुवाले सोस्छ र छानिएको पानी माछातर्फ फर्किन्छ।"
   },
   {
     "id": "clt-136",
@@ -1634,7 +1634,7 @@ export const questions = [
       "भिटिकल्चर"
     ],
     "answerIndex": 0,
-    "explanation: "रेशम उत्पादनसँग सम्बन्धित कीरापालन र बिरुवा (जस्तै किम्बु) व्यवस्थापन sericulture हो।"
+    "explanation": "रेशम उत्पादनसँग सम्बन्धित कीरापालन र बिरुवा (जस्तै किम्बु) व्यवस्थापन sericulture हो।"
   },
   {
     "id": "clt-137",
@@ -1646,7 +1646,7 @@ export const questions = [
       "फ्लोरिकल्चर"
     ],
     "answerIndex": 1,
-    "explanation: "मह र परागणका लागि मौरीपालन गर्ने विज्ञान/अभ्यास apiculture हो।"
+    "explanation": "मह र परागणका लागि मौरीपालन गर्ने विज्ञान/अभ्यास apiculture हो।"
   },
   {
     "id": "clt-138",
@@ -1658,7 +1658,7 @@ export const questions = [
       "अर्बोरीकल्चर"
     ],
     "answerIndex": 2,
-    "explanation: "नियन्त्रित जलाशय वा पोखरीमा माछा पालन गर्नु pisciculture / aquaculture हो।"
+    "explanation": "नियन्त्रित जलाशय वा पोखरीमा माछा पालन गर्नु pisciculture / aquaculture हो।"
   },
   {
     "id": "clt-139",
@@ -1670,7 +1670,7 @@ export const questions = [
       "हर्टिकल्चर (Horticulture)"
     ],
     "answerIndex": 3,
-    "explanation: "फलफूल, तरकारी, सजावटी बिरुवा र बागवानीसँग जोडिएको विज्ञान horticulture हो।"
+    "explanation": "फलफूल, तरकारी, सजावटी बिरुवा र बागवानीसँग जोडिएको विज्ञान horticulture हो।"
   },
   {
     "id": "clt-140",
@@ -1682,7 +1682,7 @@ export const questions = [
       "हिउँ पर्ने"
     ],
     "answerIndex": 0,
-    "explanation: "अधिक चिस्यानमा भण्डार गरिएका अन्नमा ढुसी, mycotoxin र भण्डारण कीरा बढ्न सक्छन्।"
+    "explanation": "अधिक चिस्यानमा भण्डार गरिएका अन्नमा ढुसी, mycotoxin र भण्डारण कीरा बढ्न सक्छन्।"
   },
   {
     "id": "clt-141",
@@ -1694,7 +1694,7 @@ export const questions = [
       "जलाउने"
     ],
     "answerIndex": 1,
-    "explanation: "सही समयमा बाली टिप्ने, सुकाउने र भण्डारण/ढुवानी सुधारले post-harvest loss घटाउँछ।"
+    "explanation": "सही समयमा बाली टिप्ने, सुकाउने र भण्डारण/ढुवानी सुधारले post-harvest loss घटाउँछ।"
   },
   {
     "id": "clt-142",
@@ -1706,7 +1706,7 @@ export const questions = [
       "मल्चिङ"
     ],
     "answerIndex": 2,
-    "explanation: "बारम्बार गहिरो जोताइ र erosion ले माटोको जैविक कार्बन/पदार्थ घटाउन सक्छ।"
+    "explanation": "बारम्बार गहिरो जोताइ र erosion ले माटोको जैविक कार्बन/पदार्थ घटाउन सक्छ।"
   },
   {
     "id": "clt-143",
@@ -1718,7 +1718,7 @@ export const questions = [
       "लवणता / सैलिनिटी (Salinity)"
     ],
     "answerIndex": 3,
-    "explanation: "अत्यधिक लवणताले osmotic stress निम्त्याई बिरुवाले पानी सोस्न कठिन बनाउँछ।"
+    "explanation": "अत्यधिक लवणताले osmotic stress निम्त्याई बिरुवाले पानी सोस्न कठिन बनाउँछ।"
   },
   {
     "id": "clt-144",
@@ -1730,7 +1730,7 @@ export const questions = [
       "पानी सुकाउन"
     ],
     "answerIndex": 0,
-    "explanation: "मुख्य बाली नहुँदा ढाक्ने बिरुवाले माटो जोगाउँछ र जैविक/पोषक लाभ दिन्छ।"
+    "explanation": "मुख्य बाली नहुँदा ढाक्ने बिरुवाले माटो जोगाउँछ र जैविक/पोषक लाभ दिन्छ।"
   },
   {
     "id": "clt-145",
@@ -1742,7 +1742,7 @@ export const questions = [
       "कपास बुन्न"
     ],
     "answerIndex": 1,
-    "explanation: "तापक्रम नियन्त्रणले तरकारी/फलफूलको श्वसन र बिग्रने गति घटाई बजार आपूर्ति सन्तुलनमा सघाउँछ।"
+    "explanation": "तापक्रम नियन्त्रणले तरकारी/फलफूलको श्वसन र बिग्रने गति घटाई बजार आपूर्ति सन्तुलनमा सघाउँछ।"
   },
   
   {
@@ -1791,7 +1791,7 @@ export const questions = [
       "जैविक मल"
     ],
     "answerIndex": 0,
-    "explanation: "Organic farming ले कृत्रिम रासायनिक मल, संश्लेषित कीटनाशक र GMO जस्ता उपायको सट्टा प्राकृतिक प्रक्रिया जोड दिन्छ।"
+    "explanation": "Organic farming ले कृत्रिम रासायनिक मल, संश्लेषित कीटनाशक र GMO जस्ता उपायको सट्टा प्राकृतिक प्रक्रिया जोड दिन्छ।"
   },
   {
     "id": "clt-150",
@@ -1803,7 +1803,7 @@ export const questions = [
       "माटो सुकाउने"
     ],
     "answerIndex": 1,
-    "explanation: "Climate-smart agriculture ले उत्पादकत्व, लचिलोपन (resilience) र शमन/जोखिम न्यूनीकरणलाई सँगै अघि बढाउँछ।"
+    "explanation": "Climate-smart agriculture ले उत्पादकत्व, लचिलोपन (resilience) र शमन/जोखिम न्यूनीकरणलाई सँगै अघि बढाउँछ।"
   },
   {
     "id": "clt-151",
@@ -1815,7 +1815,7 @@ export const questions = [
       "पात, जरा र फूल"
     ],
     "answerIndex": 2,
-    "explanation: "खनिज कण (sand, silt, clay) को सापेक्ष अनुपातले soil texture तय गर्छ।"
+    "explanation": "खनिज कण (sand, silt, clay) को सापेक्ष अनुपातले soil texture तय गर्छ।"
   },
   {
     "id": "clt-152",
@@ -1827,7 +1827,7 @@ export const questions = [
       "बालुवा, गाद र चिम्ट्याइलोको सन्तुलित मिश्रणले निकास र चिस्यान दुवै राम्रो"
     ],
     "answerIndex": 3,
-    "explanation: "Loam माटोले पानी र हावा दुवैको सन्तुलित अवस्था दिने भएकाले धेरै बालीका लागि उपयुक्त हुन्छ।"
+    "explanation": "Loam माटोले पानी र हावा दुवैको सन्तुलित अवस्था दिने भएकाले धेरै बालीका लागि उपयुक्त हुन्छ।"
   },
   {
     "id": "clt-153",
@@ -1839,7 +1839,7 @@ export const questions = [
       "सधैँ सुख्खा"
     ],
     "answerIndex": 0,
-    "explanation: "Clay कणहरू साना र सतह क्षेत्रफल धेरै भएकाले पानी र पोषक अड्याउँछन् तर aeration/drainage ढिलो हुन सक्छ।"
+    "explanation": "Clay कणहरू साना र सतह क्षेत्रफल धेरै भएकाले पानी र पोषक अड्याउँछन् तर aeration/drainage ढिलो हुन सक्छ।"
   },
   {
     "id": "clt-154",
@@ -1851,7 +1851,7 @@ export const questions = [
       "धेरै ह्युमस"
     ],
     "answerIndex": 1,
-    "explanation: "Sandy soil मा ठूला कण र ठूला छिद्र हुने भएकाले पानी छिटो तल जान्छ र चिस्यान/पोषक चाँडै घट्न सक्छन्।"
+    "explanation": "Sandy soil मा ठूला कण र ठूला छिद्र हुने भएकाले पानी छिटो तल जान्छ र चिस्यान/पोषक चाँडै घट्न सक्छन्।"
   },
   {
     "id": "clt-155",
@@ -1863,7 +1863,7 @@ export const questions = [
       "चन्द्रमाको कला"
     ],
     "answerIndex": 2,
-    "explanation: "Boron (B) ले cell wall बलियो बनाउन, शर्करा स्थानान्तरण र प्रजनन अङ्ग विकासमा सघाउँछ।"
+    "explanation": "Boron (B) ले cell wall बलियो बनाउन, शर्करा स्थानान्तरण र प्रजनन अङ्ग विकासमा सघाउँछ।"
   },
   {
     "id": "clt-156",
@@ -1875,7 +1875,7 @@ export const questions = [
       "पात सानो हुने र इन्टरनोड/काण्ड छोटो हुने (rosetting)"
     ],
     "answerIndex": 3,
-    "explanation: "Zinc ले auxin संश्लेषण र इन्जाइम सक्रियतामा काम गर्छ; कमी हुँदा साना पात र छोटो काण्ड देखिन सक्छ।"
+    "explanation": "Zinc ले auxin संश्लेषण र इन्जाइम सक्रियतामा काम गर्छ; कमी हुँदा साना पात र छोटो काण्ड देखिन सक्छ।"
   },
   {
     "id": "clt-157",
@@ -1887,7 +1887,7 @@ export const questions = [
       "फूलमा मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "Iron बिरुवाभित्र कम चलायमान हुने भएकाले कमी हुँदा नयाँ/माथिल्ला पातमा chlorosis पहिले देखिन्छ।"
+    "explanation": "Iron बिरुवाभित्र कम चलायमान हुने भएकाले कमी हुँदा नयाँ/माथिल्ला पातमा chlorosis पहिले देखिन्छ।"
   },
   {
     "id": "clt-158",
@@ -1899,7 +1899,7 @@ export const questions = [
       "कीरा मार्न"
     ],
     "answerIndex": 1,
-    "explanation: "Calcium pectate को रूपमा cell wall बलियो पार्न र signaling मा calcium महत्त्वपूर्ण हुन्छ।"
+    "explanation": "Calcium pectate को रूपमा cell wall बलियो पार्न र signaling मा calcium महत्त्वपूर्ण हुन्छ।"
   },
   {
     "id": "clt-159",
@@ -1911,7 +1911,7 @@ export const questions = [
       "आलु मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "Legume बालीहरूले राइजोबियमसँग सहकार्य गरी नाइट्रोजन स्थिरीकरणमा सघाउँछन्।"
+    "explanation": "Legume बालीहरूले राइजोबियमसँग सहकार्य गरी नाइट्रोजन स्थिरीकरणमा सघाउँछन्।"
   },
   {
     "id": "clt-160",
@@ -1923,7 +1923,7 @@ export const questions = [
       "नाइट्रोजन-फिक्सिङ साइनोब्याक्टेरिया भएको जलीय उन्यू"
     ],
     "answerIndex": 3,
-    "explanation: "Azolla एक सानो पानीमा तैरने fern हो जसमा Anabaena साइनोब्याक्टेरिया रही नाइट्रोजन थप्न मद्दत गर्छ।"
+    "explanation": "Azolla एक सानो पानीमा तैरने fern हो जसमा Anabaena साइनोब्याक्टेरिया रही नाइट्रोजन थप्न मद्दत गर्छ।"
   },
   {
     "id": "clt-161",
@@ -1935,7 +1935,7 @@ export const questions = [
       "बालुवाबाट"
     ],
     "answerIndex": 0,
-    "explanation: "Biochar कार्बन-समृद्ध सामग्री हो जसले माटोमा कार्बन भण्डारण, पोषक अड्याइ र माइक्रोबियल बासस्थानमा सघाउँछ।"
+    "explanation": "Biochar कार्बन-समृद्ध सामग्री हो जसले माटोमा कार्बन भण्डारण, पोषक अड्याइ र माइक्रोबियल बासस्थानमा सघाउँछ।"
   },
   {
     "id": "clt-162",
@@ -1947,7 +1947,7 @@ export const questions = [
       "माटो मलिलो हुने मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Weeds ले बालीसँग पोषक, पानी र घामका लागि प्रतिस्पर्धा गरी उत्पादन घटाउन सक्छन्।"
+    "explanation": "Weeds ले बालीसँग पोषक, पानी र घामका लागि प्रतिस्पर्धा गरी उत्पादन घटाउन सक्छन्।"
   },
   {
     "id": "clt-163",
@@ -1959,7 +1959,7 @@ export const questions = [
       "भण्डारण समय"
     ],
     "answerIndex": 2,
-    "explanation: "यो अवधिमा झारपात नियन्त्रण नगरे बालीको उपजमा ठूलो नोक्सानी हुन सक्छ।"
+    "explanation": "यो अवधिमा झारपात नियन्त्रण नगरे बालीको उपजमा ठूलो नोक्सानी हुन सक्छ।"
   },
   {
     "id": "clt-164",
@@ -1971,7 +1971,7 @@ export const questions = [
       "माइकोराइजा (Mycorrhiza)"
     ],
     "answerIndex": 3,
-    "explanation: "Mycorrhizal fungi ले जराको सतह बढाई पानी र विशेषगरी phosphorus सोस्न बिरुवालाई सघाउँछन्।"
+    "explanation": "Mycorrhizal fungi ले जराको सतह बढाई पानी र विशेषगरी phosphorus सोस्न बिरुवालाई सघाउँछन्।"
   },
   {
     "id": "clt-165",
@@ -1983,7 +1983,7 @@ export const questions = [
       "ज्वालामुखी लाभा"
     ],
     "answerIndex": 0,
-    "explanation: "नेपालमा सतही नहर/नदी, भूमिगत पानी तथा स्थानीय जलाशय/वर्षा सिँचाइका मुख्य स्रोत हुन्।"
+    "explanation": "नेपालमा सतही नहर/नदी, भूमिगत पानी तथा स्थानीय जलाशय/वर्षा सिँचाइका मुख्य स्रोत हुन्।"
   },
   {
     "id": "clt-166",
@@ -1995,7 +1995,7 @@ export const questions = [
       "हावामा छर्केर मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Surface irrigation मा गुरुत्वाकर्षण प्रवाहबाट खेतको सतहमा पानी पुर्याइन्छ।"
+    "explanation": "Surface irrigation मा गुरुत्वाकर्षण प्रवाहबाट खेतको सतहमा पानी पुर्याइन्छ।"
   },
   {
     "id": "clt-167",
@@ -2007,7 +2007,7 @@ export const questions = [
       "माटो सुकाउने"
     ],
     "answerIndex": 2,
-    "explanation: "Fertigation ले सिँचाइ प्रणालीमार्फत लक्षित रूपमा पोषक तत्त्व वितरण गर्छ।"
+    "explanation": "Fertigation ले सिँचाइ प्रणालीमार्फत लक्षित रूपमा पोषक तत्त्व वितरण गर्छ।"
   },
   {
     "id": "clt-168",
@@ -2019,7 +2019,7 @@ export const questions = [
       "माटो गुणस्तर ह्रास, पोषक बहाव र जल प्रदूषण"
     ],
     "answerIndex": 3,
-    "explanation: "अधिक मलले माटो अम्लीयता/लवणता वा nitrate leaching/eutrophication जस्ता समस्या निम्त्याउन सक्छ।"
+    "explanation": "अधिक मलले माटो अम्लीयता/लवणता वा nitrate leaching/eutrophication जस्ता समस्या निम्त्याउन सक्छ।"
   },
   {
     "id": "clt-169",
@@ -2031,7 +2031,7 @@ export const questions = [
       "रङ मेटाउन"
     ],
     "answerIndex": 0,
-    "explanation: "Seed treatment ले सुरुवाती seedling चरणमा रोग/कीराबाट जोगाउन मद्दत गर्छ।"
+    "explanation": "Seed treatment ले सुरुवाती seedling चरणमा रोग/कीराबाट जोगाउन मद्दत गर्छ।"
   },
   {
     "id": "clt-170",
@@ -2043,7 +2043,7 @@ export const questions = [
       "मरुभूमि केन्द्र"
     ],
     "answerIndex": 1,
-    "explanation: "तराईको उष्ण/उपोष्ण तापक्रम र माटो आँप, केरा, लिची आदि बालीका लागि उपयुक्त मानिन्छ।"
+    "explanation": "तराईको उष्ण/उपोष्ण तापक्रम र माटो आँप, केरा, लिची आदि बालीका लागि उपयुक्त मानिन्छ।"
   },
   {
     "id": "clt-171",
@@ -2055,7 +2055,7 @@ export const questions = [
       "मरुभूमि"
     ],
     "answerIndex": 2,
-    "explanation: "नेपालका विभिन्न पहाडी जिल्लामा सिट्रस (सुन्तला, जुनार, कागती) प्रमुख नगदे/फलफूल बालीमा पर्छन्।"
+    "explanation": "नेपालका विभिन्न पहाडी जिल्लामा सिट्रस (सुन्तला, जुनार, कागती) प्रमुख नगदे/फलफूल बालीमा पर्छन्।"
   },
   {
     "id": "clt-172",
@@ -2067,7 +2067,7 @@ export const questions = [
       "जाडोमा आवश्यक चिसो अवधि भएको समशीतोष्ण/उच्च पहाडी क्षेत्र"
     ],
     "answerIndex": 3,
-    "explanation: "स्याउलाई सुषुप्त अवस्था र फूल/फल विकासका लागि जाडोमा निश्चित chilling hours चाहिन्छ।"
+    "explanation": "स्याउलाई सुषुप्त अवस्था र फूल/फल विकासका लागि जाडोमा निश्चित chilling hours चाहिन्छ।"
   },
   {
     "id": "clt-173",
@@ -2079,7 +2079,7 @@ export const questions = [
       "सिँचाइ बन्द गर्नु"
     ],
     "answerIndex": 0,
-    "explanation: "Conservation agriculture मा माटोको न्यूनतम खलबल, स्थायी आवरण र बाली विविधतामा जोड दिइन्छ।"
+    "explanation": "Conservation agriculture मा माटोको न्यूनतम खलबल, स्थायी आवरण र बाली विविधतामा जोड दिइन्छ।"
   },
   {
     "id": "clt-174",
@@ -2091,7 +2091,7 @@ export const questions = [
       "आइसोबार"
     ],
     "answerIndex": 1,
-    "explanation: "दिएको जग्गामा एक वर्षमा लगाइने कुल बाली क्षेत्रलाई भौतिक जग्गा क्षेत्रले भाग गर्दा cropping intensity बुझिन्छ।"
+    "explanation": "दिएको जग्गामा एक वर्षमा लगाइने कुल बाली क्षेत्रलाई भौतिक जग्गा क्षेत्रले भाग गर्दा cropping intensity बुझिन्छ।"
   },
   {
     "id": "clt-175",
@@ -2103,7 +2103,7 @@ export const questions = [
       "मल छर्न"
     ],
     "answerIndex": 2,
-    "explanation: "पन्जा, मास्क, चस्मा र सुरक्षात्मक पोसाकले विषादीको प्रत्यक्ष सम्पर्क र विषाक्तता जोखिम घटाउँछ।"
+    "explanation": "पन्जा, मास्क, चस्मा र सुरक्षात्मक पोसाकले विषादीको प्रत्यक्ष सम्पर्क र विषाक्तता जोखिम घटाउँछ।"
   },
   {
     "id": "clt-176",
@@ -2115,7 +2115,7 @@ export const questions = [
       "प्रि-हार्वेस्ट इन्टरभल (PHI)"
     ],
     "answerIndex": 3,
-    "explanation: "Pre-Harvest Interval (PHI) ले बालीमा विषादीको अवशेष सुरक्षित सीमामा झर्न दिने न्यूनतम अवधि जनाउँछ।"
+    "explanation": "Pre-Harvest Interval (PHI) ले बालीमा विषादीको अवशेष सुरक्षित सीमामा झर्न दिने न्यूनतम अवधि जनाउँछ।"
   },
   {
     "id": "clt-177",
@@ -2127,7 +2127,7 @@ export const questions = [
       "असीमित"
     ],
     "answerIndex": 0,
-    "explanation: "C:N अनुपात धेरै उच्च भए नाइट्रोजन immobilization हुन सक्छ, त्यसैले कम्पोस्ट/माटोमा सन्तुलन महत्त्वपूर्ण हुन्छ।"
+    "explanation": "C:N अनुपात धेरै उच्च भए नाइट्रोजन immobilization हुन सक्छ, त्यसैले कम्पोस्ट/माटोमा सन्तुलन महत्त्वपूर्ण हुन्छ।"
   },
   {
     "id": "clt-178",
@@ -2139,7 +2139,7 @@ export const questions = [
       "पानी नहुने"
     ],
     "answerIndex": 1,
-    "explanation: "जराको कोषलाई श्वासप्रश्वास र खनिज/पानी सोस्न माटोमा हावा र चिस्यानको उचित सन्तुलन चाहिन्छ।"
+    "explanation": "जराको कोषलाई श्वासप्रश्वास र खनिज/पानी सोस्न माटोमा हावा र चिस्यानको उचित सन्तुलन चाहिन्छ।"
   },
   {
     "id": "clt-179",
@@ -2151,7 +2151,7 @@ export const questions = [
       "छायाँ नदिने"
     ],
     "answerIndex": 2,
-    "explanation: "खडेरी सहनशील बिरुवाले transpiration घटाउने, जरा गहिरो बनाउने वा osmotic adjustment गर्ने विशेषता देखाउँछन्।"
+    "explanation": "खडेरी सहनशील बिरुवाले transpiration घटाउने, जरा गहिरो बनाउने वा osmotic adjustment गर्ने विशेषता देखाउँछन्।"
   },
   {
     "id": "clt-180",
@@ -2163,7 +2163,7 @@ export const questions = [
       "गोबर मल, कृषि अवशेष र ड्राफ्ट/पोषणको अन्तरनिर्भरता"
     ],
     "answerIndex": 3,
-    "explanation: "पशुपालनले मल र पोषण दिन्छ भने कृषि बाली/अवशेषले पशुलाई घाँस/दाना उपलब्ध गराउँछ।"
+    "explanation": "पशुपालनले मल र पोषण दिन्छ भने कृषि बाली/अवशेषले पशुलाई घाँस/दाना उपलब्ध गराउँछ।"
   },
   {
     id: "clt-181",
@@ -2328,7 +2328,7 @@ export const questions = [
       "समुद्री टापु"
     ],
     "answerIndex": 2,
-    "explanation: "चौँरी/याक उच्च हिमाली तथा अल्पाइन क्षेत्रको चिसो वातावरण र चरन प्रणालीसँग अनुकूलित छन्।"
+    "explanation": "चौँरी/याक उच्च हिमाली तथा अल्पाइन क्षेत्रको चिसो वातावरण र चरन प्रणालीसँग अनुकूलित छन्।"
   },
   {
     "id": "clt-183",
@@ -2340,7 +2340,7 @@ export const questions = [
       "रेनवाटर हार्भेस्टिङ (Rainwater harvesting)"
     ],
     "answerIndex": 3,
-    "explanation: "Rainwater harvesting ले पानीको उपलब्धता बढाउन र runoff नियन्त्रण गर्न मद्दत गर्छ।"
+    "explanation": "Rainwater harvesting ले पानीको उपलब्धता बढाउन र runoff नियन्त्रण गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-184",
@@ -2352,7 +2352,7 @@ export const questions = [
       "माटो रङ मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "फूल फुल्ने/परागण/फल लाग्ने संवेदनशील चरणमा खडेरी वा अत्यधिक तापले उत्पादन घटाउन सक्छ।"
+    "explanation": "फूल फुल्ने/परागण/फल लाग्ने संवेदनशील चरणमा खडेरी वा अत्यधिक तापले उत्पादन घटाउन सक्छ।"
   },
   {
     "id": "clt-185",
@@ -2364,7 +2364,7 @@ export const questions = [
       "छिटो सड्ने"
     ],
     "answerIndex": 1,
-    "explanation: "गुणस्तरीय उन्नत बीउले राम्रो बाली स्थापना, एकरूप परिपक्वता र उच्च उपज सम्भावना दिन्छ।"
+    "explanation": "गुणस्तरीय उन्नत बीउले राम्रो बाली स्थापना, एकरूप परिपक्वता र उच्च उपज सम्भावना दिन्छ।"
   },
   {
     "id": "clt-186",
@@ -2376,7 +2376,7 @@ export const questions = [
       "चट्टान"
     ],
     "answerIndex": 2,
-    "explanation: "स्थानीय जातहरूमा शताब्दीयौँको छनोटबाट बनेको climatic resilience र genetic diversity रहन्छ।"
+    "explanation": "स्थानीय जातहरूमा शताब्दीयौँको छनोटबाट बनेको climatic resilience र genetic diversity रहन्छ।"
   },
   {
     "id": "clt-187",
@@ -2388,7 +2388,7 @@ export const questions = [
       "चिम्ट्याइलो (Clay)"
     ],
     "answerIndex": 3,
-    "explanation: "सामान्य वर्गीकरणमा clay कणहरू (०.००२ मिमीभन्दा सानो) silt र sand भन्दा साना हुन्छन्।"
+    "explanation": "सामान्य वर्गीकरणमा clay कणहरू (०.००२ मिमीभन्दा सानो) silt र sand भन्दा साना हुन्छन्।"
   },
   {
     "id": "clt-188",
@@ -2400,7 +2400,7 @@ export const questions = [
       "बीउ मेटाउन"
     ],
     "answerIndex": 0,
-    "explanation: "हावा पुग्दा एरोबिक विघटन छिटो र सफा रूपमा अघि बढ्छ, दुर्गन्धपूर्ण anaerobic अवस्था घट्छ।"
+    "explanation": "हावा पुग्दा एरोबिक विघटन छिटो र सफा रूपमा अघि बढ्छ, दुर्गन्धपूर्ण anaerobic अवस्था घट्छ।"
   },
   {
     "id": "clt-189",
@@ -2412,7 +2412,7 @@ export const questions = [
       "खुला छोड्ने"
     ],
     "answerIndex": 1,
-    "explanation: "नहरको भित्ता/पिँधमा लाइनिङ गर्दा पानी चुहावट घट्नुका साथै खेतसम्म पानी छिटो पुग्छ।"
+    "explanation": "नहरको भित्ता/पिँधमा लाइनिङ गर्दा पानी चुहावट घट्नुका साथै खेतसम्म पानी छिटो पुग्छ।"
   },
   {
     "id": "clt-190",
@@ -2424,7 +2424,7 @@ export const questions = [
       "मल नहाल्ने"
     ],
     "answerIndex": 2,
-    "explanation: "हावा खेल्ने दूरी, रोगी अवशेष व्यवस्थापन र प्रतिरोधी जातले रोग फैलावट कम गर्न मद्दत गर्छन्।"
+    "explanation": "हावा खेल्ने दूरी, रोगी अवशेष व्यवस्थापन र प्रतिरोधी जातले रोग फैलावट कम गर्न मद्दत गर्छन्।"
   },
   {
     "id": "clt-191",
@@ -2436,7 +2436,7 @@ export const questions = [
       "उर्वरा/चिस्यान पुनर्स्थापना वा व्यवस्थापनका लागि बाली नलगाई राखिएको जग्गा"
     ],
     "answerIndex": 3,
-    "explanation: "Fallow अवधिमा जग्गालाई आराम/पुनर्स्थापना वा चिस्यान सञ्चयका लागि प्रयोग गरिन्छ।"
+    "explanation": "Fallow अवधिमा जग्गालाई आराम/पुनर्स्थापना वा चिस्यान सञ्चयका लागि प्रयोग गरिन्छ।"
   },
   {
     "id": "clt-192",
@@ -2448,7 +2448,7 @@ export const questions = [
       "फलको बोक्रा"
     ],
     "answerIndex": 0,
-    "explanation: "Root hairs ले सतह क्षेत्रफल धेरै बढाएर माटोबाट पानी र घुलित खनिज सोस्न सघाउँछन्।"
+    "explanation": "Root hairs ले सतह क्षेत्रफल धेरै बढाएर माटोबाट पानी र घुलित खनिज सोस्न सघाउँछन्।"
   },
   {
     "id": "clt-193",
@@ -2460,7 +2460,7 @@ export const questions = [
       "अल्बेडो"
     ],
     "answerIndex": 1,
-    "explanation: "मकैमा माथिल्लो tassel बाट झरेको परागकण हावामार्फत silk मा पुगी परागण हुन्छ।"
+    "explanation": "मकैमा माथिल्लो tassel बाट झरेको परागकण हावामार्फत silk मा पुगी परागण हुन्छ।"
   },
   {
     "id": "clt-194",
@@ -2472,7 +2472,7 @@ export const questions = [
       "मरुभूमि बनाउने"
     ],
     "answerIndex": 2,
-    "explanation: "Precision agriculture ले स्थान/खेतको सटीक अवस्थाअनुसार पानी, मल र सुरक्षा व्यवस्थापन गर्छ।"
+    "explanation": "Precision agriculture ले स्थान/खेतको सटीक अवस्थाअनुसार पानी, मल र सुरक्षा व्यवस्थापन गर्छ।"
   },
   {
     "id": "clt-195",
@@ -2484,7 +2484,7 @@ export const questions = [
       "वायुमण्डलको कार्बन माटोमा भण्डारण (carbon sequestration)"
     ],
     "answerIndex": 3,
-    "explanation: "माटोमा जैविक कार्बन थपिँदा कार्बन भण्डारण हुनुका साथै माटोको संरचना र उर्वरा सुध्रिन्छ।"
+    "explanation": "माटोमा जैविक कार्बन थपिँदा कार्बन भण्डारण हुनुका साथै माटोको संरचना र उर्वरा सुध्रिन्छ।"
   },
   {
     "id": "clt-196",
@@ -2496,7 +2496,7 @@ export const questions = [
       "प्रकाश रोक्ने"
     ],
     "answerIndex": 0,
-    "explanation: "Greenhouse/polytunnel ले तापक्रम, ओस र प्रतिकूल मौसमबाट बाली जोगाई उत्पादन नियन्त्रणमा सघाउँछ।"
+    "explanation": "Greenhouse/polytunnel ले तापक्रम, ओस र प्रतिकूल मौसमबाट बाली जोगाई उत्पादन नियन्त्रणमा सघाउँछ।"
   },
   {
     "id": "clt-197",
@@ -2508,7 +2508,7 @@ export const questions = [
       "अँध्यारो पानीमा"
     ],
     "answerIndex": 1,
-    "explanation: "कम चिस्यान र उपयुक्त चिसो तापक्रमले बीउको आयु र अङ्कुरण क्षमता लामो समय जोगाउँछ।"
+    "explanation": "कम चिस्यान र उपयुक्त चिसो तापक्रमले बीउको आयु र अङ्कुरण क्षमता लामो समय जोगाउँछ।"
   },
   {
     "id": "clt-198",
@@ -2520,7 +2520,7 @@ export const questions = [
       "निजी विलासिता"
     ],
     "answerIndex": 2,
-    "explanation: "नेपालमा सामुदायिक वनले स्थानीय समुदायको सहभागितामा वन संरक्षण, दिगो उपयोग र सामुदायिक विकासमा योगदान पुर्याउँछ।"
+    "explanation": "नेपालमा सामुदायिक वनले स्थानीय समुदायको सहभागितामा वन संरक्षण, दिगो उपयोग र सामुदायिक विकासमा योगदान पुर्याउँछ।"
   },
   {
     "id": "clt-199",
@@ -2532,7 +2532,7 @@ export const questions = [
       "पानीको बहाव रोकी/धीमा गरी माटो बग्न र पानी सोस्न मद्दत गर्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Contour bunds ले वर्षाको पानीलाई खेतमै सोस्न समय दिन्छ र माटो बग्ने गति घटाउँछ।"
+    "explanation": "Contour bunds ले वर्षाको पानीलाई खेतमै सोस्न समय दिन्छ र माटो बग्ने गति घटाउँछ।"
   },
   {
     "id": "clt-200",
@@ -2544,7 +2544,7 @@ export const questions = [
       "एकल बाली मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "Sustainable agriculture ले भावी पुस्ताको आवश्यकतामा सम्झौता नगरी उत्पादन, पारिस्थितिकी र जीविका सन्तुलनमा राख्छ।"
+    "explanation": "Sustainable agriculture ले भावी पुस्ताको आवश्यकतामा सम्झौता नगरी उत्पादन, पारिस्थितिकी र जीविका सन्तुलनमा राख्छ।"
   },
 
   {
@@ -2569,7 +2569,7 @@ export const questions = [
       "माटोको रङ रातो मात्र हुन्छ"
     ],
     "answerIndex": 1,
-    "explanation: "अम्लीय माटोमा iron/aluminum र उच्च pH मा calcium सँग प्रतिक्रिया गरी phosphorus कम उपलब्ध रूप (fixed) मा जान सक्छ।"
+    "explanation": "अम्लीय माटोमा iron/aluminum र उच्च pH मा calcium सँग प्रतिक्रिया गरी phosphorus कम उपलब्ध रूप (fixed) मा जान सक्छ।"
   },
   {
     "id": "clt-203",
@@ -2581,7 +2581,7 @@ export const questions = [
       "Ozone मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "Anaerobic अवस्थामा सूक्ष्मजीवले nitrate लाई ग्यासयुक्त nitrogen वा potent greenhouse gas nitrous oxide (N2O) मा बदल्न सक्छन्।"
+    "explanation": "Anaerobic अवस्थामा सूक्ष्मजीवले nitrate लाई ग्यासयुक्त nitrogen वा potent greenhouse gas nitrous oxide (N2O) मा बदल्न सक्छन्।"
   },
   {
     "id": "clt-204",
@@ -2593,7 +2593,7 @@ export const questions = [
       "पूर्वी Tarai को न्यानो, आर्द्र र उर्वर वातावरण"
     ],
     "answerIndex": 3,
-    "explanation: "Jhapa नेपालमा supari (areca nut) उत्पादनका लागि परिचित पूर्वी Tarai जिल्ला हो।"
+    "explanation": "Jhapa नेपालमा supari (areca nut) उत्पादनका लागि परिचित पूर्वी Tarai जिल्ला हो।"
   },
   {
     "id": "clt-205",
@@ -2605,7 +2605,7 @@ export const questions = [
       "चट्टानको घनत्व"
     ],
     "answerIndex": 0,
-    "explanation: "धेरै बालीमा daylength (photoperiod) ले vegetative वृद्धिबाट reproductive flowering मा जाने सङ्केत दिन्छ।"
+    "explanation": "धेरै बालीमा daylength (photoperiod) ले vegetative वृद्धिबाट reproductive flowering मा जाने सङ्केत दिन्छ।"
   },
   {
     "id": "clt-206",
@@ -2617,7 +2617,7 @@ export const questions = [
       "पात काटेर सुकाउने काम"
     ],
     "answerIndex": 1,
-    "explanation: "Winter wheat वा केही biennial बालीलाई उचित समयमा फूल फुलाउन जाडोको vernalization चाहिन्छ।"
+    "explanation": "Winter wheat वा केही biennial बालीलाई उचित समयमा फूल फुलाउन जाडोको vernalization चाहिन्छ।"
   },
   {
     "id": "clt-207",
@@ -2629,7 +2629,7 @@ export const questions = [
       "बीउ नछरी हिलो मात्र जोत्नु"
     ],
     "answerIndex": 1,
-    "explanation: "SRI ले जराको विकास र aeration बढाउन साना बेर्ना, फराकिलो spacing र माटो ओसिलो-सुख्खा चक्र प्रयोग गर्छ।"
+    "explanation": "SRI ले जराको विकास र aeration बढाउन साना बेर्ना, फराकिलो spacing र माटो ओसिलो-सुख्खा चक्र प्रयोग गर्छ।"
   },
   {
     "id": "clt-208",
@@ -2641,7 +2641,7 @@ export const questions = [
       "कुनै कृषि गतिविधि छैन"
     ],
     "answerIndex": 2,
-    "explanation: "Dolakha र Sindhupalchok मा आलु, तरकारी र पशुपालन/dairy ले ग्रामीण अर्थतन्त्रमा महत्त्वपूर्ण भूमिका खेल्छन्।"
+    "explanation": "Dolakha र Sindhupalchok मा आलु, तरकारी र पशुपालन/dairy ले ग्रामीण अर्थतन्त्रमा महत्त्वपूर्ण भूमिका खेल्छन्।"
   },
   {
     "id": "clt-209",
@@ -2653,7 +2653,7 @@ export const questions = [
       "एउटा बिरुवाले रसायन (allelochemicals) छोडी नजिकका अरू बिरुवाको germination वा वृद्धिलाई असर पार्नु"
     ],
     "answerIndex": 3,
-    "explanation: "केही झारपात वा रूखले छोड्ने biochemicals ले छिमेकी बिरुवाको अङ्कुरण वा वृद्धि घटाउन वा बढाउन सक्छन्।"
+    "explanation": "केही झारपात वा रूखले छोड्ने biochemicals ले छिमेकी बिरुवाको अङ्कुरण वा वृद्धि घटाउन वा बढाउन सक्छन्।"
   },
   {
     "id": "clt-210",
@@ -2665,7 +2665,7 @@ export const questions = [
       "Sheet erosion समुद्री छालले मात्र हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Sheet erosion सतहको पातलो तह हट्नु हो भने concentrated runoff ले गहिरो gully बनाउँछ, जसलाई रोक्न गाह्रो हुन्छ।"
+    "explanation": "Sheet erosion सतहको पातलो तह हट्नु हो भने concentrated runoff ले गहिरो gully बनाउँछ, जसलाई रोक्न गाह्रो हुन्छ।"
   },
   {
     "id": "clt-211",
@@ -2677,7 +2677,7 @@ export const questions = [
       "बीउ स्वतः उम्रिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "भारी मेसिन वा अत्यधिक आवागमनले soil compaction बढाउँदा bulk density बढ्छ र जरा छिर्न कठिन हुन्छ।"
+    "explanation": "भारी मेसिन वा अत्यधिक आवागमनले soil compaction बढाउँदा bulk density बढ्छ र जरा छिर्न कठिन हुन्छ।"
   },
   {
     "id": "clt-212",
@@ -2689,7 +2689,7 @@ export const questions = [
       "नमक खानी भएकाले"
     ],
     "answerIndex": 1,
-    "explanation: "Kavrepalanchok ले काठमाडौँ बजार नजिकै दूध, तरकारी र आलु आपूर्तिमा उल्लेखनीय हिस्सा ओगट्छ।"
+    "explanation": "Kavrepalanchok ले काठमाडौँ बजार नजिकै दूध, तरकारी र आलु आपूर्तिमा उल्लेखनीय हिस्सा ओगट्छ।"
   },
   {
     "id": "clt-213",
@@ -2701,7 +2701,7 @@ export const questions = [
       "बीउ छर्नुअघि"
     ],
     "answerIndex": 1,
-    "explanation: "अत्यधिक nitrogen ले डाँठ अग्लो र कमजोर बनाउँदा हावा-हुरी वा पानीले अन्नबाली ढल्न (lodging) सक्छ।"
+    "explanation": "अत्यधिक nitrogen ले डाँठ अग्लो र कमजोर बनाउँदा हावा-हुरी वा पानीले अन्नबाली ढल्न (lodging) सक्छ।"
   },
   {
     "id": "clt-214",
@@ -2713,7 +2713,7 @@ export const questions = [
       "खेतको क्षेत्रफल"
     ],
     "answerIndex": 1,
-    "explanation: "ETL ले अनावश्यक विषादी छर्न नदिई आर्थिक नोक्सानी रोक्न कीट नियन्त्रण सुरु गर्ने सङ्केत दिन्छ।"
+    "explanation": "ETL ले अनावश्यक विषादी छर्न नदिई आर्थिक नोक्सानी रोक्न कीट नियन्त्रण सुरु गर्ने सङ्केत दिन्छ।"
   },
   {
     "id": "clt-215",
@@ -2725,7 +2725,7 @@ export const questions = [
       "बर्षैभरि बाढी चाहिने भएकाले"
     ],
     "answerIndex": 1,
-    "explanation: "फापर र जौ छोटो कृषि मौसम र चिसो उच्च पहाडी/हिमाली भेगमा उपयोगी अन्नबाली हुन्।"
+    "explanation": "फापर र जौ छोटो कृषि मौसम र चिसो उच्च पहाडी/हिमाली भेगमा उपयोगी अन्नबाली हुन्।"
   },
   {
     "id": "clt-216",
@@ -2737,7 +2737,7 @@ export const questions = [
       "बीउ सुकाउन"
     ],
     "answerIndex": 2,
-    "explanation: "Pheromone traps ले लक्षित कीराको उपस्थिति पत्ता लगाउन र सङ्ख्या घटाउन मद्दत गर्छन्।"
+    "explanation": "Pheromone traps ले लक्षित कीराको उपस्थिति पत्ता लगाउन र सङ्ख्या घटाउन मद्दत गर्छन्।"
   },
   {
     "id": "clt-217",
@@ -2749,7 +2749,7 @@ export const questions = [
       "हिमाली चुचुरा भएकाले"
     ],
     "answerIndex": 2,
-    "explanation: "Ecuador, Costa Rica र Colombia जस्ता देशहरू tropical उत्पादन र निर्यात सञ्जालका लागि परिचित छन्।"
+    "explanation": "Ecuador, Costa Rica र Colombia जस्ता देशहरू tropical उत्पादन र निर्यात सञ्जालका लागि परिचित छन्।"
   },
   {
     "id": "clt-218",
@@ -2761,7 +2761,7 @@ export const questions = [
       "रूख/वन, चरिचरन घाँस र पशुधनलाई एउटै प्रणालीमा सँगै व्यवस्थापन गर्ने तरिका"
     ],
     "answerIndex": 3,
-    "explanation: "Silvopasture agroforestry को एक रूप हो, जसले छाया, fodder र पशुधनलाई सन्तुलनमा राख्छ।"
+    "explanation": "Silvopasture agroforestry को एक रूप हो, जसले छाया, fodder र पशुधनलाई सन्तुलनमा राख्छ।"
   },
   {
     "id": "clt-219",
@@ -2773,7 +2773,7 @@ export const questions = [
       "क्लोरोफिल उत्पादन घट्दा वा बिग्रँदा पात पहेंलो भएर"
     ],
     "answerIndex": 3,
-    "explanation: "Nitrogen, iron, magnesium वा sulfur कमी वा रोगका कारण chlorophyll घटे पात पहेंलिन्छ।"
+    "explanation": "Nitrogen, iron, magnesium वा sulfur कमी वा रोगका कारण chlorophyll घटे पात पहेंलिन्छ।"
   },
   {
     "id": "clt-220",
@@ -2784,8 +2784,8 @@ export const questions = [
       "मरुभूमिका date palm मात्र",
       "Paddy, maize, wheat, तरकारी र फलफूल/नगदे बाली"
     ],
-    "answerIndex: 3,
-    "explanation: "Nuwakot र Dhading का नदी बेँसी तथा भिरालामा अन्न, तरकारी र बागवानी बाली लगाइन्छ।"
+    "answerIndex": 3,
+    "explanation": "Nuwakot र Dhading का नदी बेँसी तथा भिरालामा अन्न, तरकारी र बागवानी बाली लगाइन्छ।"
   },
   {
     "id": "clt-221",
@@ -2796,8 +2796,8 @@ export const questions = [
       "Dry sand grain",
       "Iron wire"
     ],
-    "answerIndex: 0,
-    "explanation: "Nitrate पानीमा सजिलै घुलनशील र negatively charged हुने भएकाले धेरै पानी/वर्षामा तल बग्न सक्छ।"
+    "answerIndex": 0,
+    "explanation": "Nitrate पानीमा सजिलै घुलनशील र negatively charged हुने भएकाले धेरै पानी/वर्षामा तल बग्न सक्छ।"
   },
   {
     "id": "clt-222",
@@ -2808,8 +2808,8 @@ export const questions = [
       "बीउको तौल बढाउन",
       "रङ फेर्न"
     ],
-    "answerIndex: 0,
-    "explanation: "Scarification ले कडा आवरण भएका बीउमा water imbibition सहज बनाई अङ्कुरण दर सुधार्छ।"
+    "answerIndex": 0,
+    "explanation": "Scarification ले कडा आवरण भएका बीउमा water imbibition सहज बनाई अङ्कुरण दर सुधार्छ।"
   },
   {
     "id": "clt-223",
@@ -2820,8 +2820,8 @@ export const questions = [
       "फलामको धुलोमा",
       "प्लास्टिकको दानामा"
     ],
-    "answerIndex: 0,
-    "explanation: "चिसो र ओसिलो stratification ले जाडो पार गरेको प्राकृतिक अवस्था नक्कल गरी बीउ सुषुप्तता हटाउँछ।"
+    "answerIndex": 0,
+    "explanation": "चिसो र ओसिलो stratification ले जाडो पार गरेको प्राकृतिक अवस्था नक्कल गरी बीउ सुषुप्तता हटाउँछ।"
   },
   {
     "id": "clt-224",
@@ -2832,8 +2832,8 @@ export const questions = [
       "पूरा मरुभूमि छ",
       "कृषि शून्य छ"
     ],
-    "answerIndex: 1,
-    "explanation: "उचाइको विविधतासँगै Gorkha मा तल्लो बेँसीका बालीदेखि उच्च पहाडी कृषि र पशुपालनसम्म फैलिएको छ।"
+    "answerIndex": 1,
+    "explanation": "उचाइको विविधतासँगै Gorkha मा तल्लो बेँसीका बालीदेखि उच्च पहाडी कृषि र पशुपालनसम्म फैलिएको छ।"
   },
   {
     "id": "clt-225",
@@ -2844,8 +2844,8 @@ export const questions = [
       "बीउको लम्बाइ",
       "पातको चौडाइ"
     ],
-    "answerIndex: 1,
-    "explanation: "Infiltration rate कम भए वर्षाको पानी नसोसी सतहमा बग्ने (runoff) र erosion बढ्ने सम्भावना रहन्छ।"
+    "answerIndex": 1,
+    "explanation": "Infiltration rate कम भए वर्षाको पानी नसोसी सतहमा बग्ने (runoff) र erosion बढ्ने सम्भावना रहन्छ।"
   },
   {
     "id": "clt-226",
@@ -2856,8 +2856,8 @@ export const questions = [
       "झारपात १० गुणा बढ्छ",
       "सिँचाइ बन्द हुन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "फरक जरा गहिराइ भएका बालीले माटोका विभिन्न तहको संरचना र पोषक उपयोगमा सन्तुलन ल्याउँछन्।"
+    "answerIndex": 1,
+    "explanation": "फरक जरा गहिराइ भएका बालीले माटोका विभिन्न तहको संरचना र पोषक उपयोगमा सन्तुलन ल्याउँछन्।"
   },
   {
     "id": "clt-227",
@@ -2868,8 +2868,8 @@ export const questions = [
       "अनुगमन, हातले कीरा/अण्डा टिप्ने, जैविक/प्राकृतिक शत्रु र सिफारिसअनुसार लक्षित नियन्त्रण",
       "कीरा बढाउने"
     ],
-    "answerIndex: 2,
-    "explanation: "Fall armyworm नियन्त्रणमा समयमै अनुगमन र IPM उपाय अपनाउँदा बाली क्षति कम गर्न सकिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Fall armyworm नियन्त्रणमा समयमै अनुगमन र IPM उपाय अपनाउँदा बाली क्षति कम गर्न सकिन्छ।"
   },
   {
     "id": "clt-228",
@@ -2880,8 +2880,8 @@ export const questions = [
       "वातावरणीय वाष्पीकरण मागको सूचकका रूपमा सिँचाइ अनुमान गर्न",
       "बीउको रङ हेर्न"
     ],
-    "answerIndex: 2,
-    "explanation: "Pan evaporation ले हावा, तापक्रम, घाम र ओसले पानी उडाउने माग देखाउँछ, जसले crop water need अनुमानमा सघाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Pan evaporation ले हावा, तापक्रम, घाम र ओसले पानी उडाउने माग देखाउँछ, जसले crop water need अनुमानमा सघाउँछ।"
   },
   {
     "id": "clt-229",
@@ -2892,8 +2892,8 @@ export const questions = [
       "अघिल्लो बाली खेतमै पाक्दै/काट्नुअघि नै अर्को बाली छर्ने/रोप्ने विधि",
       "माटो बगाउने"
     ],
-    "answerIndex: 2,
-    "explanation: "Relay cropping ले समय र अवशिष्ट चिस्यानको उपयोग गरी बाली चक्रलाई निरन्तरता दिन मद्दत गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Relay cropping ले समय र अवशिष्ट चिस्यानको उपयोग गरी बाली चक्रलाई निरन्तरता दिन मद्दत गर्छ।"
   },
   {
     "id": "clt-230",
@@ -2904,8 +2904,8 @@ export const questions = [
       "हिमाली ice harvesting",
       "मकै, गहुँ, कोदो, तरकारी, फलफूल र पशुपालन"
     ],
-    "answerIndex: 3,
-    "explanation: "सुदूरपश्चिमका पहाडी जिल्लामा परम्परागत अन्न, तरकारी/फलफूल र पशुपालन स्थानीय जीविकाका आधार हुन्।"
+    "answerIndex": 3,
+    "explanation": "सुदूरपश्चिमका पहाडी जिल्लामा परम्परागत अन्न, तरकारी/फलफूल र पशुपालन स्थानीय जीविकाका आधार हुन्।"
   },
   {
     "id": "clt-231",
@@ -2916,8 +2916,8 @@ export const questions = [
       "जमिनमुनिको magma",
       "जैविक पदार्थ र जरा सक्रिय रहने माथिल्लो सतही तह (A horizon)"
     ],
-    "answerIndex: 3,
-    "explanation: "Topsoil (A horizon) मा humus, सूक्ष्मजीव र बिरुवाका धेरै जरा सक्रिय हुने भएकाले यसको संरक्षण महत्त्वपूर्ण छ।"
+    "answerIndex": 3,
+    "explanation": "Topsoil (A horizon) मा humus, सूक्ष्मजीव र बिरुवाका धेरै जरा सक्रिय हुने भएकाले यसको संरक्षण महत्त्वपूर्ण छ।"
   },
   {
     "id": "clt-232",
@@ -2928,8 +2928,8 @@ export const questions = [
       "हिउँ मात्र",
       "माथिल्लो तहबाट झरेका clay, iron/aluminum oxides वा minerals जम्मा भएको तह"
     ],
-    "answerIndex: 3,
-    "explanation: "B horizon मा illuviation बाट आएका खनिज/clay जम्मा हुन्छन् र यहाँ जैविक पदार्थ सामान्यतः topsoil भन्दा कम हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "B horizon मा illuviation बाट आएका खनिज/clay जम्मा हुन्छन् र यहाँ जैविक पदार्थ सामान्यतः topsoil भन्दा कम हुन्छ।"
   },
   {
     "id": "clt-233",
@@ -2940,8 +2940,8 @@ export const questions = [
       "माटो सुक्ने मात्र",
       "कम पानी खर्चेर पनि अपेक्षाकृत राम्रो dry matter वा yield बन्न सक्ने दक्षता"
     ],
-    "answerIndex: 3,
-    "explanation: "Transpiration ratio कम हुनुले बिरुवाले प्रति एकाइ पानीमा जैविक पदार्थ बनाउने दक्षता राम्रो रहेको सङ्केत दिन्छ।"
+    "answerIndex": 3,
+    "explanation": "Transpiration ratio कम हुनुले बिरुवाले प्रति एकाइ पानीमा जैविक पदार्थ बनाउने दक्षता राम्रो रहेको सङ्केत दिन्छ।"
   },
   {
     "id": "clt-234",
@@ -2952,8 +2952,8 @@ export const questions = [
       "कुनै मासु दिँदैनन्",
       "घाँस खाँदैनन्"
     ],
-    "answerIndex: 1,
-    "explanation: "स्थानीय सहनशीलता र उन्नत वृद्धि क्षमताबीच व्यवस्थापन, पोषण र स्वास्थ्यअनुसार छनोट गरिन्छ।"
+    "answerIndex": 1,
+    "explanation": "स्थानीय सहनशीलता र उन्नत वृद्धि क्षमताबीच व्यवस्थापन, पोषण र स्वास्थ्यअनुसार छनोट गरिन्छ।"
   },
   {
     "id": "clt-235",
@@ -2964,8 +2964,8 @@ export const questions = [
       "अम्लीय पानीमा डुबाउँदा मात्र",
       "माटो शून्य हुँदा"
     ],
-    "answerIndex: 0,
-    "explanation: "सतहमा युरिया वा मल राख्दा ammonium ग्यासयुक्त ammonia (NH3) बनी वायुमण्डलमा उड्न सक्छ।"
+    "answerIndex": 0,
+    "explanation": "सतहमा युरिया वा मल राख्दा ammonium ग्यासयुक्त ammonia (NH3) बनी वायुमण्डलमा उड्न सक्छ।"
   },
   {
     "id": "clt-236",
@@ -2976,8 +2976,8 @@ export const questions = [
       "सिँचाइ घण्टा",
       "बीउको रङ"
     ],
-    "answerIndex: 0,
-    "explanation: "Harvest index ले बिरुवाले बनाएको कुल biomass मध्ये कति भाग उपयोगी बाली उपजमा रूपान्तरण भयो भन्ने देखाउँछ।"
+    "answerIndex": 0,
+    "explanation": "Harvest index ले बिरुवाले बनाएको कुल biomass मध्ये कति भाग उपयोगी बाली उपजमा रूपान्तरण भयो भन्ने देखाउँछ।"
   },
   {
     "id": "clt-237",
@@ -2988,8 +2988,8 @@ export const questions = [
       "मरुभूमि oasis",
       "हिउँ चादर मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Rolpa र Rukum का पहाडी तथा उच्च भेगमा अन्न, आलु/तरकारी, पशुपालन र वन स्रोत जोडिएका छन्।"
+    "answerIndex": 1,
+    "explanation": "Rolpa र Rukum का पहाडी तथा उच्च भेगमा अन्न, आलु/तरकारी, पशुपालन र वन स्रोत जोडिएका छन्।"
   },
   {
     "id": "clt-238",
@@ -3000,8 +3000,8 @@ export const questions = [
       "गहिरो समुद्रमा",
       "चट्टान पगाल्न"
     ],
-    "answerIndex: 1,
-    "explanation: "Mycorrhiza ले जराको पहुँच नपुग्ने ठाउँबाट phosphorus र पानी सोस्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "Mycorrhiza ले जराको पहुँच नपुग्ने ठाउँबाट phosphorus र पानी सोस्न मद्दत गर्छ।"
   },
   {
     "id": "clt-239",
@@ -3012,8 +3012,8 @@ export const questions = [
       "सिँचाइ नहर",
       "बीउको आकार"
     ],
-    "answerIndex: 1,
-    "explanation: "Late blight वा bacterial blight जस्ता रोगमा तन्तु छिटो मरेर सुक्ने लक्षण देखिन्छ।"
+    "answerIndex": 1,
+    "explanation": "Late blight वा bacterial blight जस्ता रोगमा तन्तु छिटो मरेर सुक्ने लक्षण देखिन्छ।"
   },
   {
     "id": "clt-240",
@@ -3024,8 +3024,8 @@ export const questions = [
       "फूल ठूला मात्र",
       "माटो मलिलो मात्र"
     ],
-    "answerIndex: 0,
-    "explanation: "Rust fungi ले पात वा डाँठमा खियाजस्ता uredinia/pustule बनाउँछन्, जसले photosynthesis घटाउँछ।"
+    "answerIndex": 0,
+    "explanation": "Rust fungi ले पात वा डाँठमा खियाजस्ता uredinia/pustule बनाउँछन्, जसले photosynthesis घटाउँछ।"
   },
   {
     "id": "clt-241",
@@ -3036,8 +3036,8 @@ export const questions = [
       "Tarai र Babai/Rapti नदी प्रभावका उर्वर फाँटमा धान, गहुँ, मकै, तेलहन र तरकारी खेती हुन्छ",
       "समुद्री तट मात्र छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Banke र Bardiya पश्चिम Tarai का उर्वर जिल्ला हुन्, जहाँ अन्न, तेलहन र नगदे बाली फल्छन्।"
+    "answerIndex": 2,
+    "explanation": "Banke र Bardiya पश्चिम Tarai का उर्वर जिल्ला हुन्, जहाँ अन्न, तेलहन र नगदे बाली फल्छन्।"
   },
   {
     "id": "clt-242",
@@ -3048,8 +3048,8 @@ export const questions = [
       "हावा नछिर्ने (anaerobic) अवस्थामा lactic acid fermentation बाट",
       "पानीमा उमालेर"
     ],
-    "answerIndex: 2,
-    "explanation: "Silage मा oxygen हटाई fermentation गराइँदा पोषक तत्त्व र चिस्यान लामो समय जोगाउन सकिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Silage मा oxygen हटाई fermentation गराइँदा पोषक तत्त्व र चिस्यान लामो समय जोगाउन सकिन्छ।"
   },
   {
     "id": "clt-243",
@@ -3060,8 +3060,8 @@ export const questions = [
       "Hay सुकाइएको घाँस हो भने silage ओसिलो/fermented पशु आहार हो",
       "कुनै फरक छैन"
     ],
-    "answerIndex: 2,
-    "explanation: "Hay घाँस सुकाएर कम चिस्यानमा राखिन्छ भने silage उच्च चिस्यानमै anaerobic fermentation गरी बनाइन्छ।"
+    "answerIndex": 2,
+    "explanation": "Hay घाँस सुकाएर कम चिस्यानमा राखिन्छ भने silage उच्च चिस्यानमै anaerobic fermentation गरी बनाइन्छ।"
   },
   {
     "id": "clt-244",
@@ -3072,8 +3072,8 @@ export const questions = [
       "चन्द्रमाको गतिमा",
       "हावाको रङमा"
     ],
-    "answerIndex: 0,
-    "explanation: "भारी वर्षापछि सतह सुक्दा कडा crust बने कलिला बेर्ना बाहिर निस्कन र पानी छिर्न गाह्रो हुन्छ।"
+    "answerIndex": 0,
+    "explanation": "भारी वर्षापछि सतह सुक्दा कडा crust बने कलिला बेर्ना बाहिर निस्कन र पानी छिर्न गाह्रो हुन्छ।"
   },
   {
     "id": "clt-245",
@@ -3084,44 +3084,44 @@ export const questions = [
       "मरुभूमि मात्र छ",
       "हिउँको चुचुरो मात्र छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Parbat र Myagdi मा नदी उपत्यका, भिरालो खेती र पशुपालनको मिश्रण पाइन्छ।"
+    "answerIndex": 1,
+    "explanation": "Parbat र Myagdi मा नदी उपत्यका, भिरालो खेती र पशुपालनको मिश्रण पाइन्छ।"
   },
   {
     "id": "clt-246",
     "question": "'Soil health' मूल्याङ्कन गर्दा physical, chemical र biological गुण किन सँगै हेरिन्छन्?",
-    options": [
+    "options": [
       "एउटा मात्र गुणले पुग्ने भएकाले",
       "संरचना/निकास, pH/पोषक र सूक्ष्मजीव/जैविक पदार्थ सबैले माटोको कार्यक्षमता तय गर्ने भएकाले",
       "माटोको रङ बदल्न",
       "मल नहाल्न"
     ],
-    "answerIndex: 1,
-    "explanation: "माटोको भौतिक (structure/porosity), रासायनिक (pH/nutrients) र जैविक (microbes/SOM) पक्ष सँगै स्वस्थ रहँदा दिगो उत्पादन सम्भव हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "माटोको भौतिक (structure/porosity), रासायनिक (pH/nutrients) र जैविक (microbes/SOM) पक्ष सँगै स्वस्थ रहँदा दिगो उत्पादन सम्भव हुन्छ।"
   },
   {
     "id": "clt-247",
     "question": "'Grafting' प्रविधि फलफूल खेतीमा किन प्रयोग गरिन्छ?",
-    options": [
+    "options": [
       "बीउ सुकाउन",
       "माटो जोत्न",
       "उत्कृष्ट scion गुण र बलियो/अनुकूल rootstock गुण एउटै बिरुवामा जोड्न",
       "पात झार्न"
     ],
-    "answerIndex: 2,
-    "explanation: "Grafting ले छिटो फल्ने/गुणस्तरीय scion लाई रोग/माटो/आकार नियन्त्रण गर्ने rootstock सँग जोड्न मद्दत गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Grafting ले छिटो फल्ने/गुणस्तरीय scion लाई रोग/माटो/आकार नियन्त्रण गर्ने rootstock सँग जोड्न मद्दत गर्छ।"
   },
   {
     "id": "clt-248",
     "question": "बालीमा 'pruning' (काँटछाँट) किन गरिन्छ?",
-    options": [
+    "options": [
       "बिरुवा पूर्ण रूपमा मार्न",
       "माटो बगाउन",
       "हावा/घाम पस्न, रोगी हाँगा हटाउन र फल/मुनाको सन्तुलन राख्न",
       "पानी सुकाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "Pruning ले canopy भित्र हावा र प्रकाश पुर्याई रोग घटाउन र फलको आकार/गुणस्तर सुधार्न सघाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Pruning ले canopy भित्र हावा र प्रकाश पुर्याई रोग घटाउन र फलको आकार/गुणस्तर सुधार्न सघाउँछ।"
   },
   {
     "id": "clt-249",
@@ -3132,8 +3132,8 @@ export const questions = [
       "Glacier ice मात्र",
       "मकै, धान, गहुँ, अदुवा/तरकारी, कफी/सिट्रस र पशुपालन"
     ],
-    "answerIndex: 3,
-    "explanation: "Palpa र Arghakhanchi का मध्यपहाडी तथा उपत्यका क्षेत्रमा अन्न, नगदे/बागवानी बाली र पशुपालन हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Palpa र Arghakhanchi का मध्यपहाडी तथा उपत्यका क्षेत्रमा अन्न, नगदे/बागवानी बाली र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-250",
@@ -3144,8 +3144,8 @@ export const questions = [
       "केवल मरुभूमिका रूपमा",
       "पारिस्थितिक सिद्धान्त, जैविक विविधता र स्थानीय सामाजिक-आर्थिक ज्ञान जोडिएको प्रणालीका रूपमा"
     ],
-    "answerIndex: 3,
-    "explanation: "Agro-ecology ले पारिस्थितिक प्रक्रिया र सामुदायिक ज्ञानलाई कृषि प्रणालीको डिजाइन र व्यवस्थापनसँग जोड्छ।"
+    "answerIndex": 3,
+    "explanation": "Agro-ecology ले पारिस्थितिक प्रक्रिया र सामुदायिक ज्ञानलाई कृषि प्रणालीको डिजाइन र व्यवस्थापनसँग जोड्छ।"
   },
   {
     "id": "clt-251",
@@ -3156,8 +3156,8 @@ export const questions = [
       "दुवै चट्टान हुन्",
       "Saline मा घुलनशील लवण बढी हुन्छ भने sodic मा exchangeable sodium (ESP) बढी भई माटो कडा/dispersed हुन सक्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "Saline माटोमा soluble salts र sodic माटोमा excess sodium ले संरचना र पानी छिर्ने क्षमता बिगार्छ।"
+    "answerIndex": 3,
+    "explanation": "Saline माटोमा soluble salts र sodic माटोमा excess sodium ले संरचना र पानी छिर्ने क्षमता बिगार्छ।"
   },
   {
     "id": "clt-252",
@@ -3168,8 +3168,8 @@ export const questions = [
       "हिउँको थुप्रोमा",
       "समुद्री पानीमा"
     ],
-    "answerIndex: 1,
-    "explanation: "Gypsum बाट प्राप्त calcium ले sodic माटोको exchangeable sodium हटाउन र drainage सुधार्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "Gypsum बाट प्राप्त calcium ले sodic माटोको exchangeable sodium हटाउन र drainage सुधार्न मद्दत गर्छ।"
   },
   {
     "id": "clt-253",
@@ -3180,8 +3180,8 @@ export const questions = [
       "बीउ नछर्दा",
       "हिउँदमा सुत्दा"
     ],
-    "answerIndex: 1,
-    "explanation: "Micronutrients थोरै मात्रामा चाहिन्छन्; धेरै भए वा अम्लीय माटोमा घुलनशील बढे बिरुवालाई विषाक्त असर पर्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "Micronutrients थोरै मात्रामा चाहिन्छन्; धेरै भए वा अम्लीय माटोमा घुलनशील बढे बिरुवालाई विषाक्त असर पर्न सक्छ।"
   },
   {
     "id": "clt-254",
@@ -3192,8 +3192,8 @@ export const questions = [
       "मरुभूमि मात्र",
       "हिउँको चुचुरो मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Udayapur र Sindhuli का उपत्यका तथा पहाडी भेगमा अन्न, नगदे/तरकारी बाली र वन स्रोत महत्त्वपूर्ण छन्।"
+    "answerIndex": 1,
+    "explanation": "Udayapur र Sindhuli का उपत्यका तथा पहाडी भेगमा अन्न, नगदे/तरकारी बाली र वन स्रोत महत्त्वपूर्ण छन्।"
   },
   {
     "id": "clt-255",
@@ -3204,8 +3204,8 @@ export const questions = [
       "माटो बगाउँछ",
       "झारपात बढाउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "Riparian वा contour buffer strips ले sediment र पोषक छान्न तथा किनार जोगाउन मद्दत गर्छन्।"
+    "answerIndex": 1,
+    "explanation": "Riparian वा contour buffer strips ले sediment र पोषक छान्न तथा किनार जोगाउन मद्दत गर्छन्।"
   },
   {
     "id": "clt-256",
@@ -3216,8 +3216,8 @@ export const questions = [
       "प्रतिकूल वा विविध अवस्थाबाट पनि छिटो, एकरूप र बलियो बेर्ना निकाल्ने बीउको क्षमता",
       "बीउको मूल्य"
     ],
-    "answerIndex: 2,
-    "explanation: "Seed vigor उच्च भए खेतमा चिसो वा ढिलो उमारिने अवस्थामा पनि बाली राम्रोसँग स्थापित हुन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Seed vigor उच्च भए खेतमा चिसो वा ढिलो उमारिने अवस्थामा पनि बाली राम्रोसँग स्थापित हुन सक्छ।"
   },
   {
     "id": "clt-257",
@@ -3228,8 +3228,8 @@ export const questions = [
       "जसमा आधुनिक जैविक प्रविधिबाट बाह्य वा लक्षित जिन (gene) समावेश गरिएको हुन्छ",
       "सुकाइएको बीउ मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Genetic modification मार्फत कीट प्रतिरोध वा गुणस्तरजस्ता विशिष्ट गुण भएका बाली विकास गरिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "Genetic modification मार्फत कीट प्रतिरोध वा गुणस्तरजस्ता विशिष्ट गुण भएका बाली विकास गरिन्छन्।"
   },
   {
     "id": "clt-258",
@@ -3240,8 +3240,8 @@ export const questions = [
       "छोटो कृषि मौसम, चिसो हावापानी, स्थानीय अन्न/पशुपालन र बाह्य खाद्य आपूर्तिमा निर्भरता",
       "वर्षभरि धान मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "उच्च हिमाली जिल्लामा छोटो growing season र भौगोलिक विकटताले स्थानीय उत्पादन र आपूर्ति सञ्जाल दुवैलाई प्रभाव पार्छ।"
+    "answerIndex": 2,
+    "explanation": "उच्च हिमाली जिल्लामा छोटो growing season र भौगोलिक विकटताले स्थानीय उत्पादन र आपूर्ति सञ्जाल दुवैलाई प्रभाव पार्छ।"
   },
   {
     "id": "clt-259",
@@ -3252,8 +3252,8 @@ export const questions = [
       "माटो खुकुलो हुन्छ",
       "पात बलियो हुन्छ"
     ],
-    "answerIndex: 0,
-    "explanation: "जराका कोषलाई ATP उत्पादन र active nutrient uptake का लागि oxygen चाहिन्छ, जुन poor aeration मा घट्छ।"
+    "answerIndex": 0,
+    "explanation": "जराका कोषलाई ATP उत्पादन र active nutrient uptake का लागि oxygen चाहिन्छ, जुन poor aeration मा घट्छ।"
   },
   {
     "id": "clt-260",
@@ -3264,8 +3264,8 @@ export const questions = [
       "माटो जलाइन्छ",
       "समुद्रमा छरिन्छ"
     ],
-    "answerIndex: 0,
-    "explanation: "No-till ले माटो खलबलिन नदिई residue जोगाउँछ, जसले erosion घटाउन र चिस्यान अड्याउन सघाउँछ।"
+    "answerIndex": 0,
+    "explanation": "No-till ले माटो खलबलिन नदिई residue जोगाउँछ, जसले erosion घटाउन र चिस्यान अड्याउन सघाउँछ।"
   },
   {
     "id": "clt-261",
@@ -3276,8 +3276,8 @@ export const questions = [
       "चट्टान बन्नमा",
       "हावा उडाउनमा"
     ],
-    "answerIndex: 0,
-    "explanation: "Manganese (Mn) photosystem II मा अक्सिजन निकाल्ने प्रक्रिया र विभिन्न metabolic enzyme मा आवश्यक हुन्छ।"
+    "answerIndex": 0,
+    "explanation": "Manganese (Mn) photosystem II मा अक्सिजन निकाल्ने प्रक्रिया र विभिन्न metabolic enzyme मा आवश्यक हुन्छ।"
   },
   {
     "id": "clt-262",
@@ -3288,8 +3288,8 @@ export const questions = [
       "माटो पगाल्नमा",
       "हिउँ जमाउनमा"
     ],
-    "answerIndex: 0,
-    "explanation: "Copper सूक्ष्म पोषक तत्त्व हो, जसले plastocyanin लगायत इन्जाइम/इलेक्ट्रोन प्रक्रियामा सघाउँछ।"
+    "answerIndex": 0,
+    "explanation": "Copper सूक्ष्म पोषक तत्त्व हो, जसले plastocyanin लगायत इन्जाइम/इलेक्ट्रोन प्रक्रियामा सघाउँछ।"
   },
   {
     "id": "clt-263",
@@ -3300,8 +3300,8 @@ export const questions = [
       "जरा काट्नमा",
       "पानी सुकाउनमा"
     ],
-    "answerIndex: 0,
-    "explanation: "Molybdenum अत्यन्त थोरै मात्रामा चाहिने सूक्ष्म तत्त्व हो, जो nitrogen assimilation/fixation मा आवश्यक पर्छ।"
+    "answerIndex": 0,
+    "explanation": "Molybdenum अत्यन्त थोरै मात्रामा चाहिने सूक्ष्म तत्त्व हो, जो nitrogen assimilation/fixation मा आवश्यक पर्छ।"
   },
   {
     "id": "clt-264",
@@ -3312,8 +3312,8 @@ export const questions = [
       "पानी सुकाउन",
       "बीउ जलाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "Sulfur प्रोटिन बनाउने amino acids र बालीको गुणस्तर/तेल तथा सुगन्ध यौगिकसँग सम्बन्धित हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "Sulfur प्रोटिन बनाउने amino acids र बालीको गुणस्तर/तेल तथा सुगन्ध यौगिकसँग सम्बन्धित हुन्छ।"
   },
   {
     "id": "clt-265",
@@ -3324,8 +3324,8 @@ export const questions = [
       "मरुभूमि खेती मात्र",
       "हिउँ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Ramechhap र Okhaldhunga मा पहाडी अन्न, तरकारी/फलफूल र पशुपालन परम्परागत रूपमा हुन्छन्।"
+    "answerIndex": 1,
+    "explanation": "Ramechhap र Okhaldhunga मा पहाडी अन्न, तरकारी/फलफूल र पशुपालन परम्परागत रूपमा हुन्छन्।"
   },
   {
     "id": "clt-266",
@@ -3336,8 +3336,8 @@ export const questions = [
       "जमिन खाली राख्नु",
       "मल नहाल्नु"
     ],
-    "answerIndex: 1,
-    "explanation: "IFS मा एउटा उप-प्रणालीको उपज/अवशेष अर्कोमा प्रयोग हुँदा स्रोत उपयोग र आम्दानी स्थिरता बढ्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "IFS मा एउटा उप-प्रणालीको उपज/अवशेष अर्कोमा प्रयोग हुँदा स्रोत उपयोग र आम्दानी स्थिरता बढ्न सक्छ।"
   },
   {
     "id": "clt-267",
@@ -3348,8 +3348,8 @@ export const questions = [
       "माटो सुकाउन",
       "बीउ नष्ट गर्न"
     ],
-    "answerIndex: 1,
-    "explanation: "Check dam ले बग्ने पानीको गति सुस्त बनाउँछ, माटो थिग्रिन दिन्छ र भिरालो स्थिरतामा सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Check dam ले बग्ने पानीको गति सुस्त बनाउँछ, माटो थिग्रिन दिन्छ र भिरालो स्थिरतामा सघाउँछ।"
   },
   {
     "id": "clt-268",
@@ -3360,8 +3360,8 @@ export const questions = [
       "तल्लो पहाड, चुरे र Tarai का उष्ण/उपोष्ण वन क्षेत्र",
       "समुद्री coral reef"
     ],
-    "answerIndex: 2,
-    "explanation: "Khayar र simal नेपालका तल्लो भूभाग, चुरे र Tarai वन पारिस्थितिकीमा पाइने परिचित प्रजाति हुन्।"
+    "answerIndex": 2,
+    "explanation": "Khayar र simal नेपालका तल्लो भूभाग, चुरे र Tarai वन पारिस्थितिकीमा पाइने परिचित प्रजाति हुन्।"
   },
   {
     "id": "clt-269",
@@ -3372,8 +3372,8 @@ export const questions = [
       "बीउ उम्रँदा",
       "फूल फुल्दा मात्र"
     ],
-    "answerIndex: 0,
-    "explanation: "माटोमा चिस्यान कम हुँदा वा गर्मीमा धेरै पानी उड्दा कोशिकाको turgor pressure घटी बिरुवा ओइलाउँछ।"
+    "answerIndex": 0,
+    "explanation": "माटोमा चिस्यान कम हुँदा वा गर्मीमा धेरै पानी उड्दा कोशिकाको turgor pressure घटी बिरुवा ओइलाउँछ।"
   },
   {
     "id": "clt-270",
@@ -3384,8 +3384,8 @@ export const questions = [
       "माटो जोत्नु",
       "बीउ भण्डार्नु"
     ],
-    "answerIndex: 1,
-    "explanation: "पातका stomata ले प्रकाशसंश्लेषणका लागि CO2 लिन र पानी वाष्प नियन्त्रण गर्न भूमिका खेल्छन्।"
+    "answerIndex": 1,
+    "explanation": "पातका stomata ले प्रकाशसंश्लेषणका लागि CO2 लिन र पानी वाष्प नियन्त्रण गर्न भूमिका खेल्छन्।"
   },
   {
     "id": "clt-271",
@@ -3396,8 +3396,8 @@ export const questions = [
       "पूरा मरुभूमि छ",
       "कृषि छैन"
     ],
-    "answerIndex: 1,
-    "explanation: "Tanahun का बेँसी र पहाडी भूभागमा अन्नबाली, तरकारी र पशुपालन प्रमुख गतिविधिमा पर्छन्।"
+    "answerIndex": 1,
+    "explanation": "Tanahun का बेँसी र पहाडी भूभागमा अन्नबाली, तरकारी र पशुपालन प्रमुख गतिविधिमा पर्छन्।"
   },
   {
     "id": "clt-272",
@@ -3408,8 +3408,8 @@ export const questions = [
       "माटोको pH ७ हुनु",
       "जरा छोटो हुनु"
     ],
-    "answerIndex: 1,
-    "explanation: "Stable aggregates भए माटो सजिलै पग्लिँदैन/बग्दैन र पानी छिर्ने छिद्र कायम रहन्छन्।"
+    "answerIndex": 1,
+    "explanation": "Stable aggregates भए माटो सजिलै पग्लिँदैन/बग्दैन र पानी छिर्ने छिद्र कायम रहन्छन्।"
   },
   {
     "id": "clt-273",
@@ -3420,8 +3420,8 @@ export const questions = [
       "माटो बाँझो बनाउनु",
       "बीउ नष्ट गर्नु"
     ],
-    "answerIndex: 1,
-    "explanation: "Biopesticides (सूक्ष्मजीव वा वनस्पतिजन्य) ले लक्षित कीट/रोग नियन्त्रणमा सघाउँदै वातावरणमा कम अवशेष छोड्छन्।"
+    "answerIndex": 1,
+    "explanation": "Biopesticides (सूक्ष्मजीव वा वनस्पतिजन्य) ले लक्षित कीट/रोग नियन्त्रणमा सघाउँदै वातावरणमा कम अवशेष छोड्छन्।"
   },
   {
     "id": "clt-274",
@@ -3432,8 +3432,8 @@ export const questions = [
       "मकै, कोदो, गहुँ, धान, तरकारी/फलफूल र पशुपालन",
       "हिउँ मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Doti र Achham का पहाडी तथा उपत्यका क्षेत्रमा अन्नबाली, तरकारी/फलफूल र पशुपालन हुन्छन्।"
+    "answerIndex": 2,
+    "explanation": "Doti र Achham का पहाडी तथा उपत्यका क्षेत्रमा अन्नबाली, तरकारी/फलफूल र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-275",
@@ -3444,8 +3444,8 @@ export const questions = [
       "एउटै बालीको मूल्य वा मौसम जोखिम घटाई वर्षभरि आम्दानी र आहार विविधता दिन्छ",
       "माटो सुकाउँछ"
     ],
-    "answerIndex: 2,
-    "explanation: "विविध बाली अपनाउँदा रोग, कीरा, मौसम वा बजार मूल्यको एकल झट्का कम हुन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "विविध बाली अपनाउँदा रोग, कीरा, मौसम वा बजार मूल्यको एकल झट्का कम हुन सक्छ।"
   },
   {
     "id": "clt-276",
@@ -3456,8 +3456,8 @@ export const questions = [
       "बाहिरी तन्तु/बोक्रा कडा बनाई चिस्यान गुम्न र रोग पस्न कम गर्न",
       "रङ मेटाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "Curing ले घाउ/बोक्रा सुकाएर वा कडा बनाएर भण्डारणमा सड्ने र सुक्ने जोखिम घटाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Curing ले घाउ/बोक्रा सुकाएर वा कडा बनाएर भण्डारणमा सड्ने र सुक्ने जोखिम घटाउँछ।"
   },
   {
     "id": "clt-277",
@@ -3468,8 +3468,8 @@ export const questions = [
       "समुद्री kelp खेतीमा",
       "बीउबाट घिउ/तेल, मह/मौरी चरन र वन/सामुदायिक उपयोगमा"
     ],
-    "answerIndex: 3,
-    "explanation: "Chiuri नेपालको पहाडी/चुरे भेगको बहुउपयोगी रूख हो, जसको बीउको घिउ र फूलको मह/परागण चिनिन्छ।"
+    "answerIndex": 3,
+    "explanation": "Chiuri नेपालको पहाडी/चुरे भेगको बहुउपयोगी रूख हो, जसको बीउको घिउ र फूलको मह/परागण चिनिन्छ।"
   },
   {
     "id": "clt-278",
@@ -3480,8 +3480,8 @@ export const questions = [
       "समुद्रको गहिराइ",
       "रूखको छायाँ, बाली canopy, भिरालो वा greenhouse भित्रको सानो क्षेत्रको स्थानीय हावापानी"
     ],
-    "answerIndex: 3,
-    "explanation: "Microclimate ले नजिकैको सानो स्थानमा तापक्रम, ओस, हावा र प्रकाश कस्तो छ भन्ने जनाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Microclimate ले नजिकैको सानो स्थानमा तापक्रम, ओस, हावा र प्रकाश कस्तो छ भन्ने जनाउँछ।"
   },
   {
     "id": "clt-279",
@@ -3492,8 +3492,8 @@ export const questions = [
       "खोलाको बहाव",
       "Soil test र plant tissue analysis"
     ],
-    "answerIndex: 3,
-    "explanation: "लक्षणहरू मिल्दोजुल्दा हुन सक्ने भएकाले माटो वा पात (tissue) परीक्षणले यकिन गर्न सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "लक्षणहरू मिल्दोजुल्दा हुन सक्ने भएकाले माटो वा पात (tissue) परीक्षणले यकिन गर्न सघाउँछ।"
   },
   {
     "id": "clt-280",
@@ -3504,8 +3504,8 @@ export const questions = [
       "हिउँ मात्र",
       "धान, मकै, कोदो, तरकारी/अलैँची र पशुपालन"
     ],
-    "answerIndex: 3,
-    "explanation: "Lamjung का बेँसी र पहाडी भूभागमा अन्नबाली, तरकारी/नगदे बाली र पशुपालन हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Lamjung का बेँसी र पहाडी भूभागमा अन्नबाली, तरकारी/नगदे बाली र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-281",
@@ -3516,8 +3516,8 @@ export const questions = [
       "जरा सुत्छ",
       "माटो तरल हुन्छ"
     ],
-    "answerIndex: 0,
-    "explanation: "माटो सुक्दै जाँदा matric/osmotic tension बढ्छ र बिरुवाले पानी तान्न बढी प्रयास गर्नुपर्छ।"
+    "answerIndex": 0,
+    "explanation": "माटो सुक्दै जाँदा matric/osmotic tension बढ्छ र बिरुवाले पानी तान्न बढी प्रयास गर्नुपर्छ।"
   },
   {
     "id": "clt-282",
@@ -3528,8 +3528,8 @@ export const questions = [
       "बिरुवा मरेको अवस्था",
       "चट्टान पग्लिएको अवस्था"
     ],
-    "answerIndex: 0,
-    "explanation: "Field capacity मा माटोका ठूला छिद्रबाट पानी बगिसकेको हुन्छ र बिरुवाका लागि उपयोगी चिस्यान बाँकी रहन्छ।"
+    "answerIndex": 0,
+    "explanation": "Field capacity मा माटोका ठूला छिद्रबाट पानी बगिसकेको हुन्छ र बिरुवाका लागि उपयोगी चिस्यान बाँकी रहन्छ।"
   },
   {
     "id": "clt-283",
@@ -3540,8 +3540,8 @@ export const questions = [
       "बीउ छर्ने दिन",
       "फसल काट्ने दिन"
     ],
-    "answerIndex: 0,
-    "explanation: "PWP भन्दा कम चिस्यानमा बिरुवाको पानी तनाव यति उच्च हुन्छ कि पुनः सिँचाइ दिँदा पनि बौरिन सक्दैन।"
+    "answerIndex": 0,
+    "explanation": "PWP भन्दा कम चिस्यानमा बिरुवाको पानी तनाव यति उच्च हुन्छ कि पुनः सिँचाइ दिँदा पनि बौरिन सक्दैन।"
   },
   {
     "id": "clt-284",
@@ -3552,8 +3552,8 @@ export const questions = [
       "हिउँ र आगोबीच",
       "बालुवा र सिमेन्टबीच"
     ],
-    "answerIndex: 1,
-    "explanation: "Field capacity र PWP बीचको पानी बिरुवाको जराका लागि उपलब्ध (available) मानिन्छ।"
+    "answerIndex": 1,
+    "explanation": "Field capacity र PWP बीचको पानी बिरुवाको जराका लागि उपलब्ध (available) मानिन्छ।"
   },
   {
     "id": "clt-285",
@@ -3564,8 +3564,8 @@ export const questions = [
       "मरुभूमि खेती",
       "हिउँ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "पूर्वी पहाडका यी जिल्लामा अन्न, पशुपालन र अलैँची/रुद्राक्ष/तरकारी जस्ता उत्पादन पाइन्छन्।"
+    "answerIndex": 1,
+    "explanation": "पूर्वी पहाडका यी जिल्लामा अन्न, पशुपालन र अलैँची/रुद्राक्ष/तरकारी जस्ता उत्पादन पाइन्छन्।"
   },
   {
     "id": "clt-286",
@@ -3576,8 +3576,8 @@ export const questions = [
       "मल नहाल्नु",
       "माटो बगाउनु"
     ],
-    "answerIndex: 1,
-    "explanation: "INM ले गोबर/कम्पोस्ट, legume/biofertilizer र सन्तुलित रासायनिक मललाई एकीकृत रूपमा प्रयोग गर्छ।"
+    "answerIndex": 1,
+    "explanation": "INM ले गोबर/कम्पोस्ट, legume/biofertilizer र सन्तुलित रासायनिक मललाई एकीकृत रूपमा प्रयोग गर्छ।"
   },
   {
     "id": "clt-287",
@@ -3588,8 +3588,8 @@ export const questions = [
       "बिरुवाका भाइरसजन्य रोगहरू",
       "सूर्यको प्रकाश"
     ],
-    "answerIndex: 2,
-    "explanation: "रस चुस्ने कीराहरू धेरै plant viruses का vector भई रोग छिटो फैलाउन सक्छन्।"
+    "answerIndex": 2,
+    "explanation": "रस चुस्ने कीराहरू धेरै plant viruses का vector भई रोग छिटो फैलाउन सक्छन्।"
   },
   {
     "id": "clt-288",
@@ -3600,8 +3600,8 @@ export const questions = [
       "माटो बगाउन",
       "कीरा बढाउन"
     ],
-    "answerIndex: 0,
-    "explanation: "Solar dryers ले तरकारी, फलफूल, मसला वा अन्नको चिस्यान घटाई भण्डारण गुणस्तर सुधार गर्न सघाउँछन्।"
+    "answerIndex": 0,
+    "explanation": "Solar dryers ले तरकारी, फलफूल, मसला वा अन्नको चिस्यान घटाई भण्डारण गुणस्तर सुधार गर्न सघाउँछन्।"
   },
   {
     "id": "clt-289",
@@ -3612,8 +3612,8 @@ export const questions = [
       "मरुभूमि date",
       "समुद्री kelp"
     ],
-    "answerIndex: 1,
-    "explanation: "Dhanusha र Rautahat Madhesh का उर्वर फाँटमा पर्छन् र अन्न, उखु, तेलहन तथा तरकारी खेती हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "Dhanusha र Rautahat Madhesh का उर्वर फाँटमा पर्छन् र अन्न, उखु, तेलहन तथा तरकारी खेती हुन्छ।"
   },
   {
     "id": "clt-290",
@@ -3624,8 +3624,8 @@ export const questions = [
       "झारपात बढाउन",
       "तापक्रम सधैँ बढाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "भिरालो वा वर्षा आधारित क्षेत्रमा सानो पोखरीले सुख्खा समयमा पूरक सिँचाइ दिन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "भिरालो वा वर्षा आधारित क्षेत्रमा सानो पोखरीले सुख्खा समयमा पूरक सिँचाइ दिन सक्छ।"
   },
   {
     "id": "clt-291",
@@ -3636,8 +3636,8 @@ export const questions = [
       "हल्का हरियो वा पहेंलो (खासगरी पुराना पातमा)",
       "पारदर्शी"
     ],
-    "answerIndex: 2,
-    "explanation: "Nitrogen chlorophyll को अङ्ग भएकाले कमी हुँदा पात पहेंलिन्छ र बिरुवाको वृद्धि सुस्त हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "Nitrogen chlorophyll को अङ्ग भएकाले कमी हुँदा पात पहेंलिन्छ र बिरुवाको वृद्धि सुस्त हुन्छ।"
   },
   {
     "id": "clt-292",
@@ -3648,8 +3648,8 @@ export const questions = [
       "बैजनी/रातोपन (purplish tint) र सुस्त वृद्धि",
       "पात झरिनै नदिने"
     ],
-    "answerIndex: 2,
-    "explanation: "Phosphorus कमीमा बिरुवाको वृद्धि सुस्त हुने र केही बालीमा anthocyanin जम्दा बैजनी/रातो रङ देखिन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Phosphorus कमीमा बिरुवाको वृद्धि सुस्त हुने र केही बालीमा anthocyanin जम्दा बैजनी/रातो रङ देखिन सक्छ।"
   },
   {
     "id": "clt-293",
@@ -3660,8 +3660,8 @@ export const questions = [
       "पातको किनारा/टुप्पो पहेंलिने वा सुक्ने/डढ्ने (marginal necrosis)",
       "फूल छिटो पाक्ने मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Potassium कमीमा प्रायः पुराना पातको किनारा र टुप्पोतिर पहेंलोपन तथा necrotic लक्षण देखिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Potassium कमीमा प्रायः पुराना पातको किनारा र टुप्पोतिर पहेंलोपन तथा necrotic लक्षण देखिन्छ।"
   },
   {
     "id": "clt-294",
@@ -3672,8 +3672,8 @@ export const questions = [
       "समुद्री coral",
       "धान, गहुँ, मकै, तेलहन, दलहन र माछा/तरकारी"
     ],
-    "answerIndex: 3,
-    "explanation: "Kapilvastu पश्चिम Tarai को अन्न तथा कृषि उत्पादक जिल्लामध्ये पर्छ।"
+    "answerIndex": 3,
+    "explanation": "Kapilvastu पश्चिम Tarai को अन्न तथा कृषि उत्पादक जिल्लामध्ये पर्छ।"
   },
   {
     "id": "clt-295",
@@ -3684,8 +3684,8 @@ export const questions = [
       "समुद्र नाप्न मात्र",
       "वर्षा, तापक्रम र हावाको पूर्वानुमानअनुसार छर्ने, सिँचाइ गर्ने र बाली जोगाउने निर्णय लिन"
     ],
-    "answerIndex: 3,
-    "explanation: "मौसम र हावापानीको जानकारीले छर्ने समय, सिँचाइ र रोग/कीरा जोखिम व्यवस्थापनमा सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "मौसम र हावापानीको जानकारीले छर्ने समय, सिँचाइ र रोग/कीरा जोखिम व्यवस्थापनमा सघाउँछ।"
   },
   {
     "id": "clt-296",
@@ -3696,8 +3696,8 @@ export const questions = [
       "० देखि १००० Kelvin",
       "० देखि १४ स्केल (जहाँ ७ तटस्थ मानिन्छ)"
     ],
-    "answerIndex: 3,
-    "explanation: "pH स्केल ० देखि १४ सम्म हुन्छ; ७ भन्दा कम अम्लीय र ७ भन्दा बढी क्षारीय मानिन्छ।"
+    "answerIndex": 3,
+    "explanation": "pH स्केल ० देखि १४ सम्म हुन्छ; ७ भन्दा कम अम्लीय र ७ भन्दा बढी क्षारीय मानिन्छ।"
   },
   {
     "id": "clt-297",
@@ -3708,8 +3708,8 @@ export const questions = [
       "नुन बन्छ",
       "विघटन भई माटोमा जैविक पदार्थ र पोषक थपिन्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "Organic mulch कुहिएर humus र nutrients थप्छ, तर धेरै काँचो C:N भए सुरुमा अस्थायी nitrogen घट्न सक्छ।"
+    "answerIndex": 3,
+    "explanation": "Organic mulch कुहिएर humus र nutrients थप्छ, तर धेरै काँचो C:N भए सुरुमा अस्थायी nitrogen घट्न सक्छ।"
   },
   {
     "id": "clt-298",
@@ -3720,8 +3720,8 @@ export const questions = [
       "हिउँ मात्र छ",
       "पहाडी अन्न, तरकारी/आलु, सुन्तला/नगदे बाली र पशुपालन"
     ],
-    "answerIndex: 3,
-    "explanation: "Baglung मा पहाडी तथा नदी किनारका भूभागमा अन्न, बागवानी/तरकारी र पशुपालन हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Baglung मा पहाडी तथा नदी किनारका भूभागमा अन्न, बागवानी/तरकारी र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-299",
@@ -3732,8 +3732,8 @@ export const questions = [
       "केवल भण्डारण मात्र",
       "केवल मूल्य मात्र"
     ],
-    "answerIndex: 0,
-    "explanation: "खाद्य सुरक्षामा पर्याप्त खाद्य उपलब्धता, आर्थिक/भौतिक पहुँच, पोषण उपयोग र समयसँगै स्थिरता समावेश हुन्छन्।"
+    "answerIndex": 0,
+    "explanation": "खाद्य सुरक्षामा पर्याप्त खाद्य उपलब्धता, आर्थिक/भौतिक पहुँच, पोषण उपयोग र समयसँगै स्थिरता समावेश हुन्छन्।"
   },
   {
     "id": "clt-300",
@@ -3744,8 +3744,8 @@ export const questions = [
       "पानी खेर फाल्न",
       "माटो बगाउन"
     ],
-    "answerIndex: 0,
-    "explanation: "एकीकृत watershed योजनाले जलाधारको पानी, माटो, वनस्पति र स्थानीय जीविकालाई सँगै दिगो राख्न सघाउँछ।"
+    "answerIndex": 0,
+    "explanation": "एकीकृत watershed योजनाले जलाधारको पानी, माटो, वनस्पति र स्थानीय जीविकालाई सँगै दिगो राख्न सघाउँछ।"
   },
 
 {
@@ -3758,7 +3758,7 @@ export const questions = [
       "वायुमण्डलीय बादल"
     ],
     "answerIndex": 0,
-    "explanation: "Parent material (C horizon) को weathering र जैविक प्रक्रियाबाट माथिल्ला soil horizon विकास हुन्छन्।"
+    "explanation": "Parent material (C horizon) को weathering र जैविक प्रक्रियाबाट माथिल्ला soil horizon विकास हुन्छन्।"
   },
   {
     "id": "clt-302",
@@ -3770,7 +3770,7 @@ export const questions = [
       "Mineralization मा चट्टान पग्लिन्छ मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "उच्च C:N भएको काँचो अवशेष थप्दा सूक्ष्मजीवले nitrogen immobilization गर्दा बिरुवालाई अस्थायी रूपमा nitrogen कम हुन सक्छ।"
+    "explanation": "उच्च C:N भएको काँचो अवशेष थप्दा सूक्ष्मजीवले nitrogen immobilization गर्दा बिरुवालाई अस्थायी रूपमा nitrogen कम हुन सक्छ।"
   },
   {
     "id": "clt-303",
@@ -3782,7 +3782,7 @@ export const questions = [
       "बालुवा मरुभूमि"
     ],
     "answerIndex": 2,
-    "explanation: "Rudraksha नेपालका पूर्वी तथा मध्य पहाडी क्षेत्रको एक परिचित नगदे रूख बाली हो।"
+    "explanation": "Rudraksha नेपालका पूर्वी तथा मध्य पहाडी क्षेत्रको एक परिचित नगदे रूख बाली हो।"
   },
   {
     "id": "clt-304",
@@ -3794,7 +3794,7 @@ export const questions = [
       "जैविक पदार्थ र जरा/सूक्ष्मजीव सक्रिय भएको topsoil मा"
     ],
     "answerIndex": 3,
-    "explanation: "Crumb वा granular structure ले हावा र पानी छिर्न सजिलो बनाई बीउ उम्रन र जरा बढ्न राम्रो वातावरण दिन्छ।"
+    "explanation": "Crumb वा granular structure ले हावा र पानी छिर्न सजिलो बनाई बीउ उम्रन र जरा बढ्न राम्रो वातावरण दिन्छ।"
   },
   {
     "id": "clt-305",
@@ -3805,8 +3805,8 @@ export const questions = [
       "माटो सुख्खा हुने प्रक्रिया",
       "पात झर्ने प्रक्रिया"
     ],
-    "answerIndex: 0,
-    "explanation: "Aerobic nitrifying bacteria ले ammonium लाई nitrate मा रूपान्तरण गर्छन्, जुन बिरुवाले लिन्छ तर leaching पनि हुन सक्छ।"
+    "answerIndex": 0,
+    "explanation": "Aerobic nitrifying bacteria ले ammonium लाई nitrate मा रूपान्तरण गर्छन्, जुन बिरुवाले लिन्छ तर leaching पनि हुन सक्छ।"
   },
   {
     "id": "clt-306",
@@ -3817,8 +3817,8 @@ export const questions = [
       "मरुभूमिका date palm",
       "उष्ण केरा बगैँचा"
     ],
-    "answerIndex: 1,
-    "explanation: "Jumla मा उच्च पहाडी अन्न, आलु/सिमी, स्याउ र स्थानीय जडीबुटी/चरन कृषि जोडिएका छन्।"
+    "answerIndex": 1,
+    "explanation": "Jumla मा उच्च पहाडी अन्न, आलु/सिमी, स्याउ र स्थानीय जडीबुटी/चरन कृषि जोडिएका छन्।"
   },
   {
     "id": "clt-307",
@@ -3829,8 +3829,8 @@ export const questions = [
       "यो पानी मात्र वाष्प बनेर उड्छ",
       "यो पानी चट्टानभित्र मात्र हुन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Gravitational water तल बगेपछि capillary pores मा रहने पानीले बिरुवालाई चिस्यान र घुलित nutrients दिन्छ।"
+    "answerIndex": 1,
+    "explanation": "Gravitational water तल बगेपछि capillary pores मा रहने पानीले बिरुवालाई चिस्यान र घुलित nutrients दिन्छ।"
   },
   {
     "id": "clt-308",
@@ -3841,8 +3841,8 @@ export const questions = [
       "बीउ छिटो पाक्छ",
       "चट्टान कडा हुन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Drainage ढिलो भए excess gravitational water ले जरामा oxygen कमी र waterlogging निम्त्याउँछ।"
+    "answerIndex": 1,
+    "explanation": "Drainage ढिलो भए excess gravitational water ले जरामा oxygen कमी र waterlogging निम्त्याउँछ।"
   },
   {
     "id": "clt-309",
@@ -3853,8 +3853,8 @@ export const questions = [
       "कम वर्षा/सुख्खा हावा, उच्च solar radiation र चिसो/तातोको तीव्र अन्तर",
       "सालभरि धान खेत"
     ],
-    "answerIndex: 2,
-    "explanation: "हिमालपारि (trans-Himalayan) भेगमा rain-shadow प्रभावले कम वर्षा, चिसो मौसम र विशिष्ट कृषि/चरन प्रणाली देखिन्छ।"
+    "answerIndex": 2,
+    "explanation": "हिमालपारि (trans-Himalayan) भेगमा rain-shadow प्रभावले कम वर्षा, चिसो मौसम र विशिष्ट कृषि/चरन प्रणाली देखिन्छ।"
   },
   {
     "id": "clt-310",
@@ -3865,8 +3865,8 @@ export const questions = [
       "पानी, तापक्रम र oxygen अनुकूल हुँदाहुँदै पनि जीवित बीउ तुरुन्त नउम्रने अवस्था",
       "बीउ फुटेको अवस्था"
     ],
-    "answerIndex: 2,
-    "explanation: "Dormancy ले प्रतिकूल मौसममा बीउलाई अकालमा उम्रन नदिई उपयुक्त समय पर्खन मद्दत गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Dormancy ले प्रतिकूल मौसममा बीउलाई अकालमा उम्रन नदिई उपयुक्त समय पर्खन मद्दत गर्छ।"
   },
   {
     "id": "clt-311",
@@ -3877,8 +3877,8 @@ export const questions = [
       "बिरुवाको वृद्धि र विकास नियमन गर्ने plant hormones",
       "सिँचाइ नहर"
     ],
-    "answerIndex: 2,
-    "explanation: "यी phytohormones ले कोशिका विभाजन/वृद्धि, डाँठ लम्बाइ, जरा विकास र फल/मुना नियमनमा भूमिका खेल्छन्।"
+    "answerIndex": 2,
+    "explanation": "यी phytohormones ले कोशिका विभाजन/वृद्धि, डाँठ लम्बाइ, जरा विकास र फल/मुना नियमनमा भूमिका खेल्छन्।"
   },
   {
     "id": "clt-312",
@@ -3889,8 +3889,8 @@ export const questions = [
       "फल पाक्ने (ripening), पात/फल झर्ने (senescence/abscission) र तनाव प्रतिक्रियासँग",
       "नहर खन्न"
     ],
-    "answerIndex: 2,
-    "explanation: "Ethylene एक ग्यासयुक्त plant hormone हो, जसले फल पाक्ने र पात/फल झर्ने प्रक्रियालाई नियमन गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Ethylene एक ग्यासयुक्त plant hormone हो, जसले फल पाक्ने र पात/फल झर्ने प्रक्रियालाई नियमन गर्छ।"
   },
   {
     "id": "clt-313",
@@ -3901,8 +3901,8 @@ export const questions = [
       "हावाको चाप",
       "खडेरी/पानी तनावमा stomata बन्द गर्न र seed/bud dormancy जोगाउन"
     ],
-    "answerIndex: 3,
-    "explanation: "ABA ले पानी तनावको सङ्केत दिई stomata बन्द गराउन र transpiration घटाउन मद्दत गर्छ।"
+    "answerIndex": 3,
+    "explanation": "ABA ले पानी तनावको सङ्केत दिई stomata बन्द गराउन र transpiration घटाउन मद्दत गर्छ।"
   },
   {
     "id": "clt-314",
@@ -3913,8 +3913,8 @@ export const questions = [
       "बालुवा मिसाउँदा",
       "सही भट्टी/सुकाइ (curing), ग्रेडिंग, रोग नियन्त्रण र गुणस्तरमा"
     ],
-    "answerIndex: 3,
-    "explanation: "Chhirkey/phurkey रोग व्यवस्थापन र धुवाँ/ताप सन्तुलित सुकाइले अलैँचीको सुगन्ध र बजार मूल्य जोगाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Chhirkey/phurkey रोग व्यवस्थापन र धुवाँ/ताप सन्तुलित सुकाइले अलैँचीको सुगन्ध र बजार मूल्य जोगाउँछ।"
   },
   {
     "id": "clt-315",
@@ -3925,8 +3925,8 @@ export const questions = [
       "खेतको क्षेत्रफल",
       "जोताइ, बीउ राख्ने र जरा बढ्ने सन्दर्भमा माटोको भौतिक काम गर्ने अवस्था"
     ],
-    "answerIndex: 3,
-    "explanation: "राम्रो tilth भएको माटो धेरै कडा वा धेरै हिलो हुँदैन र सजिलै काम गर्न तथा जरा छिर्न मिल्ने हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "राम्रो tilth भएको माटो धेरै कडा वा धेरै हिलो हुँदैन र सजिलै काम गर्न तथा जरा छिर्न मिल्ने हुन्छ।"
   },
   {
     "id": "clt-316",
@@ -3937,8 +3937,8 @@ export const questions = [
       "पानी सुक्छ",
       "नाइट्रोजन थपिने, झारपात दबिने र माटोमा जैविक पदार्थ बढ्ने सम्भावना"
     ],
-    "answerIndex: 3,
-    "explanation: "खाली सिजनमा कोसेबाली/कभर बाली राख्दा माटोको उर्वरा र संरचना जोगाउन सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "खाली सिजनमा कोसेबाली/कभर बाली राख्दा माटोको उर्वरा र संरचना जोगाउन सघाउँछ।"
   },
   {
     "id": "clt-317",
@@ -3949,8 +3949,8 @@ export const questions = [
       "माटो जलाउने",
       "जरा क्षेत्रमुनि पाइप/emitter राखी सतह वाष्पीकरण अझ घटाउने"
     ],
-    "answerIndex: 3,
-    "explanation: "SDI ले सतहमा पानी नदेखाई सिधै जरा क्षेत्रमा चिस्यान पुर्याउँछ र सतह झारपात/वाष्पीकरण घटाउँछ।"
+    "answerIndex": 3,
+    "explanation": "SDI ले सतहमा पानी नदेखाई सिधै जरा क्षेत्रमा चिस्यान पुर्याउँछ र सतह झारपात/वाष्पीकरण घटाउँछ।"
   },
   {
     "id": "clt-318",
@@ -3961,8 +3961,8 @@ export const questions = [
       "हिउँ मात्र",
       "धान, मकै, तरकारी/फलफूल, पशुपालन र वन/उद्योग सञ्जाल"
     ],
-    "answerIndex: 3,
-    "explanation: "Makwanpur का उपत्यका र पहाडी भेगमा अन्न, तरकारी/फलफूल, पशुपालन र वन स्रोत जोडिएका छन्।"
+    "answerIndex": 3,
+    "explanation": "Makwanpur का उपत्यका र पहाडी भेगमा अन्न, तरकारी/फलफूल, पशुपालन र वन स्रोत जोडिएका छन्।"
   },
   {
     "id": "clt-319",
@@ -3973,8 +3973,8 @@ export const questions = [
       "खिया जस्तो रातो धुलो",
       "पात, डाँठ वा फलमा सेतो/खरानी रङको पाउडरजस्तो ढुसी तह"
     ],
-    "answerIndex: 3,
-    "explanation: "Powdery mildew मा सतहमा सेतो पाउडरजस्तो fungal mycelium र spores देखिन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Powdery mildew मा सतहमा सेतो पाउडरजस्तो fungal mycelium र spores देखिन्छन्।"
   },
   {
     "id": "clt-320",
@@ -3985,8 +3985,8 @@ export const questions = [
       "समुद्रमा",
       "चिस्यान/ओस र मध्यम तापक्रम भएको अवस्थामा"
     ],
-    "answerIndex: 3,
-    "explanation: "Downy mildew को sporangia/zoospore विकास र सङ्क्रमणका लागि सतहको ओस/चिस्यान अनुकूल हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "Downy mildew को sporangia/zoospore विकास र सङ्क्रमणका लागि सतहको ओस/चिस्यान अनुकूल हुन्छ।"
   },
   {
     "id": "clt-321",
@@ -3997,8 +3997,8 @@ export const questions = [
       "बीउको रङ",
       "पाइपको रङ"
     ],
-    "answerIndex: 0,
-    "explanation: "उही बालीमा पनि तातो/सुख्खा मौसम र फूल/फल लाग्ने चरणमा पानीको माग बढी हुन्छ।"
+    "answerIndex": 0,
+    "explanation": "उही बालीमा पनि तातो/सुख्खा मौसम र फूल/फल लाग्ने चरणमा पानीको माग बढी हुन्छ।"
   },
   {
     "id": "clt-322",
@@ -4009,8 +4009,8 @@ export const questions = [
       "माटोमुनि १० मिटरमा",
       "हावामा छर्केर"
     ],
-    "answerIndex: 0,
-    "explanation: "Furrow irrigation मा नालीबाट पानी बगाई बालीको जरा क्षेत्रमा lateral/capillary रूपमा चिस्यान पुर्याइन्छ।"
+    "answerIndex": 0,
+    "explanation": "Furrow irrigation मा नालीबाट पानी बगाई बालीको जरा क्षेत्रमा lateral/capillary रूपमा चिस्यान पुर्याइन्छ।"
   },
   {
     "id": "clt-323",
@@ -4021,8 +4021,8 @@ export const questions = [
       "समुद्री माछापालन",
       "मरुभूमिका date palm"
     ],
-    "answerIndex: 0,
-    "explanation: "Dolpa को उच्च हिमाली भूगोलमा पशुपालन, स्थानीय बाली र जडीबुटी/वन स्रोत जीविकासँग जोडिएका छन्।"
+    "answerIndex": 0,
+    "explanation": "Dolpa को उच्च हिमाली भूगोलमा पशुपालन, स्थानीय बाली र जडीबुटी/वन स्रोत जीविकासँग जोडिएका छन्।"
   },
   {
     "id": "clt-324",
@@ -4033,8 +4033,8 @@ export const questions = [
       "पानी सुकाउने",
       "माटो जलाउने"
     ],
-    "answerIndex: 0,
-    "explanation: "Lime सँगै acid-tolerant बाली र organic matter व्यवस्थापनले अम्लीय माटोको प्रभाव कम गर्न मद्दत गर्छ।"
+    "answerIndex": 0,
+    "explanation": "Lime सँगै acid-tolerant बाली र organic matter व्यवस्थापनले अम्लीय माटोको प्रभाव कम गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-325",
@@ -4045,8 +4045,8 @@ export const questions = [
       "वर्षाको नाप",
       "हावाको वेग"
     ],
-    "answerIndex: 0,
-    "explanation: "बिरुवाको काण्ड/मुना सामान्यतः प्रकाशतर्फ (positive phototropism) झुकेर प्रकाश संकलनमा सघाउँछ।"
+    "answerIndex": 0,
+    "explanation": "बिरुवाको काण्ड/मुना सामान्यतः प्रकाशतर्फ (positive phototropism) झुकेर प्रकाश संकलनमा सघाउँछ।"
   },
   {
     "id": "clt-326",
@@ -4057,8 +4057,8 @@ export const questions = [
       "दुवै तेर्सो मात्र जान्छन्",
       "कुनै प्रतिक्रिया हुँदैन"
     ],
-    "answerIndex: 1,
-    "explanation: "Positive gravitropism ले जरा तल माटोतिर छिर्न र negative gravitropism ले काण्ड माथि उठ्न सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Positive gravitropism ले जरा तल माटोतिर छिर्न र negative gravitropism ले काण्ड माथि उठ्न सघाउँछ।"
   },
   {
     "id": "clt-327",
@@ -4069,8 +4069,8 @@ export const questions = [
       "मरुभूमिका date palm",
       "उष्ण उखु खेती"
     ],
-    "answerIndex: 1,
-    "explanation: "Solukhumbu का मध्य तथा उच्च भेगमा आलु, अन्नबाली र पशुपालन स्थानीय खाद्य तथा आम्दानीमा जोडिएका छन्।"
+    "answerIndex": 1,
+    "explanation": "Solukhumbu का मध्य तथा उच्च भेगमा आलु, अन्नबाली र पशुपालन स्थानीय खाद्य तथा आम्दानीमा जोडिएका छन्।"
   },
   {
     "id": "clt-328",
@@ -4081,8 +4081,8 @@ export const questions = [
       "बीउ रङ्याउनु",
       "बीउ सडाउनु"
     ],
-    "answerIndex: 1,
-    "explanation: "Certified seed ले किसानलाई भरपर्दो जात, उचित germination र रोगमुक्त बीउ उपलब्ध गराउन मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "Certified seed ले किसानलाई भरपर्दो जात, उचित germination र रोगमुक्त बीउ उपलब्ध गराउन मद्दत गर्छ।"
   },
   {
     "id": "clt-329",
@@ -4093,8 +4093,8 @@ export const questions = [
       "Foundation -> certified -> breeder",
       "सबै एउटै हुन्"
     ],
-    "answerIndex: 1,
-    "explanation: "Breeder seed बाट foundation seed र त्यसबाट व्यावसायिक खेतीका लागि certified seed उत्पादन गरिन्छ।"
+    "answerIndex": 1,
+    "explanation": "Breeder seed बाट foundation seed र त्यसबाट व्यावसायिक खेतीका लागि certified seed उत्पादन गरिन्छ।"
   },
   {
     "id": "clt-330",
@@ -4105,8 +4105,8 @@ export const questions = [
       "दुई फरक आनुवंशिक रेखाको क्रस (F1) बाट अभिभावकभन्दा उच्च उपज वा जोश देखिनु",
       "माटो सुख्खा हुनु"
     ],
-    "answerIndex: 2,
-    "explanation: "Hybrid बालीमा heterosis ले वृद्धि र उत्पादन क्षमता बढाउन सक्छ, तर आगामी पुस्तामा गुण घट्न सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Hybrid बालीमा heterosis ले वृद्धि र उत्पादन क्षमता बढाउन सक्छ, तर आगामी पुस्तामा गुण घट्न सक्छ।"
   },
   {
     "id": "clt-331",
@@ -4117,8 +4117,8 @@ export const questions = [
       "उचित मध्यपहाडी हावापानी, भिरालो बागवानी र अन्न/पशुपालन प्रणालीले",
       "हिउँ चादर भएकाले"
     ],
-    "answerIndex: 2,
-    "explanation: "Syangja मध्यपहाडी सुन्तला उत्पादन, तरकारी, अन्न र पशुपालनका लागि चिनिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Syangja मध्यपहाडी सुन्तला उत्पादन, तरकारी, अन्न र पशुपालनका लागि चिनिन्छ।"
   },
   {
     "id": "clt-332",
@@ -4129,8 +4129,8 @@ export const questions = [
       "ठूला छिद्र (macropores) घट्दा पानी छिर्ने र हावा खेल्ने क्षमता कम हुन्छ",
       "माटो हलुका हुन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Compaction ले ठूला छिद्र घटाउँदा जल निकास र जराको oxygen आपूर्तिमा बाधा पुग्न सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Compaction ले ठूला छिद्र घटाउँदा जल निकास र जराको oxygen आपूर्तिमा बाधा पुग्न सक्छ।"
   },
   {
     "id": "clt-333",
@@ -4141,8 +4141,8 @@ export const questions = [
       "Rhizobium सहजीवनबाट माटोमा nitrogen थप्न सघाउँछ",
       "सिँचाइ बन्द गर्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Legume cover crops ले जैविक आवरणसँगै biological nitrogen fixation मा योगदान दिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "Legume cover crops ले जैविक आवरणसँगै biological nitrogen fixation मा योगदान दिन्छन्।"
   },
   {
     "id": "clt-334",
@@ -4153,8 +4153,8 @@ export const questions = [
       "समुद्री तट मात्र",
       "उर्वर उपत्यकामा धान, गहुँ/आलु, मौसमी/बेमौसमी तरकारी र सहरी बजारमुखी खेती"
     ],
-    "answerIndex: 3,
-    "explanation: "Kathmandu Valley भित्रका Bhaktapur र Lalitpur मा सघन तरकारी र अन्न खेती सहरी मागसँग जोडिएको छ।"
+    "answerIndex": 3,
+    "explanation": "Kathmandu Valley भित्रका Bhaktapur र Lalitpur मा सघन तरकारी र अन्न खेती सहरी मागसँग जोडिएको छ।"
   },
   {
     "id": "clt-335",
@@ -4165,8 +4165,8 @@ export const questions = [
       "जब हिउँ छ",
       "जब माटोमा नुन जम्मा भएकाले drainage भए जरा क्षेत्रभन्दा तल नुन पखाल्न आवश्यक हुन्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "प्रभावकारी drainage प्रणाली भए मात्र leaching ले जरा क्षेत्रबाट नुन तल लैजान सक्छ; नत्र जलजमाव हुन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "प्रभावकारी drainage प्रणाली भए मात्र leaching ले जरा क्षेत्रबाट नुन तल लैजान सक्छ; नत्र जलजमाव हुन सक्छ।"
   },
   {
     "id": "clt-336",
@@ -4177,8 +4177,8 @@ export const questions = [
       "मल नहाल्दा मात्र",
       "अन्धधुन्ध विषादीले प्राकृतिक शत्रु नष्ट हुँदा बाँकी वा बाहिरबाट आएका कीट फेरि तीव्र बढ्दा"
     ],
-    "answerIndex: 3,
-    "explanation: "Beneficial predators/parasitoids घटेपछि कीट जनसङ्ख्या पहिलेभन्दा पनि बढी मात्रामा फर्कन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "Beneficial predators/parasitoids घटेपछि कीट जनसङ्ख्या पहिलेभन्दा पनि बढी मात्रामा फर्कन सक्छ।"
   },
   {
     "id": "clt-337",
@@ -4189,8 +4189,8 @@ export const questions = [
       "मल नपुग्नु",
       "मुख्य कीटको विषादी प्रयोगले प्राकृतिक नियन्त्रक घटेपछि पहिले सामान्य रहेको कीट समस्या बन्नु"
     ],
-    "answerIndex: 3,
-    "explanation: "Broad-spectrum विषादीले लाभदायक कीरा मारेपछि पहिले सानो तहमा रहेका कीटहरू प्रकोपका रूपमा देखिन सक्छन्।"
+    "answerIndex": 3,
+    "explanation": "Broad-spectrum विषादीले लाभदायक कीरा मारेपछि पहिले सानो तहमा रहेका कीटहरू प्रकोपका रूपमा देखिन सक्छन्।"
   },
   {
     "id": "clt-338",
@@ -4201,8 +4201,8 @@ export const questions = [
       "हिउँ मात्र",
       "मकै, कोदो, गहुँ, धान, तरकारी/फलफूल र पशुपालन"
     ],
-    "answerIndex: 3,
-    "explanation: "Jajarkot र Dailekh का पहाडी तथा उपत्यका क्षेत्रमा अन्नबाली, तरकारी/फलफूल र पशुपालन हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Jajarkot र Dailekh का पहाडी तथा उपत्यका क्षेत्रमा अन्नबाली, तरकारी/फलफूल र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-339",
@@ -4213,8 +4213,8 @@ export const questions = [
       "नुनको बोरा",
       "घामको ताप माटोमा थुन्न पारदर्शी प्लास्टिक फिल्म"
     ],
-    "answerIndex: 3,
-    "explanation: "ओसिलो माटोमा clear plastic ढाकेर घामको ताप बढाउँदा केही माटोका रोगजनक, झारपात बीउ र कीरा घटाउन सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "ओसिलो माटोमा clear plastic ढाकेर घामको ताप बढाउँदा केही माटोका रोगजनक, झारपात बीउ र कीरा घटाउन सघाउँछ।"
   },
   {
     "id": "clt-340",
@@ -4225,8 +4225,8 @@ export const questions = [
       "माटो बगाउँछ",
       "मूल्य अभिवृद्धि (value addition), भण्डारण आयु र किसान/उद्यमी आम्दानी बढाउन सघाउँछ"
     ],
-    "answerIndex: 3,
-    "explanation: "प्रशोधनले छिटो बिग्रने कृषि उपजलाई टिकाउ र बजारयोग्य उत्पादनमा बदल्न मद्दत गर्छ।"
+    "answerIndex": 3,
+    "explanation": "प्रशोधनले छिटो बिग्रने कृषि उपजलाई टिकाउ र बजारयोग्य उत्पादनमा बदल्न मद्दत गर्छ।"
   },
   {
     "id": "clt-341",
@@ -4237,8 +4237,8 @@ export const questions = [
       "पानी, हावा र आगो",
       "बालुवा, सिमेन्ट र गिट्टी"
     ],
-    "answerIndex: 0,
-    "explanation: "Sand, silt र clay को प्रतिशत मिलाएर माटोको textural class (जस्तै sandy loam, clay loam, loam) तोकिन्छ।"
+    "answerIndex": 0,
+    "explanation": "Sand, silt र clay को प्रतिशत मिलाएर माटोको textural class (जस्तै sandy loam, clay loam, loam) तोकिन्छ।"
   },
   {
     "id": "clt-342",
@@ -4249,8 +4249,8 @@ export const questions = [
       "जरा सुकाउँछ",
       "प्रकाशसंश्लेषण रोक्छ"
     ],
-    "answerIndex: 0,
-    "explanation: "वाष्पीकरणले तातो हावा वा घाममा पातलाई अत्यधिक तात्नबाट जोगाउन सघाउँछ।"
+    "answerIndex": 0,
+    "explanation": "वाष्पीकरणले तातो हावा वा घाममा पातलाई अत्यधिक तात्नबाट जोगाउन सघाउँछ।"
   },
   {
     "id": "clt-343",
@@ -4261,8 +4261,8 @@ export const questions = [
       "मरुभूमिका date palm",
       "उष्ण उखु मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Tehrathum मा पहाडी अन्न, पशुपालन र अलैँची/तरकारी जस्ता उत्पादन जीविकासँग जोडिएका छन्।"
+    "answerIndex": 1,
+    "explanation": "Tehrathum मा पहाडी अन्न, पशुपालन र अलैँची/तरकारी जस्ता उत्पादन जीविकासँग जोडिएका छन्।"
   },
   {
     "id": "clt-344",
@@ -4273,8 +4273,8 @@ export const questions = [
       "खेतमा नुन छरेर",
       "पानी सुकाएर"
     ],
-    "answerIndex: 1,
-    "explanation: "Strip cropping ले हावा वा runoff को गति तोडी माटो उड्ने वा बग्ने दूरी घटाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Strip cropping ले हावा वा runoff को गति तोडी माटो उड्ने वा बग्ने दूरी घटाउँछ।"
   },
   {
     "id": "clt-345",
@@ -4285,8 +4285,8 @@ export const questions = [
       "कुनै अर्थ छैन",
       "दुवै रासायनिक मल हुन्"
     ],
-    "answerIndex: 1,
-    "explanation: "व्यावहारिक कृषिमा forage र fodder नजिकका शब्द हुन्, जसले पशुलाई खुवाइने घाँस/वनस्पति आहार जनाउँछन्।"
+    "answerIndex": 1,
+    "explanation": "व्यावहारिक कृषिमा forage र fodder नजिकका शब्द हुन्, जसले पशुलाई खुवाइने घाँस/वनस्पति आहार जनाउँछन्।"
   },
   {
     "id": "clt-346",
@@ -4297,8 +4297,8 @@ export const questions = [
       "पहाडी अन्न (मकै, कोदो, गहुँ, जौ, फापर), आलु/तरकारी, स्याउ/जडीबुटी र पशुपालन",
       "सालभरि धान मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Kalikot को पहाडी भूगोलमा परम्परागत अन्न, आलु/तरकारी, स्याउ/वन स्रोत र पशुपालन हुन्छन्।"
+    "answerIndex": 2,
+    "explanation": "Kalikot को पहाडी भूगोलमा परम्परागत अन्न, आलु/तरकारी, स्याउ/वन स्रोत र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-347",
@@ -4309,8 +4309,8 @@ export const questions = [
       "Bacteria, fungi, actinomycetes र protozoa",
       "चट्टान र बालुवा"
     ],
-    "answerIndex: 2,
-    "explanation: "माटोका सूक्ष्मजीवहरूले जैविक पदार्थ विघटन, पोषक चक्र र माटो संरचनामा मुख्य भूमिका खेल्छन्।"
+    "answerIndex": 2,
+    "explanation": "माटोका सूक्ष्मजीवहरूले जैविक पदार्थ विघटन, पोषक चक्र र माटो संरचनामा मुख्य भूमिका खेल्छन्।"
   },
   {
     "id": "clt-348",
@@ -4321,8 +4321,8 @@ export const questions = [
       "Aerobic मा oxygen हुन्छ र छिटो/कम दुर्गन्धपूर्ण हुन्छ; anaerobic मा oxygen हुँदैन र methane/दुर्गन्धपूर्ण यौगिक बन्न सक्छन्",
       "कुनै फरक छैन"
     ],
-    "answerIndex: 2,
-    "explanation: "Aerobic विघटन कम्पोस्टिङमा सहज हुन्छ भने anaerobic अवस्था wetland/धान खेत वा बन्द खाडलमा देखिन्छ।"
+    "answerIndex": 2,
+    "explanation": "Aerobic विघटन कम्पोस्टिङमा सहज हुन्छ भने anaerobic अवस्था wetland/धान खेत वा बन्द खाडलमा देखिन्छ।"
   },
   {
     "id": "clt-349",
@@ -4333,8 +4333,8 @@ export const questions = [
       "उच्च तथा मध्य पहाडी अन्न, आलु/तरकारी, पशुपालन र वन/जडीबुटी स्रोत",
       "हिउँ चादर मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Bajura र Bajhang का पहाडी/हिमाली भेगमा अन्न, पशुपालन र जडीबुटी/वन स्रोत जीविकाका आधार हुन्।"
+    "answerIndex": 2,
+    "explanation": "Bajura र Bajhang का पहाडी/हिमाली भेगमा अन्न, पशुपालन र जडीबुटी/वन स्रोत जीविकाका आधार हुन्।"
   },
   {
     "id": "clt-350",
@@ -4345,8 +4345,8 @@ export const questions = [
       "वनको जैविक विविधता, उत्पादकत्व र पारिस्थितिक कार्य जोगाउँदै वर्तमान र भविष्यका आवश्यकता पूरा गर्नु",
       "वनमा आगलागी गराउनु"
     ],
-    "answerIndex: 2,
-    "explanation: "दिगो वन व्यवस्थापनले काठ, गैर-काठ वन पैदावार, पानी/कार्बन र जैविक विविधताबीच सन्तुलन राख्छ।"
+    "answerIndex": 2,
+    "explanation": "दिगो वन व्यवस्थापनले काठ, गैर-काठ वन पैदावार, पानी/कार्बन र जैविक विविधताबीच सन्तुलन राख्छ।"
   },
   {
     "id": "clt-351",
@@ -4357,8 +4357,8 @@ export const questions = [
       "समुद्री नुन",
       "जडीबुटी, राल/गोंद, बाँस/बेत, सुगन्धित तेल वा च्याउ"
     ],
-    "answerIndex: 3,
-    "explanation: "काठबाहेक वनबाट प्राप्त हुने जडीबुटी, राल, बेत, मौरी/च्याउ आदि NTFPs मा पर्छन्।"
+    "answerIndex": 3,
+    "explanation": "काठबाहेक वनबाट प्राप्त हुने जडीबुटी, राल, बेत, मौरी/च्याउ आदि NTFPs मा पर्छन्।"
   },
   {
     "id": "clt-352",
@@ -4369,8 +4369,8 @@ export const questions = [
       "माटो मलिलो भएकाले",
       "झारपातलाई बीउ फलाउन दिँदा माटोमा सुषुप्त बीउहरू जम्मा भई पछि उम्रिन सक्ने भएकाले"
     ],
-    "answerIndex: 3,
-    "explanation: "झारपात फुल्नु/बीउ झार्नुअघि नियन्त्रण नगरे माटोमा वर्षौँसम्म टिक्न सक्ने बीउ भण्डार बन्छ।"
+    "answerIndex": 3,
+    "explanation": "झारपात फुल्नु/बीउ झार्नुअघि नियन्त्रण नगरे माटोमा वर्षौँसम्म टिक्न सक्ने बीउ भण्डार बन्छ।"
   },
   {
     "id": "clt-353",
@@ -4381,8 +4381,8 @@ export const questions = [
       "सिँचाइ बन्द गर्ने उपाय",
       "बाली प्रतिस्पर्धा, फसल चक्र, मल्चिङ, यान्त्रिक र आवश्यक परे लक्षित herbicide प्रयोग"
     ],
-    "answerIndex: 3,
-    "explanation: "IWM ले एउटै विधिमा मात्र भर नपरी झारपात प्रतिरोध र वातावरणीय जोखिम कम गर्न विविध उपाय मिलाउँछ।"
+    "answerIndex": 3,
+    "explanation": "IWM ले एउटै विधिमा मात्र भर नपरी झारपात प्रतिरोध र वातावरणीय जोखिम कम गर्न विविध उपाय मिलाउँछ।"
   },
   {
     "id": "clt-354",
@@ -4393,8 +4393,8 @@ export const questions = [
       "हिउँ मात्र",
       "पहाडी तथा उच्च भेगका अन्न, तरकारी/आलु, पशुपालन र वन स्रोत"
     ],
-    "answerIndex: 3,
-    "explanation: "Rukum क्षेत्रको उचाइ र हावापानी विविधताअनुसार अन्न, तरकारी/आलु, पशुपालन र वन स्रोत पाइन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Rukum क्षेत्रको उचाइ र हावापानी विविधताअनुसार अन्न, तरकारी/आलु, पशुपालन र वन स्रोत पाइन्छन्।"
   },
   {
     "id": "clt-355",
@@ -4405,8 +4405,8 @@ export const questions = [
       "बीउको सङ्ख्या",
       "माटोको उर्वरा, संरचना, जलधारण र कार्बन भण्डारणको सूचकका रूपमा"
     ],
-    "answerIndex: 3,
-    "explanation: "Soil organic carbon माटो स्वास्थ्य र जलवायु शमन दुवैसँग जोडिएको मुख्य सूचक हो।"
+    "answerIndex": 3,
+    "explanation": "Soil organic carbon माटो स्वास्थ्य र जलवायु शमन दुवैसँग जोडिएको मुख्य सूचक हो।"
   },
   {
     "id": "clt-356",
@@ -4417,8 +4417,8 @@ export const questions = [
       "परीक्षण गरिएका बीउमध्ये कति प्रतिशत बीउ स्वस्थ बेर्नाका रूपमा उम्रिए भन्ने अनुपात",
       "खेतको क्षेत्रफल"
     ],
-    "answerIndex: 2,
-    "explanation: "१०० बीउमध्ये ८५ वटा उम्रिए ८५% germination भनिन्छ, जसले क्षेत्रफलअनुसार बीउ आवश्यकता तय गर्न मद्दत गर्छ।"
+    "answerIndex": 2,
+    "explanation": "१०० बीउमध्ये ८५ वटा उम्रिए ८५% germination भनिन्छ, जसले क्षेत्रफलअनुसार बीउ आवश्यकता तय गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-357",
@@ -4429,8 +4429,8 @@ export const questions = [
       "हावाको गति र सुकाउने प्रभाव कम भई बाली र माटोको चिस्यान जोगाउन सघाउँछ",
       "माटो बाँझो बनाउँछ"
     ],
-    "answerIndex: 2,
-    "explanation: "तीव्र हावाले transpiration र evaporation बढाउँछ; windbreak ले हावाको गति घटाई माइक्रोक्लाइमेट नरम बनाउँछ।"
+    "answerIndex": 2,
+    "explanation": "तीव्र हावाले transpiration र evaporation बढाउँछ; windbreak ले हावाको गति घटाई माइक्रोक्लाइमेट नरम बनाउँछ।"
   },
   {
     "id": "clt-358",
@@ -4441,8 +4441,8 @@ export const questions = [
       "बेँसीमा न्यानो र उच्च भेगमा चिसो हावापानीअनुसार बाली र पशुपालन फरक हुन्छन्",
       "कृषि शून्य छ"
     ],
-    "answerIndex: 2,
-    "explanation: "महाकाली किनारका बेँसीदेखि उच्च हिमाली भेगसम्म उचाइअनुसार बाली र पशुपालन बदलिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "महाकाली किनारका बेँसीदेखि उच्च हिमाली भेगसम्म उचाइअनुसार बाली र पशुपालन बदलिन्छन्।"
   },
   {
     "id": "clt-359",
@@ -4453,8 +4453,8 @@ export const questions = [
       "बिरुवा प्रयोग गरी माटो वा पानीका प्रदूषक/अतिरिक्त तत्त्व सोस्ने, स्थिर गर्ने वा घटाउने जैविक तरिका",
       "माटो जलाउने काम"
     ],
-    "answerIndex: 2,
-    "explanation: "केही बिरुवा र तिनका जरा-सूक्ष्मजीवले प्रदूषित माटो वा पानी सफा गर्न वा जोखिम घटाउन सघाउँछन्।"
+    "answerIndex": 2,
+    "explanation": "केही बिरुवा र तिनका जरा-सूक्ष्मजीवले प्रदूषित माटो वा पानी सफा गर्न वा जोखिम घटाउन सघाउँछन्।"
   },
   {
     "id": "clt-360",
@@ -4465,8 +4465,8 @@ export const questions = [
       "Legume बिरुवाका जरामा बन्ने साना गाँठा (nodules), जहाँ nitrogen-fixing bacteria रहन्छन्",
       "बीउको बोक्रासँग"
     ],
-    "answerIndex: 2,
-    "explanation: "Root nodules ले सूक्ष्मजीवलाई बासस्थान र ऊर्जा दिन्छन् र बदलामा बिरुवालाई fixed nitrogen मिल्छ।"
+    "answerIndex": 2,
+    "explanation": "Root nodules ले सूक्ष्मजीवलाई बासस्थान र ऊर्जा दिन्छन् र बदलामा बिरुवालाई fixed nitrogen मिल्छ।"
   },
   {
     "id": "clt-361",
@@ -4477,8 +4477,8 @@ export const questions = [
       "पात पहेंलिने, हाँगा सुक्ने (twig dieback) र सानो/विकृत फल लाग्ने समस्या",
       "जरा लामो मात्र बनाउँछ"
     ],
-    "answerIndex: 2,
-    "explanation: "सिट्रस रोग व्यवस्थापनमा स्वस्थ बिरुवा, psyllid vector नियन्त्रण र बगैँचा सरसफाइ महत्त्वपूर्ण मानिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "सिट्रस रोग व्यवस्थापनमा स्वस्थ बिरुवा, psyllid vector नियन्त्रण र बगैँचा सरसफाइ महत्त्वपूर्ण मानिन्छन्।"
   },
   {
     "id": "clt-362",
@@ -4489,8 +4489,8 @@ export const questions = [
       "सहरीकरण, खानी र प्लास्टिक",
       "न्यूनतम माटो खलबल (no/minimum tillage), स्थायी माटो आवरण (mulch/cover) र बाली विविधीकरण/rotation"
     ],
-    "answerIndex: 3,
-    "explanation: "यी तीन सिद्धान्तले माटोको संरचना, चिस्यान, जैविक गतिविधि र erosion नियन्त्रणमा सघाउँछन्।"
+    "answerIndex": 3,
+    "explanation": "यी तीन सिद्धान्तले माटोको संरचना, चिस्यान, जैविक गतिविधि र erosion नियन्त्रणमा सघाउँछन्।"
   },
   {
     "id": "clt-363",
@@ -4501,8 +4501,8 @@ export const questions = [
       "यहाँ माटोको रङ सेतो हुन्छ",
       "धेरैजसो macronutrients र micronutrients को उपलब्धता र सूक्ष्मजीव गतिविधि सन्तुलित रहने भएकाले"
     ],
-    "answerIndex: 3,
-    "explanation: "अलि अम्लीयदेखि तटस्थ नजिकको pH मा पोषक तत्व घुलनशीलता र विषाक्तता जोखिमबीच राम्रो सन्तुलन रहन्छ।"
+    "answerIndex": 3,
+    "explanation": "अलि अम्लीयदेखि तटस्थ नजिकको pH मा पोषक तत्व घुलनशीलता र विषाक्तता जोखिमबीच राम्रो सन्तुलन रहन्छ।"
   },
   {
     "id": "clt-364",
@@ -4513,8 +4513,8 @@ export const questions = [
       "हिउँ मात्र",
       "पहाडी अन्न, तरकारी र अदुवा जस्ता नगदे बालीले किसान आम्दानीमा सघाउँछन्"
     ],
-    "answerIndex: 3,
-    "explanation: "Salyan मा अन्नबालीसँगै तरकारी र अदुवा जस्ता नगदे बाली पनि गरिन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Salyan मा अन्नबालीसँगै तरकारी र अदुवा जस्ता नगदे बाली पनि गरिन्छन्।"
   },
   {
     "id": "clt-365",
@@ -4525,8 +4525,8 @@ export const questions = [
       "कीरा मात्र बढाउँछ",
       "जैविक कार्बन, माटो आवरण र चिस्यान जोगाउन सघाउँछ"
     ],
-    "answerIndex: 3,
-    "explanation: "Crop residue जलाउनुको सट्टा mulch वा incorporation गर्दा पोषक/कार्बन जोगिन्छ र वायु प्रदूषण घट्छ।"
+    "answerIndex": 3,
+    "explanation": "Crop residue जलाउनुको सट्टा mulch वा incorporation गर्दा पोषक/कार्बन जोगिन्छ र वायु प्रदूषण घट्छ।"
   },
   {
     "id": "clt-366",
@@ -4537,8 +4537,8 @@ export const questions = [
       "पाइप फुटाउने",
       "मल नघोल्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "राम्रो filter र नियमित flushing/मर्मतले drip emitters मा माटो, algae वा खनिज जम्न दिँदैन।"
+    "answerIndex": 1,
+    "explanation": "राम्रो filter र नियमित flushing/मर्मतले drip emitters मा माटो, algae वा खनिज जम्न दिँदैन।"
   },
   {
     "id": "clt-367",
@@ -4549,8 +4549,8 @@ export const questions = [
       "वर्षाको कुल दिन",
       "नहरको लम्बाइ"
     ],
-    "answerIndex: 1,
-    "explanation: "उही पानीमा बढी उपज वा उही उपजमा कम पानी लाग्दा WUE उच्च मानिन्छ।"
+    "answerIndex": 1,
+    "explanation": "उही पानीमा बढी उपज वा उही उपजमा कम पानी लाग्दा WUE उच्च मानिन्छ।"
   },
   {
     "id": "clt-368",
@@ -4561,8 +4561,8 @@ export const questions = [
       "मरुभूमि मात्र",
       "हिउँ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Pyuthan का बेँसी र पहाडी भूभागमा अन्न, तेलहन, तरकारी र पशुपालन हुन्छन्।"
+    "answerIndex": 1,
+    "explanation": "Pyuthan का बेँसी र पहाडी भूभागमा अन्न, तेलहन, तरकारी र पशुपालन हुन्छन्।"
   },
   {
     "id": "clt-369",
@@ -4573,8 +4573,8 @@ export const questions = [
       "हावाको गति बढाउँछ",
       "माटो सुकाउँछ"
     ],
-    "answerIndex: 0,
-    "explanation: "वनस्पति पात र जराले माटोलाई सिधा वर्षा प्रहार र बग्ने पानीबाट जोगाउँछन्।"
+    "answerIndex": 0,
+    "explanation": "वनस्पति पात र जराले माटोलाई सिधा वर्षा प्रहार र बग्ने पानीबाट जोगाउँछन्।"
   },
   {
     "id": "clt-370",
@@ -4585,8 +4585,8 @@ export const questions = [
       "नहर भत्काउने",
       "बीउ नष्ट गर्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "भिरालो र वर्षाअनुसार contour वा graded संरचनाले माटो क्षय र जल निकास सन्तुलनमा सघाउँछन्।"
+    "answerIndex": 1,
+    "explanation": "भिरालो र वर्षाअनुसार contour वा graded संरचनाले माटो क्षय र जल निकास सन्तुलनमा सघाउँछन्।"
   },
   {
     "id": "clt-371",
@@ -4597,8 +4597,8 @@ export const questions = [
       "मरुभूमि मात्र",
       "समुद्री kelp"
     ],
-    "answerIndex: 1,
-    "explanation: "Kanchanpur पश्चिम Tarai को उर्वर जिल्ला हो, जहाँ अन्न, तेलहन, दलहन र नगदे/तरकारी खेती हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "Kanchanpur पश्चिम Tarai को उर्वर जिल्ला हो, जहाँ अन्न, तेलहन, दलहन र नगदे/तरकारी खेती हुन्छ।"
   },
   {
     "id": "clt-372",
@@ -4609,8 +4609,8 @@ export const questions = [
       "बीउ सुकाउने काम",
       "पात झार्ने काम"
     ],
-    "answerIndex: 1,
-    "explanation: "बीउले पानी सोसेपछि (imbibition) enzymes सक्रिय भई अङ्कुरणको पहिलो चरण अघि बढ्छ।"
+    "answerIndex": 1,
+    "explanation": "बीउले पानी सोसेपछि (imbibition) enzymes सक्रिय भई अङ्कुरणको पहिलो चरण अघि बढ्छ।"
   },
   {
     "id": "clt-373",
@@ -4621,8 +4621,8 @@ export const questions = [
       "धेरै फल, तरकारी र तेलहन/कोसेबालीमा pollination र फल/बीउ गुणस्तरमा सहयोग पुग्ने भएकाले",
       "विषादी छर्न"
     ],
-    "answerIndex: 2,
-    "explanation: "मौरी लगायत परागणकर्ताले धेरै बालीको उत्पादन र गुणस्तरमा प्रत्यक्ष योगदान दिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "मौरी लगायत परागणकर्ताले धेरै बालीको उत्पादन र गुणस्तरमा प्रत्यक्ष योगदान दिन्छन्।"
   },
   {
     "id": "clt-374",
@@ -4633,8 +4633,8 @@ export const questions = [
       "धान, मकै, कोदो, तरकारी/फलफूल, कफी/चिया र पशुपालन/माछापालन",
       "हिउँ मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Kaski का उपत्यका, ताल र पहाडी भेगमा अन्न, तरकारी/फलफूल, पशुपालन र aquaculture देखिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "Kaski का उपत्यका, ताल र पहाडी भेगमा अन्न, तरकारी/फलफूल, पशुपालन र aquaculture देखिन्छन्।"
   },
   {
     "id": "clt-375",
@@ -4645,8 +4645,8 @@ export const questions = [
       "कम्पोस्ट/जैविक मल, कभर क्रप, मल्चिङ र सन्तुलित जोताइ अपनाउने",
       "माटो बगाउने"
     ],
-    "answerIndex: 2,
-    "explanation: "जैविक अवशेष फिर्ता गर्ने र माटो खलबल घटाउने अभ्यासले organic matter जोगाउन मद्दत गर्छ।"
+    "answerIndex": 2,
+    "explanation": "जैविक अवशेष फिर्ता गर्ने र माटो खलबल घटाउने अभ्यासले organic matter जोगाउन मद्दत गर्छ।"
   },
   {
     "id": "clt-376",
@@ -4657,8 +4657,8 @@ export const questions = [
       "खेतको फरक-फरक स्थानबाट नमुना मिलाई समग्र माटो अवस्थाको प्रतिनिधि नतिजा पाउन",
       "सिँचाइ बन्द गर्न"
     ],
-    "answerIndex: 2,
-    "explanation: "खेतभित्र माटोको गुण फरक हुन सक्ने भएकाले धेरै ठाउँबाट नमुना मिलाई परीक्षण गर्दा अझ भरपर्दो चित्र मिल्छ।"
+    "answerIndex": 2,
+    "explanation": "खेतभित्र माटोको गुण फरक हुन सक्ने भएकाले धेरै ठाउँबाट नमुना मिलाई परीक्षण गर्दा अझ भरपर्दो चित्र मिल्छ।"
   },
   {
     "id": "clt-377",
@@ -4669,8 +4669,8 @@ export const questions = [
       "सूर्यग्रहण",
       "Phytophthora infestans नामक oomycete/रोगजनक"
     ],
-    "answerIndex: 3,
-    "explanation: "Late blight आलु र गोलभेँडाको गम्भीर रोग हो, जसका लागि स्वस्थ बीउ/बेर्ना, निकास र समयमै व्यवस्थापन चाहिन्छ।"
+    "answerIndex": 3,
+    "explanation": "Late blight आलु र गोलभेँडाको गम्भीर रोग हो, जसका लागि स्वस्थ बीउ/बेर्ना, निकास र समयमै व्यवस्थापन चाहिन्छ।"
   },
   {
     "id": "clt-378",
@@ -4681,8 +4681,8 @@ export const questions = [
       "चट्टान थुपार्ने",
       "फसल चक्र, छर्ने समय मिलाउने, सफा बीउ र रोगी/कीराग्रस्त अवशेष हटाउने"
     ],
-    "answerIndex: 3,
-    "explanation: "Cultural control ले बाली व्यवस्थापनका सामान्य तरिकाबाटै कीट/रोगको वातावरण प्रतिकूल बनाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Cultural control ले बाली व्यवस्थापनका सामान्य तरिकाबाटै कीट/रोगको वातावरण प्रतिकूल बनाउँछ।"
   },
   {
     "id": "clt-379",
@@ -4693,8 +4693,8 @@ export const questions = [
       "समुद्री coral",
       "धान, गहुँ, मकै, jute, तेलहन, तरकारी र माछापालन"
     ],
-    "answerIndex: 3,
-    "explanation: "Sunsari पूर्वी Tarai को उर्वर जिल्ला हो, जहाँ अन्न, नगदे बाली र माछा/तरकारी खेती हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "Sunsari पूर्वी Tarai को उर्वर जिल्ला हो, जहाँ अन्न, नगदे बाली र माछा/तरकारी खेती हुन्छ।"
   },
   {
     "id": "clt-380",
@@ -4705,8 +4705,8 @@ export const questions = [
       "दुवै पानी हुन्",
       "Food loss प्रायः उत्पादन/भण्डारण/ढुवानी/प्रशोधनमा हुन्छ; food waste प्रायः खुद्रा/सेवा/उपभोक्ता तहमा बढी देखिन्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "दुवैले खाद्य र स्रोत खेर फाल्छन्, तर आपूर्ति शृङ्खलाका फरक चरणमा देखा पर्छन्।"
+    "answerIndex": 3,
+    "explanation": "दुवैले खाद्य र स्रोत खेर फाल्छन्, तर आपूर्ति शृङ्खलाका फरक चरणमा देखा पर्छन्।"
   },
   {
     "id": "clt-381",
@@ -4717,8 +4717,8 @@ export const questions = [
       "खेतको दूरी",
       "बालीको उचाइ"
     ],
-    "answerIndex: 0,
-    "explanation: "Porosity ले माटोमा हावा र पानी कति अटाउन वा चल्न सक्छन् भन्नेमा भूमिका खेल्छ।"
+    "answerIndex": 0,
+    "explanation": "Porosity ले माटोमा हावा र पानी कति अटाउन वा चल्न सक्छन् भन्नेमा भूमिका खेल्छ।"
   },
   {
     "id": "clt-382",
@@ -4729,8 +4729,8 @@ export const questions = [
       "Micropores चट्टान हुन्",
       "कुनै फरक छैन"
     ],
-    "answerIndex: 0,
-    "explanation: "स्वस्थ माटोमा aeration/drainage का लागि macropores र चिस्यान भण्डारणका लागि micropores दुवै सन्तुलित चाहिन्छन्।"
+    "answerIndex": 0,
+    "explanation": "स्वस्थ माटोमा aeration/drainage का लागि macropores र चिस्यान भण्डारणका लागि micropores दुवै सन्तुलित चाहिन्छन्।"
   },
   {
     "id": "clt-383",
@@ -4741,8 +4741,8 @@ export const questions = [
       "मरुभूमि मात्र",
       "समुद्री coral"
     ],
-    "answerIndex: 0,
-    "explanation: "Morang पूर्वी Tarai को प्रमुख कृषि जिल्ला हो, जहाँ अन्नबाली, jute र तरकारी/फलफूल उत्पादन हुन्छन्।"
+    "answerIndex": 0,
+    "explanation": "Morang पूर्वी Tarai को प्रमुख कृषि जिल्ला हो, जहाँ अन्नबाली, jute र तरकारी/फलफूल उत्पादन हुन्छन्।"
   },
   {
     "id": "clt-384",
@@ -4753,8 +4753,8 @@ export const questions = [
       "प्लास्टिक मल बन्छ",
       "जैविक मल्चले माटो जलाउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "दुवैले चिस्यान र झारपात नियन्त्रणमा सघाउन सक्छन्, तर प्लास्टिक फोहोर/माटोमा अवशेषको व्यवस्थापन ध्यान दिनुपर्छ।"
+    "answerIndex": 1,
+    "explanation": "दुवैले चिस्यान र झारपात नियन्त्रणमा सघाउन सक्छन्, तर प्लास्टिक फोहोर/माटोमा अवशेषको व्यवस्थापन ध्यान दिनुपर्छ।"
   },
   {
     "id": "clt-385",
@@ -4765,8 +4765,8 @@ export const questions = [
       "झारपात मात्र बढ्छ",
       "सिँचाइ बन्द हुन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Legumes ले nitrogen fixation र विविध जरा/अवशेषमार्फत माटो स्वास्थ्य सुधार्न मद्दत गर्छन्।"
+    "answerIndex": 1,
+    "explanation": "Legumes ले nitrogen fixation र विविध जरा/अवशेषमार्फत माटो स्वास्थ्य सुधार्न मद्दत गर्छन्।"
   },
   {
     "id": "clt-386",
@@ -4777,8 +4777,8 @@ export const questions = [
       "मरुभूमि मात्र",
       "समुद्री kelp"
     ],
-    "answerIndex: 1,
-    "explanation: "Rautahat Madhesh को उर्वर फाँटमा पर्छ र अन्न, उखु, तेलहन तथा तरकारी खेती हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "Rautahat Madhesh को उर्वर फाँटमा पर्छ र अन्न, उखु, तेलहन तथा तरकारी खेती हुन्छ।"
   },
   {
     "id": "clt-387",
@@ -4789,8 +4789,8 @@ export const questions = [
       "जरा सुत्छ",
       "माटो पग्लिन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Stomata साँघुरिँदा पानी जोगिन्छ, तर CO2 कम पस्दा photosynthetic rate पनि घट्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "Stomata साँघुरिँदा पानी जोगिन्छ, तर CO2 कम पस्दा photosynthetic rate पनि घट्न सक्छ।"
   },
   {
     "id": "clt-388",
@@ -4801,8 +4801,8 @@ export const questions = [
       "भित्ताको माटो अड्याउन, erosion घटाउन र घाँस/fodder दिन सघाउँछ",
       "सिँचाइ बन्द गर्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "गह्राको भित्तामा जरा बलियो हुने घाँस वा amriso/fodder राख्दा भित्ता बलियो रहन्छ र पशु आहार पनि मिल्छ।"
+    "answerIndex": 2,
+    "explanation": "गह्राको भित्तामा जरा बलियो हुने घाँस वा amriso/fodder राख्दा भित्ता बलियो रहन्छ र पशु आहार पनि मिल्छ।"
   },
   {
     "id": "clt-389",
@@ -4813,8 +4813,8 @@ export const questions = [
       "धान, गहुँ, मकै, उखु, तेलहन, दलहन र तरकारी/फलफूल",
       "समुद्री kelp"
     ],
-    "answerIndex: 2,
-    "explanation: "Mahottari Madhesh को उर्वर कृषि क्षेत्रमा पर्छ र अन्न, उखु, तेलहन तथा तरकारी/फलफूल उत्पादन हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "Mahottari Madhesh को उर्वर कृषि क्षेत्रमा पर्छ र अन्न, उखु, तेलहन तथा तरकारी/फलफूल उत्पादन हुन्छ।"
   },
   {
     "id": "clt-390",
@@ -4825,8 +4825,8 @@ export const questions = [
       "जीवित उपयोगी सूक्ष्मजीव (जस्तै Rhizobium, Azotobacter, PSB)",
       "सिमेन्ट"
     ],
-    "answerIndex: 2,
-    "explanation: "Biofertilizers ले nitrogen fixation वा phosphorus solubilization मार्फत पोषक उपलब्धता सुधार्न मद्दत गर्छन्।"
+    "answerIndex": 2,
+    "explanation": "Biofertilizers ले nitrogen fixation वा phosphorus solubilization मार्फत पोषक उपलब्धता सुधार्न मद्दत गर्छन्।"
   },
   {
     "id": "clt-391",
@@ -4837,8 +4837,8 @@ export const questions = [
       "नर्सरी वा सुरुवाती कलिला बेर्ना (seedlings) मा डाँठ कुहिई ढल्ने अवस्थामा",
       "चट्टानमा"
     ],
-    "answerIndex: 2,
-    "explanation: "अत्यधिक चिस्यान र खराब drainage मा माटोका रोगजनकले कलिला बेर्ना कुहाई ढाल्न (damping-off) सक्छन्।"
+    "answerIndex": 2,
+    "explanation": "अत्यधिक चिस्यान र खराब drainage मा माटोका रोगजनकले कलिला बेर्ना कुहाई ढाल्न (damping-off) सक्छन्।"
   },
   {
     "id": "clt-392",
@@ -4849,8 +4849,8 @@ export const questions = [
       "समुद्री coral",
       "धान, गहुँ, मकै, उखु, तेलहन, दलहन र तरकारी/फलफूल"
     ],
-    "answerIndex: 3,
-    "explanation: "Sarlahi Madhesh को प्रमुख कृषि जिल्ला हो, जहाँ उखु, अन्नबाली, तेलहन र तरकारी/फलफूल हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Sarlahi Madhesh को प्रमुख कृषि जिल्ला हो, जहाँ उखु, अन्नबाली, तेलहन र तरकारी/फलफूल हुन्छन्।"
   },
   {
     "id": "clt-393",
@@ -4861,8 +4861,8 @@ export const questions = [
       "चट्टान मात्र भएको",
       "उचित चिस्यान, जैविक पदार्थ र aeration भएको जीवन्त माटोको"
     ],
-    "answerIndex: 3,
-    "explanation: "गँड्यौलाले माटोमा जैविक पदार्थ मिसाउन, छिद्र बनाउन र संरचना सुधार्न मद्दत गर्छन्।"
+    "answerIndex": 3,
+    "explanation": "गँड्यौलाले माटोमा जैविक पदार्थ मिसाउन, छिद्र बनाउन र संरचना सुधार्न मद्दत गर्छन्।"
   },
   {
     "id": "clt-394",
@@ -4873,8 +4873,8 @@ export const questions = [
       "Argon",
       "Methane (CH4)"
     ],
-    "answerIndex: 3,
-    "explanation: "पानी जमेको anaerobic धान खेतमा methanogenic microbes ले methane (CH4) उत्पादन गर्न सक्छन्।"
+    "answerIndex": 3,
+    "explanation": "पानी जमेको anaerobic धान खेतमा methanogenic microbes ले methane (CH4) उत्पादन गर्न सक्छन्।"
   },
   {
     "id": "clt-395",
@@ -4885,8 +4885,8 @@ export const questions = [
       "समुद्री coral",
       "धान, गहुँ, मकै, तेलहन, माछापालन र तरकारी"
     ],
-    "answerIndex: 3,
-    "explanation: "Rupandehi पश्चिम-मध्य Tarai को प्रमुख अन्न तथा कृषि उत्पादक जिल्ला हो।"
+    "answerIndex": 3,
+    "explanation": "Rupandehi पश्चिम-मध्य Tarai को प्रमुख अन्न तथा कृषि उत्पादक जिल्ला हो।"
   },
   {
     "id": "clt-396",
@@ -4897,8 +4897,8 @@ export const questions = [
       "मल पगाल्न",
       "मौसम र बाली चरणअनुसार छर्ने, मल/सिँचाइ गर्ने र टिप्ने समय योजना बनाउन"
     ],
-    "answerIndex: 3,
-    "explanation: "Crop calendar ले स्थानीय वर्षा/तापक्रम चक्रसँग तालमेल मिलाई कृषि कार्य व्यवस्थित गर्न मद्दत गर्छ।"
+    "answerIndex": 3,
+    "explanation": "Crop calendar ले स्थानीय वर्षा/तापक्रम चक्रसँग तालमेल मिलाई कृषि कार्य व्यवस्थित गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-397",
@@ -4909,8 +4909,8 @@ export const questions = [
       "हिमाली हिउँ",
       "बग्ने पानीले माटोमा बनेका साना-साना नाली/धारा (rills) बाट माटो बग्ने प्रक्रिया"
     ],
-    "answerIndex: 3,
-    "explanation: "Rill erosion सामान्य जोताइले सम्याउन सकिने सानो नालीबाट सुरु हुन्छ, तर नरोके ठूलो gully बन्न सक्छ।"
+    "answerIndex": 3,
+    "explanation": "Rill erosion सामान्य जोताइले सम्याउन सकिने सानो नालीबाट सुरु हुन्छ, तर नरोके ठूलो gully बन्न सक्छ।"
   },
   {
     "id": "clt-398",
@@ -4921,8 +4921,8 @@ export const questions = [
       "बीउ प्रयोगशालामा बन्द मात्र गर्नु",
       "किसानकै खेतबारी र स्थानीय अभ्यासभित्र परम्परागत/स्थानीय जातहरूको खेती र संरक्षण जारी राख्नु"
     ],
-    "answerIndex: 3,
-    "explanation: "On-farm conservation ले स्थानीय हावापानी र संस्कृतिसँगै बीउको जीवन्त विकास र संरक्षणमा सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "On-farm conservation ले स्थानीय हावापानी र संस्कृतिसँगै बीउको जीवन्त विकास र संरक्षणमा सघाउँछ।"
   },
   {
     "id": "clt-399",
@@ -4933,8 +4933,8 @@ export const questions = [
       "मरुभूमि मात्र",
       "समुद्री kelp"
     ],
-    "answerIndex: 0,
-    "explanation: "Kailali सुदूरपश्चिम Tarai को प्रमुख अन्न तथा नगदे/तरकारी उत्पादक जिल्ला हो।"
+    "answerIndex": 0,
+    "explanation": "Kailali सुदूरपश्चिम Tarai को प्रमुख अन्न तथा नगदे/तरकारी उत्पादक जिल्ला हो।"
   },
   {
     "id": "clt-400",
@@ -4945,8 +4945,8 @@ export const questions = [
       "विवाद बढाउन",
       "संरक्षण रोक्न"
     ],
-    "answerIndex: 0,
-    "explanation: "वन, सिँचाइ र जलाधार व्यवस्थापनमा स्थानीय समुदायको सक्रिय संलग्नताले दिगोपन र न्यायपूर्ण लाभ बाँडफाँटमा मद्दत गर्छ।"
+    "answerIndex": 0,
+    "explanation": "वन, सिँचाइ र जलाधार व्यवस्थापनमा स्थानीय समुदायको सक्रिय संलग्नताले दिगोपन र न्यायपूर्ण लाभ बाँडफाँटमा मद्दत गर्छ।"
   },
     {
     "id": "clt-401",
@@ -4970,7 +4970,7 @@ export const questions = [
       "Determinate बिरुवा चट्टान हुन्"
     ],
     "answerIndex": 0,
-    "explanation: "बाली छनोट, काँटछाँट र टिप्ने तालिकामा determinate वा indeterminate वृद्धि स्वभावले महत्त्वपूर्ण असर पार्छ।"
+    "explanation": "बाली छनोट, काँटछाँट र टिप्ने तालिकामा determinate वा indeterminate वृद्धि स्वभावले महत्त्वपूर्ण असर पार्छ।"
   },
   {
     "id": "clt-403",
@@ -4982,7 +4982,7 @@ export const questions = [
       "बिरुवाको पात काट्ने काम"
     ],
     "answerIndex": 0,
-    "explanation: "Contour bunds, tillage वा mulch मार्फत वर्षाको पानी खेतमै अड्याएर बालीलाई चिस्यान दिनु in-situ conservation हो।"
+    "explanation": "Contour bunds, tillage वा mulch मार्फत वर्षाको पानी खेतमै अड्याएर बालीलाई चिस्यान दिनु in-situ conservation हो।"
   },
   {
     "id": "clt-404",
@@ -4994,7 +4994,7 @@ export const questions = [
       "कुनै नदी नहुने भएकाले"
     ],
     "answerIndex": 1,
-    "explanation: "Churiya/Siwalik को भौगोलिक बनावट र तीव्र वर्षामा वन/माटो संरक्षण कमजोर भए तल्लो Tarai मा बाढी/sediment बढ्न सक्छ।"
+    "explanation": "Churiya/Siwalik को भौगोलिक बनावट र तीव्र वर्षामा वन/माटो संरक्षण कमजोर भए तल्लो Tarai मा बाढी/sediment बढ्न सक्छ।"
   },
   {
     "id": "clt-405",
@@ -5006,7 +5006,7 @@ export const questions = [
       "बीउ छर्नुअघि नै"
     ],
     "answerIndex": 1,
-    "explanation: "केही बिरुवा वा झारपातको पात/जरा/अवशेषबाट निस्कने biochemicals ले छिमेकी बिरुवालाई दबाउन सक्छन्।"
+    "explanation": "केही बिरुवा वा झारपातको पात/जरा/अवशेषबाट निस्कने biochemicals ले छिमेकी बिरुवालाई दबाउन सक्छन्।"
   },
   {
     "id": "clt-406",
@@ -5017,8 +5017,8 @@ export const questions = [
       "माटो झन् खुकुलो हुन्छ",
       "पोषक तत्त्व १० गुणा बढ्छन्"
     ],
-    "answerIndex: 1,
-    "explanation: "समान गहिराइमा बारम्बार जोत्दा वा compaction हुँदा बनेको hardpan ले जरा र drainage दुवैलाई सीमित गर्छ।"
+    "answerIndex": 1,
+    "explanation": "समान गहिराइमा बारम्बार जोत्दा वा compaction हुँदा बनेको hardpan ले जरा र drainage दुवैलाई सीमित गर्छ।"
   },
   {
     "id": "clt-407",
@@ -5029,8 +5029,8 @@ export const questions = [
       "मरुभूमि oasis मात्र",
       "ध्रुवीय हिउँ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Mahabharat र मध्यपहाडी भेगमा अन्न, बागवानी, पशुपालन र वन स्रोतको अन्तरसम्बन्ध पाइन्छ।"
+    "answerIndex": 1,
+    "explanation": "Mahabharat र मध्यपहाडी भेगमा अन्न, बागवानी, पशुपालन र वन स्रोतको अन्तरसम्बन्ध पाइन्छ।"
   },
   {
     "id": "clt-408",
@@ -5041,8 +5041,8 @@ export const questions = [
       "रासायनिक मल",
       "पानीको थोपा"
     ],
-    "answerIndex: 1,
-    "explanation: "Seed analysis मा शुद्ध बीउ, अन्य बाली/झारपातका बीउ र inert matter छुट्याई गुणस्तर जाँचिन्छ।"
+    "answerIndex": 1,
+    "explanation": "Seed analysis मा शुद्ध बीउ, अन्य बाली/झारपातका बीउ र inert matter छुट्याई गुणस्तर जाँचिन्छ।"
   },
   {
     "id": "clt-409",
@@ -5053,8 +5053,8 @@ export const questions = [
       "दूरी सानो भए प्रति एकाइ क्षेत्रफलमा बिरुवा सङ्ख्या बढ्छ तर प्रकाश, पानी र पोषकमा प्रतिस्पर्धा पनि बढ्न सक्छ",
       "बीउ उम्रन रोक्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "बालीको जात र उर्वराअनुसार उचित row spacing र density मिलाउँदा स्रोत उपयोग र उपज सन्तुलित हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "बालीको जात र उर्वराअनुसार उचित row spacing र density मिलाउँदा स्रोत उपयोग र उपज सन्तुलित हुन्छ।"
   },
   {
     "id": "clt-410",
@@ -5065,8 +5065,8 @@ export const questions = [
       "छनोट वा प्रजननबाट विकसित विशिष्ट विशेषता (जस्तै उपज, रोग प्रतिरोध, परिपक्व समय) भएका बाली प्रकार",
       "माटोका खनिज"
     ],
-    "answerIndex: 2,
-    "explanation: "Cultivar/variety ले एउटै बाली प्रजातिभित्र किसानले चिन्ने र छनोट गर्ने विशिष्ट गुणयुक्त प्रकार जनाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Cultivar/variety ले एउटै बाली प्रजातिभित्र किसानले चिन्ने र छनोट गर्ने विशिष्ट गुणयुक्त प्रकार जनाउँछ।"
   },
   {
     "id": "clt-411",
@@ -5077,8 +5077,8 @@ export const questions = [
       "Tropical भन्दा अलि चिसो, स्पष्ट ग्रीष्म र हल्का चिसो हिउँद हुने क्षेत्र",
       "मरुभूमि बालुवा"
     ],
-    "answerIndex: 2,
-    "explanation: "Sub-tropical भेगमा सिट्रस, नास्पाती/आरुबखडा, आलु र विभिन्न मौसमी तरकारी खेती फस्टाउन सक्छन्।"
+    "answerIndex": 2,
+    "explanation": "Sub-tropical भेगमा सिट्रस, नास्पाती/आरुबखडा, आलु र विभिन्न मौसमी तरकारी खेती फस्टाउन सक्छन्।"
   },
   {
     "id": "clt-412",
@@ -5089,8 +5089,8 @@ export const questions = [
       "उही जग्गामा छोटो समयमा लगातार/बारम्बार बाली लिई भूमि उपयोग तीव्र बनाउने अभ्यास",
       "सिँचाइ बन्द गर्ने अभ्यास"
     ],
-    "answerIndex: 2,
-    "explanation: "सिँचाइ र उपयुक्त जात भएमा वर्षमा दुई-तीन बाली लगाई intensive cropping गर्न सकिन्छ, तर माटो थकाइ जोगाउनुपर्छ।"
+    "answerIndex": 2,
+    "explanation": "सिँचाइ र उपयुक्त जात भएमा वर्षमा दुई-तीन बाली लगाई intensive cropping गर्न सकिन्छ, तर माटो थकाइ जोगाउनुपर्छ।"
   },
   {
     "id": "clt-413",
@@ -5101,8 +5101,8 @@ export const questions = [
       "प्लास्टिक बनाउने",
       "सुख्खा/कम घाँस हुने याममा पशुलाई पौष्टिक हरियो डालेघाँस र काठ/छाया दिने"
     ],
-    "answerIndex: 3,
-    "explanation: "नेपालका पहाडी agroforestry प्रणालीमा डालेघाँसका रूखले पशु आहार र वन-कृषि सन्तुलनमा सघाउँछन्।"
+    "answerIndex": 3,
+    "explanation": "नेपालका पहाडी agroforestry प्रणालीमा डालेघाँसका रूखले पशु आहार र वन-कृषि सन्तुलनमा सघाउँछन्।"
   },
   {
     "id": "clt-414",
@@ -5113,8 +5113,8 @@ export const questions = [
       "चट्टानभित्र",
       "असमान/भिरालो जमिन वा छिटो infiltration हुने बलौटे माटोमा"
     ],
-    "answerIndex: 3,
-    "explanation: "समतल नभएको वा बलौटे माटोमा sprinkler ले एकनास पानी छर्किन मद्दत गर्छ, तर लागत र हावाको असर ध्यान दिनुपर्छ।"
+    "answerIndex": 3,
+    "explanation": "समतल नभएको वा बलौटे माटोमा sprinkler ले एकनास पानी छर्किन मद्दत गर्छ, तर लागत र हावाको असर ध्यान दिनुपर्छ।"
   },
   {
     "id": "clt-415",
@@ -5125,8 +5125,8 @@ export const questions = [
       "दुवैले सिँचाइ रोक्छन्",
       "दुवैले खाली माटो जोगाई erosion र चिस्यान वाष्पीकरण घटाउन सघाउँछन्"
     ],
-    "answerIndex: 3,
-    "explanation: "Mulch सतही आवरण हो भने cover crop जीवित बाली हो; दुवैले माटो संरक्षणमा योगदान दिन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Mulch सतही आवरण हो भने cover crop जीवित बाली हो; दुवैले माटो संरक्षणमा योगदान दिन्छन्।"
   },
   {
     "id": "clt-416",
@@ -5137,8 +5137,8 @@ export const questions = [
       "मरुभूमि date खेती",
       "अत्यधिक चिसो, छोटो मौसम, उच्च चरन/पशुपालन, सीमित बाली र जडीबुटी/पारिस्थितिक मूल्य"
     ],
-    "answerIndex: 3,
-    "explanation: "उच्च हिमाली/अल्पाइन भेगमा छोटो कृषि ऋतु र चिसो हावापानीका कारण चरन/पशुपालन र विशिष्ट बाली/स्रोत प्रमुख हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "उच्च हिमाली/अल्पाइन भेगमा छोटो कृषि ऋतु र चिसो हावापानीका कारण चरन/पशुपालन र विशिष्ट बाली/स्रोत प्रमुख हुन्छन्।"
   },
   {
     "id": "clt-417",
@@ -5149,8 +5149,8 @@ export const questions = [
       "समुद्री नुन",
       "CO2 र पानीबाट carbohydrates (शर्करा) र oxygen"
     ],
-    "answerIndex: 3,
-    "explanation: "Photosynthesis बिरुवाको वृद्धि र बाली biomass निर्माणको आधारभूत जैविक रासायनिक प्रक्रिया हो।"
+    "answerIndex": 3,
+    "explanation": "Photosynthesis बिरुवाको वृद्धि र बाली biomass निर्माणको आधारभूत जैविक रासायनिक प्रक्रिया हो।"
   },
   {
     "id": "clt-418",
@@ -5161,8 +5161,8 @@ export const questions = [
       "माटो बग्छ",
       "केही चलायमान पोषक (जस्तै nitrogen) पुराना पातबाट नयाँ/भण्डारण अङ्गतिर सर्न सक्छन्"
     ],
-    "answerIndex: 3,
-    "explanation: "Senescence समयमा क्लोरोफिल र प्रोटिन टुट्दा केही पोषक तत्त्व पुनः उपयोगमा जान सक्छन्।"
+    "answerIndex": 3,
+    "explanation": "Senescence समयमा क्लोरोफिल र प्रोटिन टुट्दा केही पोषक तत्त्व पुनः उपयोगमा जान सक्छन्।"
   },
   {
     "id": "clt-419",
@@ -5173,8 +5173,8 @@ export const questions = [
       "बालुवा मात्र भएर",
       "अधिक वर्षा/leaching र अम्लीय parent material/वन-माटो प्रक्रियाले base cations पखालिन सक्ने भएकाले"
     ],
-    "answerIndex: 3,
-    "explanation: "धेरै वर्षा र leaching भएको क्षेत्रमा calcium, magnesium जस्ता क्षारीय cations घट्दा माटो अम्लीय हुन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "धेरै वर्षा र leaching भएको क्षेत्रमा calcium, magnesium जस्ता क्षारीय cations घट्दा माटो अम्लीय हुन सक्छ।"
   },
   {
     "id": "clt-420",
@@ -5185,8 +5185,8 @@ export const questions = [
       "सडक र पुल",
       "फलफूल, तरकारी, मसला, फूल/सजावटी र बगैँचा बाली"
     ],
-    "answerIndex: 3,
-    "explanation: "Horticulture ले सघन रूपमा व्यवस्थापन गरिने फलफूल, तरकारी, फूल तथा बागवानी बाली समेट्छ।"
+    "answerIndex": 3,
+    "explanation": "Horticulture ले सघन रूपमा व्यवस्थापन गरिने फलफूल, तरकारी, फूल तथा बागवानी बाली समेट्छ।"
   },
   {
     "id": "clt-421",
@@ -5197,8 +5197,8 @@ export const questions = [
       "बाली नकाट्ने",
       "जरा काट्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "सन्तुलित मल र उपयुक्त जातले बिरुवा ढल्ने जोखिम कम गर्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "सन्तुलित मल र उपयुक्त जातले बिरुवा ढल्ने जोखिम कम गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-422",
@@ -5209,8 +5209,8 @@ export const questions = [
       "Structure माटोको रङ मात्र हो",
       "Texture पानीको नाप हो"
     ],
-    "answerIndex: 1,
-    "explanation: "जोताइ वा जैविक पदार्थले structure बदल्न सकिन्छ, तर आधारभूत texture तुलनात्मक रूपमा स्थिर रहन्छ।"
+    "answerIndex": 1,
+    "explanation": "जोताइ वा जैविक पदार्थले structure बदल्न सकिन्छ, तर आधारभूत texture तुलनात्मक रूपमा स्थिर रहन्छ।"
   },
   {
     "id": "clt-423",
@@ -5221,8 +5221,8 @@ export const questions = [
       "घाम नलाग्नु",
       "जमिन नहुनु"
     ],
-    "answerIndex: 1,
-    "explanation: "रूख र बालीबीचको छायाँ/जरा प्रतिस्पर्धा सन्तुलन राख्न उचित प्राविधिक मार्गदर्शन र व्यवस्थापन आवश्यक हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "रूख र बालीबीचको छायाँ/जरा प्रतिस्पर्धा सन्तुलन राख्न उचित प्राविधिक मार्गदर्शन र व्यवस्थापन आवश्यक हुन्छ।"
   },
   {
     "id": "clt-424",
@@ -5233,8 +5233,8 @@ export const questions = [
       "बीउको लम्बाइ",
       "बीउको मूल्य"
     ],
-    "answerIndex: 1,
-    "explanation: "Viable बीउ जीवित हुन्छ, यद्यपि dormancy वा प्रतिकूल अवस्थाले तुरुन्त नउम्रिन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "Viable बीउ जीवित हुन्छ, यद्यपि dormancy वा प्रतिकूल अवस्थाले तुरुन्त नउम्रिन सक्छ।"
   },
   {
     "id": "clt-425",
@@ -5245,8 +5245,8 @@ export const questions = [
       "समुद्री ज्वारभाटाले",
       "माटोमुनिको हावाले"
     ],
-    "answerIndex: 1,
-    "explanation: "खाली माटोमा वर्षाका थोपा सिधै पर्दा कण छुट्टिन्छन् र सतहका छिद्र बन्द भई runoff बढ्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "खाली माटोमा वर्षाका थोपा सिधै पर्दा कण छुट्टिन्छन् र सतहका छिद्र बन्द भई runoff बढ्न सक्छ।"
   },
   {
     "id": "clt-426",
@@ -5257,8 +5257,8 @@ export const questions = [
       "बीउ गन्न मात्र",
       "माटो जोत्न"
     ],
-    "answerIndex: 1,
-    "explanation: "नियमित scouting ले समस्या कुन चरणमा र कति मात्रामा छ भन्ने यकिन गरी ETL अनुसार निर्णय लिन सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "नियमित scouting ले समस्या कुन चरणमा र कति मात्रामा छ भन्ने यकिन गरी ETL अनुसार निर्णय लिन सघाउँछ।"
   },
   {
     "id": "clt-427",
@@ -5269,8 +5269,8 @@ export const questions = [
       "खानी उत्खनन",
       "सडक निर्माण"
     ],
-    "answerIndex: 1,
-    "explanation: "Homegarden ले घरायसी पोषण विविधता, जैविक विविधता र दैनिक उपभोगमा सजिलो पहुँच दिन्छ।"
+    "answerIndex": 1,
+    "explanation": "Homegarden ले घरायसी पोषण विविधता, जैविक विविधता र दैनिक उपभोगमा सजिलो पहुँच दिन्छ।"
   },
   {
     "id": "clt-428",
@@ -5281,8 +5281,8 @@ export const questions = [
       "खेतको क्षेत्रफलसँग मात्र",
       "बीउको मूल्यसँग"
     ],
-    "answerIndex: 1,
-    "explanation: "ETc = Kc × ET0 मोडेलले मौसम र बालीको वृद्धि अवस्थाअनुसार पानी वाष्पीकरण/transpiration अनुमान गर्छ।"
+    "answerIndex": 1,
+    "explanation": "ETc = Kc × ET0 मोडेलले मौसम र बालीको वृद्धि अवस्थाअनुसार पानी वाष्पीकरण/transpiration अनुमान गर्छ।"
   },
   {
     "id": "clt-429",
@@ -5293,8 +5293,8 @@ export const questions = [
       "Humus",
       "नुन"
     ],
-    "answerIndex: 2,
-    "explanation: "Humus गाढा र अपेक्षाकृत स्थिर जैविक पदार्थ हो, जसले CEC, water holding र माटो संरचना सुधार्छ।"
+    "answerIndex": 2,
+    "explanation": "Humus गाढा र अपेक्षाकृत स्थिर जैविक पदार्थ हो, जसले CEC, water holding र माटो संरचना सुधार्छ।"
   },
   {
     "id": "clt-430",
@@ -5305,8 +5305,8 @@ export const questions = [
       "Biotic जीवित कारक (कीट, रोग, झारपात) बाट हुन्छ; abiotic निर्जीव वातावरणीय कारक (खडेरी, बाढी, ताप, लवणता) बाट",
       "Biotic माटो मात्र हो"
     ],
-    "answerIndex: 2,
-    "explanation: "बाली व्यवस्थापन र जात छनोटमा biotic तथा abiotic दुवै तनाव बुझ्नु महत्त्वपूर्ण हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "बाली व्यवस्थापन र जात छनोटमा biotic तथा abiotic दुवै तनाव बुझ्नु महत्त्वपूर्ण हुन्छ।"
   },
   {
     "id": "clt-431",
@@ -5317,8 +5317,8 @@ export const questions = [
       "आरु, आरुबखडा, नास्पाती, ओखर/कागजी बदाम वा समशीतोष्ण तरकारी/बाली",
       "हिउँ मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "मध्य-समशीतोष्ण तापक्रममा केही deciduous फलफूल र समशीतोष्ण तरकारी/अन्न फल्न सक्छन्।"
+    "answerIndex": 2,
+    "explanation": "मध्य-समशीतोष्ण तापक्रममा केही deciduous फलफूल र समशीतोष्ण तरकारी/अन्न फल्न सक्छन्।"
   },
   {
     "id": "clt-432",
@@ -5329,8 +5329,8 @@ export const questions = [
       "निर्माण/मर्मत कमजोर भए, drainage नमिले वा अत्यधिक पानी/भूकम्पमा गह्रा भत्किन/पहिरो जान सक्ने",
       "माटो मलिलो बनाउने मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Terrace राम्रो भए पनि निकास (drainage) र भित्ता मर्मत नपुगे saturated माटोमा slope failure हुन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Terrace राम्रो भए पनि निकास (drainage) र भित्ता मर्मत नपुगे saturated माटोमा slope failure हुन सक्छ।"
   },
   {
     "id": "clt-433",
@@ -5341,8 +5341,8 @@ export const questions = [
       "छिटो बढ्ने, biomass दिने र legume भएकाले nitrogen fixation मार्फत माटो समृद्ध गर्न सघाउने भएकाले",
       "पानी सुकाउने भएकाले"
     ],
-    "answerIndex: 2,
-    "explanation: "ढैँचा छिटो हुर्कने कोसेबाली हो, जसलाई फूल फुल्नुअघि/कम काष्ठ हुँदा माटोमा जोती जैविक र nitrogen लाभ लिन सकिन्छ।"
+    "answerIndex": 2,
+    "explanation": "ढैँचा छिटो हुर्कने कोसेबाली हो, जसलाई फूल फुल्नुअघि/कम काष्ठ हुँदा माटोमा जोती जैविक र nitrogen लाभ लिन सकिन्छ।"
   },
   {
     "id": "clt-434",
@@ -5353,8 +5353,8 @@ export const questions = [
       "वर्षा हुँदा मात्र",
       "एउटै सक्रिय रसायन/मोड बारम्बार प्रयोग गर्दा प्रतिरोधी कीट/रोगजनक छनोट भई बढी मात्रामा फैलँदा"
     ],
-    "answerIndex: 3,
-    "explanation: "एउटै रसायनको निरन्तर प्रयोगले प्रतिरोध विकास गराउन सक्छ; त्यसैले IPM र मोड-अफ-एक्शन विविधता उपयोगी हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "एउटै रसायनको निरन्तर प्रयोगले प्रतिरोध विकास गराउन सक्छ; त्यसैले IPM र मोड-अफ-एक्शन विविधता उपयोगी हुन्छ।"
   },
   {
     "id": "clt-435",
@@ -5365,8 +5365,8 @@ export const questions = [
       "खानी खन्न मात्र",
       "हावापानी, माटो र भू-आकृतिअनुसार उपयुक्त बाली, स्रोत क्षमता र वातावरणीय अनुकूलता पहिचान गर्न"
     ],
-    "answerIndex: 3,
-    "explanation: "AEZ ले क्षेत्रको भौतिक तथा जलवायु अवस्थाअनुसार कृषि योजना र बाली सिफारिसलाई सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "AEZ ले क्षेत्रको भौतिक तथा जलवायु अवस्थाअनुसार कृषि योजना र बाली सिफारिसलाई सघाउँछ।"
   },
   {
     "id": "clt-436",
@@ -5377,8 +5377,8 @@ export const questions = [
       "चट्टानी पठार",
       "नेपालको अन्न भण्डार (granary) — समथर उर्वर फाँट र उच्च अन्न उत्पादनका कारण"
     ],
-    "answerIndex: 3,
-    "explanation: "कुल क्षेत्रफलको सानो हिस्सा भए पनि समथर जमिन र उर्वर माटोका कारण Tarai मा अन्न उत्पादनको ठूलो हिस्सा हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "कुल क्षेत्रफलको सानो हिस्सा भए पनि समथर जमिन र उर्वर माटोका कारण Tarai मा अन्न उत्पादनको ठूलो हिस्सा हुन्छ।"
   },
   {
     "id": "clt-437",
@@ -5389,8 +5389,8 @@ export const questions = [
       "माटो सुकाएर",
       "स्पन्जजस्तै पानी अड्याउने र राम्रो soil aggregation तथा pores बनाउने क्षमताले"
     ],
-    "answerIndex: 3,
-    "explanation: "जैविक पदार्थले माटो कण जोड्ने र चिस्यान अड्याउने दुवै काम गर्छ।"
+    "answerIndex": 3,
+    "explanation": "जैविक पदार्थले माटो कण जोड्ने र चिस्यान अड्याउने दुवै काम गर्छ।"
   },
   {
     "id": "clt-438",
@@ -5401,8 +5401,8 @@ export const questions = [
       "तौल घट्दैन",
       "श्वसन बढ्ने, ढुसी/कीरा लाग्ने र बीउ छिटो viability गुमाउने"
     ],
-    "answerIndex: 3,
-    "explanation: "बीउको moisture र भण्डारण तापक्रम नियन्त्रण नगरे ढुसी र छिटो aging बाट germination घट्छ।"
+    "answerIndex": 3,
+    "explanation": "बीउको moisture र भण्डारण तापक्रम नियन्त्रण नगरे ढुसी र छिटो aging बाट germination घट्छ।"
   },
   {
     "id": "clt-439",
@@ -5413,8 +5413,8 @@ export const questions = [
       "समुद्रमा बगाउने",
       "कभर बाली वा समयसापेक्ष व्यवस्थापन गरी झारपात बीउ भण्डार (seed bank) बढ्न नदिने"
     ],
-    "answerIndex: 3,
-    "explanation: "खाली समयमा झारपात फैलन दिए अर्को बालीमा झार व्यवस्थापन झन् कठिन हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "खाली समयमा झारपात फैलन दिए अर्को बालीमा झार व्यवस्थापन झन् कठिन हुन्छ।"
   },
   {
     "id": "clt-440",
@@ -5425,8 +5425,8 @@ export const questions = [
       "केवल सडक निर्माण",
       "परागण, माटो उर्वरा, जल नियमन, कार्बन भण्डारण र जैविक विविधताजस्ता पारिस्थितिक लाभ"
     ],
-    "answerIndex: 3,
-    "explanation: "कृषि प्रणालीले पारिस्थितिक सेवा उपभोग गर्नुका साथै सही व्यवस्थापनमा योगदान पनि दिन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "कृषि प्रणालीले पारिस्थितिक सेवा उपभोग गर्नुका साथै सही व्यवस्थापनमा योगदान पनि दिन सक्छ।"
   },
   {
     "id": "clt-441",
@@ -5437,8 +5437,8 @@ export const questions = [
       "हिउँमा मात्र",
       "बालुवामा मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "अम्लीय माटोमा घुलनशील Al3+ बढ्दा जराको टुप्पो छोटो/बाक्लो भई पानी र पोषक सोस्न गाह्रो हुन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "अम्लीय माटोमा घुलनशील Al3+ बढ्दा जराको टुप्पो छोटो/बाक्लो भई पानी र पोषक सोस्न गाह्रो हुन सक्छ।"
   },
   {
     "id": "clt-442",
@@ -5449,8 +5449,8 @@ export const questions = [
       "माटो जोत्ने",
       "पात झार्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "Drip/fertigation ले समय र स्थानअनुसार पोषक पुर्याउन सघाउँछ, तर प्रणाली सफा राख्नुपर्छ।"
+    "answerIndex": 1,
+    "explanation": "Drip/fertigation ले समय र स्थानअनुसार पोषक पुर्याउन सघाउँछ, तर प्रणाली सफा राख्नुपर्छ।"
   },
   {
     "id": "clt-443",
@@ -5461,8 +5461,8 @@ export const questions = [
       "चट्टान फुटाउने",
       "आगो बाल्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "घाँस/फोडर्स खेतीले दूध/मासु उत्पादन सघाउनुका साथै भिरालो/गह्राको माटो क्षय घटाउन मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "घाँस/फोडर्स खेतीले दूध/मासु उत्पादन सघाउनुका साथै भिरालो/गह्राको माटो क्षय घटाउन मद्दत गर्छ।"
   },
   {
     "id": "clt-444",
@@ -5473,8 +5473,8 @@ export const questions = [
       "सिँचाइ बच्ने मात्र",
       "बीउ छिटो पाक्ने मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "फरक botanical family घुमाउँदा साझा रोग/कीरा चक्र तोड्न सजिलो हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "फरक botanical family घुमाउँदा साझा रोग/कीरा चक्र तोड्न सजिलो हुन्छ।"
   },
   {
     "id": "clt-445",
@@ -5485,8 +5485,8 @@ export const questions = [
       "हावाको चाप नाप्न",
       "समुद्री छाल नाप्न"
     ],
-    "answerIndex: 1,
-    "explanation: "चिस्यानको यथार्थ अवस्था हेरेर सिँचाइ गर्दा धेरै वा थोरै पानी दिने जोखिम कम हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "चिस्यानको यथार्थ अवस्था हेरेर सिँचाइ गर्दा धेरै वा थोरै पानी दिने जोखिम कम हुन्छ।"
   },
   {
     "id": "clt-446",
@@ -5497,8 +5497,8 @@ export const questions = [
       "माटो सुकाउन",
       "बीउ जलाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "Contour trenches ले ढालको पानी सोस्न समय दिन्छ र माथिल्लो-तल्लो क्षेत्रको जल सन्तुलन सुधार्न सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Contour trenches ले ढालको पानी सोस्न समय दिन्छ र माथिल्लो-तल्लो क्षेत्रको जल सन्तुलन सुधार्न सघाउँछ।"
   },
   {
     "id": "clt-447",
@@ -5509,8 +5509,8 @@ export const questions = [
       "खानी इजाजतसँग",
       "सडक करसँग"
     ],
-    "answerIndex: 1,
-    "explanation: "जैविक उपजको विश्वसनीयता र बजार पहुँचका लागि प्रमाणीकरण र गुणस्तर प्रणाली महत्त्वपूर्ण हुन्छन्।"
+    "answerIndex": 1,
+    "explanation": "जैविक उपजको विश्वसनीयता र बजार पहुँचका लागि प्रमाणीकरण र गुणस्तर प्रणाली महत्त्वपूर्ण हुन्छन्।"
   },
   {
     "id": "clt-448",
@@ -5521,8 +5521,8 @@ export const questions = [
       "माटोबाट",
       "चट्टानबाट"
     ],
-    "answerIndex: 1,
-    "explanation: "पातका stomata खुल्दा CO2 भित्र पस्छ र सँगै पानी वाष्प बाहिर निस्कन्छ।"
+    "answerIndex": 1,
+    "explanation": "पातका stomata खुल्दा CO2 भित्र पस्छ र सँगै पानी वाष्प बाहिर निस्कन्छ।"
   },
   {
     "id": "clt-449",
@@ -5533,8 +5533,8 @@ export const questions = [
       "पानी शुद्ध हुने भएकाले",
       "माटो मलिलो हुने भएकाले"
     ],
-    "answerIndex: 1,
-    "explanation: "निरन्तर अत्यधिक चरिचरनले चरन/वनको वनस्पति र माटो संरचना दुवैलाई कमजोर बनाउँछ।"
+    "answerIndex": 1,
+    "explanation": "निरन्तर अत्यधिक चरिचरनले चरन/वनको वनस्पति र माटो संरचना दुवैलाई कमजोर बनाउँछ।"
   },
   {
     "id": "clt-450",
@@ -5545,8 +5545,8 @@ export const questions = [
       "सिँचाइ नगर्नु",
       "बाली त्याग्नु"
     ],
-    "answerIndex: 1,
-    "explanation: "अनुकूल जात, जल/माटो संरक्षण र बाली विविधीकरणले कृषि प्रणालीको climate resilience बढाउँछन्।"
+    "answerIndex": 1,
+    "explanation": "अनुकूल जात, जल/माटो संरक्षण र बाली विविधीकरणले कृषि प्रणालीको climate resilience बढाउँछन्।"
   },
   {
     "id": "clt-451",
@@ -5557,8 +5557,8 @@ export const questions = [
       "हावाको गति नाप्न",
       "अम्लीय माटोको pH वांछित स्तरमा पुर्याउन कति lime चाहिन्छ भन्ने अनुमान गर्न"
     ],
-    "answerIndex: 3,
-    "explanation: "माटोको exchangeable/reserve acidity ले lime आवश्यकता तय गर्ने भएकाले buffer pH उपयोगी हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "माटोको exchangeable/reserve acidity ले lime आवश्यकता तय गर्ने भएकाले buffer pH उपयोगी हुन्छ।"
   },
   {
     "id": "clt-452",
@@ -5569,8 +5569,8 @@ export const questions = [
       "चट्टानको खनिजसँग मात्र",
       "बाली उत्पादन र माटो/जल/जलवायु व्यवस्थापनका सिद्धान्त र अभ्याससँग"
     ],
-    "answerIndex: 3,
-    "explanation: "Agronomy मा बाली स्थापना, पोषण, सिँचाइ, झारपात/बाली व्यवस्थापन र उत्पादकत्व-दिगोपन अध्ययन गरिन्छ।"
+    "answerIndex": 3,
+    "explanation": "Agronomy मा बाली स्थापना, पोषण, सिँचाइ, झारपात/बाली व्यवस्थापन र उत्पादकत्व-दिगोपन अध्ययन गरिन्छ।"
   },
   {
     "id": "clt-453",
@@ -5581,8 +5581,8 @@ export const questions = [
       "समुद्री kelp मात्र",
       "धान, मकै, तरकारी र नगदे बाली"
     ],
-    "answerIndex: 3,
-    "explanation: "Jhapa को उर्वर पूर्वी Tarai वातावरणमा धान, तरकारी, tea र supari जस्ता बाली पाइन्छन्।"
+    "answerIndex": 3,
+    "explanation": "Jhapa को उर्वर पूर्वी Tarai वातावरणमा धान, तरकारी, tea र supari जस्ता बाली पाइन्छन्।"
   },
   {
     "id": "clt-454",
@@ -5593,8 +5593,8 @@ export const questions = [
       "पानी प्रदूषित बनाउन",
       "किनार स्थिर राख्न, sediment/पोषक छान्न र जलीय/स्थलीय जैविक विविधता जोगाउन"
     ],
-    "answerIndex: 3,
-    "explanation: "नदी किनारका रूख/झाडी र घाँसले किनार कटान रोक्न र जल पारिस्थितिकी जोगाउन सघाउँछन्।"
+    "answerIndex": 3,
+    "explanation": "नदी किनारका रूख/झाडी र घाँसले किनार कटान रोक्न र जल पारिस्थितिकी जोगाउन सघाउँछन्।"
   },
   {
     "id": "clt-455",
@@ -5605,8 +5605,8 @@ export const questions = [
       "बीउ फालिन्छ",
       "नियन्त्रित रूपमा आंशिक पानी सोसाएर (germination अघि नै रोकी) छिटो र एकरूप अङ्कुरण तयारी गरिन्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "Seed priming ले प्रतिकूल तापक्रम वा चिस्यानमा पनि छिटो र समान germination हुन मद्दत गर्छ।"
+    "answerIndex": 3,
+    "explanation": "Seed priming ले प्रतिकूल तापक्रम वा चिस्यानमा पनि छिटो र समान germination हुन मद्दत गर्छ।"
   },
   {
     "id": "clt-456",
@@ -5617,8 +5617,8 @@ export const questions = [
       "पानी बगाउने",
       "बालीको मागअनुसार split application, कभर क्रप र सन्तुलित सिँचाइ गर्ने"
     ],
-    "answerIndex: 3,
-    "explanation: "बिरुवाले तुरुन्त लिन नसक्ने धेरै nitrate एकैपटक राख्दा पानीसँगै तल बग्ने (leaching) जोखिम बढ्छ।"
+    "answerIndex": 3,
+    "explanation": "बिरुवाले तुरुन्त लिन नसक्ने धेरै nitrate एकैपटक राख्दा पानीसँगै तल बग्ने (leaching) जोखिम बढ्छ।"
   },
   {
     "id": "clt-457",
@@ -5629,8 +5629,8 @@ export const questions = [
       "कृषि पूर्ण रूपमा शून्य छ",
       "वन, चरन र कृषि भूमिबीच जलाधार, डालेघाँस/मल र भूमि उपयोग परिवर्तनको घनिष्ठ सम्बन्ध छ"
     ],
-    "answerIndex: 3,
-    "explanation: "नेपालमा वन, घाँसे मैदान र कृषि भूमिबीच पोषक, पानी र जीविकाको बलियो अन्तरसम्बन्ध देखिन्छ।"
+    "answerIndex": 3,
+    "explanation": "नेपालमा वन, घाँसे मैदान र कृषि भूमिबीच पोषक, पानी र जीविकाको बलियो अन्तरसम्बन्ध देखिन्छ।"
   },
   {
     "id": "clt-458",
@@ -5641,8 +5641,8 @@ export const questions = [
       "माटो खुकुलो हुने भएकाले",
       "Osmotic प्रभावले पानी सोस्न गाह्रो हुने र केही आयन (जस्तै Na+, Cl-) को विषाक्तता वा पोषक असन्तुलन हुने भएकाले"
     ],
-    "answerIndex: 3,
-    "explanation: "उच्च लवणताले बिरुवालाई माटोमा पानी हुँदाहुँदै पनि सोस्न कठिन बनाउँछ।"
+    "answerIndex": 3,
+    "explanation": "उच्च लवणताले बिरुवालाई माटोमा पानी हुँदाहुँदै पनि सोस्न कठिन बनाउँछ।"
   },
   {
     "id": "clt-459",
@@ -5653,8 +5653,8 @@ export const questions = [
       "तौल घटाउन मात्र",
       "आकार, तौल, पाकेको अवस्था र गुणस्तरअनुसार छुट्याई बजार मूल्य र प्याकेजिङ/भण्डारण सुधार्न"
     ],
-    "answerIndex: 3,
-    "explanation: "Grading ले गुणस्तरीय उपजको मूल्य पाउन, क्षति घटाउन र प्रशोधन/बजार वर्गीकरणमा सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Grading ले गुणस्तरीय उपजको मूल्य पाउन, क्षति घटाउन र प्रशोधन/बजार वर्गीकरणमा सघाउँछ।"
   },
   {
     "id": "clt-460",
@@ -5665,8 +5665,8 @@ export const questions = [
       "तल्लो भेग मात्र हेर्ने",
       "जल चक्र, भूमि उपयोग, सामाजिक-आर्थिक माग र पारिस्थितिक सन्तुलनलाई समन्वयात्मक रूपमा व्यवस्थापन गर्ने"
     ],
-    "answerIndex: 3,
-    "explanation: "IWRM ले खानेपानी, सिँचाइ, ऊर्जा, उद्योग र पारिस्थितिक प्रणालीबीचको पानी माग सन्तुलनमा राख्न जोड दिन्छ।"
+    "answerIndex": 3,
+    "explanation": "IWRM ले खानेपानी, सिँचाइ, ऊर्जा, उद्योग र पारिस्थितिक प्रणालीबीचको पानी माग सन्तुलनमा राख्न जोड दिन्छ।"
   },
   {
     "id": "clt-461",
@@ -5677,8 +5677,8 @@ export const questions = [
       "पानी शुद्ध बनाउँछ",
       "बीउ छिटो पाक्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "विशेषतः भिजेको माटोमा भारी भार पर्दा compaction बढी हुन्छ, जसले जरा वृद्धि र drainage घटाउँछ।"
+    "answerIndex": 1,
+    "explanation": "विशेषतः भिजेको माटोमा भारी भार पर्दा compaction बढी हुन्छ, जसले जरा वृद्धि र drainage घटाउँछ।"
   },
   {
     "id": "clt-462",
@@ -5689,8 +5689,8 @@ export const questions = [
       "माटो बगाएर",
       "पानी सुकाएर"
     ],
-    "answerIndex: 1,
-    "explanation: "सतह ढाकिँदा झारपातका बीउ उम्रन र बढ्न आवश्यक प्रकाश/वातावरण सीमित हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "सतह ढाकिँदा झारपातका बीउ उम्रन र बढ्न आवश्यक प्रकाश/वातावरण सीमित हुन्छ।"
   },
   {
     "id": "clt-463",
@@ -5701,8 +5701,8 @@ export const questions = [
       "१२ महिना लगातार धान मात्र",
       "कुनै बाली हुँदैन"
     ],
-    "answerIndex: 1,
-    "explanation: "उच्च हिमाली/पहाडी चिसो भेगमा छोटो growing season ले बाली चक्रलाई सीमित गर्छ।"
+    "answerIndex": 1,
+    "explanation": "उच्च हिमाली/पहाडी चिसो भेगमा छोटो growing season ले बाली चक्रलाई सीमित गर्छ।"
   },
   {
     "id": "clt-464",
@@ -5713,8 +5713,8 @@ export const questions = [
       "Productivity चट्टान मात्र हो",
       "Fertility पानीको नाप हो"
     ],
-    "answerIndex: 1,
-    "explanation: "माटो उर्वर भए पनि पानी नपुगे वा रोग लागे वास्तविक productivity कम हुन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "माटो उर्वर भए पनि पानी नपुगे वा रोग लागे वास्तविक productivity कम हुन सक्छ।"
   },
   {
     "id": "clt-465",
@@ -5725,8 +5725,8 @@ export const questions = [
       "पानी शुद्ध हुन्छ",
       "झारपात सधैँ सकिन्छन्"
     ],
-    "answerIndex: 1,
-    "explanation: "पराल/छ्वाली जलाउँदा smoke/particulate प्रदूषण हुन्छ र माटोमा फिर्ता जान सक्ने जैविक पदार्थ नष्ट हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "पराल/छ्वाली जलाउँदा smoke/particulate प्रदूषण हुन्छ र माटोमा फिर्ता जान सक्ने जैविक पदार्थ नष्ट हुन्छ।"
   },
   {
     "id": "clt-466",
@@ -5737,8 +5737,8 @@ export const questions = [
       "चट्टान पग्लने प्रक्रिया",
       "पानी उड्ने प्रक्रिया"
     ],
-    "answerIndex: 1,
-    "explanation: "सहजीवी सम्बन्धमा बिरुवाले शर्करा/बासस्थान दिन्छ र ब्याक्टेरियाले nitrogen fixation मा सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "सहजीवी सम्बन्धमा बिरुवाले शर्करा/बासस्थान दिन्छ र ब्याक्टेरियाले nitrogen fixation मा सघाउँछ।"
   },
   {
     "id": "clt-467",
@@ -5749,8 +5749,8 @@ export const questions = [
       "समुद्री kelp मात्र",
       "हिउँ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "नेपालमा तोरी, rapeseed, linseed र groundnut प्रमुख तेलहन बालीमा गनिन्छन्।"
+    "answerIndex": 1,
+    "explanation": "नेपालमा तोरी, rapeseed, linseed र groundnut प्रमुख तेलहन बालीमा गनिन्छन्।"
   },
   {
     "id": "clt-468",
@@ -5761,8 +5761,8 @@ export const questions = [
       "पानी सुकाउँछ",
       "झारपात मात्र बढाउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "नाङ्गो वा बिग्रिएको जमिनमा रूख/वनस्पति पुनर्जीवित गर्दा erosion र जलाधार क्षति कम गर्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "नाङ्गो वा बिग्रिएको जमिनमा रूख/वनस्पति पुनर्जीवित गर्दा erosion र जलाधार क्षति कम गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-469",
@@ -5773,8 +5773,8 @@ export const questions = [
       "नहर बन्द गर्नु",
       "माटो सुकाउनु"
     ],
-    "answerIndex: 1,
-    "explanation: "सही scheduling ले पानी बचत गर्छ, जलजमाव/leaching घटाउँछ र बालीको पानी तनाव रोक्छ।"
+    "answerIndex": 1,
+    "explanation": "सही scheduling ले पानी बचत गर्छ, जलजमाव/leaching घटाउँछ र बालीको पानी तनाव रोक्छ।"
   },
   {
     "id": "clt-470",
@@ -5785,8 +5785,8 @@ export const questions = [
       "कृषि उत्पादनका लागि व्यवस्थापन गरिने पारिस्थितिक प्रणाली (बाली, पशु, माटो, जल, सूक्ष्मजीव र मानव व्यवस्थापन)",
       "केवल चट्टान"
     ],
-    "answerIndex: 2,
-    "explanation: "Agro-ecosystem मा प्राकृतिक पारिस्थितिक प्रक्रियासँगै मानवीय कृषि व्यवस्थापन जोडिएको हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "Agro-ecosystem मा प्राकृतिक पारिस्थितिक प्रक्रियासँगै मानवीय कृषि व्यवस्थापन जोडिएको हुन्छ।"
   },
   {
     "id": "clt-471",
@@ -5797,8 +5797,8 @@ export const questions = [
       "मुसुरो (lentil), चना (chickpea), मास (blackgram), मुङ (greengram), बोडी (cowpea), भटमास (soybean)",
       "हिउँ मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "नेपालमा lentil, chickpea, blackgram, greengram, cowpea र soybean जस्ता दलहन/कोसेबाली खेती हुन्छन्।"
+    "answerIndex": 2,
+    "explanation": "नेपालमा lentil, chickpea, blackgram, greengram, cowpea र soybean जस्ता दलहन/कोसेबाली खेती हुन्छन्।"
   },
   {
     "id": "clt-472",
@@ -5809,8 +5809,8 @@ export const questions = [
       "Rill साना नाली हुन् जुन सामान्य जोताइले मेटिन सक्छन्; gully ठूला/गहिरा नाली हुन् जुन सामान्य जोताइले सम्याउन गाह्रो हुन्छ",
       "कुनै फरक छैन"
     ],
-    "answerIndex: 2,
-    "explanation: "Rill चाँडै नरोके gully मा विकसित भई माटो र जमिनको ठूलो क्षति गर्न सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Rill चाँडै नरोके gully मा विकसित भई माटो र जमिनको ठूलो क्षति गर्न सक्छ।"
   },
   {
     "id": "clt-473",
@@ -5821,8 +5821,8 @@ export const questions = [
       "अनुकूल प्रयोगशालामा germination प्रतिशत राम्रो भए पनि प्रतिकूल खेतमा छिटो/बलियो बेर्ना निकाल्ने क्षमता vigor हो",
       "मलको मात्रा हो"
     ],
-    "answerIndex: 2,
-    "explanation: "उच्च vigor भएको बीउ चिसो वा ढिलो उमारिने माटोमा पनि राम्रोसँग उम्रन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "उच्च vigor भएको बीउ चिसो वा ढिलो उमारिने माटोमा पनि राम्रोसँग उम्रन सक्छ।"
   },
   {
     "id": "clt-474",
@@ -5833,8 +5833,8 @@ export const questions = [
       "पानी बगाउन",
       "बीउ जलाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "Foliar application ले केही अवस्थामा पोषक/तत्त्व छिटो पुर्याउन सघाउन सक्छ, तर मुख्य पोषक माटोमार्फत नै दिइन्छ।"
+    "answerIndex": 1,
+    "explanation": "Foliar application ले केही अवस्थामा पोषक/तत्त्व छिटो पुर्याउन सघाउन सक्छ, तर मुख्य पोषक माटोमार्फत नै दिइन्छ।"
   },
   {
     "id": "clt-475",
@@ -5845,8 +5845,8 @@ export const questions = [
       "समुद्री kelp",
       "हिउँ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "नेपालको मध्यपहाडी/उपोष्ण भेगमा mandarin (सुन्तला), sweet orange (जुनार) र lemon/lime (कागती) प्रमुख छन्।"
+    "answerIndex": 1,
+    "explanation": "नेपालको मध्यपहाडी/उपोष्ण भेगमा mandarin (सुन्तला), sweet orange (जुनार) र lemon/lime (कागती) प्रमुख छन्।"
   },
   {
     "id": "clt-476",
@@ -5857,8 +5857,8 @@ export const questions = [
       "सूक्ष्मजीवले जैविक पदार्थ खानै सक्दैनन्",
       "जैविक पदार्थले सूक्ष्मजीव मार्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "माटोका सूक्ष्मजीव र organic matter एक-अर्कासँग जोडिएर nutrient cycling र soil aggregation मा सघाउँछन्।"
+    "answerIndex": 1,
+    "explanation": "माटोका सूक्ष्मजीव र organic matter एक-अर्कासँग जोडिएर nutrient cycling र soil aggregation मा सघाउँछन्।"
   },
   {
     "id": "clt-477",
@@ -5869,8 +5869,8 @@ export const questions = [
       "माटो सुकाउन",
       "झारपात बढाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "Inorganic मलले तुरुन्त पोषक दिन्छ भने organic मलले माटोको संरचना, चिस्यान र सूक्ष्मजीव सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Inorganic मलले तुरुन्त पोषक दिन्छ भने organic मलले माटोको संरचना, चिस्यान र सूक्ष्मजीव सघाउँछ।"
   },
   {
     "id": "clt-478",
@@ -5881,8 +5881,8 @@ export const questions = [
       "Photosynthesis मा पानी मात्र बग्छ",
       "Transpiration मा शर्करा बन्छ मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "बिरुवाले CO2 लिँदा केही पानी transpiration बाट गुमाउने भएकाले पानी र कार्बन सन्तुलन महत्वपूर्ण हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "बिरुवाले CO2 लिँदा केही पानी transpiration बाट गुमाउने भएकाले पानी र कार्बन सन्तुलन महत्वपूर्ण हुन्छ।"
   },
   {
     "id": "clt-479",
@@ -5893,8 +5893,8 @@ export const questions = [
       "समुद्री माछा मात्र दिन्छन्",
       "हिउँ मात्र दिन्छन्"
     ],
-    "answerIndex: 1,
-    "explanation: "वन, कृषि भूमि र चरन क्षेत्रको सन्तुलन र व्यवस्थापन नेपालको पारिस्थितिकी र जीविकासँग जोडिएको छ।"
+    "answerIndex": 1,
+    "explanation": "वन, कृषि भूमि र चरन क्षेत्रको सन्तुलन र व्यवस्थापन नेपालको पारिस्थितिकी र जीविकासँग जोडिएको छ।"
   },
   {
     "id": "clt-480",
@@ -5905,8 +5905,8 @@ export const questions = [
       "वन मास्नु",
       "माटो बगाउनु"
     ],
-    "answerIndex: 1,
-    "explanation: "SLM ले माटो क्षय, उर्वरता ह्रास र जल असन्तुलन रोकी दिगो भूमि उपयोगमा सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "SLM ले माटो क्षय, उर्वरता ह्रास र जल असन्तुलन रोकी दिगो भूमि उपयोगमा सघाउँछ।"
   },
   {
     "id": "clt-481",
@@ -5917,8 +5917,8 @@ export const questions = [
       "क्षारीय (Alkaline)",
       "हिमाली"
     ],
-    "answerIndex: 2,
-    "explanation: "pH स्केलमा ७ भन्दा बढी मान alkaline माटो जनाउँछ।"
+    "answerIndex": 2,
+    "explanation": "pH स्केलमा ७ भन्दा बढी मान alkaline माटो जनाउँछ।"
   },
   {
     "id": "clt-482",
@@ -5929,8 +5929,8 @@ export const questions = [
       "तटस्थ (Neutral)",
       "लवणयुक्त"
     ],
-    "answerIndex: 2,
-    "explanation: "pH ७ लाई neutral मानिन्छ, जहाँ H+ र OH- आयनको सन्तुलन जनाइन्छ।"
+    "answerIndex": 2,
+    "explanation": "pH ७ लाई neutral मानिन्छ, जहाँ H+ र OH- आयनको सन्तुलन जनाइन्छ।"
   },
   {
     "id": "clt-483",
@@ -5941,8 +5941,8 @@ export const questions = [
       "बीउ राख्ने उपयुक्त माटो तयार पार्ने, झारपात नियन्त्रण गर्ने र अवशेष मिसाउन सघाउने",
       "चट्टान फुटाउने मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "Plowing वा harrowing ले माटो खुकुलो पारी बीउ अङ्कुरण र जरा वृद्धिमा सघाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Plowing वा harrowing ले माटो खुकुलो पारी बीउ अङ्कुरण र जरा वृद्धिमा सघाउँछ।"
   },
   {
     "id": "clt-484",
@@ -5953,8 +5953,8 @@ export const questions = [
       "उपजको गुणस्तर, दाना/फल झर्ने क्षति, चिस्यान र भण्डारण गुण जोगाउन",
       "माटो बगाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "धेरै ढिलो वा छिटो काट्दा दाना झर्ने, टुसाउने वा गुणस्तर घट्ने जोखिम रहन्छ।"
+    "answerIndex": 2,
+    "explanation": "धेरै ढिलो वा छिटो काट्दा दाना झर्ने, टुसाउने वा गुणस्तर घट्ने जोखिम रहन्छ।"
   },
   {
     "id": "clt-485",
@@ -5965,8 +5965,8 @@ export const questions = [
       "दुई फरक अभिभावक जात/रेखाको क्रस-ब्रीडिङबाट वांछित गुण ल्याउन",
       "माटो जलाएर"
     ],
-    "answerIndex: 2,
-    "explanation: "Hybrid बालीले उच्च उपज, एकरूपता वा रोग प्रतिरोधजस्ता गुण दिन सक्छन्।"
+    "answerIndex": 2,
+    "explanation": "Hybrid बालीले उच्च उपज, एकरूपता वा रोग प्रतिरोधजस्ता गुण दिन सक्छन्।"
   },
   {
     "id": "clt-486",
@@ -5977,8 +5977,8 @@ export const questions = [
       "बालीलाई हानि पुर्याउने कीरा, झारपात, रोगजनक वा अन्य जीव",
       "माटोका खनिज मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "कृषिमा pests अन्तर्गत हानिकारक कीरा, रोग (ढुसी/ब्याक्टेरिया/भाइरस) र झारपात समेटिन्छन्।"
+    "answerIndex": 2,
+    "explanation": "कृषिमा pests अन्तर्गत हानिकारक कीरा, रोग (ढुसी/ब्याक्टेरिया/भाइरस) र झारपात समेटिन्छन्।"
   },
   {
     "id": "clt-487",
@@ -5989,8 +5989,8 @@ export const questions = [
       "अनुमानको सट्टा माटोको वास्तविक pH र पोषक अवस्थाअनुसार मल र सुधार उपाय तय गर्न",
       "बीउ जलाउने"
     ],
-    "answerIndex: 2,
-    "explanation: "Soil test ले पोषक कमी वा excess पत्ता लगाई लागत र वातावरणीय जोखिम घटाउन सघाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Soil test ले पोषक कमी वा excess पत्ता लगाई लागत र वातावरणीय जोखिम घटाउन सघाउँछ।"
   },
   {
     "id": "clt-488",
@@ -6001,8 +6001,8 @@ export const questions = [
       "हरियो र कोमल/पोषक अवस्थामै, ताकि छिटो विघटन भई माटोमा जैविक र पोषक लाभ देओस्",
       "चट्टान बनेपछि"
     ],
-    "answerIndex: 2,
-    "explanation: "बढी काष्ठ/कठोर भए विघटन ढिलो हुन सक्छ, त्यसैले उपयुक्त चरणमा माटोमा मिलाइन्छ।"
+    "answerIndex": 2,
+    "explanation": "बढी काष्ठ/कठोर भए विघटन ढिलो हुन सक्छ, त्यसैले उपयुक्त चरणमा माटोमा मिलाइन्छ।"
   },
   {
     "id": "clt-489",
@@ -6013,8 +6013,8 @@ export const questions = [
       "जरा सडाएर",
       "वर्षभरि फरक बाली/आवरण राख्दा माटो ढाक्ने र जरा संरचना कायम राख्न मद्दत गरेर"
     ],
-    "answerIndex: 3,
-    "explanation: "निरन्तर खाली/एउटै बालीको सट्टा विविध बाली घुमाउँदा माटो आवरण र संरचना राम्रो रहन्छ।"
+    "answerIndex": 3,
+    "explanation": "निरन्तर खाली/एउटै बालीको सट्टा विविध बाली घुमाउँदा माटो आवरण र संरचना राम्रो रहन्छ।"
   },
   {
     "id": "clt-490",
@@ -6025,8 +6025,8 @@ export const questions = [
       "समुद्रमा मात्र",
       "प्राकृतिक वर्षा बालीको पानी माग पूरा गर्न अपर्याप्त हुँदा"
     ],
-    "answerIndex: 3,
-    "explanation: "सिँचाइले बालीको संवेदनशील चरणमा चिस्यान सुनिश्चित गरी उत्पादन स्थिर राख्न सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "सिँचाइले बालीको संवेदनशील चरणमा चिस्यान सुनिश्चित गरी उत्पादन स्थिर राख्न सघाउँछ।"
   },
   {
     "id": "clt-491",
@@ -6037,8 +6037,8 @@ export const questions = [
       "Macronutrients पानी मात्र हो",
       "Macronutrients अपेक्षाकृत बढी मात्रामा चाहिन्छन् भने micronutrients थोरै मात्रामा तर अत्यावश्यक हुन्छन्"
     ],
-    "answerIndex: 3,
-    "explanation: "दुवै समूहका तत्त्व बिरुवाको सामान्य वृद्धि र चयापचयका लागि आवश्यक हुन्छन्।"
+    "answerIndex": 3,
+    "explanation": "दुवै समूहका तत्त्व बिरुवाको सामान्य वृद्धि र चयापचयका लागि आवश्यक हुन्छन्।"
   },
   {
     "id": "clt-492",
@@ -6049,8 +6049,8 @@ export const questions = [
       "समुद्री नेभिगेसन",
       "बाली छनोट, छर्ने समय/दूरी, मल, सिँचाइ, झारपात र फसल व्यवस्थापनका अभ्यास"
     ],
-    "answerIndex: 3,
-    "explanation: "यी अभ्यासहरूले बाली उत्पादन, माटो स्वास्थ्य र दिगोपनलाई प्रत्यक्ष प्रभाव पार्छन्।"
+    "answerIndex": 3,
+    "explanation": "यी अभ्यासहरूले बाली उत्पादन, माटो स्वास्थ्य र दिगोपनलाई प्रत्यक्ष प्रभाव पार्छन्।"
   },
   {
     "id": "clt-493",
@@ -6061,8 +6061,8 @@ export const questions = [
       "कण ठूला भएको",
       "पानी र पोषक अड्याउने तर निकास र हावा खेल्ने गति ढिलो हुन सक्ने"
     ],
-    "answerIndex: 3,
-    "explanation: "Clay कण मसिनो भएकाले सतह र जलधारण बढी हुन्छ, तर drainage र tillage ध्यान दिनुपर्छ।"
+    "answerIndex": 3,
+    "explanation": "Clay कण मसिनो भएकाले सतह र जलधारण बढी हुन्छ, तर drainage र tillage ध्यान दिनुपर्छ।"
   },
   {
     "id": "clt-494",
@@ -6073,8 +6073,8 @@ export const questions = [
       "धेरै पोषक अड्याउने",
       "निकास छिटो हुने तर पानी र घुलित पोषक चाँडै तल बग्न सक्ने"
     ],
-    "answerIndex: 3,
-    "explanation: "Sandy माटोमा ठूला छिद्र हुने भएकाले aeration राम्रो भए पनि चिस्यान/पोषक चाँडै घट्न सक्छन्।"
+    "answerIndex": 3,
+    "explanation": "Sandy माटोमा ठूला छिद्र हुने भएकाले aeration राम्रो भए पनि चिस्यान/पोषक चाँडै घट्न सक्छन्।"
   },
   {
     "id": "clt-495",
@@ -6085,8 +6085,8 @@ export const questions = [
       "Helium लिन्छ र neon छोड्छ",
       "Carbon dioxide (CO2) लिन्छ र oxygen (O2) छोड्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "प्रकाशको उपस्थितिमा क्लोरोफिलयुक्त कोषले CO2 र पानीबाट शर्करा बनाउँदा oxygen निस्कन्छ।"
+    "answerIndex": 3,
+    "explanation": "प्रकाशको उपस्थितिमा क्लोरोफिलयुक्त कोषले CO2 र पानीबाट शर्करा बनाउँदा oxygen निस्कन्छ।"
   },
   {
     "id": "clt-496",
@@ -6097,8 +6097,8 @@ export const questions = [
       "झारपात बढाउन",
       "घाम, पानी र पोषकको सन्तुलित उपयोग गरी प्रति एकाइ क्षेत्रफलमा राम्रो उपज लिन"
     ],
-    "answerIndex: 3,
-    "explanation: "धेरै बाक्लो भए प्रतिस्पर्धा/रोग बढ्न सक्छ र धेरै पातलो भए जग्गा/स्रोत पूरा उपयोग नहुन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "धेरै बाक्लो भए प्रतिस्पर्धा/रोग बढ्न सक्छ र धेरै पातलो भए जग्गा/स्रोत पूरा उपयोग नहुन सक्छ।"
   },
   {
     "id": "clt-497",
@@ -6109,8 +6109,8 @@ export const questions = [
       "माटो सधैँ सुरक्षित हुन्छ",
       "वर्षा रोकिन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "वनस्पति आवरण हट्दा वा भिरालोमा निकास/संरक्षण नहुँदा माटो क्षय बढ्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "वनस्पति आवरण हट्दा वा भिरालोमा निकास/संरक्षण नहुँदा माटो क्षय बढ्न सक्छ।"
   },
   {
     "id": "clt-498",
@@ -6121,8 +6121,8 @@ export const questions = [
       "रोग बढाउनु",
       "बाली सुकाउनु"
     ],
-    "answerIndex: 1,
-    "explanation: "IPM ले सांस्कृतिक, जैविक, यान्त्रिक र लक्षित रासायनिक उपाय मिलाएर दिगो कीट नियन्त्रण गर्छ।"
+    "answerIndex": 1,
+    "explanation": "IPM ले सांस्कृतिक, जैविक, यान्त्रिक र लक्षित रासायनिक उपाय मिलाएर दिगो कीट नियन्त्रण गर्छ।"
   },
   {
     "id": "clt-499",
@@ -6133,8 +6133,8 @@ export const questions = [
       "माटो सुकाउने काम",
       "बीउ भण्डार्ने काम"
     ],
-    "answerIndex: 1,
-    "explanation: "सही पोषक आपूर्तिले बालीको पोषण आवश्यकता पूरा गर्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "सही पोषक आपूर्तिले बालीको पोषण आवश्यकता पूरा गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-500",
@@ -6145,8 +6145,8 @@ export const questions = [
       "स्रोत छिटो सक्न",
       "मल नहाल्न"
     ],
-    "answerIndex: 1,
-    "explanation: "माटो, जल र बालीको समन्वित व्यवस्थापनले उत्पादकत्व र वातावरणीय सन्तुलन दुवै टिकाउन सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "माटो, जल र बालीको समन्वित व्यवस्थापनले उत्पादकत्व र वातावरणीय सन्तुलन दुवै टिकाउन सघाउँछ।"
   },
     {
     "id": "clt-501",
@@ -6170,7 +6170,7 @@ export const questions = [
       "समुद्री coral reef मा मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Alluvial soils नदीले बगाएर ल्याएका कणबाट बन्छन् र Tarai तथा नदी बेँसीका धेरै खेतीमा महत्वपूर्ण मानिन्छन्।"
+    "explanation": "Alluvial soils नदीले बगाएर ल्याएका कणबाट बन्छन् र Tarai तथा नदी बेँसीका धेरै खेतीमा महत्वपूर्ण मानिन्छन्।"
   },
   {
     "id": "clt-503",
@@ -6182,7 +6182,7 @@ export const questions = [
       "हिमाली चुचुरो"
     ],
     "answerIndex": 2,
-    "explanation: "Colluvial deposits भिरालाको तलतिर जम्मा हुन्छन् र ढुङ्गा/कणको आकार विविध हुन सक्छ।"
+    "explanation": "Colluvial deposits भिरालाको तलतिर जम्मा हुन्छन् र ढुङ्गा/कणको आकार विविध हुन सक्छ।"
   },
   {
     "id": "clt-504",
@@ -6193,8 +6193,8 @@ export const questions = [
       "हिमाली बरफ",
       "प्राचीन ताल/जलाशय (lacustrine) मा जम्मा भएका अवसादबाट बनेको उपत्यका माटो"
     ],
-    "answerIndex: 3,
-    "explanation: "काठमाडौँ उपत्यकाको भूगर्भ र माटो इतिहासमा पुरानो तालका lacustrine अवसाद र नदी अवसादको भूमिका देखिन्छ।"
+    "answerIndex": 3,
+    "explanation": "काठमाडौँ उपत्यकाको भूगर्भ र माटो इतिहासमा पुरानो तालका lacustrine अवसाद र नदी अवसादको भूमिका देखिन्छ।"
   },
   {
     "id": "clt-505",
@@ -6205,8 +6205,8 @@ export const questions = [
       "पानी सुकाउने प्रक्रिया",
       "चट्टान फुटाउने प्रक्रिया"
     ],
-    "answerIndex: 0,
-    "explanation: "Decomposer सूक्ष्मजीवहरूले जैविक अवशेषलाई ammonium मा बदल्छन्, जुन बिरुवाले लिन वा nitrification मा जान सक्छ।"
+    "answerIndex": 0,
+    "explanation": "Decomposer सूक्ष्मजीवहरूले जैविक अवशेषलाई ammonium मा बदल्छन्, जुन बिरुवाले लिन वा nitrification मा जान सक्छ।"
   },
   {
     "id": "clt-506",
@@ -6217,8 +6217,8 @@ export const questions = [
       "चिसो हिउँभित्र मात्र",
       "चट्टानमा मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "Denitrifying microbes ले oxygen अभावमा nitrate लाई ग्यासयुक्त N2O वा N2 मा बदल्दा माटोको nitrogen घट्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "Denitrifying microbes ले oxygen अभावमा nitrate लाई ग्यासयुक्त N2O वा N2 मा बदल्दा माटोको nitrogen घट्न सक्छ।"
   },
   {
     "id": "clt-507",
@@ -6229,8 +6229,8 @@ export const questions = [
       "माटोको pH सधैँ ७ हुन्छ",
       "पानी बग्न रोकिन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Phosphorus माटोमा सजिलै नबग्ने भएकाले pH र जैविक पदार्थ व्यवस्थापनले उपलब्धता सुधार्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "Phosphorus माटोमा सजिलै नबग्ने भएकाले pH र जैविक पदार्थ व्यवस्थापनले उपलब्धता सुधार्न मद्दत गर्छ।"
   },
   {
     "id": "clt-508",
@@ -6241,8 +6241,8 @@ export const questions = [
       "पानी सुकाउने काम",
       "पात झार्ने काम"
     ],
-    "answerIndex: 1,
-    "explanation: "Potassium ले बिरुवाभित्र पानीको सन्तुलन, शर्करा ढुवानी र खडेरी/तनाव सहनशीलतामा सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Potassium ले बिरुवाभित्र पानीको सन्तुलन, शर्करा ढुवानी र खडेरी/तनाव सहनशीलतामा सघाउँछ।"
   },
   {
     "id": "clt-509",
@@ -6253,8 +6253,8 @@ export const questions = [
       "पहाडी, उच्च पहाडी तथा हिमाली चरन र बाली प्रणाली",
       "उष्ण केरा खेत मात्र"
     ],
-    "answerIndex: 2,
-    "explanation: "भेडा र च्याङ्ग्रा पालन नेपालका पहाडी तथा हिमाली भूभागको मासु, ऊन/फाइबर र जीविकासँग जोडिएको छ।"
+    "answerIndex": 2,
+    "explanation": "भेडा र च्याङ्ग्रा पालन नेपालका पहाडी तथा हिमाली भूभागको मासु, ऊन/फाइबर र जीविकासँग जोडिएको छ।"
   },
   {
     "id": "clt-510",
@@ -6265,8 +6265,8 @@ export const questions = [
       "Rumen भित्रका सूक्ष्मजीवको fermentation बाट cellulose/फाइबरयुक्त घाँस पचाउन सक्ने क्षमता",
       "मासु मात्र खान्छन्"
     ],
-    "answerIndex: 2,
-    "explanation: "Ruminants को rumen माइक्रोबायोमले रेशादार घाँस र forage लाई volatile fatty acids र microbial protein मा बदल्छ।"
+    "answerIndex": 2,
+    "explanation": "Ruminants को rumen माइक्रोबायोमले रेशादार घाँस र forage लाई volatile fatty acids र microbial protein मा बदल्छ।"
   },
   {
     "id": "clt-511",
@@ -6277,8 +6277,8 @@ export const questions = [
       "सन्तुलित ऊर्जा, digestible protein/amino acids, vitamins र minerals",
       "चट्टानको धुलो"
     ],
-    "answerIndex: 2,
-    "explanation: "कुखुरा र सुँगुरको पाचन प्रणाली ruminants भन्दा फरक हुने भएकाले दानामा पोषक सन्तुलन र पाचनशीलता ध्यान दिनुपर्छ।"
+    "answerIndex": 2,
+    "explanation": "कुखुरा र सुँगुरको पाचन प्रणाली ruminants भन्दा फरक हुने भएकाले दानामा पोषक सन्तुलन र पाचनशीलता ध्यान दिनुपर्छ।"
   },
   {
     "id": "clt-512",
@@ -6289,8 +6289,8 @@ export const questions = [
       "Oyster mushroom (कन्ये च्याउ) तथा button mushroom",
       "मरुभूमि च्याउ"
     ],
-    "answerIndex: 2,
-    "explanation: "कन्ये च्याउ (oyster) कम ठाउँ र छोटो चक्रमा खेती गर्न सकिने भएकाले नेपालमा निकै लोकप्रिय छ।"
+    "answerIndex": 2,
+    "explanation": "कन्ये च्याउ (oyster) कम ठाउँ र छोटो चक्रमा खेती गर्न सकिने भएकाले नेपालमा निकै लोकप्रिय छ।"
   },
   {
     "id": "clt-513",
@@ -6301,8 +6301,8 @@ export const questions = [
       "चट्टान बनाउनु",
       "Mycelium फैलिन र पोषक/चिस्यान पाउन आधार माध्यम बन्नु"
     ],
-    "answerIndex: 3,
-    "explanation: "च्याउमा हरित chlorophyll नहुने भएकाले पाश्चराइज्ड/सफा substrate बाट पोषक लिई fruiting body बनाउँछ।"
+    "answerIndex": 3,
+    "explanation": "च्याउमा हरित chlorophyll नहुने भएकाले पाश्चराइज्ड/सफा substrate बाट पोषक लिई fruiting body बनाउँछ।"
   },
   {
     "id": "clt-514",
@@ -6313,8 +6313,8 @@ export const questions = [
       "कोइला बनाउनु",
       "रेशम कीरा (silkworm) का लागि प्रमुख पात आहार उपलब्ध गराउनु"
     ],
-    "answerIndex: 3,
-    "explanation: "किम्बुका स्वस्थ पात silkworm rearing र रेशम उत्पादनको मुख्य आधार मानिन्छन्।"
+    "answerIndex": 3,
+    "explanation": "किम्बुका स्वस्थ पात silkworm rearing र रेशम उत्पादनको मुख्य आधार मानिन्छन्।"
   },
   {
     "id": "clt-515",
@@ -6325,8 +6325,8 @@ export const questions = [
       "मह बन्नु",
       "विषादीको असर, परजीवी/रोग (जस्तै varroa/nosema), चरन/फूल अभाव र खराब मौसम"
     ],
-    "answerIndex: 3,
-    "explanation: "मौरी पालनमा विषादी सम्पर्क घटाउने, रोग/परजीवी व्यवस्थापन गर्ने र वर्षभरि फूल स्रोत जोगाउने अभ्यास चाहिन्छ।"
+    "answerIndex": 3,
+    "explanation": "मौरी पालनमा विषादी सम्पर्क घटाउने, रोग/परजीवी व्यवस्थापन गर्ने र वर्षभरि फूल स्रोत जोगाउने अभ्यास चाहिन्छ।"
   },
   {
     "id": "clt-516",
@@ -6337,8 +6337,8 @@ export const questions = [
       "समुद्री shark भएकाले",
       "उष्ण/न्यानो पोखरीमा छिटो बढ्ने र फरक खाने/बस्ने तहमा उपयुक्त हुने भएकाले"
     ],
-    "answerIndex: 3,
-    "explanation: "Poly-culture मा फरक feeding habit भएका carp प्रजाति मिलाउँदा पोखरीको स्रोत उपयोग राम्रो हुन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "Poly-culture मा फरक feeding habit भएका carp प्रजाति मिलाउँदा पोखरीको स्रोत उपयोग राम्रो हुन सक्छ।"
   },
   {
     "id": "clt-517",
@@ -6349,8 +6349,8 @@ export const questions = [
       "पात झार्नु",
       "माछाको फोहोरबाट बनेको toxic ammonia लाई बिरुवाले लिने nitrate मा बदल्नु"
     ],
-    "answerIndex: 3,
-    "explanation: "Biofilter मा हुने nitrifying bacteria ले माछाको ammonia विषालु हुन नदिई बिरुवाको पोषक बनाउँछन्।"
+    "answerIndex": 3,
+    "explanation": "Biofilter मा हुने nitrifying bacteria ले माछाको ammonia विषालु हुन नदिई बिरुवाको पोषक बनाउँछन्।"
   },
   {
     "id": "clt-518",
@@ -6361,8 +6361,8 @@ export const questions = [
       "हावाको चाप नाप्न",
       "Nutrient घोलको कुल लवण/पोषक सांद्रता (EC) र पोषक घुलनशीलता (pH) सन्तुलनमा राख्न"
     ],
-    "answerIndex: 3,
-    "explanation: "Hydroponic घोलमा pH र EC बिग्रिए बिरुवाले पोषक सोस्न नसक्ने वा जरा तनाव हुन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "Hydroponic घोलमा pH र EC बिग्रिए बिरुवाले पोषक सोस्न नसक्ने वा जरा तनाव हुन सक्छ।"
   },
   {
     "id": "clt-519",
@@ -6373,8 +6373,8 @@ export const questions = [
       "वन मास्ने प्रयास",
       "सीमित भू-क्षेत्रमा तह-तह (stacked layers) मा बाली उमारी प्रति वर्गमीटर जग्गा उपयोग बढाउने प्रयास"
     ],
-    "answerIndex: 3,
-    "explanation: "Vertical farming ले जग्गा बचत गर्न सक्छ, तर कृत्रिम प्रकाश/ऊर्जा लागत र उपयुक्त बाली छनोट ध्यान दिनुपर्छ।"
+    "answerIndex": 3,
+    "explanation": "Vertical farming ले जग्गा बचत गर्न सक्छ, तर कृत्रिम प्रकाश/ऊर्जा लागत र उपयुक्त बाली छनोट ध्यान दिनुपर्छ।"
   },
   {
     "id": "clt-520",
@@ -6385,8 +6385,8 @@ export const questions = [
       "कोइला र फलाम",
       "अलैँची, चिया, कफी, अदुवा, अकबरे खुर्सानी, तरकारी/फलफूल, जडीबुटी/मसला"
     ],
-    "answerIndex: 3,
-    "explanation: "तुलनात्मक रूपमा प्रति एकाइ क्षेत्रफल वा तौलमा बढी मूल्य दिने बालीलाई high-value cash crops भनिन्छ।"
+    "answerIndex": 3,
+    "explanation": "तुलनात्मक रूपमा प्रति एकाइ क्षेत्रफल वा तौलमा बढी मूल्य दिने बालीलाई high-value cash crops भनिन्छ।"
   },
   {
     "id": "clt-521",
@@ -6397,8 +6397,8 @@ export const questions = [
       "आकाशको रङमा",
       "पानीको तापक्रममा मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "अङ्कुरण कम भए वा ठूलो बीउ भए प्रति एकाइ क्षेत्रमा उही बिरुवा सङ्ख्या पाउन बीउ दर बढी चाहिन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "अङ्कुरण कम भए वा ठूलो बीउ भए प्रति एकाइ क्षेत्रमा उही बिरुवा सङ्ख्या पाउन बीउ दर बढी चाहिन सक्छ।"
   },
   {
     "id": "clt-522",
@@ -6409,8 +6409,8 @@ export const questions = [
       "बाली काटिसकेपछि",
       "भण्डारणमा"
     ],
-    "answerIndex: 1,
-    "explanation: "बाक्लो उमारिएको बालीमा अनावश्यक/कमजोर बेर्ना हटाउँदा प्रकाश, पानी र पोषकमा प्रतिस्पर्धा कम हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "बाक्लो उमारिएको बालीमा अनावश्यक/कमजोर बेर्ना हटाउँदा प्रकाश, पानी र पोषकमा प्रतिस्पर्धा कम हुन्छ।"
   },
   {
     "id": "clt-523",
@@ -6421,8 +6421,8 @@ export const questions = [
       "माटो बगाउन",
       "मल झार्न"
     ],
-    "answerIndex: 1,
-    "explanation: "समयमै gap filling गर्दा खाली ठाउँमा झारपात फैलन पाउँदैन र बालीको उपज एकरूप रहन्छ।"
+    "answerIndex": 1,
+    "explanation": "समयमै gap filling गर्दा खाली ठाउँमा झारपात फैलन पाउँदैन र बालीको उपज एकरूप रहन्छ।"
   },
   {
     "id": "clt-524",
@@ -6433,8 +6433,8 @@ export const questions = [
       "पानी सुकाउन",
       "बीउ जलाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "आलुमा earthing up गर्दा tuber घाममा परी हरियो (solanine/greening) हुन र क्षति हुनबाट जोगाउन मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "आलुमा earthing up गर्दा tuber घाममा परी हरियो (solanine/greening) हुन र क्षति हुनबाट जोगाउन मद्दत गर्छ।"
   },
   {
     "id": "clt-525",
@@ -6445,8 +6445,8 @@ export const questions = [
       "मल बन्छ",
       "माटो मलिलो हुन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "विशेषतः सुरुवाती चरणमा झारपात नियन्त्रण नगरे बालीको वृद्धिमा ठूलो बाधा पर्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "विशेषतः सुरुवाती चरणमा झारपात नियन्त्रण नगरे बालीको वृद्धिमा ठूलो बाधा पर्न सक्छ।"
   },
   {
     "id": "clt-526",
@@ -6457,8 +6457,8 @@ export const questions = [
       "पानी बगाउने",
       "रङ फेर्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "गलत मात्रा वा हावामा छर्दा लक्षित बाली वा छिमेकी बिरुवामा drift क्षति र प्रतिरोध जोखिम बढ्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "गलत मात्रा वा हावामा छर्दा लक्षित बाली वा छिमेकी बिरुवामा drift क्षति र प्रतिरोध जोखिम बढ्न सक्छ।"
   },
   {
     "id": "clt-527",
@@ -6469,8 +6469,8 @@ export const questions = [
       "मल्चले माटो सधैँ हिउँ बनाउँछ",
       "मल्चले तापक्रम १००°C बनाउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "Thermal buffering ले जरा क्षेत्रको तापक्रमलाई चरम उतारचढावबाट जोगाउन सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Thermal buffering ले जरा क्षेत्रको तापक्रमलाई चरम उतारचढावबाट जोगाउन सघाउँछ।"
   },
   {
     "id": "clt-528",
@@ -6481,8 +6481,8 @@ export const questions = [
       "कुनै सम्बन्ध छैन",
       "जैविक पदार्थले चट्टान बनाउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "जैविक पदार्थले माटो कण बाँध्ने र पानी छिर्न सघाउने भएकाले surface runoff र erosion कम हुन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "जैविक पदार्थले माटो कण बाँध्ने र पानी छिर्न सघाउने भएकाले surface runoff र erosion कम हुन सक्छ।"
   },
   {
     "id": "clt-529",
@@ -6493,8 +6493,8 @@ export const questions = [
       "बाली काटिसकेपछि",
       "हिउँमा मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "संवेदनशील चरण जोगाएर केही चरणमा नियन्त्रित कमी दिँदा प्रति थोपा पानीबाट उपज सुधार गर्न सकिन्छ।"
+    "answerIndex": 1,
+    "explanation": "संवेदनशील चरण जोगाएर केही चरणमा नियन्त्रित कमी दिँदा प्रति थोपा पानीबाट उपज सुधार गर्न सकिन्छ।"
   },
   {
     "id": "clt-530",
@@ -6505,8 +6505,8 @@ export const questions = [
       "गहिरो/उप-सतही अतिरिक्त पानी र लवण निकास गरी जरा क्षेत्रलाई जलजमाव हुन नदिन",
       "बीउ जलाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "निकास कमजोर भएका सिँचित खेतमा subsurface drainage ले water table र लवणता नियन्त्रणमा सघाउँछ।"
+    "answerIndex": 2,
+    "explanation": "निकास कमजोर भएका सिँचित खेतमा subsurface drainage ले water table र लवणता नियन्त्रणमा सघाउँछ।"
   },
   {
     "id": "clt-531",
@@ -6517,8 +6517,8 @@ export const questions = [
       "ओसिलो माटो तौली सुकाएपछि (जस्तै १०५°C मा) घट्ने पानीको तौल अनुपात निकालिन्छ",
       "हावाको गति नापिन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Gravimetric विधि माटोको चिस्यान नाप्ने प्रत्यक्ष र आधारभूत तरिका हो।"
+    "answerIndex": 2,
+    "explanation": "Gravimetric विधि माटोको चिस्यान नाप्ने प्रत्यक्ष र आधारभूत तरिका हो।"
   },
   {
     "id": "clt-532",
@@ -6529,8 +6529,8 @@ export const questions = [
       "माटोमा पानी अड्किएर रहेको tension/suction (matric potential)",
       "हावाको रङ"
     ],
-    "answerIndex: 2,
-    "explanation: "Tensiometer ले बिरुवाले पानी तान्न कति बल चाहिन्छ भन्ने चिस्यान तनाव देखाउँछ।"
+    "answerIndex": 2,
+    "explanation": "Tensiometer ले बिरुवाले पानी तान्न कति बल चाहिन्छ भन्ने चिस्यान तनाव देखाउँछ।"
   },
   {
     "id": "clt-533",
@@ -6541,8 +6541,8 @@ export const questions = [
       "हावा धेरै सुख्खा हुँदा वाष्पीकरण/transpiration माग सामान्यतः बढी हुन्छ; धेरै आर्द्र हुँदा कम हुन्छ",
       "आर्द्रता बढ्दा पानी आफैँ जम्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Vapor pressure deficit उच्च भएको सुख्खा हावामा पातबाट पानी वाष्प बन्ने गति तीव्र हुन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Vapor pressure deficit उच्च भएको सुख्खा हावामा पातबाट पानी वाष्प बन्ने गति तीव्र हुन सक्छ।"
   },
   {
     "id": "clt-534",
@@ -6553,8 +6553,8 @@ export const questions = [
       "Transpiration बढाउने, बाली ढाल्ने (lodging), फूल/फल झार्ने र माटो erosion गराउने",
       "जरा लामो मात्र बनाउँछ"
     ],
-    "answerIndex: 2,
-    "explanation: "तीव्र हावाले भौतिक क्षति र चिस्यान ह्रास दुवै गराउन सक्ने भएकाले windbreak उपयोगी हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "तीव्र हावाले भौतिक क्षति र चिस्यान ह्रास दुवै गराउन सक्ने भएकाले windbreak उपयोगी हुन्छ।"
   },
   {
     "id": "clt-535",
@@ -6565,8 +6565,8 @@ export const questions = [
       "गर्मीमा उच्च चरन र जाडोमा तल्लो/न्यानो भेगमा पशुधन सार्ने परम्परागत अभ्याससँग",
       "सहरी कारखानासँग"
     ],
-    "answerIndex: 2,
-    "explanation: "हिमाली/उच्च पहाडी भेगमा मौसमी घाँस र तापक्रमअनुसार चरन क्षेत्र परिवर्तन गरिन्छ।"
+    "answerIndex": 2,
+    "explanation": "हिमाली/उच्च पहाडी भेगमा मौसमी घाँस र तापक्रमअनुसार चरन क्षेत्र परिवर्तन गरिन्छ।"
   },
   {
     "id": "clt-536",
@@ -6577,8 +6577,8 @@ export const questions = [
       "रोग, कीरा, खडेरी वा ताप सहने आनुवंशिक गुण आधुनिक बालीमा ल्याउन उपयोगी हुन सक्ने भएकाले",
       "माटो बगाउने भएकाले"
     ],
-    "answerIndex: 2,
-    "explanation: "Crop wild relatives मा कठिन वातावरणमा टिक्न सक्ने महत्वपूर्ण genes पाइन्छन्।"
+    "answerIndex": 2,
+    "explanation": "Crop wild relatives मा कठिन वातावरणमा टिक्न सक्ने महत्वपूर्ण genes पाइन्छन्।"
   },
   {
     "id": "clt-537",
@@ -6589,8 +6589,8 @@ export const questions = [
       "समयसँगै परम्परागत जात/विविधता हराउँदै जाँदा आनुवंशिक विविधता घट्ने अवस्था",
       "नहर भत्किने काम"
     ],
-    "answerIndex: 2,
-    "explanation: "साँघुरो जातमा मात्र सीमित हुँदा वा बासस्थान/प्रथा बदलिँदा genetic diversity घट्न सक्छ।"
+    "answerIndex": 2,
+    "explanation": "साँघुरो जातमा मात्र सीमित हुँदा वा बासस्थान/प्रथा बदलिँदा genetic diversity घट्न सक्छ।"
   },
   {
     "id": "clt-538",
@@ -6601,8 +6601,8 @@ export const questions = [
       "OPV को बीउ बचत गर्दा गुण धेरै हदसम्म कायम रहन सक्छ; hybrid को पछिल्लो पुस्तामा गुण/एकरूपता घट्न सक्छ",
       "Hybrid को बीउ समुद्री हुन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Hybrid बीउ हरेक पटक नयाँ क्रसबाट बनाइन्छ, जबकि OPV मा खुला परागणबाट जात कायम रहन्छ।"
+    "answerIndex": 2,
+    "explanation": "Hybrid बीउ हरेक पटक नयाँ क्रसबाट बनाइन्छ, जबकि OPV मा खुला परागणबाट जात कायम रहन्छ।"
   },
   {
     "id": "clt-539",
@@ -6613,8 +6613,8 @@ export const questions = [
       "हिउँमा गाड्ने",
       "रङ फेर्ने"
     ],
-    "answerIndex: 0,
-    "explanation: "माटोको pH र buffer क्षमताअनुसार lime मात्रा तय गरी माटोमा मिसाउँदा प्रभाव अझ राम्रो हुन्छ।"
+    "answerIndex": 0,
+    "explanation": "माटोको pH र buffer क्षमताअनुसार lime मात्रा तय गरी माटोमा मिसाउँदा प्रभाव अझ राम्रो हुन्छ।"
   },
   {
     "id": "clt-540",
@@ -6625,8 +6625,8 @@ export const questions = [
       "माटो चट्टान बन्छ",
       "पानी जम्छ"
     ],
-    "answerIndex: 0,
-    "explanation: "उच्च C:N पदार्थमा nitrogen-rich सामग्री (जस्तै गोबर/legume) मिसाएर कम्पोस्ट गर्दा सन्तुलन बन्छ।"
+    "answerIndex": 0,
+    "explanation": "उच्च C:N पदार्थमा nitrogen-rich सामग्री (जस्तै गोबर/legume) मिसाएर कम्पोस्ट गर्दा सन्तुलन बन्छ।"
   },
   {
     "id": "clt-541",
@@ -6637,8 +6637,8 @@ export const questions = [
       "फूल छिटो पाक्ने",
       "पानी नचाहिने"
     ],
-    "answerIndex: 0,
-    "explanation: "Phosphorus ऊर्जा र जरा विकाससँग जोडिएकाले कमीमा सुरुवाती वृद्धि र जरा विस्तार कमजोर हुन सक्छ।"
+    "answerIndex": 0,
+    "explanation": "Phosphorus ऊर्जा र जरा विकाससँग जोडिएकाले कमीमा सुरुवाती वृद्धि र जरा विस्तार कमजोर हुन सक्छ।"
   },
   {
     "id": "clt-542",
@@ -6649,8 +6649,8 @@ export const questions = [
       "बीउ छिटो उम्रिने मात्र",
       "पानी बच्ने मात्र"
     ],
-    "answerIndex: 0,
-    "explanation: "Potassium ले बिरुवाको तनाव प्रतिरोध, डाँठ बलियोपन र गुणस्तरमा सहयोग गर्छ।"
+    "answerIndex": 0,
+    "explanation": "Potassium ले बिरुवाको तनाव प्रतिरोध, डाँठ बलियोपन र गुणस्तरमा सहयोग गर्छ।"
   },
   {
     "id": "clt-543",
@@ -6661,8 +6661,8 @@ export const questions = [
       "ढुवानी बन्द हुन्छ",
       "मल सकिन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "सङ्कलन केन्द्र, ग्रेडिंग, ढुवानी र बजार सूचना जोडिँदा किसान र उपभोक्ता दुवैलाई फाइदा पुग्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "सङ्कलन केन्द्र, ग्रेडिंग, ढुवानी र बजार सूचना जोडिँदा किसान र उपभोक्ता दुवैलाई फाइदा पुग्न सक्छ।"
   },
   {
     "id": "clt-544",
@@ -6673,8 +6673,8 @@ export const questions = [
       "माटो मिसाउन",
       "तौल घटाउन मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "ताजा फलफूल र तरकारी टिपेपछि छिटो चिस्याउँदा (precooling) ताजापन र भण्डारण आयु बढ्छ।"
+    "answerIndex": 1,
+    "explanation": "ताजा फलफूल र तरकारी टिपेपछि छिटो चिस्याउँदा (precooling) ताजापन र भण्डारण आयु बढ्छ।"
   },
   {
     "id": "clt-545",
@@ -6685,8 +6685,8 @@ export const questions = [
       "माटो बगाउँछ",
       "बीउ नष्ट गर्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "उपयुक्त प्याकेजिङले भौतिक चोट र अत्यधिक ओस/तातो जम्ने जोखिम कम गर्छ।"
+    "answerIndex": 1,
+    "explanation": "उपयुक्त प्याकेजिङले भौतिक चोट र अत्यधिक ओस/तातो जम्ने जोखिम कम गर्छ।"
   },
   {
     "id": "clt-546",
@@ -6697,8 +6697,8 @@ export const questions = [
       "पानी सुकाउँछ",
       "वन मास्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Check dams ले पानीको वेग घटाई माटो अड्याउँदा watershed को स्थिरतामा मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "Check dams ले पानीको वेग घटाई माटो अड्याउँदा watershed को स्थिरतामा मद्दत गर्छ।"
   },
   {
     "id": "clt-547",
@@ -6709,8 +6709,8 @@ export const questions = [
       "माटो असीमित बन्ने",
       "वर्षा रोकिएर हिउँ मात्र पर्ने"
     ],
-    "answerIndex: 1,
-    "explanation: "माथिल्लो वन र माटो आवरण बिग्रँदा वर्षाको पानी सोसिने क्षमता घट्छ र erosion/sediment बढ्छ।"
+    "answerIndex": 1,
+    "explanation": "माथिल्लो वन र माटो आवरण बिग्रँदा वर्षाको पानी सोसिने क्षमता घट्छ र erosion/sediment बढ्छ।"
   },
   {
     "id": "clt-548",
@@ -6721,8 +6721,8 @@ export const questions = [
       "मरुभूमि oasis",
       "ध्रुवीय हिउँ"
     ],
-    "answerIndex: 1,
-    "explanation: "Churiya क्षेत्रको संरक्षणले माथिल्लो भिरालो र तल्लो Tarai दुवैको जल, माटो र जीविकासँग सरोकार राख्छ।"
+    "answerIndex": 1,
+    "explanation": "Churiya क्षेत्रको संरक्षणले माथिल्लो भिरालो र तल्लो Tarai दुवैको जल, माटो र जीविकासँग सरोकार राख्छ।"
   },
   {
     "id": "clt-549",
@@ -6733,8 +6733,8 @@ export const questions = [
       "जैविक पदार्थले CEC शून्य बनाउँछ",
       "CEC माटोको रङ मात्र हो"
     ],
-    "answerIndex: 1,
-    "explanation: "धेरै माटोमा humus ले cation अड्याउने क्षमता थपी पोषक leaching घटाउन मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "धेरै माटोमा humus ले cation अड्याउने क्षमता थपी पोषक leaching घटाउन मद्दत गर्छ।"
   },
   {
     "id": "clt-550",
@@ -6745,8 +6745,8 @@ export const questions = [
       "माटो सुकाएपछि मात्र",
       "पानी नहालेपछि मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "निरन्तर leaching र केही रासायनिक प्रक्रियाले माटोको pH समयसँगै घट्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "निरन्तर leaching र केही रासायनिक प्रक्रियाले माटोको pH समयसँगै घट्न सक्छ।"
   },
   {
     "id": "clt-551",
@@ -6757,8 +6757,8 @@ export const questions = [
       "पानी बगाउने",
       "सही मात्रा, बालीको मागअनुसार split प्रयोग, सन्तुलित NPK र माटो/सिँचाइ व्यवस्थापन गर्ने"
     ],
-    "answerIndex: 3,
-    "explanation: "बिरुवाले सोस्ने समय र मात्राअनुसार nitrogen दिँदा खेर जाने nitrate leaching वा gas loss कम हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "बिरुवाले सोस्ने समय र मात्राअनुसार nitrogen दिँदा खेर जाने nitrate leaching वा gas loss कम हुन्छ।"
   },
   {
     "id": "clt-552",
@@ -6769,8 +6769,8 @@ export const questions = [
       "माटो जोत्नु",
       "प्रकाश ऊर्जा सोसी प्रकाशसंश्लेषण प्रक्रियामा प्रयोग गर्नु"
     ],
-    "answerIndex: 3,
-    "explanation: "Chlorophyll ले पातलाई हरियो रङ दिनुका साथै प्रकाश ऊर्जा रासायनिक ऊर्जामा बदल्न सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Chlorophyll ले पातलाई हरियो रङ दिनुका साथै प्रकाश ऊर्जा रासायनिक ऊर्जामा बदल्न सघाउँछ।"
   },
   {
     "id": "clt-553",
@@ -6781,8 +6781,8 @@ export const questions = [
       "पानी सुकाउन मात्र",
       "कोशिकाको वृद्धि, मर्मत र पोषक स्थानान्तरणका लागि ऊर्जा (ATP) निकाल्न"
     ],
-    "answerIndex: 3,
-    "explanation: "बिरुवाले दिन र रात दुवै समय श्वसनमार्फत शर्करा विघटन गरी जीवन प्रक्रिया चलाउन ऊर्जा पाउँछ।"
+    "answerIndex": 3,
+    "explanation": "बिरुवाले दिन र रात दुवै समय श्वसनमार्फत शर्करा विघटन गरी जीवन प्रक्रिया चलाउन ऊर्जा पाउँछ।"
   },
   {
     "id": "clt-554",
@@ -6793,8 +6793,8 @@ export const questions = [
       "जरा सुत्छ",
       "वाटर भेपर बाहिर निस्कने प्रतिरोध बढ्न सक्छ"
     ],
-    "answerIndex: 3,
-    "explanation: "स्थिर/कम हावामा पात नजिक आर्द्र तह रहँदा transpiration दर तुलनात्मक रूपमा कम हुन सक्छ।"
+    "answerIndex": 3,
+    "explanation": "स्थिर/कम हावामा पात नजिक आर्द्र तह रहँदा transpiration दर तुलनात्मक रूपमा कम हुन सक्छ।"
   },
   {
     "id": "clt-555",
@@ -6805,8 +6805,8 @@ export const questions = [
       "नेपालमा खाद्यान्न खाइँदैन",
       "घरायसी माग, आन्तरिक उत्पादन र आयात/बजार आपूर्ति मिलेर समग्र खाद्य उपलब्धता तय गर्छन्"
     ],
-    "answerIndex: 3,
-    "explanation: "बालीअनुसार कुनै उपजमा आन्तरिक उत्पादन बढी र कुनैमा आयात/व्यापार आवश्यक पर्न सक्छ।"
+    "answerIndex": 3,
+    "explanation": "बालीअनुसार कुनै उपजमा आन्तरिक उत्पादन बढी र कुनैमा आयात/व्यापार आवश्यक पर्न सक्छ।"
   },
   {
     "id": "clt-556",
@@ -6817,8 +6817,8 @@ export const questions = [
       "मल्चिङ",
       "अत्यधिक/अनुचित समयको जोताइ, compaction र जैविक पदार्थ घट्नु"
     ],
-    "answerIndex: 3,
-    "explanation: "धेरै भिजेको वा धेरै सुख्खा माटोमा अनुचित जोताइ र जैविक पदार्थ अभावले clods/crust बन्न सक्छ।"
+    "answerIndex": 3,
+    "explanation": "धेरै भिजेको वा धेरै सुख्खा माटोमा अनुचित जोताइ र जैविक पदार्थ अभावले clods/crust बन्न सक्छ।"
   },
   {
     "id": "clt-557",
@@ -6829,8 +6829,8 @@ export const questions = [
       "समुद्रतिर",
       "ढालको समोच्च (contour) रेखाअनुसार तेर्सो रूपमा"
     ],
-    "answerIndex: 3,
-    "explanation: "तेर्सो contour रेखामा बनाउँदा पानी सिधा तल बग्न नपाई रोकिन्छ र माटोमा पस्न पाउँछ।"
+    "answerIndex": 3,
+    "explanation": "तेर्सो contour रेखामा बनाउँदा पानी सिधा तल बग्न नपाई रोकिन्छ र माटोमा पस्न पाउँछ।"
   },
   {
     "id": "clt-558",
@@ -6841,8 +6841,8 @@ export const questions = [
       "खेतको क्षेत्रफल",
       "नियन्त्रण लागत बराबरको आर्थिक क्षति पुर्याउन सक्ने न्यूनतम कीट जनसङ्ख्या स्तर"
     ],
-    "answerIndex: 3,
-    "explanation: "EIL नाघे आर्थिक घाटा हुने भएकाले त्योभन्दा अघिनै ETL मा नियन्त्रण सुरु गरिन्छ।"
+    "answerIndex": 3,
+    "explanation": "EIL नाघे आर्थिक घाटा हुने भएकाले त्योभन्दा अघिनै ETL मा नियन्त्रण सुरु गरिन्छ।"
   },
   {
     "id": "clt-559",
@@ -6853,8 +6853,8 @@ export const questions = [
       "बीउ रङ्याउन",
       "सिँचाइ बन्द गर्न"
     ],
-    "answerIndex: 1,
-    "explanation: "खेतमै निरीक्षण गर्दा off-type बिरुवा, रोग वा परागण मिसावटको जोखिम पहिचान गर्न मिल्छ।"
+    "answerIndex": 1,
+    "explanation": "खेतमै निरीक्षण गर्दा off-type बिरुवा, रोग वा परागण मिसावटको जोखिम पहिचान गर्न मिल्छ।"
   },
   {
     "id": "clt-560",
@@ -6865,8 +6865,8 @@ export const questions = [
       "माटो जोत्न",
       "पानी बगाउन"
     ],
-    "answerIndex: 1,
-    "explanation: "पर-परागण (cross-pollinated) बालीमा जातको शुद्धता जोगाउन दूरी कायम राख्नुपर्छ।"
+    "answerIndex": 1,
+    "explanation": "पर-परागण (cross-pollinated) बालीमा जातको शुद्धता जोगाउन दूरी कायम राख्नुपर्छ।"
   },
   {
     "id": "clt-561",
@@ -6877,8 +6877,8 @@ export const questions = [
       "मल छर्न",
       "पानी भर्न"
     ],
-    "answerIndex: 1,
-    "explanation: "फूल फुल्नुअघि वा बाली चरणमै off-type र रोगी बिरुवा हटाउँदा बीउ शुद्धता र स्वास्थ्य कायम रहन्छ।"
+    "answerIndex": 1,
+    "explanation": "फूल फुल्नुअघि वा बाली चरणमै off-type र रोगी बिरुवा हटाउँदा बीउ शुद्धता र स्वास्थ्य कायम रहन्छ।"
   },
   {
     "id": "clt-562",
@@ -6889,8 +6889,8 @@ export const questions = [
       "समुद्री छालसँग",
       "चट्टानको उमेरसँग"
     ],
-    "answerIndex: 1,
-    "explanation: "माटोको respiration ले सूक्ष्मजीव र जराको मेटाबोलिक सक्रियता कस्तो छ भन्ने सङ्केत दिन्छ।"
+    "answerIndex": 1,
+    "explanation": "माटोको respiration ले सूक्ष्मजीव र जराको मेटाबोलिक सक्रियता कस्तो छ भन्ने सङ्केत दिन्छ।"
   },
   {
     "id": "clt-563",
@@ -6901,8 +6901,8 @@ export const questions = [
       "Stable पानी मात्र हो",
       "Labile चट्टान मात्र हो"
     ],
-    "answerIndex: 1,
-    "explanation: "दुवै अंशको सन्तुलनले छोटो अवधिको पोषक उपलब्धता र दीर्घकालीन कार्बन भण्डारण दुवैमा सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "दुवै अंशको सन्तुलनले छोटो अवधिको पोषक उपलब्धता र दीर्घकालीन कार्बन भण्डारण दुवैमा सघाउँछ।"
   },
   {
     "id": "clt-564",
@@ -6913,8 +6913,8 @@ export const questions = [
       "समुद्री kelp",
       "चट्टान"
     ],
-    "answerIndex: 1,
-    "explanation: "मुख्य बाली नभएका महिनामा माटो नाङ्गो नराख्न cover crop उपयोगी हुन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "मुख्य बाली नभएका महिनामा माटो नाङ्गो नराख्न cover crop उपयोगी हुन सक्छ।"
   },
   {
     "id": "clt-565",
@@ -6925,8 +6925,8 @@ export const questions = [
       "कुनै प्रभाव पर्दैन",
       "माटो बगाउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "पराल/पातले सतह ढाक्दा दिउँसोको अत्यधिक ताप र वाष्पीकरण दुवै कम गर्न सघाउँछ।"
+    "answerIndex": 1,
+    "explanation": "पराल/पातले सतह ढाक्दा दिउँसोको अत्यधिक ताप र वाष्पीकरण दुवै कम गर्न सघाउँछ।"
   },
   {
     "id": "clt-566",
@@ -6937,8 +6937,8 @@ export const questions = [
       "दुवैमा पानी खेर जाँदैन",
       "Drip ले बाढी ल्याउँछ"
     ],
-    "answerIndex: 1,
-    "explanation: "लक्षित वितरणले evaporation, runoff र deep percolation घटाई पानी दक्षता बढाउँछ।"
+    "answerIndex": 1,
+    "explanation": "लक्षित वितरणले evaporation, runoff र deep percolation घटाई पानी दक्षता बढाउँछ।"
   },
   {
     "id": "clt-567",
@@ -6949,8 +6949,8 @@ export const questions = [
       "पानी उम्लिन्छ",
       "बीउ छिटो पाक्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "अक्सिजन अभावमा reducing अवस्था बन्दा सूक्ष्मजीव र रासायनिक रूपहरू अक्सिडाइज्ड अवस्थाभन्दा फरक हुन्छन्।"
+    "answerIndex": 1,
+    "explanation": "अक्सिजन अभावमा reducing अवस्था बन्दा सूक्ष्मजीव र रासायनिक रूपहरू अक्सिडाइज्ड अवस्थाभन्दा फरक हुन्छन्।"
   },
   {
     "id": "clt-568",
@@ -6961,8 +6961,8 @@ export const questions = [
       "समुद्रमा मात्र पाइन्छ",
       "मरुभूमिमा मात्र पाइन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "भौगोलिक र उचाइगत विविधताले नेपालमा विशेष प्रजाति र पारिस्थितिक प्रणाली बनाएको छ।"
+    "answerIndex": 1,
+    "explanation": "भौगोलिक र उचाइगत विविधताले नेपालमा विशेष प्रजाति र पारिस्थितिक प्रणाली बनाएको छ।"
   },
   {
     "id": "clt-569",
@@ -6973,8 +6973,8 @@ export const questions = [
       "नाफा मात्र हेर्न",
       "मल नहाल्न"
     ],
-    "answerIndex: 1,
-    "explanation: "आर्थिक रूपमा व्यवहार्य भए मात्र किसानले दिगो अभ्यास निरन्तर अपनाउन र सुधार गर्न सक्छन्।"
+    "answerIndex": 1,
+    "explanation": "आर्थिक रूपमा व्यवहार्य भए मात्र किसानले दिगो अभ्यास निरन्तर अपनाउन र सुधार गर्न सक्छन्।"
   },
   {
     "id": "clt-570",
@@ -6985,8 +6985,8 @@ export const questions = [
       "माटो बगाउन",
       "सिँचाइ बन्द गर्न"
     ],
-    "answerIndex: 1,
-    "explanation: "दिगोपनमा वातावरण र अर्थतन्त्रसँगै किसान/समुदायको जीविका र पहुँच पनि समेटिन्छन्।"
+    "answerIndex": 1,
+    "explanation": "दिगोपनमा वातावरण र अर्थतन्त्रसँगै किसान/समुदायको जीविका र पहुँच पनि समेटिन्छन्।"
   },
   {
     "id": "clt-571",
@@ -6997,8 +6997,8 @@ export const questions = [
       "पानी सुकाउन",
       "बीउ गन्न"
     ],
-    "answerIndex: 1,
-    "explanation: "Organic matter प्रतिशतले माटोको संरचना र पोषक चक्रको आधार देखाउँछ।"
+    "answerIndex": 1,
+    "explanation": "Organic matter प्रतिशतले माटोको संरचना र पोषक चक्रको आधार देखाउँछ।"
   },
   {
     "id": "clt-572",
@@ -7009,8 +7009,8 @@ export const questions = [
       "जरा सुक्ने मात्र",
       "बीउ नउम्रने मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "अधिक nitrogen ले कोमल तन्तु र धेरै पात बढाउँदा केही रोग/कीरा र ढल्ने जोखिम बढ्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "अधिक nitrogen ले कोमल तन्तु र धेरै पात बढाउँदा केही रोग/कीरा र ढल्ने जोखिम बढ्न सक्छ।"
   },
   {
     "id": "clt-573",
@@ -7021,8 +7021,8 @@ export const questions = [
       "pH ले phosphorus बनाउँछ मात्र",
       "Calcium पानीमा उड्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "माटोको pH अनुसार phosphorus को घुलनशील रूप बदलिन्छ।"
+    "answerIndex": 1,
+    "explanation": "माटोको pH अनुसार phosphorus को घुलनशील रूप बदलिन्छ।"
   },
   {
     "id": "clt-574",
@@ -7033,8 +7033,8 @@ export const questions = [
       "हिउँका रूपमा",
       "कोइलाका रूपमा"
     ],
-    "answerIndex: 1,
-    "explanation: "बिरुवाले माटोको घोलबाट K+ आयन सोस्छ र exchangeable K+ ले त्यसलाई पूर्ति गर्न मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "बिरुवाले माटोको घोलबाट K+ आयन सोस्छ र exchangeable K+ ले त्यसलाई पूर्ति गर्न मद्दत गर्छ।"
   },
   {
     "id": "clt-575",
@@ -7045,8 +7045,8 @@ export const questions = [
       "प्लास्टिक पगाल्ने काम",
       "पानी सुकाउने मात्र"
     ],
-    "answerIndex: 1,
-    "explanation: "अपरिपक्व कम्पोस्ट प्रयोग गरे जरा वा बीउमा नकारात्मक असर पर्न सक्छ।"
+    "answerIndex": 1,
+    "explanation": "अपरिपक्व कम्पोस्ट प्रयोग गरे जरा वा बीउमा नकारात्मक असर पर्न सक्छ।"
   },
   {
     "id": "clt-576",
@@ -7057,8 +7057,8 @@ export const questions = [
       "Vermicompost रासायनिक युरिया हो",
       "कुनै फरक छैन"
     ],
-    "answerIndex: 1,
-    "explanation: "गँड्यौलाले जैविक पदार्थ टुक्र्याई सूक्ष्मजीव सक्रियता र पोषक उपलब्धता सुधार्ने कास्टिङ बनाउँछन्।"
+    "answerIndex": 1,
+    "explanation": "गँड्यौलाले जैविक पदार्थ टुक्र्याई सूक्ष्मजीव सक्रियता र पोषक उपलब्धता सुधार्ने कास्टिङ बनाउँछन्।"
   },
   {
     "id": "clt-577",
@@ -7069,8 +7069,8 @@ export const questions = [
       "सिमेन्ट",
       "प्लास्टिक"
     ],
-    "answerIndex: 1,
-    "explanation: "कोसेबालीको हरियो बायोमास जोत्दा माटोको जैविक कार्बन र nitrogen दुवैमा योगदान पुग्छ।"
+    "answerIndex": 1,
+    "explanation": "कोसेबालीको हरियो बायोमास जोत्दा माटोको जैविक कार्बन र nitrogen दुवैमा योगदान पुग्छ।"
   },
   {
     "id": "clt-578",
@@ -7081,8 +7081,8 @@ export const questions = [
       "मल नहालेर",
       "सिँचाइ बन्द गरेर"
     ],
-    "answerIndex: 1,
-    "explanation: "फरक बाली राख्दा केही soil-borne pathogens र specialist pests को जीवनचक्र अवरुद्ध हुन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "फरक बाली राख्दा केही soil-borne pathogens र specialist pests को जीवनचक्र अवरुद्ध हुन सक्छ।"
   },
   {
     "id": "clt-579",
@@ -7093,8 +7093,8 @@ export const questions = [
       "माटो बगाउने",
       "झारपात बढाउने"
     ],
-    "answerIndex: 1,
-    "explanation: "सही बाली जोडी मिलाउँदा स्रोत बाँडफाँट र उपज स्थिरता राम्रो हुन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "सही बाली जोडी मिलाउँदा स्रोत बाँडफाँट र उपज स्थिरता राम्रो हुन सक्छ।"
   },
   {
     "id": "clt-580",
@@ -7105,8 +7105,8 @@ export const questions = [
       "पानी सुक्छ",
       "झारपात मात्र बढ्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "विघटन हुँदै जाँदा organic mulch ले माटोको humus र पोषक भण्डारमा योगदान दिन्छ।"
+    "answerIndex": 1,
+    "explanation": "विघटन हुँदै जाँदा organic mulch ले माटोको humus र पोषक भण्डारमा योगदान दिन्छ।"
   },
   {
     "id": "clt-581",
@@ -7117,8 +7117,8 @@ export const questions = [
       "समान दबाब कायम राखी खेतका सबै emitter बाट एकनास पानी वितरण गर्न",
       "बीउ जलाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "दबाब धेरै भए emitter बिग्रन वा असमान पानी पर्न सक्छ, त्यसैले pressure regulation आवश्यक हुन्छ।"
+    "answerIndex": 2,
+    "explanation": "दबाब धेरै भए emitter बिग्रन वा असमान पानी पर्न सक्छ, त्यसैले pressure regulation आवश्यक हुन्छ।"
   },
   {
     "id": "clt-582",
@@ -7129,8 +7129,8 @@ export const questions = [
       "पानी छिटो उड्ने (evaporation/drift) र असमान वितरण हुने जोखिम",
       "जरा लामो मात्र हुन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "तीव्र हावामा sprinkler बाट छर्किएको पानी उड्न र छेउछाउ बग्न सक्छ।"
+    "answerIndex": 2,
+    "explanation": "तीव्र हावामा sprinkler बाट छर्किएको पानी उड्न र छेउछाउ बग्न सक्छ।"
   },
   {
     "id": "clt-583",
@@ -7141,8 +7141,8 @@ export const questions = [
       "जरामा oxygen कमीले पानी/पोषक सोसाइ र हार्मोन/ऊर्जा सन्तुलन बिग्रँदा",
       "बीउ छिटो पाकेर"
     ],
-    "answerIndex: 2,
-    "explanation: "जराको श्वासप्रश्वास अवरुद्ध हुँदा माटोमा पानी भए पनि बिरुवामा पानी/पोषक तनाव देखिन्छ।"
+    "answerIndex": 2,
+    "explanation": "जराको श्वासप्रश्वास अवरुद्ध हुँदा माटोमा पानी भए पनि बिरुवामा पानी/पोषक तनाव देखिन्छ।"
   },
   {
     "id": "clt-584",
@@ -7153,8 +7153,8 @@ export const questions = [
       "पानी तल चुहिन (percolation) घटाई हिलोमा रोपाइँ गर्न सजिलो बनाउन",
       "झारपात बढाउन"
     ],
-    "answerIndex: 2,
-    "explanation: "Puddling ले सतहको संरचना बदली धान खेतमा पानी अड्याउन सघाउँछ, तर पछि आउने upland बालीमा structure असर हेर्नुपर्छ।"
+    "answerIndex": 2,
+    "explanation": "Puddling ले सतहको संरचना बदली धान खेतमा पानी अड्याउन सघाउँछ, तर पछि आउने upland बालीमा structure असर हेर्नुपर्छ।"
   },
   {
     "id": "clt-585",
@@ -7165,8 +7165,8 @@ export const questions = [
       "दाना सानो/चाउरिएको हुने र उत्पादन घट्ने जोखिम",
       "पात नीलो हुन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Grain filling अवधिमा ताप/पानी तनावले photosynthesis र starch जम्मा हुने प्रक्रिया प्रभावित हुन सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Grain filling अवधिमा ताप/पानी तनावले photosynthesis र starch जम्मा हुने प्रक्रिया प्रभावित हुन सक्छ।"
   },
   {
     "id": "clt-586",
@@ -7177,8 +7177,8 @@ export const questions = [
       "परागण र दाना लाग्ने प्रक्रिया यही चरणमा हुने भएकाले खडेरी वा अत्यधिक तापले दाना कम लाग्न सक्छ",
       "त्यो बेला बीउ छरिन्छ"
     ],
-    "answerIndex: 2,
-    "explanation: "Tassel र silk को तालमेल र चिस्यान कमी भए cob मा दाना लाग्ने दर घट्न सक्छ।"
+    "answerIndex": 2,
+    "explanation": "Tassel र silk को तालमेल र चिस्यान कमी भए cob मा दाना लाग्ने दर घट्न सक्छ।"
   },
   {
     "id": "clt-587",
@@ -7189,8 +7189,8 @@ export const questions = [
       "Calcium, iron, fiber र खनिज तत्वमा धनी पौष्टिक अन्नबाली",
       "यसमा कुनै पोषक हुँदैन"
     ],
-    "answerIndex: 2,
-    "explanation: "कोदो नेपालको खाद्य विविधता र पोषणमा योगदान दिने महत्वपूर्ण अन्न हो।"
+    "answerIndex": 2,
+    "explanation": "कोदो नेपालको खाद्य विविधता र पोषणमा योगदान दिने महत्वपूर्ण अन्न हो।"
   },
   {
     "id": "clt-588",
@@ -7201,8 +7201,8 @@ export const questions = [
       "हरियो पातको अतिरिक्त चिस्यान घटाई रासायनिक तथा भौतिक रूपमा rolling का लागि तयार पार्नु",
       "पातमा नुन छर्नु"
     ],
-    "answerIndex: 2,
-    "explanation: "Withering ले पातलाई नरम बनाउँछ र सुगन्ध/गुणस्तर विकासको आधार तयार गर्छ।"
+    "answerIndex": 2,
+    "explanation": "Withering ले पातलाई नरम बनाउँछ र सुगन्ध/गुणस्तर विकासको आधार तयार गर्छ।"
   },
   {
     "id": "clt-589",
@@ -7213,8 +7213,8 @@ export const questions = [
       "मलका नाम",
       "नेपालको ठूलो अलैँचीमा देखिने भाइरसजन्य रोगहरू"
     ],
-    "answerIndex: 3,
-    "explanation: "Chhirkey र phurkey रोगले अलैँचीको बोट कमजोर पार्ने भएकाले रोगमुक्त बिरुवा र बगैँचा व्यवस्थापन आवश्यक हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "Chhirkey र phurkey रोगले अलैँचीको बोट कमजोर पार्ने भएकाले रोगमुक्त बिरुवा र बगैँचा व्यवस्थापन आवश्यक हुन्छ।"
   },
   {
     "id": "clt-590",
@@ -7225,8 +7225,8 @@ export const questions = [
       "माटो बगाउने",
       "स्वस्थ बीउ गानो छनोट, राम्रो निकास र संक्रमण देखिए व्यवस्थापन/सरसफाइ"
     ],
-    "answerIndex: 3,
-    "explanation: "माटो र बीउबाट सर्ने rhizome rot रोक्न drainage र स्वस्थ seed rhizome मुख्य आधार हुन्।"
+    "answerIndex": 3,
+    "explanation": "माटो र बीउबाट सर्ने rhizome rot रोक्न drainage र स्वस्थ seed rhizome मुख्य आधार हुन्।"
   },
   {
     "id": "clt-591",
@@ -7237,8 +7237,8 @@ export const questions = [
       "आलु पानी बन्छ",
       "कन्दमा हरियो रङ (chlorophyll) र solanine जस्ता तिक्ता/विषाक्त अल्कालोइड बढ्न सक्छन्"
     ],
-    "answerIndex: 3,
-    "explanation: "आलुलाई अँध्यारो, चिसो र हावा खेल्ने ठाउँमा भण्डारण गर्दा हरियो हुने र टुसाउने जोखिम कम हुन्छ।"
+    "answerIndex": 3,
+    "explanation": "आलुलाई अँध्यारो, चिसो र हावा खेल्ने ठाउँमा भण्डारण गर्दा हरियो हुने र टुसाउने जोखिम कम हुन्छ।"
   },
   {
     "id": "clt-592",
@@ -7249,8 +7249,8 @@ export const questions = [
       "केवल रोगजनक मात्र",
       "Ladybird beetle, lacewing, parasitoid wasps र pollinator मौरी"
     ],
-    "answerIndex: 3,
-    "explanation: "प्राकृतिक परभक्षी, परजीवी र परागणकर्ताले कीट नियन्त्रण र बाली उत्पादनमा सघाउँछन्।"
+    "answerIndex": 3,
+    "explanation": "प्राकृतिक परभक्षी, परजीवी र परागणकर्ताले कीट नियन्त्रण र बाली उत्पादनमा सघाउँछन्।"
   },
   {
     "id": "clt-593",
@@ -7261,8 +7261,8 @@ export const questions = [
       "माटो जलाउने",
       "लक्षित कीट नियन्त्रण गर्ने प्राकृतिक शत्रु/सूक्ष्मजीव छनोट र तिनको बाँच्ने वातावरण जोगाउने"
     ],
-    "answerIndex: 3,
-    "explanation: "Biological control ले रासायनिक निर्भरता घटाउन सघाउँछ।"
+    "answerIndex": 3,
+    "explanation": "Biological control ले रासायनिक निर्भरता घटाउन सघाउँछ।"
   },
   {
     "id": "clt-594",
@@ -7273,8 +7273,8 @@ export const questions = [
       "बीउ नष्ट गर्नु",
       "विघटन तीव्र बनाउनु र धेरै रोगजनक तथा झारपातका बीउ घटाउन सघाउनु"
     ],
-    "answerIndex: 3,
-    "explanation: "उचित तापक्रम पुगेपछि कम्पोस्टको विघटन छिटो हुन्छ र स्वच्छता सुध्रिन मद्दत गर्छ।"
+    "answerIndex": 3,
+    "explanation": "उचित तापक्रम पुगेपछि कम्पोस्टको विघटन छिटो हुन्छ र स्वच्छता सुध्रिन मद्दत गर्छ।"
   },
   {
     "id": "clt-595",
@@ -7285,8 +7285,8 @@ export const questions = [
       "बीउको तौल ८० ग्राम छ",
       "बाली ८० दिनमा पाक्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "Germination प्रतिशतले खेतमा कति बीउ छर्ने भन्ने अनुमानमा मद्दत गर्छ।"
+    "answerIndex": 1,
+    "explanation": "Germination प्रतिशतले खेतमा कति बीउ छर्ने भन्ने अनुमानमा मद्दत गर्छ।"
   },
   {
     "id": "clt-596",
@@ -7297,8 +7297,8 @@ export const questions = [
       "माटो मलिलो हुन्छ",
       "पानी बच्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "सार्नुअघि क्रमशः बाहिरी अवस्थासँग अभ्यस्त गराउँदा transplanting shock कम हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "सार्नुअघि क्रमशः बाहिरी अवस्थासँग अभ्यस्त गराउँदा transplanting shock कम हुन्छ।"
   },
   {
     "id": "clt-597",
@@ -7309,8 +7309,8 @@ export const questions = [
       "हावाको चाप नाप्न",
       "दिनको समय नाप्न"
     ],
-    "answerIndex: 1,
-    "explanation: "उच्च EC ले माटोमा लवण बढी भएको सङ्केत दिन सक्छ, जसले बिरुवामा osmotic तनाव ल्याउन सक्छ।"
+    "answerIndex": 1,
+    "explanation": "उच्च EC ले माटोमा लवण बढी भएको सङ्केत दिन सक्छ, जसले बिरुवामा osmotic तनाव ल्याउन सक्छ।"
   },
   {
     "id": "clt-598",
@@ -7321,8 +7321,8 @@ export const questions = [
       "Terracing माटो बगाउने तरिका हो",
       "Contour farming हिउँमा मात्र हुन्छ"
     ],
-    "answerIndex: 1,
-    "explanation: "दुवैले भिरालोमा पानी बग्ने गति घटाई माटो जोगाउन सघाउँछन्, तर बनावट र ढालअनुसार प्रयोग फरक हुन्छ।"
+    "answerIndex": 1,
+    "explanation": "दुवैले भिरालोमा पानी बग्ने गति घटाई माटो जोगाउन सघाउँछन्, तर बनावट र ढालअनुसार प्रयोग फरक हुन्छ।"
   },
   {
     "id": "clt-599",
@@ -7333,8 +7333,8 @@ export const questions = [
       "पानीमा डुबाएर",
       "जरा माथि राखेर"
     ],
-    "answerIndex: 1,
-    "explanation: "हावाको गति कम गर्दा माटो उड्ने, वाष्पीकरण र बालीमा हुने क्षति कम गर्न मद्दत पुग्छ।"
+    "answerIndex": 1,
+    "explanation": "हावाको गति कम गर्दा माटो उड्ने, वाष्पीकरण र बालीमा हुने क्षति कम गर्न मद्दत पुग्छ।"
   },
   {
     "id": "clt-600",
@@ -7345,7 +7345,7 @@ export const questions = [
       "स्रोत छिटो सक्न",
       "वन मास्न"
     ],
-    "answerIndex: 1,
-    "explanation: "माटो, जल र जैविक विविधताको सन्तुलनले वर्तमान र भविष्य दुवैको खाद्य तथा वातावरणीय सुरक्षामा योगदान दिन्छ।"
+    "answerIndex": 1,
+    "explanation": "माटो, जल र जैविक विविधताको सन्तुलनले वर्तमान र भविष्य दुवैको खाद्य तथा वातावरणीय सुरक्षामा योगदान दिन्छ।"
   }
 ];

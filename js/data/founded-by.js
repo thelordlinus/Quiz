@@ -1,5 +1,5 @@
 /**
- * 100 unique higher-education questions for Founded & Established By.
+ * 600 unique higher-education questions for Founded & Established By.
  * Style: Bilingual English-Nepali mix with natural English historical/institutional terms.
  */
 export const questions = [
@@ -1430,7 +1430,7 @@ export const questions = [
       "पेरिस सम्झौता"
     ],
     "answerIndex": 1,
-    "explanation: "IMF र World Bank सन् १९४४ को Bretton Woods प्रणालीसँग जोडिएका संस्था हुन्।"
+    "explanation": "IMF र World Bank सन् १९४४ को Bretton Woods प्रणालीसँग जोडिएका संस्था हुन्।"
   },
   {
     "id": "fnd-120",
@@ -1442,7 +1442,7 @@ export const questions = [
       "१८६३"
     ],
     "answerIndex": 2,
-    "explanation: "North Atlantic Treaty Organization (NATO) ४ अप्रिल १९४९ मा स्थापित भयो।"
+    "explanation": "North Atlantic Treaty Organization (NATO) ४ अप्रिल १९४९ मा स्थापित भयो।"
   },
   {
     "id": "fnd-121",
@@ -1454,7 +1454,7 @@ export const questions = [
       "१८९४"
     ],
     "answerIndex": 3,
-    "explanation: "International Olympic Committee (IOC) २३ जुन १८९४ मा स्थापना भएको थियो।"
+    "explanation": "International Olympic Committee (IOC) २३ जुन १८९४ मा स्थापना भएको थियो।"
   },
   {
     "id": "fnd-122",
@@ -1466,7 +1466,7 @@ export const questions = [
       "१९८५"
     ],
     "answerIndex": 0,
-    "explanation: "Fédération Internationale de Football Association (FIFA) २१ मे १९०४ मा स्थापित भयो।"
+    "explanation": "Fédération Internationale de Football Association (FIFA) २१ मे १९०४ मा स्थापित भयो।"
   },
   {
     "id": "fnd-123",
@@ -1478,7 +1478,7 @@ export const questions = [
       "१९९५"
     ],
     "answerIndex": 1,
-    "explanation: "International Cricket Council (ICC) १५ जुन १९०९ मा स्थापित भएको अभिलेख छ।"
+    "explanation": "International Cricket Council (ICC) १५ जुन १९०९ मा स्थापित भएको अभिलेख छ।"
   },
   {
     "id": "fnd-124",
@@ -1490,7 +1490,7 @@ export const questions = [
       "१९८५"
     ],
     "answerIndex": 2,
-    "explanation: "International Committee of the Red Cross (ICRC) १७ फेब्रुअरी १८६३ मा स्थापित भयो।"
+    "explanation": "International Committee of the Red Cross (ICRC) १७ फेब्रुअरी १८६३ मा स्थापित भयो।"
   },
   {
     "id": "fnd-125",
@@ -1502,7 +1502,7 @@ export const questions = [
       "२९ अक्टोबर १९१९"
     ],
     "answerIndex": 3,
-    "explanation: "International Labour Organisation (ILO) सन् १९१९ मा स्थापना भएको हो।"
+    "explanation": "International Labour Organisation (ILO) सन् १९१९ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-126",
@@ -1514,7 +1514,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 0,
-    "explanation: "Organization of the Petroleum Exporting Countries (OPEC) सेप्टेम्बर १९६० मा स्थापित भयो।"
+    "explanation": "Organization of the Petroleum Exporting Countries (OPEC) सेप्टेम्बर १९६० मा स्थापित भयो।"
   },
   {
     "id": "fnd-127",
@@ -1526,7 +1526,7 @@ export const questions = [
       "१९९५"
     ],
     "answerIndex": 1,
-    "explanation: "International Atomic Energy Agency (IAEA) २९ जुलाई १९५७ मा स्थापना भएको हो।"
+    "explanation": "International Atomic Energy Agency (IAEA) २९ जुलाई १९५७ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-128",
@@ -1538,7 +1538,7 @@ export const questions = [
       "१८९४"
     ],
     "answerIndex": 2,
-    "explanation: "Asian Development Bank (ADB) १९ डिसेम्बर १९६६ मा स्थापना भएको हो।"
+    "explanation": "Asian Development Bank (ADB) १९ डिसेम्बर १९६६ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-129",
@@ -1550,7 +1550,7 @@ export const questions = [
       "१९४५"
     ],
     "answerIndex": 3,
-    "explanation: "International Court of Justice (ICJ) संयुक्त राष्ट्रसङ्घ चार्टर (१९४५) सँग जोडिएको प्रमुख न्यायिक अङ्ग हो।"
+    "explanation": "International Court of Justice (ICJ) संयुक्त राष्ट्रसङ्घ चार्टर (१९४५) सँग जोडिएको प्रमुख न्यायिक अङ्ग हो।"
   },
   {
     "id": "fnd-130",
@@ -1562,7 +1562,7 @@ export const questions = [
       "१९४८"
     ],
     "answerIndex": 0,
-    "explanation: "नेपाल २३ अप्रिल २००४ मा World Trade Organization (WTO) को सदस्य बनेको हो।"
+    "explanation": "नेपाल २३ अप्रिल २००४ मा World Trade Organization (WTO) को सदस्य बनेको हो।"
   },
   {
     "id": "fnd-131",
@@ -1574,7 +1574,7 @@ export const questions = [
       "१८६३"
     ],
     "answerIndex": 1,
-    "explanation: "Non-Aligned Movement (NAM) सन् १९६१ सँग जोडिएको प्रमुख कूटनीतिक आन्दोलन हो।"
+    "explanation": "Non-Aligned Movement (NAM) सन् १९६१ सँग जोडिएको प्रमुख कूटनीतिक आन्दोलन हो।"
   },
   {
     "id": "fnd-132",
@@ -1586,7 +1586,7 @@ export const questions = [
       "१९९५"
     ],
     "answerIndex": 2,
-    "explanation: "Food and Agriculture Organization (FAO) १६ अक्टोबर १९४५ मा स्थापना भएको हो।"
+    "explanation": "Food and Agriculture Organization (FAO) १६ अक्टोबर १९४५ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-133",
@@ -1598,7 +1598,7 @@ export const questions = [
       "२३ मार्च १९५०"
     ],
     "answerIndex": 3,
-    "explanation: "World Meteorological Organization (WMO) २३ मार्च १९५० मा स्थापना भएको हो।"
+    "explanation": "World Meteorological Organization (WMO) २३ मार्च १९५० मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-134",
@@ -1610,7 +1610,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 0,
-    "explanation: "World Intellectual Property Organization (WIPO) १४ जुलाई १९६७ मा स्थापित भयो।"
+    "explanation": "World Intellectual Property Organization (WIPO) १४ जुलाई १९६७ मा स्थापित भयो।"
   },
   {
     "id": "fnd-135",
@@ -1622,7 +1622,7 @@ export const questions = [
       "१९६०"
     ],
     "answerIndex": 1,
-    "explanation: "Asia-Pacific Economic Cooperation (APEC) नोभेम्बर १९८९ मा स्थापित भयो।"
+    "explanation": "Asia-Pacific Economic Cooperation (APEC) नोभेम्बर १९८९ मा स्थापित भयो।"
   },
   {
     "id": "fnd-136",
@@ -1634,7 +1634,7 @@ export const questions = [
       "१९८५"
     ],
     "answerIndex": 2,
-    "explanation: "New Development Bank (NDB) १५ जुलाई २०१४ मा स्थापित भएको हो।"
+    "explanation": "New Development Bank (NDB) १५ जुलाई २०१४ मा स्थापित भएको हो।"
   },
   {
     "id": "fnd-137",
@@ -1646,7 +1646,7 @@ export const questions = [
       "१६ जनवरी २०१६"
     ],
     "answerIndex": 3,
-    "explanation: "Asian Infrastructure Investment Bank (AIIB) १६ जनवरी २०१६ मा स्थापित भएको हो।"
+    "explanation": "Asian Infrastructure Investment Bank (AIIB) १६ जनवरी २०१६ मा स्थापित भएको हो।"
   },
   {
     "id": "fnd-138",
@@ -1658,7 +1658,7 @@ export const questions = [
       "१९६०"
     ],
     "answerIndex": 0,
-    "explanation: "Organisation for the Prohibition of Chemical Weapons (OPCW) २९ अप्रिल १९९७ मा स्थापित भयो।"
+    "explanation": "Organisation for the Prohibition of Chemical Weapons (OPCW) २९ अप्रिल १९९७ मा स्थापित भयो।"
   },
   {
     "id": "fnd-139",
@@ -1670,7 +1670,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 1,
-    "explanation: "World Wide Fund for Nature (WWF) २९ अप्रिल १९६१ मा स्थापना भएको हो।"
+    "explanation": "World Wide Fund for Nature (WWF) २९ अप्रिल १९६१ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-140",
@@ -1682,7 +1682,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 2,
-    "explanation: "World Economic Forum (WEF) जनवरी १९७१ मा स्थापना भएको हो।"
+    "explanation": "World Economic Forum (WEF) जनवरी १९७१ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-141",
@@ -1694,7 +1694,7 @@ export const questions = [
       "१९६९"
     ],
     "answerIndex": 3,
-    "explanation: "United Nations Population Fund (UNFPA) सन् १९६९ मा स्थापना भएको हो।"
+    "explanation": "United Nations Population Fund (UNFPA) सन् १९६९ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-142",
@@ -1706,7 +1706,7 @@ export const questions = [
       "पेसो"
     ],
     "answerIndex": 0,
-    "explanation: "European Union का धेरै सदस्य राष्ट्रहरूले साझा मुद्रा Euro प्रयोग गर्छन्।"
+    "explanation": "European Union का धेरै सदस्य राष्ट्रहरूले साझा मुद्रा Euro प्रयोग गर्छन्।"
   },
   {
     "id": "fnd-143",
@@ -1718,7 +1718,7 @@ export const questions = [
       "१९६०"
     ],
     "answerIndex": 1,
-    "explanation: "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) सन् १९९७ मा स्थापित भयो।"
+    "explanation": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) सन् १९९७ मा स्थापित भयो।"
   },
   {
     "id": "fnd-144",
@@ -1730,7 +1730,7 @@ export const questions = [
       "वासिङ्टन डीसी"
     ],
     "answerIndex": 2,
-    "explanation: "SAARC को सचिवालय नेपालको राजधानी काठमाडौँ (Kathmandu) मा छ।"
+    "explanation": "SAARC को सचिवालय नेपालको राजधानी काठमाडौँ (Kathmandu) मा छ।"
   },
   {
     "id": "fnd-145",
@@ -1742,7 +1742,7 @@ export const questions = [
       "जाकार्ता, इन्डोनेसिया"
     ],
     "answerIndex": 3,
-    "explanation: "ASEAN इन्डोनेसियाको जाकार्ता (Jakarta) सँग जोडिन्छ।"
+    "explanation": "ASEAN इन्डोनेसियाको जाकार्ता (Jakarta) सँग जोडिन्छ।"
   },
   {
     "id": "fnd-146",
@@ -1754,7 +1754,7 @@ export const questions = [
       "१०० वर्ष"
     ],
     "answerIndex": 0,
-    "explanation: "जनआन्दोलन भाग-२ २२ चैत २०६२ देखि ११ वैशाख २०६३ सम्म चल्यो।"
+    "explanation": "जनआन्दोलन भाग-२ २२ चैत २०६२ देखि ११ वैशाख २०६३ सम्म चल्यो।"
   },
   {
     "id": "fnd-147",
@@ -1766,7 +1766,7 @@ export const questions = [
       "असोज ३"
     ],
     "answerIndex": 1,
-    "explanation: "नेपालमा वैशाख ११ लाई लोकतन्त्र दिवसका रूपमा स्मरण गरिन्छ।"
+    "explanation": "नेपालमा वैशाख ११ लाई लोकतन्त्र दिवसका रूपमा स्मरण गरिन्छ।"
   },
   {
     "id": "fnd-148",
@@ -1778,7 +1778,7 @@ export const questions = [
       "माघ १६"
     ],
     "answerIndex": 2,
-    "explanation: "नेपाल गणतन्त्र घोषणा भएको ऐतिहासिक दिन जेठ १५ लाई गणतन्त्र दिवस मानिन्छ।"
+    "explanation": "नेपाल गणतन्त्र घोषणा भएको ऐतिहासिक दिन जेठ १५ लाई गणतन्त्र दिवस मानिन्छ।"
   },
   {
     "id": "fnd-149",
@@ -1790,7 +1790,7 @@ export const questions = [
       "असोज ३"
     ],
     "answerIndex": 3,
-    "explanation: "नेपालको वर्तमान संविधान जारी भएको दिन असोज ३ लाई संविधान दिवस मानिन्छ।"
+    "explanation": "नेपालको वर्तमान संविधान जारी भएको दिन असोज ३ लाई संविधान दिवस मानिन्छ।"
   },
   {
     "id": "fnd-150",
@@ -1802,7 +1802,7 @@ export const questions = [
       "जङ्गबहादुर राणा"
     ],
     "answerIndex": 0,
-    "explanation: "सङ्घीय लोकतान्त्रिक गणतन्त्र नेपालका प्रथम राष्ट्रपति डा. रामवरण यादव हुनुहुन्थ्यो।"
+    "explanation": "सङ्घीय लोकतान्त्रिक गणतन्त्र नेपालका प्रथम राष्ट्रपति डा. रामवरण यादव हुनुहुन्थ्यो।"
   },
 {
     "id": "fnd-151",
@@ -1838,7 +1838,7 @@ export const questions = [
       "१९७४"
     ],
     "answerIndex": 3,
-    "explanation: "United Nations World Tourism Organization सन् १९७४ सँग जोडिन्छ।"
+    "explanation": "United Nations World Tourism Organization सन् १९७४ सँग जोडिन्छ।"
   },
   {
     "id": "fnd-154",
@@ -1850,7 +1850,7 @@ export const questions = [
       "१९१४"
     ],
     "answerIndex": 0,
-    "explanation: "International Organization for Migration (IOM) सन् १९५१ मा स्थापित भएको हो।"
+    "explanation": "International Organization for Migration (IOM) सन् १९५१ मा स्थापित भएको हो।"
   },
   {
     "id": "fnd-155",
@@ -1862,7 +1862,7 @@ export const questions = [
       "१९९५"
     ],
     "answerIndex": 1,
-    "explanation: "International Maritime Organization (IMO) सन् १९४८ मा स्थापित भएको हो।"
+    "explanation": "International Maritime Organization (IMO) सन् १९४८ मा स्थापित भएको हो।"
   },
   {
     "id": "fnd-156",
@@ -1874,7 +1874,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 2,
-    "explanation: "International Civil Aviation Organization (ICAO) सन् १९४४ मा स्थापना भएको हो।"
+    "explanation": "International Civil Aviation Organization (ICAO) सन् १९४४ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-157",
@@ -1886,7 +1886,7 @@ export const questions = [
       "३० सेप्टेम्बर १९६१"
     ],
     "answerIndex": 3,
-    "explanation: "Organisation for Economic Co-operation and Development (OECD) ३० सेप्टेम्बर १९६१ मा स्थापना भएको हो।"
+    "explanation": "Organisation for Economic Co-operation and Development (OECD) ३० सेप्टेम्बर १९६१ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-158",
@@ -1898,7 +1898,7 @@ export const questions = [
       "१९०९"
     ],
     "answerIndex": 0,
-    "explanation: "United Nations Industrial Development Organization (UNIDO) १७ नोभेम्बर १९६६ मा स्थापना भएको हो।"
+    "explanation": "United Nations Industrial Development Organization (UNIDO) १७ नोभेम्बर १९६६ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-159",
@@ -1910,7 +1910,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 1,
-    "explanation: "International Union for Conservation of Nature (IUCN) सन् १९४८ मा स्थापना भएको हो।"
+    "explanation": "International Union for Conservation of Nature (IUCN) सन् १९४८ मा स्थापना भएको हो।"
   },
   {
     "id": "fnd-160",
@@ -1922,7 +1922,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 2,
-    "explanation: "Commonwealth of Nations को आधुनिक संवैधानिक सन्दर्भ ११ डिसेम्बर १९३१ सँग जोडिन्छ।"
+    "explanation": "Commonwealth of Nations को आधुनिक संवैधानिक सन्दर्भ ११ डिसेम्बर १९३१ सँग जोडिन्छ।"
   },
   {
     "id": "fnd-161",
@@ -1934,7 +1934,7 @@ export const questions = [
       "१८६५"
     ],
     "answerIndex": 3,
-    "explanation: "International Telecommunication Union (ITU) को स्थापना सन् १८६५ मा भएको हो।"
+    "explanation": "International Telecommunication Union (ITU) को स्थापना सन् १८६५ मा भएको हो।"
   },
   {
     "id": "fnd-162",
@@ -1946,7 +1946,7 @@ export const questions = [
       "१९०४"
     ],
     "answerIndex": 0,
-    "explanation: "International Organization for Standardization (ISO) सन् १९४७ मा स्थापित भएको हो।"
+    "explanation": "International Organization for Standardization (ISO) सन् १९४७ मा स्थापित भएको हो।"
   },
   {
     "id": "fnd-163",
@@ -1958,7 +1958,7 @@ export const questions = [
       "१९०९"
     ],
     "answerIndex": 1,
-    "explanation: "South Asian Free Trade Area (SAFTA) सम्झौता १ जनवरी २००६ सँग जोडिन्छ।"
+    "explanation": "South Asian Free Trade Area (SAFTA) सम्झौता १ जनवरी २००६ सँग जोडिन्छ।"
   },
   {
     "id": "fnd-164",
@@ -1970,7 +1970,7 @@ export const questions = [
       "टोकियो"
     ],
     "answerIndex": 2,
-    "explanation: "सन् १९८५ डिसेम्बरमा ढाका शिखर सम्मेलनमार्फत सार्क औपचारिक रूपमा सुरु भएको हो।"
+    "explanation": "सन् १९८५ डिसेम्बरमा ढाका शिखर सम्मेलनमार्फत सार्क औपचारिक रूपमा सुरु भएको हो।"
   },
   {
     "id": "fnd-165",
@@ -1982,7 +1982,7 @@ export const questions = [
       "२८ चैत २०६४"
     ],
     "answerIndex": 3,
-    "explanation: "पहिलो संविधानसभा निर्वाचन २८ चैत २०६४ मा सम्पन्न भएको थियो।"
+    "explanation": "पहिलो संविधानसभा निर्वाचन २८ चैत २०६४ मा सम्पन्न भएको थियो।"
   },
   {
     "id": "fnd-166",
@@ -1994,7 +1994,7 @@ export const questions = [
       "१९४५ AD"
     ],
     "answerIndex": 0,
-    "explanation: "दोस्रो संविधानसभा निर्वाचन ४ मङ्सिर २०७० मा सम्पन्न भएको थियो।"
+    "explanation": "दोस्रो संविधानसभा निर्वाचन ४ मङ्सिर २०७० मा सम्पन्न भएको थियो।"
   },
   {
     "id": "fnd-167",
@@ -2006,7 +2006,7 @@ export const questions = [
       "१९८५ AD"
     ],
     "answerIndex": 1,
-    "explanation: "प्रतिनिधिसभाको ऐतिहासिक घोषणा ४ जेठ २०६३ मा भएको थियो।"
+    "explanation": "प्रतिनिधिसभाको ऐतिहासिक घोषणा ४ जेठ २०६३ मा भएको थियो।"
   },
   {
     "id": "fnd-168",
@@ -2018,7 +2018,7 @@ export const questions = [
       "जेठ १५"
     ],
     "answerIndex": 2,
-    "explanation: "नेपालमा सहिदहरूको सम्झनामा माघ १६ लाई सहिद दिवस मनाइन्छ।"
+    "explanation": "नेपालमा सहिदहरूको सम्झनामा माघ १६ लाई सहिद दिवस मनाइन्छ।"
   },
   {
     "id": "fnd-169",
@@ -2030,7 +2030,7 @@ export const questions = [
       "फागुन ७"
     ],
     "answerIndex": 3,
-    "explanation: "फागुन ७ नेपालको प्रजातान्त्रिक इतिहाससँग जोडिएको महत्त्वपूर्ण दिवस हो।"
+    "explanation": "फागुन ७ नेपालको प्रजातान्त्रिक इतिहाससँग जोडिएको महत्त्वपूर्ण दिवस हो।"
   },
   {
     "id": "fnd-170",
@@ -2042,7 +2042,7 @@ export const questions = [
       "पुस १"
     ],
     "answerIndex": 0,
-    "explanation: "नेपालमा वैशाख २६ लाई कानुन दिवसका रूपमा मनाइन्छ।"
+    "explanation": "नेपालमा वैशाख २६ लाई कानुन दिवसका रूपमा मनाइन्छ।"
   },
   {
     "id": "fnd-171",
@@ -2054,7 +2054,7 @@ export const questions = [
       "असोज ३"
     ],
     "answerIndex": 1,
-    "explanation: "भदौ १ लाई मुलुकी ऐन दिवससँग जोडेर स्मरण गरिन्छ।"
+    "explanation": "भदौ १ लाई मुलुकी ऐन दिवससँग जोडेर स्मरण गरिन्छ।"
   },
   {
     "id": "fnd-172",
@@ -2066,7 +2066,7 @@ export const questions = [
       "जेठ १५"
     ],
     "answerIndex": 2,
-    "explanation: "नेपालमा भदौ २९ मा राष्ट्रिय बाल दिवस मनाइन्छ।"
+    "explanation": "नेपालमा भदौ २९ मा राष्ट्रिय बाल दिवस मनाइन्छ।"
   },
   {
     "id": "fnd-173",
@@ -2078,7 +2078,7 @@ export const questions = [
       "फागुन १२"
     ],
     "answerIndex": 3,
-    "explanation: "नेपालमा फागुन १२ शिक्षा दिवससँग सम्बन्धित छ।"
+    "explanation": "नेपालमा फागुन १२ शिक्षा दिवससँग सम्बन्धित छ।"
   },
   {
     "id": "fnd-174",
@@ -2090,7 +2090,7 @@ export const questions = [
       "२००४ वि.सं."
     ],
     "answerIndex": 0,
-    "explanation: "विस्तृत शान्ति सम्झौता ५ मङ्सिर २०६३ मा सम्पन्न भएको थियो।"
+    "explanation": "विस्तृत शान्ति सम्झौता ५ मङ्सिर २०६३ मा सम्पन्न भएको थियो।"
   },
   {
     "id": "fnd-175",
@@ -2102,7 +2102,7 @@ export const questions = [
       "अरि मल्ल"
     ],
     "answerIndex": 1,
-    "explanation: "सन् १९४६ मा गठित नेपाली राष्ट्रिय कांग्रेससँग बीपी कोइराला, गणेशमान सिंह आदि नेताहरू जोडिन्छन्।"
+    "explanation": "सन् १९४६ मा गठित नेपाली राष्ट्रिय कांग्रेससँग बीपी कोइराला, गणेशमान सिंह आदि नेताहरू जोडिन्छन्।"
   },
   {
     "id": "fnd-176",
@@ -2538,7 +2538,7 @@ export const questions = [
     "explanation": "भौगोलिक बनावटअनुसार नेपाललाई हिमाल (Mountain), पहाड (Hill) र तराई (Terai) मा विभाजन गरिन्छ।"
   },
   {
-    "id-212",
+    "id": "fnd-212",
     "question": "नेपालको सबैभन्दा होचो भूभाग (Lowest elevation point) कुन हो?",
     "options": [
       "सदरमुकाम भरतपुर",
@@ -7208,4 +7208,3 @@ export const questions = [
     "explanation": "राष्ट्रिय महिला आयोग (National Women Commission) ले महिला हकहितको संरक्षण र नीतिगत सुझाव/अनुगमन गर्छ।"
   }
 ];
- 

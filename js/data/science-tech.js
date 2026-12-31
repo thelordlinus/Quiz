@@ -1,5 +1,5 @@
 /**
- * 40 unique higher-education questions for Science & Technology.
+ * 200 unique higher-education questions for Science & Technology.
  * Style: Bilingual English-Nepali mix with natural English technical terms.
  */
 export const questions = [
@@ -17,7 +17,7 @@ export const questions = [
   },
   {
     "id": "sci-02",
-    "question: "Quantum computing मा 'superposition' र 'entanglement' बीचको व्यावहारिक भिन्नता के हो?",
+    "question": "Quantum computing मा 'superposition' र 'entanglement' बीचको व्यावहारिक भिन्नता के हो?",
     "options": [
       "Superposition ले qubit लाई सधैँ ० मा सीमित राख्छ; entanglement ले मापन नतिजा मेटाउँछ",
       "Superposition ले optical fiber मा मात्र काम गर्छ; entanglement ले hard drive मा मात्र",
@@ -29,7 +29,7 @@ export const questions = [
   },
   {
     "id": "sci-03",
-    "question: "Lithium-ion ब्याट्री discharge भइरहेका बेला electrons बाह्य परिपथबाट कताबाट कता बग्छन्?",
+    "question": "Lithium-ion ब्याट्री discharge भइरहेका बेला electrons बाह्य परिपथबाट कताबाट कता बग्छन्?",
     "options": [
       "Cathode बाट anode तिर जबकि electrolyte भित्र lithium ions उल्टो दिशामा जान्छन्",
       "Load बाट नगुजरी separator भित्र मात्र",
@@ -37,11 +37,11 @@ export const questions = [
       "Anode (discharge का बेला ऋणात्मक इलेक्ट्रोड) बाट cathode (discharge का बेला धनात्मक इलेक्ट्रोड) तिर"
     ],
     "answerIndex": 3,
-    "explanation: "Discharge हुँदा anode मा oxidation भई बाह्य परिपथमा electrons निस्कन्छन् र cathode मा reduction हुन्छ, जबकि Li+ ions electrolyte हुँदै cathode तर्फ जान्छन्।"
+    "explanation": "Discharge हुँदा anode मा oxidation भई बाह्य परिपथमा electrons निस्कन्छन् र cathode मा reduction हुन्छ, जबकि Li+ ions electrolyte हुँदै cathode तर्फ जान्छन्।"
   },
   {
     "id": "sci-04",
-    "question: "mRNA खोपहरूमा lipid nanoparticles (LNPs) किन प्रयोग गरिन्छ?",
+    "question": "mRNA खोपहरूमा lipid nanoparticles (LNPs) किन प्रयोग गरिन्छ?",
     "options": [
       "नाजुक mRNA लाई इन्जाइमबाट नष्ट हुन जोगाउन र कोषभित्र प्रवेश तथा endosomal escape मा मद्दत गर्न",
       "प्राप्तकर्ताको chromosomal DNA स्थायी रूपमा बदल्न",
@@ -49,11 +49,11 @@ export const questions = [
       "मानव कोषभित्रका ribosomes प्रतिस्थापन गर्न"
     ],
     "answerIndex": 0,
-    "explanation: "Single-stranded mRNA सजिलै नष्ट हुन सक्छ; LNPs ले त्यसलाई सुरक्षित राख्छन् र cytoplasm भित्र प्रोटिन translation मा सघाउँछन्।"
+    "explanation": "Single-stranded mRNA सजिलै नष्ट हुन सक्छ; LNPs ले त्यसलाई सुरक्षित राख्छन् र cytoplasm भित्र प्रोटिन translation मा सघाउँछन्।"
   },
   {
     "id": "sci-05",
-    "question: "Gravitational waves (LIGO/Virgo ले पत्ता लगाउने तरङ्ग) spacetime मा के कारणले उत्पन्न हुन्छन्?",
+    "question": "Gravitational waves (LIGO/Virgo ले पत्ता लगाउने तरङ्ग) spacetime मा के कारणले उत्पन्न हुन्छन्?",
     "options": [
       "स्थिर ग्रह वरिपरिको स्थिर गुरुत्वीय क्षेत्र",
       "गाभिन लागेका black hole वा neutron star जस्ता प्रवेगित असममित पिण्ड प्रणाली",
@@ -61,11 +61,11 @@ export const questions = [
       "अन्तरतारकीय ग्यासमा चल्ने ध्वनि तरङ्ग"
     ],
     "answerIndex": 1,
-    "explanation: "सामान्य सापेक्षतावादअनुसार quadrupole moment बदलिने गरी प्रवेगित पिण्डहरूले spacetime वक्रतामा तरङ्ग उत्पन्न गर्छन्।"
+    "explanation": "सामान्य सापेक्षतावादअनुसार quadrupole moment बदलिने गरी प्रवेगित पिण्डहरूले spacetime वक्रतामा तरङ्ग उत्पन्न गर्छन्।"
   },
   {
     "id": "sci-06",
-    "question: "Semiconductor भौतिकशास्त्रमा 'band gap' भन्नाले के बुझिन्छ?",
+    "question": "Semiconductor भौतिकशास्त्रमा 'band gap' भन्नाले के बुझिन्छ?",
     "options": [
       "दुई silicon wafer बीचको भौतिक दूरी",
       "Superconducting तारमा हुने भोल्टेज घट्दो मान",
@@ -73,11 +73,11 @@ export const questions = [
       "दृश्य हरियो प्रकाशको आवृत्ति"
     ],
     "answerIndex": 2,
-    "explanation: "Band gap ले इलेक्ट्रोनलाई bound valence अवस्थाबाट free conduction अवस्थामा उक्लिन कति ऊर्जा चाहिन्छ भन्ने निर्धारण गर्छ।"
+    "explanation": "Band gap ले इलेक्ट्रोनलाई bound valence अवस्थाबाट free conduction अवस्थामा उक्लिन कति ऊर्जा चाहिन्छ भन्ने निर्धारण गर्छ।"
   },
   {
     "id": "sci-07",
-    "question: "James Webb Space Telescope (JWST) ले मुख्यतः infrared स्पेक्ट्रममा किन अवलोकन गर्छ?",
+    "question": "James Webb Space Telescope (JWST) ले मुख्यतः infrared स्पेक्ट्रममा किन अवलोकन गर्छ?",
     "options": [
       "सक्रिय गालेक्टिक केन्द्रबाट आउने उच्च-ऊर्जा gamma-ray विस्फोट",
       "बिना फिल्टरको दृश्य प्रकाशले सौर्य सतहका sunspot",
@@ -85,11 +85,11 @@ export const questions = [
       "प्रारम्भिक आकाशगङ्गाबाट आएको redshifted प्रकाश, धुलोले छोपिएको तारा निर्माण र exoplanet वायुमण्डल"
     ],
     "answerIndex": 3,
-    "explanation: "ब्रह्माण्डको विस्तारले टाढाको प्रारम्भिक ताराप्रकाशलाई infrared मा redshift गर्छ र infrared ले ब्रह्माण्डीय धुलोका बादल पार गर्न सक्छ।"
+    "explanation": "ब्रह्माण्डको विस्तारले टाढाको प्रारम्भिक ताराप्रकाशलाई infrared मा redshift गर्छ र infrared ले ब्रह्माण्डीय धुलोका बादल पार गर्न सक्छ।"
   },
   {
     "id": "sci-08",
-    "question: "प्रकाश संश्लेषणको 'Calvin cycle' (प्रकाश-स्वतन्त्र प्रतिक्रिया) chloroplast को कुन भागमा हुन्छ?",
+    "question": "प्रकाश संश्लेषणको 'Calvin cycle' (प्रकाश-स्वतन्त्र प्रतिक्रिया) chloroplast को कुन भागमा हुन्छ?",
     "options": [
       "Stroma",
       "Thylakoid lumen झिल्लीमा मात्र",
@@ -97,11 +97,11 @@ export const questions = [
       "Cell wall cellulose तहमा"
     ],
     "answerIndex": 0,
-    "explanation: "Light reaction thylakoid झिल्लीमा हुन्छ (ATP र NADPH बनाउँछ), जबकि Calvin cycle stroma मा भई CO2 बाट चिनी (sugar) बनाउँछ।"
+    "explanation": "Light reaction thylakoid झिल्लीमा हुन्छ (ATP र NADPH बनाउँछ), जबकि Calvin cycle stroma मा भई CO2 बाट चिनी (sugar) बनाउँछ।"
   },
   {
     "id": "sci-09",
-    "question: "Nuclear fission र nuclear fusion बीचको ऊर्जा निष्कासन प्रक्रियाको मुख्य भिन्नता के हो?",
+    "question": "Nuclear fission र nuclear fusion बीचको ऊर्जा निष्कासन प्रक्रियाको मुख्य भिन्नता के हो?",
     "options": [
       "Fission ले हाइड्रोजन मिलाएर हिलियम बनाउँछ; fusion ले प्लुटोनियम फुटाउँछ",
       "Fission ले गह्रौँ नाभिक (जस्तै U-२३५) फुटाउँछ; fusion ले हल्का नाभिक (जस्तै deuterium र tritium) जोड्ने काम गर्छ",
@@ -109,11 +109,11 @@ export const questions = [
       "दुवैमा प्रति न्युक्लिओन बन्धन ऊर्जा बदलिँदैन"
     ],
     "answerIndex": 1,
-    "explanation: "प्रतिक्रियाफलमा प्रति न्युक्लिओन बन्धन ऊर्जा बढी हुँदा ऊर्जा निस्कन्छ—गह्रौँ नाभिक फुट्दा fission र हल्का नाभिक जोडिँदा fusion हुन्छ।"
+    "explanation": "प्रतिक्रियाफलमा प्रति न्युक्लिओन बन्धन ऊर्जा बढी हुँदा ऊर्जा निस्कन्छ—गह्रौँ नाभिक फुट्दा fission र हल्का नाभिक जोडिँदा fusion हुन्छ।"
   },
   {
     "id": "sci-10",
-    "question: "Solid-state भौतिकशास्त्रमा 'piezoelectric effect' भन्नाले के हो?",
+    "question": "Solid-state भौतिकशास्त्रमा 'piezoelectric effect' भन्नाले के हो?",
     "options": [
       "परम शून्य नजिक विद्युतीय प्रतिरोध पूर्ण रूपमा हराउने अवस्था",
       "२,००० K माथि तताउँदा इलेक्ट्रोन उत्सर्जन हुने प्रक्रिया",
@@ -121,11 +121,11 @@ export const questions = [
       "दुई तामाका coil बीच चुम्बकीय आकर्षण"
     ],
     "answerIndex": 2,
-    "explanation: "Quartz जस्ता non-centrosymmetric क्रिस्टलमा यान्त्रिक चाप पर्दा विद्युतीय ध्रुवीकरण हुन्छ, जुन सेन्सर र oscillator मा प्रयोग हुन्छ।"
+    "explanation": "Quartz जस्ता non-centrosymmetric क्रिस्टलमा यान्त्रिक चाप पर्दा विद्युतीय ध्रुवीकरण हुन्छ, जुन सेन्सर र oscillator मा प्रयोग हुन्छ।"
   },
   {
     "id": "sci-11",
-    "question: "Antibiotic प्रतिरोध ब्याक्टेरियामा फरक प्रजातिबीच कसरी छिटो फैलिन्छ?",
+    "question": "Antibiotic प्रतिरोध ब्याक्टेरियामा फरक प्रजातिबीच कसरी छिटो फैलिन्छ?",
     "options": [
       "मानव host कोषमा सिधै UV विकिरणले उत्परिवर्तन गराएर",
       "भाइरस capsid भित्र osmotic चाप बढाएर",
@@ -133,11 +133,11 @@ export const questions = [
       "Plasmids र transposons मार्फत horizontal gene transfer (conjugation, transformation, transduction) बाट"
     ],
     "answerIndex": 3,
-    "explanation: "प्रतिरोध जीनहरू प्रायः plasmids जस्ता चल आनुवंशिक तत्वमा रहन्छन् र horizontal gene transfer मार्फत अन्य ब्याक्टेरियामा सर्छन्।"
+    "explanation": "प्रतिरोध जीनहरू प्रायः plasmids जस्ता चल आनुवंशिक तत्वमा रहन्छन् र horizontal gene transfer मार्फत अन्य ब्याक्टेरियामा सर्छन्।"
   },
   {
     "id": "sci-12",
-    "question: "तापगतिकीको दोस्रो नियमको 'entropy' अवधारणाले स्वतःस्फूर्त प्रक्रियाको दिशाबारे के भन्छ?",
+    "question": "तापगतिकीको दोस्रो नियमको 'entropy' अवधारणाले स्वतःस्फूर्त प्रक्रियाको दिशाबारे के भन्छ?",
     "options": [
       "विलगित प्रणालीको कुल entropy बढ्ने प्रवृत्ति राख्छ (वा reversible प्रक्रियामा स्थिर रहन्छ)",
       "हरेक वास्तविक भौतिक प्रक्रियामा entropy सधैँ घट्छ",
@@ -145,11 +145,11 @@ export const questions = [
       "कार्य बिना ताप स्वतः चिसोबाट तातो वस्तुतिर बग्छ"
     ],
     "answerIndex": 0,
-    "explanation: "दोस्रो नियमले तापगतिकीय समयको दिशा तय गर्छ: ताप स्वतः तातोबाट चिसोतिर जान्छ र इन्जिन दक्षता Carnot सीमाभन्दा बढी हुँदैन।"
+    "explanation": "दोस्रो नियमले तापगतिकीय समयको दिशा तय गर्छ: ताप स्वतः तातोबाट चिसोतिर जान्छ र इन्जिन दक्षता Carnot सीमाभन्दा बढी हुँदैन।"
   },
   {
     "id": "sci-13",
-    "question: "Optical fiber सञ्चारमा प्रकाश सङ्केत लामो दूरीसम्म कम क्षतिमा कसरी अघि बढ्छ?",
+    "question": "Optical fiber सञ्चारमा प्रकाश सङ्केत लामो दूरीसम्म कम क्षतिमा कसरी अघि बढ्छ?",
     "options": [
       "Infrared फोटोनको चुम्बकीय उत्तोलनबाट",
       "Core को अपवर्तनाङ्क cladding को भन्दा बढी हुने भएकाले total internal reflection मार्फत",
@@ -157,11 +157,11 @@ export const questions = [
       "बाहिरी प्लास्टिक jacket बाट पूर्ण परावर्तन भएर"
     ],
     "answerIndex": 1,
-    "explanation: "n_core > n_cladding हुँदा प्रकाश किरण क्रान्तिक कोणभन्दा बढी कोणमा core–cladding सीमामा ठोक्किँदा total internal reflection भई भित्रै रहन्छ।"
+    "explanation": "n_core > n_cladding हुँदा प्रकाश किरण क्रान्तिक कोणभन्दा बढी कोणमा core–cladding सीमामा ठोक्किँदा total internal reflection भई भित्रै रहन्छ।"
   },
   {
     "id": "sci-14",
-    "question: "Epigenetics मा DNA nucleotide अनुक्रम नबदली gene expression कसरी परिवर्तन हुन्छ?",
+    "question": "Epigenetics मा DNA nucleotide अनुक्रम नबदली gene expression कसरी परिवर्तन हुन्छ?",
     "options": [
       "Mitosis का बेला पूरै chromosome मेटाएर",
       "Genomic DNA मा adenine को साटो uracil राखेर",
@@ -169,11 +169,11 @@ export const questions = [
       "सबै ribosomal RNA संश्लेषण स्थायी रूपमा रोकेर"
     ],
     "answerIndex": 2,
-    "explanation: "DNA methylation र histone acetylation वा methylation ले chromatin पहुँच बदल्छन्, जसले A/T/C/G अनुक्रम नबदली जीन सक्रिय वा निष्क्रिय गर्छन्।"
+    "explanation": "DNA methylation र histone acetylation वा methylation ले chromatin पहुँच बदल्छन्, जसले A/T/C/G अनुक्रम नबदली जीन सक्रिय वा निष्क्रिय गर्छन्।"
   },
   {
     "id": "sci-15",
-    "question: "GPS वा GNSS उपग्रहहरूलाई पृथ्वीको सतहमा मिटर-स्तरीय शुद्धता दिन कुन सापेक्षतावाद सुधार महत्त्वपूर्ण हुन्छ?",
+    "question": "GPS वा GNSS उपग्रहहरूलाई पृथ्वीको सतहमा मिटर-स्तरीय शुद्धता दिन कुन सापेक्षतावाद सुधार महत्त्वपूर्ण हुन्छ?",
     "options": [
       "केवल न्युटनियन एकसमान गुरुत्व (घडी सापेक्षता बिना)",
       "भूमध्यरेखामा चुम्बकीय declination सुधार मात्र",
@@ -181,11 +181,11 @@ export const questions = [
       "Special Relativity (कक्षीय गतिले घडी ढिलो बनाउने) र General Relativity (कम गुरुत्वले घडी छिटो बनाउने) दुवै"
     ],
     "answerIndex": 3,
-    "explanation: "कक्षीय गतिले घडी सुस्त बनाउँछ (SR) भने लगभग २०,२०० km उचाइमा कम गुरुत्वले घडी छिटो चलाउँछ (GR); दुवै सुधार नगरे स्थिति गणना बिग्रिन्छ।"
+    "explanation": "कक्षीय गतिले घडी सुस्त बनाउँछ (SR) भने लगभग २०,२०० km उचाइमा कम गुरुत्वले घडी छिटो चलाउँछ (GR); दुवै सुधार नगरे स्थिति गणना बिग्रिन्छ।"
   },
   {
     "id": "sci-16",
-    "question: "उत्प्रेरक (catalyst) ले रासायनिक प्रतिक्रियाको सन्तुलन (equilibrium) अवस्थामा के गर्छ?",
+    "question": "उत्प्रेरक (catalyst) ले रासायनिक प्रतिक्रियाको सन्तुलन (equilibrium) अवस्थामा के गर्छ?",
     "options": [
       "सक्रियकरण ऊर्जा घटाई छिटो सन्तुलनमा पुर्‍याउँछ, तर equilibrium अचर K बदल्दैन",
       "तापगतिकी जे भए पनि सन्तुलनलाई पूर्ण रूपमा उत्पादनतिर सार्छ",
@@ -193,11 +193,11 @@ export const questions = [
       "१:१ stoichiometric अनुपातमा स्थायी रूपमा खपत हुन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Catalyst ले कम ऊर्जाको संक्रमण अवस्थाबाट अगाडि र पछाडिका दुवै पथको गति समान रूपमा बढाउँछ, तर equilibrium स्थिराङ्क बदल्दैन।"
+    "explanation": "Catalyst ले कम ऊर्जाको संक्रमण अवस्थाबाट अगाडि र पछाडिका दुवै पथको गति समान रूपमा बढाउँछ, तर equilibrium स्थिराङ्क बदल्दैन।"
   },
   {
     "id": "sci-17",
-    "question: "भू-आकृति नक्साङ्कन वा स्वायत्त सवारीमा LIDAR ले RADAR भन्दा कुन फाइदा दिन्छ?",
+    "question": "भू-आकृति नक्साङ्कन वा स्वायत्त सवारीमा LIDAR ले RADAR भन्दा कुन फाइदा दिन्छ?",
     "options": [
       "लामा रेडियो तरङ्गले ठोस पहाड सजिलै छेड्छन्",
       "छोटो लेजर तरङ्गदैर्ध्यले सूक्ष्म 3D point cloud का लागि उच्च कोणीय र स्थानिक रिजोलुसन दिन्छ",
@@ -205,11 +205,11 @@ export const questions = [
       "कुनै अप्टिकल सेन्सर वा समय परिपथ चाहिँदैन"
     ],
     "answerIndex": 1,
-    "explanation: "LIDAR ले लेजर स्पन्द र time-of-flight प्रयोग गरी उच्च रिजोलुसनको 3D नक्सा बनाउँछ, यद्यपि भारी वर्षा, कुहिरो वा धुवाँले प्रकाश छर्न सक्छ।"
+    "explanation": "LIDAR ले लेजर स्पन्द र time-of-flight प्रयोग गरी उच्च रिजोलुसनको 3D नक्सा बनाउँछ, यद्यपि भारी वर्षा, कुहिरो वा धुवाँले प्रकाश छर्न सक्छ।"
   },
   {
     "id": "sci-18",
-    "question: "Mitochondria मा 'oxidative phosphorylation' को electron transport chain (ETC) को मुख्य भूमिका के हो?",
+    "question": "Mitochondria मा 'oxidative phosphorylation' को electron transport chain (ETC) को मुख्य भूमिका के हो?",
     "options": [
       "Mitochondrial गोलाकार DNA सिधै दोब्बर बनाउने",
       "कोषबाहिर स्टार्चलाई ग्लुकोजमा टुक्र्याउने",
@@ -217,11 +217,11 @@ export const questions = [
       "वायुमण्डलीय नाइट्रोजनलाई अमोनियामा स्थिर गर्ने"
     ],
     "answerIndex": 2,
-    "explanation: "ETC ले भित्री झिल्ली पार proton-motive बल बनाउँछ, जसको सहायताले ATP synthase ले ADP बाट ATP उत्पादन गर्छ।"
+    "explanation": "ETC ले भित्री झिल्ली पार proton-motive बल बनाउँछ, जसको सहायताले ATP synthase ले ADP बाट ATP उत्पादन गर्छ।"
   },
   {
     "id": "sci-19",
-    "question: "Superconductivity को 'Meissner effect' भन्नाले के बुझिन्छ?",
+    "question": "Superconductivity को 'Meissner effect' भन्नाले के बुझिन्छ?",
     "options": [
       "उच्च तापक्रममा विद्युतीय प्रतिरोध एक्कासि बढ्ने अवस्था",
       "करेन्ट बन्द गर्दा एक्स-रे निस्कने घटना",
@@ -229,11 +229,11 @@ export const questions = [
       "पदार्थ superconducting अवस्थामा प्रवेश गर्दा भित्री भागबाट चुम्बकीय फ्लक्स रेखा बाहिर धकेलिने गुण"
     ],
     "answerIndex": 3,
-    "explanation: "Superconductor मा शून्य प्रतिरोध मात्र नभई क्रान्तिक तापक्रम र क्षेत्रमुनि भित्री चुम्बकीय क्षेत्र बाहिर निष्कासन गर्ने Meissner प्रभाव पनि देखिन्छ।"
+    "explanation": "Superconductor मा शून्य प्रतिरोध मात्र नभई क्रान्तिक तापक्रम र क्षेत्रमुनि भित्री चुम्बकीय क्षेत्र बाहिर निष्कासन गर्ने Meissner प्रभाव पनि देखिन्छ।"
   },
   {
     "id": "sci-20",
-    "question: "PCR (Polymerase Chain Reaction) मा 'Taq polymerase' किन आवश्यक हुन्छ?",
+    "question": "PCR (Polymerase Chain Reaction) मा 'Taq polymerase' किन आवश्यक हुन्छ?",
     "options": [
       "यो ताप-स्थिर (thermostable) हुने भएकाले उच्च तापक्रम (~९४–९५°C) को DNA denaturation चक्र सहन सक्छ",
       "यसले RNA लाई छोटा टुक्रामा काट्छ",
@@ -241,11 +241,11 @@ export const questions = [
       "यसले amplified DNA वरिपरि lipid bilayer बनाउँछ"
     ],
     "answerIndex": 0,
-    "explanation: "Thermus aquaticus बाट लिइएको Taq polymerase ले DNA का strand छुट्याउन गरिने बारम्बारको तताउने चरणमा पनि आफ्नो कार्यक्षमता गुमाउँदैन।"
+    "explanation": "Thermus aquaticus बाट लिइएको Taq polymerase ले DNA का strand छुट्याउन गरिने बारम्बारको तताउने चरणमा पनि आफ्नो कार्यक्षमता गुमाउँदैन।"
   },
   {
     "id": "sci-21",
-    "question: "खगोलशास्त्रमा डोप्लर प्रभाव ('redshift') ले टाढाका आकाशगङ्गाबारे के प्रमाण दिन्छ?",
+    "question": "खगोलशास्त्रमा डोप्लर प्रभाव ('redshift') ले टाढाका आकाशगङ्गाबारे के प्रमाण दिन्छ?",
     "options": [
       "आकाशगङ्गाहरूको भौतिक पिण्ड हरेक सेकेन्ड घट्दैछ",
       "टाढाका आकाशगङ्गाबाट आउने प्रकाशको तरङ्गदैर्ध्य रातोतिर तन्किएको छ, जसले टाढा गइरहेको वा ब्रह्माण्ड विस्तार भइरहेको सङ्केत दिन्छ",
@@ -253,11 +253,11 @@ export const questions = [
       "सबै ताराको सतह तापक्रम ५०० K भन्दा कम छ"
     ],
     "answerIndex": 1,
-    "explanation: "Cosmological redshift मा वर्णपट रेखाहरू लामा (राता) तरङ्गदैर्ध्यतिर सर्छन्, जुन ब्रह्माण्ड विस्तारको प्रमुख प्रमाण हो।"
+    "explanation": "Cosmological redshift मा वर्णपट रेखाहरू लामा (राता) तरङ्गदैर्ध्यतिर सर्छन्, जुन ब्रह्माण्ड विस्तारको प्रमुख प्रमाण हो।"
   },
   {
     "id": "sci-22",
-    "question: "Phishing र Man-in-the-Middle (MitM) आक्रमणबीचको मूल भिन्नता के हो?",
+    "question": "Phishing र Man-in-the-Middle (MitM) आक्रमणबीचको मूल भिन्नता के हो?",
     "options": [
       "Phishing ले हार्डवेयर firmware मात्र लक्षित गर्छ; MitM ले अफलाइन spreadsheet मात्र असर गर्छ",
       "Phishing ले फिरौतीका लागि हार्ड ड्राइभ encrypt गर्छ; MitM हार्डवेयर firewall हो",
@@ -265,11 +265,11 @@ export const questions = [
       "सञ्जाल सुरक्षामा कुनै भिन्नता छैन"
     ],
     "answerIndex": 2,
-    "explanation: "Phishing ले मानवीय विश्वासमा प्रहार गर्छ भने MitM मा आक्रमणकारी ग्राहक र सर्भरबीचको सञ्चार मार्गमा बसेर डेटा हेर्छ वा बदल्छ।"
+    "explanation": "Phishing ले मानवीय विश्वासमा प्रहार गर्छ भने MitM मा आक्रमणकारी ग्राहक र सर्भरबीचको सञ्चार मार्गमा बसेर डेटा हेर्छ वा बदल्छ।"
   },
   {
     "id": "sci-23",
-    "question: "Stratosphere (लगभग १५–३५ km) मा रहेको ओजोन तहले मानव जीवनलाई कसरी जोगाउँछ?",
+    "question": "Stratosphere (लगभग १५–३५ km) मा रहेको ओजोन तहले मानव जीवनलाई कसरी जोगाउँछ?",
     "options": [
       "राति पृथ्वी चिसो हुन नदिन सबै infrared ताप थुन्छ",
       "जमिनको सतहमा सास फेर्न अक्सिजन उत्पादन गर्छ",
@@ -277,11 +277,11 @@ export const questions = [
       "पृथ्वीको सतहमा पुग्नुअघि नै हानिकारक उच्च-ऊर्जा UV-B र UV-C विकिरण सोस्छ"
     ],
     "answerIndex": 3,
-    "explanation: "Stratospheric ओजोनले DNA क्षति, मोतियाबिन्दु र पारिस्थितिकीय असर पुर्‍याउने UV-B तथा UV-C विकिरण फिल्टर गर्छ।"
+    "explanation": "Stratospheric ओजोनले DNA क्षति, मोतियाबिन्दु र पारिस्थितिकीय असर पुर्‍याउने UV-B तथा UV-C विकिरण फिल्टर गर्छ।"
   },
   {
     "id": "sci-24",
-    "question: "Blockchain मा 'consensus mechanism' (जस्तै PoW वा PoS) को मूल उद्देश्य के हो?",
+    "question": "Blockchain मा 'consensus mechanism' (जस्तै PoW वा PoS) को मूल उद्देश्य के हो?",
     "options": [
       "केन्द्रीय निकाय बिना नै विकेन्द्रित node हरूलाई वैध कारोबार क्रम र ledger अवस्थाबारे सहमत गराउने",
       "मोबाइल GPU मा भिडियो फाइल छिटो compress गर्ने",
@@ -289,11 +289,11 @@ export const questions = [
       "क्रिप्टोग्राफिक hashing पूरै हटाउने"
     ],
     "answerIndex": 0,
-    "explanation: "Consensus प्रोटोकलले परस्पर अपरिचित वा विकेन्द्रित peer हरूलाई एउटै append-only chain अवस्था स्वीकार गर्न समन्वय गर्छ।"
+    "explanation": "Consensus प्रोटोकलले परस्पर अपरिचित वा विकेन्द्रित peer हरूलाई एउटै append-only chain अवस्था स्वीकार गर्न समन्वय गर्छ।"
   },
   {
     "id": "sci-25",
-    "question: "शून्य स्थान (vacuum) मा ध्वनि तरङ्ग किन चल्दैनन्, जबकि विद्युतचुम्बकीय तरङ्ग (जस्तै प्रकाश वा रेडियो) चल्छन्?",
+    "question": "शून्य स्थान (vacuum) मा ध्वनि तरङ्ग किन चल्दैनन्, जबकि विद्युतचुम्बकीय तरङ्ग (जस्तै प्रकाश वा रेडियो) चल्छन्?",
     "options": [
       "खाली स्थानमा ध्वनि प्रकाशभन्दा छिटो चल्छ",
       "ध्वनि यान्त्रिक तरङ्ग हो जसलाई भौतिक माध्यम चाहिन्छ; EM तरङ्ग दोलनशील विद्युत् र चुम्बकीय क्षेत्रबाट फैलिन्छन्",
@@ -301,11 +301,11 @@ export const questions = [
       "Vacuum ले कृत्रिम गुरुत्व बनाई ध्वनि रोक्छ"
     ],
     "answerIndex": 1,
-    "explanation: "यान्त्रिक तरङ्गलाई चाप वा विस्थापन सार्न कण चाहिन्छन्, जबकि EM तरङ्ग आत्मनिर्भर अनुप्रस्थ क्षेत्र दोलन हुन्।"
+    "explanation": "यान्त्रिक तरङ्गलाई चाप वा विस्थापन सार्न कण चाहिन्छन्, जबकि EM तरङ्ग आत्मनिर्भर अनुप्रस्थ क्षेत्र दोलन हुन्।"
   },
   {
     "id": "sci-26",
-    "question: "Green hydrogen र blue hydrogen उत्पादनबीचको मुख्य भिन्नता के हो?",
+    "question": "Green hydrogen र blue hydrogen उत्पादनबीचको मुख्य भिन्नता के हो?",
     "options": [
       "Green हाइड्रोजन तरल नाइट्रोजन हो; blue हाइड्रोजन कोइला ग्यास हो",
       "Green हाइड्रोजन नवीकरणीय विद्युत्‌बाट पानीको electrolysis मार्फत बनाइन्छ; blue हाइड्रोजन प्राकृतिक ग्यास reforming सँग carbon capture जोडेर बनाइन्छ",
@@ -313,11 +313,11 @@ export const questions = [
       "Blue हाइड्रोजनमा रेडियोधर्मी समस्थानिक हुन्छन्"
     ],
     "answerIndex": 1,
-    "explanation: "हाइड्रोजनका रङ-संकेतले उत्पादन विधि र उत्सर्जन विशेषता जनाउँछन्—green नवीकरणीय electrolysis मा र blue CCS सहितको reforming मा आधारित हुन्छन्।"
+    "explanation": "हाइड्रोजनका रङ-संकेतले उत्पादन विधि र उत्सर्जन विशेषता जनाउँछन्—green नवीकरणीय electrolysis मा र blue CCS सहितको reforming मा आधारित हुन्छन्।"
   },
   {
     "id": "sci-27",
-    "question: "Neural network तालिममा 'overfitting' भन्नाले के बुझिन्छ?",
+    "question": "Neural network तालिममा 'overfitting' भन्नाले के बुझिन्छ?",
     "options": [
       "मोडेल आधारभूत रेखीय प्रवृत्ति बुझ्न नसक्ने गरी धेरै सरल हुनु",
       "तालिम एक epoch पछि शून्य weight अद्यावधिकमै रोकिनु",
@@ -325,11 +325,11 @@ export const questions = [
       "Dataset मा जम्मा दसभन्दा कम पङ्क्ति हुनु"
     ],
     "answerIndex": 2,
-    "explanation: "धेरै क्षमता भएको मोडेल तालिम डेटाको noise सँगै अत्यधिक मिल्दा नयाँ नदेखिएको डेटामा सामान्यीकरण (generalization) क्षमता घट्छ।"
+    "explanation": "धेरै क्षमता भएको मोडेल तालिम डेटाको noise सँगै अत्यधिक मिल्दा नयाँ नदेखिएको डेटामा सामान्यीकरण (generalization) क्षमता घट्छ।"
   },
   {
     "id": "sci-28",
-    "question: "रेडियोधर्मी समस्थानिकको अर्ध-आयु (half-life, t_१/२) भन्नाले के हो?",
+    "question": "रेडियोधर्मी समस्थानिकको अर्ध-आयु (half-life, t_१/२) भन्नाले के हो?",
     "options": [
       "विकिरणमा परेको मानिसको कुल आयुको आधा भाग",
       "समस्थानिकको परमाणु सङ्ख्या दोब्बर हुन लाग्ने समय",
@@ -337,11 +337,11 @@ export const questions = [
       "नमूनामा रहेका अस्थिर मूल नाभिकहरूको आधा भाग क्षय हुन लाग्ने समय"
     ],
     "answerIndex": 3,
-    "explanation: "n वटा अर्ध-आयु बितेपछि बाँकी रहेको क्षय नभएका मूल नाभिकको अंश (१/२)^n हुन्छ।"
+    "explanation": "n वटा अर्ध-आयु बितेपछि बाँकी रहेको क्षय नभएका मूल नाभिकको अंश (१/२)^n हुन्छ।"
   },
   {
     "id": "sci-29",
-    "question: "CRISPR base editor र prime editor को सामान्य Cas9 nuclease भन्दा मुख्य फाइदा के हो?",
+    "question": "CRISPR base editor र prime editor को सामान्य Cas9 nuclease भन्दा मुख्य फाइदा के हो?",
     "options": [
       "यिनले DNA मा double-strand break नबनाई लक्षित single-base परिवर्तन वा साना सम्पादन गर्छन्",
       "यिनले बिरुवाको chloroplast मा मात्र काम गर्छन्",
@@ -349,11 +349,11 @@ export const questions = [
       "यिनलाई nucleic acid अनुक्रम मिलान चाहिँदैन"
     ],
     "answerIndex": 0,
-    "explanation: "Double-strand break बाट अनपेक्षित indel वा पुनर्व्यवस्था हुन सक्छ; base र prime editor ले अझ सटीक सम्पादन लक्ष्य राख्छन्।"
+    "explanation": "Double-strand break बाट अनपेक्षित indel वा पुनर्व्यवस्था हुन सक्छ; base र prime editor ले अझ सटीक सम्पादन लक्ष्य राख्छन्।"
   },
   {
     "id": "sci-30",
-    "question: "आधुनिक AI को Transformer आर्किटेक्चरमा recurrent network (RNN) भन्दा कुन संयन्त्रले sequence modeling मा महत्त्वपूर्ण फड्को ल्यायो?",
+    "question": "आधुनिक AI को Transformer आर्किटेक्चरमा recurrent network (RNN) भन्दा कुन संयन्त्रले sequence modeling मा महत्त्वपूर्ण फड्को ल्यायो?",
     "options": [
       "यान्त्रिक punch-card क्रमबद्धता",
       "सबै token बीचको सम्बन्ध समानान्तर रूपमा तौलने self-attention संयन्त्र",
@@ -361,11 +361,11 @@ export const questions = [
       "Context vector बिनाको कडा एकल-token अनुक्रमिक स्मृति"
     ],
     "answerIndex": 1,
-    "explanation: "Self-attention ले टाढा-टाढाका token बीचको निर्भरता सिधै टिप्न सक्छ र recurrent ढाँचाभन्दा बढी समानान्तर तालिम सम्भव बनाउँछ।"
+    "explanation": "Self-attention ले टाढा-टाढाका token बीचको निर्भरता सिधै टिप्न सक्छ र recurrent ढाँचाभन्दा बढी समानान्तर तालिम सम्भव बनाउँछ।"
   },
   {
     "id": "sci-31",
-    "question: "Osmosis र diffusion बीचको विशिष्ट भिन्नता के हो?",
+    "question": "Osmosis र diffusion बीचको विशिष्ट भिन्नता के हो?",
     "options": [
       "Diffusion जीवित कोष झिल्लीमा मात्र हुन्छ; osmosis ग्यासमा मात्र",
       "Osmosis ले सधैँ gradient विरुद्ध ATP ऊर्जा माग्छ",
@@ -373,11 +373,11 @@ export const questions = [
       "कोठाको तापक्रममा diffusion पूर्ण रूपमा रोकिन्छ"
     ],
     "answerIndex": 2,
-    "explanation: "Osmosis विशेष गरी छनौटपूर्ण पारगम्य झिल्ली पार घोलकको गति हो, जबकि diffusion कणहरूको सांद्रता अन्तरले हुन्छ।"
+    "explanation": "Osmosis विशेष गरी छनौटपूर्ण पारगम्य झिल्ली पार घोलकको गति हो, जबकि diffusion कणहरूको सांद्रता अन्तरले हुन्छ।"
   },
   {
     "id": "sci-32",
-    "question: "मौसम रडारमा Radar Doppler shift ले कुन जानकारी दिन्छ?",
+    "question": "मौसम रडारमा Radar Doppler shift ले कुन जानकारी दिन्छ?",
     "options": [
       "वर्षाको पानीको यथार्थ रासायनिक pH",
       "चन्द्रग्रहणको समय",
@@ -385,11 +385,11 @@ export const questions = [
       "वर्षा वा हावाका लक्ष्यहरूको radial वेग (रडारतिर आउँदै वा टाढा जाँदै गरेको गति)"
     ],
     "answerIndex": 3,
-    "explanation: "फर्किएका microwave स्पन्दको आवृत्ति बदलाइले वर्षा, असिना वा हावाको radial गति देखाउँछ, जसले तीव्र आँधी वा wind shear पहिचान गर्न सघाउँछ।"
+    "explanation": "फर्किएका microwave स्पन्दको आवृत्ति बदलाइले वर्षा, असिना वा हावाको radial गति देखाउँछ, जसले तीव्र आँधी वा wind shear पहिचान गर्न सघाउँछ।"
   },
   {
     "id": "sci-33",
-    "question: "Solid-state 'Hall effect' सेन्सरले कुन भौतिक राशि नाप्छ?",
+    "question": "Solid-state 'Hall effect' सेन्सरले कुन भौतिक राशि नाप्छ?",
     "options": [
       "करेन्ट बगिरहेको चालक वा अर्धचालकमा बन्ने पार्श्व भोल्टेजमार्फत चुम्बकीय क्षेत्रको तीव्रता वा दिशा",
       "पारा स्तम्भको उचाइबाट वायुमण्डलीय चाप",
@@ -397,11 +397,11 @@ export const questions = [
       "रेडियोधर्मी alpha-कणको पिण्ड"
     ],
     "answerIndex": 0,
-    "explanation: "चुम्बकीय क्षेत्रमा लरेन्ज बलले आवेश वाहकलाई छेउतिर धकेल्दा बन्ने Hall भोल्टेज गति वा स्थिति सेन्सरमा प्रयोग हुन्छ।"
+    "explanation": "चुम्बकीय क्षेत्रमा लरेन्ज बलले आवेश वाहकलाई छेउतिर धकेल्दा बन्ने Hall भोल्टेज गति वा स्थिति सेन्सरमा प्रयोग हुन्छ।"
   },
   {
     "id": "sci-34",
-    "question: "Autoimmune रोगमा प्रतिरक्षा प्रणाली (immune system) को कुन मूल त्रुटि हुन्छ?",
+    "question": "Autoimmune रोगमा प्रतिरक्षा प्रणाली (immune system) को कुन मूल त्रुटि हुन्छ?",
     "options": [
       "सबै सेता रक्तकोष उत्पादन स्थायी रूपमा बन्द हुनु",
       "Self-tolerance कायम राख्न नसकी शरीरकै स्वस्थ तन्तुविरुद्ध प्रतिरक्षा प्रतिक्रिया सुरु हुनु",
@@ -409,11 +409,11 @@ export const questions = [
       "ब्याक्टेरियाविरुद्ध सबै antibody बन्न रोकिनु"
     ],
     "answerIndex": 1,
-    "explanation: "Autoimmunity मा autoreactive T कोष, B कोष वा autoantibody ले आफ्नै self-antigen लाई लक्षित गर्दा सूजन वा तन्तु क्षति हुन सक्छ।"
+    "explanation": "Autoimmunity मा autoreactive T कोष, B कोष वा autoantibody ले आफ्नै self-antigen लाई लक्षित गर्दा सूजन वा तन्तु क्षति हुन सक्छ।"
   },
   {
     "id": "sci-35",
-    "question: "Edge computing र केन्द्रीकृत cloud computing बीचको मुख्य latency सन्तुलन के हो?",
+    "question": "Edge computing र केन्द्रीकृत cloud computing बीचको मुख्य latency सन्तुलन के हो?",
     "options": [
       "Edge ले सधैँ सञ्जाल round-trip ढिलाइ १० गुणाले बढाउँछ",
       "Edge ले स्थानीय inference वा filtering चलाउन सक्दैन",
@@ -421,11 +421,11 @@ export const questions = [
       "Cloud computing धेरै सर्भरमा फैलिन सक्दैन"
     ],
     "answerIndex": 2,
-    "explanation: "सेन्सर वा प्रयोगकर्ता नजिकै गणना गर्दा डेटा यात्रा समय र upstream bandwidth घट्छ, जुन वास्तविक-समय कार्यमा उपयोगी हुन्छ।"
+    "explanation": "सेन्सर वा प्रयोगकर्ता नजिकै गणना गर्दा डेटा यात्रा समय र upstream bandwidth घट्छ, जुन वास्तविक-समय कार्यमा उपयोगी हुन्छ।"
   },
   {
     "id": "sci-36",
-    "question: "Avogadro सङ्ख्या (लगभग ६.०२२ × १०^२३ mol^-१) ले के परिभाषित गर्छ?",
+    "question": "Avogadro सङ्ख्या (लगभग ६.०२२ × १०^२३ mol^-१) ले के परिभाषित गर्छ?",
     "options": [
       "युरेनियम परमाणुमा हुने प्रोटोन सङ्ख्या",
       "पानीमा प्रकाशको गति (m/s मा)",
@@ -433,11 +433,11 @@ export const questions = [
       "कुनै पदार्थको एक मोलमा हुने अवयव कण (परमाणु, अणु, आयन) को सङ्ख्या"
     ],
     "answerIndex": 3,
-    "explanation: "एक मोलमा करिब ६.०२२ × १०^२३ आधारभूत एकाइ हुन्छन्, जसले सूक्ष्म कण गणनालाई स्थूल पिण्डसँग जोड्नुहुन्छ।"
+    "explanation": "एक मोलमा करिब ६.०२२ × १०^२३ आधारभूत एकाइ हुन्छन्, जसले सूक्ष्म कण गणनालाई स्थूल पिण्डसँग जोड्नुहुन्छ।"
   },
   {
     "id": "sci-37",
-    "question: "Eukaryote हरूमा RNA splicing मा 'introns' र 'exons' को भूमिका के हो?",
+    "question": "Eukaryote हरूमा RNA splicing मा 'introns' र 'exons' को भूमिका के हो?",
     "options": [
       "Introns प्रायः काटिएर हटाइन्छन् र exons जोडिई परिपक्व mRNA कोडिङ अनुक्रम बन्छ",
       "Exons फोहोरका रूपमा फ्याँकिन्छन्; introns सधैँ अन्तिम प्रोटिन बन्छन्",
@@ -445,11 +445,11 @@ export const questions = [
       "Exons ले transfer RNA नष्ट गर्छन्"
     ],
     "answerIndex": 0,
-    "explanation: "Spliceosome ले pre-mRNA बाट non-coding introns हटाएर exons जोड्छ—वैकल्पिक splicing ले एउटै जीनबाट फरक प्रोटिन isoforms बनाउन सक्छ।"
+    "explanation": "Spliceosome ले pre-mRNA बाट non-coding introns हटाएर exons जोड्छ—वैकल्पिक splicing ले एउटै जीनबाट फरक प्रोटिन isoforms बनाउन सक्छ।"
   },
   {
     "id": "sci-38",
-    "question: "Sodium-ion ब्याट्री अनुसन्धानमा lithium-ion को तुलनामा sodium-ion को मुख्य आकर्षण के हो?",
+    "question": "Sodium-ion ब्याट्री अनुसन्धानमा lithium-ion को तुलनामा sodium-ion को मुख्य आकर्षण के हो?",
     "options": [
       "Sodium ions को आयनिक त्रिज्या lithium ions भन्दा सानो हुन्छ",
       "Sodium धेरै प्रचुर र भौगोलिक रूपमा व्यापक उपलब्ध भएकाले कच्चा पदार्थ लागत र आपूर्ति जोखिम कम हुन सक्छ",
@@ -457,11 +457,11 @@ export const questions = [
       "Sodium को परमाणु सङ्ख्या युरेनियमभन्दा बढी हुन्छ"
     ],
     "answerIndex": 1,
-    "explanation: "Sodium सजिलै उपलब्ध हुन्छ, यद्यपि Na+ आयन Li+ भन्दा गह्रौँ र ठुलो हुने भएकाले ऊर्जा घनत्वमा प्रभाव पार्छ।"
+    "explanation": "Sodium सजिलै उपलब्ध हुन्छ, यद्यपि Na+ आयन Li+ भन्दा गह्रौँ र ठुलो हुने भएकाले ऊर्जा घनत्वमा प्रभाव पार्छ।"
   },
   {
     "id": "sci-39",
-    "question: "Photovoltaic सौर्य कोषमा 'p-n junction' को मुख्य भूमिका के हो?",
+    "question": "Photovoltaic सौर्य कोषमा 'p-n junction' को मुख्य भूमिका के हो?",
     "options": [
       "सूर्यको प्रकाशलाई पहिले बाफ टर्बाइनमा बदल्ने",
       "Flywheel जस्तै विद्युतीय ऊर्जा सञ्चय गर्ने",
@@ -469,11 +469,11 @@ export const questions = [
       "Silicon मा पर्न खोज्ने सबै infrared तरङ्गदैर्ध्य रोक्ने"
     ],
     "answerIndex": 2,
-    "explanation: "शोषित फोटोनले इलेक्ट्रोनलाई band gap पार गराउँछन्; p-n junction क्षेत्रले इलेक्ट्रोन र hole लाई विपरीत दिशामा धकेली photocurrent उत्पन्न गर्छ।"
+    "explanation": "शोषित फोटोनले इलेक्ट्रोनलाई band gap पार गराउँछन्; p-n junction क्षेत्रले इलेक्ट्रोन र hole लाई विपरीत दिशामा धकेली photocurrent उत्पन्न गर्छ।"
   },
   {
     "id": "sci-40",
-    "question: "Zero-trust सुरक्षा संरचनाको मूल सिद्धान्त के हो?",
+    "question": "Zero-trust सुरक्षा संरचनाको मूल सिद्धान्त के हो?",
     "options": [
       "कार्यालयको Wi-Fi परिधिभित्रको सबै कुरा स्वतः विश्वास गर्ने",
       "आन्तरिक microservice मा encryption निष्क्रिय पार्ने",
@@ -481,7 +481,7 @@ export const questions = [
       "'कहिल्यै विश्वास नगर, सधैँ प्रमाणित गर'—सञ्जाल स्थान जे भए पनि हरेक प्रयोगकर्ता, उपकरण र अनुरोधलाई स्पष्ट रूपमा प्रमाणित र अधिकृत गर्ने"
     ],
     "answerIndex": 3,
-    "explanation: "Zero-trust ले आन्तरिक सञ्जालभित्र पनि जोखिम मान्दै न्यूनतम विशेषाधिकार, बलियो पहिचान र निरन्तर प्रमाणीकरण लागू गर्छ।"
+    "explanation": "Zero-trust ले आन्तरिक सञ्जालभित्र पनि जोखिम मान्दै न्यूनतम विशेषाधिकार, बलियो पहिचान र निरन्तर प्रमाणीकरण लागू गर्छ।"
   },
   
  {
@@ -494,11 +494,11 @@ export const questions = [
       "स्क्रिन चम्काउने"
     ],
     "answerIndex": 1,
-    "explanation: "IP address ले नेटवर्कमा जोडिएका होस्ट वा डिभाइस पहिचान गर्न र डेटा प्याकेट सही गन्तव्यमा पुर्‍याउन मद्दत गर्छ।"
+    "explanation": "IP address ले नेटवर्कमा जोडिएका होस्ट वा डिभाइस पहिचान गर्न र डेटा प्याकेट सही गन्तव्यमा पुर्‍याउन मद्दत गर्छ।"
   },
   {
     "id": "st-042",
-    "question: "इन्टरनेटमा डोमेन नाम (जस्तै example.org) लाई IP address मा रूपान्तरण गर्ने प्रणाली कुन हो?",
+    "question": "इन्टरनेटमा डोमेन नाम (जस्तै example.org) लाई IP address मा रूपान्तरण गर्ने प्रणाली कुन हो?",
     "options": [
       "BIOS",
       "HDMI",
@@ -506,11 +506,11 @@ export const questions = [
       "SATA"
     ],
     "answerIndex": 2,
-    "explanation: "DNS ले मानवले पढ्न सजिलो domain name लाई मेसिनले रुटिङ गर्ने IP address मा अनुवाद गर्छ।"
+    "explanation": "DNS ले मानवले पढ्न सजिलो domain name लाई मेसिनले रुटिङ गर्ने IP address मा अनुवाद गर्छ।"
   },
   {
     "id": "st-043",
-    "question: "वेब ब्राउजर र सर्भरबीच सुरक्षित सञ्चारका लागि कुन प्रोटोकल प्रयोग गरिन्छ?",
+    "question": "वेब ब्राउजर र सर्भरबीच सुरक्षित सञ्चारका लागि कुन प्रोटोकल प्रयोग गरिन्छ?",
     "options": [
       "FTP बिना इन्क्रिप्सन",
       "TELNET",
@@ -518,11 +518,11 @@ export const questions = [
       "HTTPS (TLS/SSL माथि HTTP)"
     ],
     "answerIndex": 3,
-    "explanation: "HTTPS ले TLS वा SSL इन्क्रिप्सनमार्फत डेटा गोपनीयता र सर्भर प्रमाणीकरण सुनिश्चित गर्छ।"
+    "explanation": "HTTPS ले TLS वा SSL इन्क्रिप्सनमार्फत डेटा गोपनीयता र सर्भर प्रमाणीकरण सुनिश्चित गर्छ।"
   },
   {
     "id": "st-044",
-    "question: "कम्प्युटरको अस्थायी कार्य-स्मृति कुन हो?",
+    "question": "कम्प्युटरको अस्थायी कार्य-स्मृति कुन हो?",
     "options": [
       "RAM (Random Access Memory)",
       "ROM",
@@ -530,11 +530,11 @@ export const questions = [
       "Magnetic tape"
     ],
     "answerIndex": 0,
-    "explanation: "RAM ले सक्रिय प्रोग्राम र डेटा छिटो पहुँचका लागि राख्छ, तर बिजुली काटिएपछि यसको सामग्री मेटिन्छ।"
+    "explanation": "RAM ले सक्रिय प्रोग्राम र डेटा छिटो पहुँचका लागि राख्छ, तर बिजुली काटिएपछि यसको सामग्री मेटिन्छ।"
   },
   {
     "id": "st-045",
-    "question: "फ्ल्यास मेमोरीमा आधारित आधुनिक भण्डारण माध्यम कुन हो?",
+    "question": "फ्ल्यास मेमोरीमा आधारित आधुनिक भण्डारण माध्यम कुन हो?",
     "options": [
       "Floppy disk",
       "SSD (Solid State Drive)",
@@ -542,11 +542,11 @@ export const questions = [
       "Vacuum tube"
     ],
     "answerIndex": 1,
-    "explanation: "SSD ले NAND flash memory प्रयोग गर्ने भएकाले यान्त्रिक घुमाइ बिना छिटो read/write गति दिन्छ।"
+    "explanation": "SSD ले NAND flash memory प्रयोग गर्ने भएकाले यान्त्रिक घुमाइ बिना छिटो read/write गति दिन्छ।"
   },
   {
     "id": "st-046",
-    "question: "सफ्टवेयरको स्रोत कोड हेर्न, परिमार्जन गर्न र वितरण गर्न अनुमति दिने लाइसेन्स कुन हो?",
+    "question": "सफ्टवेयरको स्रोत कोड हेर्न, परिमार्जन गर्न र वितरण गर्न अनुमति दिने लाइसेन्स कुन हो?",
     "options": [
       "Proprietary trade secret मात्र",
       "Hardware warranty",
@@ -554,11 +554,11 @@ export const questions = [
       "Copyright expiry"
     ],
     "answerIndex": 2,
-    "explanation: "Open-source license ले प्रयोगकर्तालाई कोड अध्ययन, सुधार र शर्तअनुसार पुनःवितरण गर्ने अधिकार दिन्छन्।"
+    "explanation": "Open-source license ले प्रयोगकर्तालाई कोड अध्ययन, सुधार र शर्तअनुसार पुनःवितरण गर्ने अधिकार दिन्छन्।"
   },
   {
     "id": "st-047",
-    "question: "क्लाउड कम्प्युटिङमा 'SaaS' को पूरा रूप के हो?",
+    "question": "क्लाउड कम्प्युटिङमा 'SaaS' को पूरा रूप के हो?",
     "options": [
       "System as a Storage",
       "Server as a Security",
@@ -566,11 +566,11 @@ export const questions = [
       "Software as a Service"
     ],
     "answerIndex": 3,
-    "explanation: "SaaS मा प्रयोगकर्ताले ब्राउजर वा एपमार्फत तयार सफ्टवेयर सेवा प्रयोग गर्छन्, पूर्वाधार व्यवस्थापन प्रदायकले गर्छ।"
+    "explanation": "SaaS मा प्रयोगकर्ताले ब्राउजर वा एपमार्फत तयार सफ्टवेयर सेवा प्रयोग गर्छन्, पूर्वाधार व्यवस्थापन प्रदायकले गर्छ।"
   },
   {
     "id": "st-048",
-    "question: "क्लाउड कम्प्युटिङमा भर्चुअल मेसिन, स्टोरेज र नेटवर्किङ पूर्वाधार उपलब्ध गराउने मोडेल के हो?",
+    "question": "क्लाउड कम्प्युटिङमा भर्चुअल मेसिन, स्टोरेज र नेटवर्किङ पूर्वाधार उपलब्ध गराउने मोडेल के हो?",
     "options": [
       "IaaS (Infrastructure as a Service)",
       "PaaS मात्र",
@@ -578,11 +578,11 @@ export const questions = [
       "LAN मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "IaaS ले compute, storage र network जस्ता आधारभूत पूर्वाधार अन-डिमान्ड उपलब्ध गराउँछ।"
+    "explanation": "IaaS ले compute, storage र network जस्ता आधारभूत पूर्वाधार अन-डिमान्ड उपलब्ध गराउँछ।"
   },
   {
     "id": "st-049",
-    "question: "साइबर सुरक्षामा 'Two-Factor Authentication (2FA)' ले सुरक्षा कसरी बढाउँछ?",
+    "question": "साइबर सुरक्षामा 'Two-Factor Authentication (2FA)' ले सुरक्षा कसरी बढाउँछ?",
     "options": [
       "पासवर्ड हटाएर",
       "पासवर्डसँगै अर्को प्रमाण (OTP, authenticator वा hardware key) माग गरेर",
@@ -590,11 +590,11 @@ export const questions = [
       "फायरवाल बन्द गरेर"
     ],
     "answerIndex": 1,
-    "explanation: "2FA ले कम्तीमा दुई फरक प्रमाण तह चाहिने बनाएकाले पासवर्ड चोरी भए पनि अनधिकृत पहुँच कठिन हुन्छ।"
+    "explanation": "2FA ले कम्तीमा दुई फरक प्रमाण तह चाहिने बनाएकाले पासवर्ड चोरी भए पनि अनधिकृत पहुँच कठिन हुन्छ।"
   },
   {
     "id": "st-050",
-    "question: "नक्कली सन्देश वा वेबसाइटमार्फत संवेदनशील विवरण चोर्ने साइबर हमला कुन हो?",
+    "question": "नक्कली सन्देश वा वेबसाइटमार्फत संवेदनशील विवरण चोर्ने साइबर हमला कुन हो?",
     "options": [
       "Defragmentation",
       "Compression",
@@ -602,11 +602,11 @@ export const questions = [
       "Caching"
     ],
     "answerIndex": 2,
-    "explanation: "Phishing मा हमलावरले विश्वसनीय संस्थाको रूप लिई पासवर्ड वा वित्तीय विवरण हात पार्न खोज्छन्।"
+    "explanation": "Phishing मा हमलावरले विश्वसनीय संस्थाको रूप लिई पासवर्ड वा वित्तीय विवरण हात पार्न खोज्छन्।"
   },
   {
     "id": "st-051",
-    "question: "डेटाको आकार घटाउन प्रयोग गरिने प्रविधिलाई के भनिन्छ?",
+    "question": "डेटाको आकार घटाउन प्रयोग गरिने प्रविधिलाई के भनिन्छ?",
     "options": [
       "Encryption",
       "Booting",
@@ -614,11 +614,11 @@ export const questions = [
       "Data compression"
     ],
     "answerIndex": 3,
-    "explanation: "Compression ले भण्डारण वा प्रसारण लागत घटाउन डेटाको आकार संकुचित गर्छ (lossless वा lossy)।"
+    "explanation": "Compression ले भण्डारण वा प्रसारण लागत घटाउन डेटाको आकार संकुचित गर्छ (lossless वा lossy)।"
   },
   {
     "id": "st-052",
-    "question: "डेटाको अनधिकृत पढाइ रोक्न पठनीय रूपलाई सांकेतिक रूप (ciphertext) मा बदल्ने प्रक्रिया के हो?",
+    "question": "डेटाको अनधिकृत पढाइ रोक्न पठनीय रूपलाई सांकेतिक रूप (ciphertext) मा बदल्ने प्रक्रिया के हो?",
     "options": [
       "Encryption",
       "Parsing",
@@ -626,11 +626,11 @@ export const questions = [
       "Rendering"
     ],
     "answerIndex": 0,
-    "explanation: "Encryption ले सही कुञ्जी नभएका व्यक्तिले डेटा बुझ्न नसक्ने बनाउँछ।"
+    "explanation": "Encryption ले सही कुञ्जी नभएका व्यक्तिले डेटा बुझ्न नसक्ने बनाउँछ।"
   },
   {
     "id": "st-053",
-    "question: "मेसिन लर्निङमा 'Supervised learning' को मुख्य विशेषता के हो?",
+    "question": "मेसिन लर्निङमा 'Supervised learning' को मुख्य विशेषता के हो?",
     "options": [
       "कुनै डेटा नदिई सिक्नु",
       "लेबल गरिएका उदाहरणबाट ढाँचा सिक्नु",
@@ -638,11 +638,11 @@ export const questions = [
       "हार्डवेयर जोड्नु"
     ],
     "answerIndex": 1,
-    "explanation: "Supervised learning मा इनपुट-आउटपुट जोडा (labeled data) बाट मोडेलले नयाँ इनपुटको भविष्यवाणी गर्न सिक्छ।"
+    "explanation": "Supervised learning मा इनपुट-आउटपुट जोडा (labeled data) बाट मोडेलले नयाँ इनपुटको भविष्यवाणी गर्न सिक्छ।"
   },
   {
     "id": "st-054",
-    "question: "मेसिन लर्निङमा 'Overfitting' हुँदा मोडेलमा के समस्या देखिन्छ?",
+    "question": "मेसिन लर्निङमा 'Overfitting' हुँदा मोडेलमा के समस्या देखिन्छ?",
     "options": [
       "सबै डेटा बिर्सिने",
       "तीव्र गतिमा चल्ने मात्र",
@@ -650,11 +650,11 @@ export const questions = [
       "मेमोरी नचाहिने"
     ],
     "answerIndex": 2,
-    "explanation: "Overfitting हुँदा मोडेलले तालिम डेटाको noise समेत कण्ठ गर्छ र नयाँ डेटामा generalization घट्छ।"
+    "explanation": "Overfitting हुँदा मोडेलले तालिम डेटाको noise समेत कण्ठ गर्छ र नयाँ डेटामा generalization घट्छ।"
   },
   {
     "id": "st-055",
-    "question: "डेटाबेसमा 'SQL' मुख्यतः केका लागि प्रयोग गरिन्छ?",
+    "question": "डेटाबेसमा 'SQL' मुख्यतः केका लागि प्रयोग गरिन्छ?",
     "options": [
       "भिडियो सम्पादन गर्न",
       "सौर्य प्यानल चलाउन",
@@ -662,11 +662,11 @@ export const questions = [
       "Relational डेटा परिभाषित, क्वेरी र व्यवस्थापन गर्न"
     ],
     "answerIndex": 3,
-    "explanation: "SQL ले तालिकामा आधारित डेटाबेसबाट डेटा खोज्ने, थप्ने, अद्यावधिक गर्ने र मेटाउने काम गर्छ।"
+    "explanation": "SQL ले तालिकामा आधारित डेटाबेसबाट डेटा खोज्ने, थप्ने, अद्यावधिक गर्ने र मेटाउने काम गर्छ।"
   },
   {
     "id": "st-056",
-    "question: "सफ्टवेयर प्रणालीहरूबीच डेटा र कार्यक्षमता आदानप्रदान गर्ने मानकीकृत माध्यम के हो?",
+    "question": "सफ्टवेयर प्रणालीहरूबीच डेटा र कार्यक्षमता आदानप्रदान गर्ने मानकीकृत माध्यम के हो?",
     "options": [
       "API (Application Programming Interface)",
       "USB cable",
@@ -674,11 +674,11 @@ export const questions = [
       "Motherboard"
     ],
     "answerIndex": 0,
-    "explanation: "API ले एक सफ्टवेयर वा सेवाले अर्को सफ्टवेयरसँग संवाद गर्न स्पष्ट इन्टरफेस र नियम प्रदान गर्छ।"
+    "explanation": "API ले एक सफ्टवेयर वा सेवाले अर्को सफ्टवेयरसँग संवाद गर्न स्पष्ट इन्टरफेस र नियम प्रदान गर्छ।"
   },
   {
     "id": "st-057",
-    "question: "सफ्टवेयर विकासमा 'Version control' (जस्तै Git) को प्रमुख फाइदा के हो?",
+    "question": "सफ्टवेयर विकासमा 'Version control' (जस्तै Git) को प्रमुख फाइदा के हो?",
     "options": [
       "कम्प्युटर चिसो पार्ने",
       "कोडका परिवर्तन ट्र्याक गर्ने, शाखा बनाउने र सहकार्य सहज बनाउने",
@@ -686,11 +686,11 @@ export const questions = [
       "इन्टरनेट बिल तिर्ने"
     ],
     "answerIndex": 1,
-    "explanation: "Version control ले इतिहास सुरक्षित राख्छ, गल्ती भए अघिल्लो अवस्थामा फर्काउन दिन्छ र टिम सहकार्य सजिलो बनाउँछ।"
+    "explanation": "Version control ले इतिहास सुरक्षित राख्छ, गल्ती भए अघिल्लो अवस्थामा फर्काउन दिन्छ र टिम सहकार्य सजिलो बनाउँछ।"
   },
   {
     "id": "st-058",
-    "question: "अप्टिकल फाइबर सञ्चारमा प्रकाश कसरी लामो दूरीसम्म यात्रा गर्छ?",
+    "question": "अप्टिकल फाइबर सञ्चारमा प्रकाश कसरी लामो दूरीसम्म यात्रा गर्छ?",
     "options": [
       "ध्वनि तरङ्गबाट",
       "तातो हावाबाट",
@@ -698,11 +698,11 @@ export const questions = [
       "चुम्बकीय बलबाट"
     ],
     "answerIndex": 2,
-    "explanation: "Core र cladding बीचको अपवर्तनाङ्क भिन्नताले प्रकाशलाई total internal reflection मार्फत फाइबरभित्रै मार्गदर्शन गर्छ।"
+    "explanation": "Core र cladding बीचको अपवर्तनाङ्क भिन्नताले प्रकाशलाई total internal reflection मार्फत फाइबरभित्रै मार्गदर्शन गर्छ।"
   },
   {
     "id": "st-059",
-    "question: "मोबाइल सञ्चारमा '4G LTE' बाट '5G' तर्फ जाँदा मुख्यतः के सुधार खोजिन्छ?",
+    "question": "मोबाइल सञ्चारमा '4G LTE' बाट '5G' तर्फ जाँदा मुख्यतः के सुधार खोजिन्छ?",
     "options": [
       "केवल कालो-सेतो स्क्रिन",
       "तार जोड्ने बाध्यता",
@@ -710,11 +710,11 @@ export const questions = [
       "उच्च डेटा गति, कम विलम्ब र धेरै डिभाइस जडान क्षमता"
     ],
     "answerIndex": 3,
-    "explanation: "5G ले enhanced mobile broadband, ultra-low latency र massive IoT जडानलाई समर्थन गर्न डिजाइन गरिएको छ।"
+    "explanation": "5G ले enhanced mobile broadband, ultra-low latency र massive IoT जडानलाई समर्थन गर्न डिजाइन गरिएको छ।"
   },
   {
     "id": "st-060",
-    "question: "इन्टरनेट अफ थिङ्स (IoT) मा सेन्सर र एक्टुएटर केसँग जोडिन्छन्?",
+    "question": "इन्टरनेट अफ थिङ्स (IoT) मा सेन्सर र एक्टुएटर केसँग जोडिन्छन्?",
     "options": [
       "नेटवर्क, क्लाउड र स्मार्ट नियन्त्रण प्रणालीसँग",
       "समुद्री छालसँग मात्र",
@@ -722,11 +722,11 @@ export const questions = [
       "काल्पनिक संसारसँग"
     ],
     "answerIndex": 0,
-    "explanation: "IoT मा भौतिक वस्तुका सेन्सरले डेटा संकलन गरी नेटवर्क वा प्रणालीमार्फत अनुगमन वा स्वचालित कार्य गराउँछन्।"
+    "explanation": "IoT मा भौतिक वस्तुका सेन्सरले डेटा संकलन गरी नेटवर्क वा प्रणालीमार्फत अनुगमन वा स्वचालित कार्य गराउँछन्।"
   },
   {
     "id": "st-061",
-    "question: "उपग्रह नेभिगेसन प्रणाली (जस्तै GPS वा NavIC) ले पृथ्वीमा स्थान कसरी पत्ता लगाउँछ?",
+    "question": "उपग्रह नेभिगेसन प्रणाली (जस्तै GPS वा NavIC) ले पृथ्वीमा स्थान कसरी पत्ता लगाउँछ?",
     "options": [
       "समुद्री गहिराइ नापेर",
       "उपग्रहबाट आउने समय-सङ्केत (trilateration वा timing)",
@@ -734,11 +734,11 @@ export const questions = [
       "हावाको गन्ध सुँघेर"
     ],
     "answerIndex": 1,
-    "explanation: "धेरै उपग्रहबाट प्राप्त सटीक समय र सिग्नल ढिलाइका आधारमा receiver ले दूरी र स्थान गणना गर्छ।"
+    "explanation": "धेरै उपग्रहबाट प्राप्त सटीक समय र सिग्नल ढिलाइका आधारमा receiver ले दूरी र स्थान गणना गर्छ।"
   },
   {
     "id": "st-062",
-    "question: "रिमोट सेन्सिङमा उपग्रह वा सेन्सरले वस्तुलाई कसरी अवलोकन गर्छ?",
+    "question": "रिमोट सेन्सिङमा उपग्रह वा सेन्सरले वस्तुलाई कसरी अवलोकन गर्छ?",
     "options": [
       "माटो खनेर",
       "रगत जाँचेर",
@@ -746,11 +746,11 @@ export const questions = [
       "छोएर मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "Remote sensing ले दूरीबाटै दृश्य, इन्फ्रारेड, माइक्रोवेभ वा राडार सिग्नलमार्फत सतह, वन, जल र मौसम अध्ययन गर्छ।"
+    "explanation": "Remote sensing ले दूरीबाटै दृश्य, इन्फ्रारेड, माइक्रोवेभ वा राडार सिग्नलमार्फत सतह, वन, जल र मौसम अध्ययन गर्छ।"
   },
   {
     "id": "st-063",
-    "question: "सौर्य फोटोभोल्टाइक सेलले सूर्यको प्रकाशलाई केमा रूपान्तरण गर्छ?",
+    "question": "सौर्य फोटोभोल्टाइक सेलले सूर्यको प्रकाशलाई केमा रूपान्तरण गर्छ?",
     "options": [
       "ध्वनि तरङ्ग",
       "कोइला",
@@ -758,11 +758,11 @@ export const questions = [
       "प्रत्यक्ष विद्युत धारा (DC electricity)"
     ],
     "answerIndex": 3,
-    "explanation: "Photovoltaic प्रभावमार्फत अर्धचालक जंक्शनले प्रकाश ऊर्जाबाट direct current विद्युत उत्पन्न गर्छ।"
+    "explanation": "Photovoltaic प्रभावमार्फत अर्धचालक जंक्शनले प्रकाश ऊर्जाबाट direct current विद्युत उत्पन्न गर्छ।"
   },
   {
     "id": "st-064",
-    "question: "ब्याट्रीको 'Lithium-ion' प्रविधिमा चार्ज र डिस्चार्ज हुँदा केको गति मुख्य हुन्छ?",
+    "question": "ब्याट्रीको 'Lithium-ion' प्रविधिमा चार्ज र डिस्चार्ज हुँदा केको गति मुख्य हुन्छ?",
     "options": [
       "लिथियम आयन (Li⁺) को इलेक्ट्रोडहरूबीच आवतजावत",
       "प्रोटोनको क्षय",
@@ -770,11 +770,11 @@ export const questions = [
       "गुरुत्व तरङ्ग"
     ],
     "answerIndex": 0,
-    "explanation: "Lithium-ion ब्याट्रीमा anode र cathode बीच Li⁺ आयनको स्थानान्तरण र बाह्य परिपथमा इलेक्ट्रोन प्रवाह हुन्छ।"
+    "explanation": "Lithium-ion ब्याट्रीमा anode र cathode बीच Li⁺ आयनको स्थानान्तरण र बाह्य परिपथमा इलेक्ट्रोन प्रवाह हुन्छ।"
   },
   {
     "id": "st-065",
-    "question: "हाइड्रोजन इन्धन सेलमा हाइड्रोजन र अक्सिजनको प्रतिक्रियाबाट मुख्यतः के बन्छ?",
+    "question": "हाइड्रोजन इन्धन सेलमा हाइड्रोजन र अक्सिजनको प्रतिक्रियाबाट मुख्यतः के बन्छ?",
     "options": [
       "सल्फ्युरिक एसिड",
       "विद्युत ऊर्जा, पानी (H₂O) र ताप",
@@ -782,11 +782,11 @@ export const questions = [
       "पारा"
     ],
     "answerIndex": 1,
-    "explanation: "Fuel cell मा electrochemical प्रतिक्रियाबाट विद्युत उत्पादन हुँदा मुख्य उप-उत्पादनका रूपमा पानी बन्छ।"
+    "explanation": "Fuel cell मा electrochemical प्रतिक्रियाबाट विद्युत उत्पादन हुँदा मुख्य उप-उत्पादनका रूपमा पानी बन्छ।"
   },
   {
     "id": "st-066",
-    "question: "बायोग्यास उत्पादनमा मुख्य ज्वलनशील ग्यास कुन हो?",
+    "question": "बायोग्यास उत्पादनमा मुख्य ज्वलनशील ग्यास कुन हो?",
     "options": [
       "हिलियम",
       "आर्गन",
@@ -794,11 +794,11 @@ export const questions = [
       "नियोन"
     ],
     "answerIndex": 2,
-    "explanation: "Anaerobic digestion बाट बन्ने biogas मा methane (CH₄) र carbon dioxide (CO₂) प्रमुख हुन्छन्।"
+    "explanation": "Anaerobic digestion बाट बन्ने biogas मा methane (CH₄) र carbon dioxide (CO₂) प्रमुख हुन्छन्।"
   },
   {
     "id": "st-067",
-    "question: "जैव प्रविधिमा 'CRISPR-Cas9' मुख्यतः केसँग जोडिन्छ?",
+    "question": "जैव प्रविधिमा 'CRISPR-Cas9' मुख्यतः केसँग जोडिन्छ?",
     "options": [
       "सौर्य ग्रहण",
       "पुल निर्माण",
@@ -806,11 +806,11 @@ export const questions = [
       "लक्षित जीन सम्पादन"
     ],
     "answerIndex": 3,
-    "explanation: "CRISPR-Cas9 प्रणालीले DNA को विशिष्ट अनुक्रम पहिचान गरी काट्ने वा सम्पादन गर्ने जैविक प्रविधि दिन्छ।"
+    "explanation": "CRISPR-Cas9 प्रणालीले DNA को विशिष्ट अनुक्रम पहिचान गरी काट्ने वा सम्पादन गर्ने जैविक प्रविधि दिन्छ।"
   },
   {
     "id": "st-068",
-    "question: "खोपले शरीरको प्रतिरक्षा प्रणालीलाई कसरी तयार पार्छ?",
+    "question": "खोपले शरीरको प्रतिरक्षा प्रणालीलाई कसरी तयार पार्छ?",
     "options": [
       "हानिरहित वा कमजोर एन्टिजेन वा सङ्केत चिनाएर प्रतिरक्षा स्मृति बनाउँछ",
       "रगतको रङ फेरेर",
@@ -818,11 +818,11 @@ export const questions = [
       "तापक्रम शून्य पारेर"
     ],
     "answerIndex": 0,
-    "explanation: "खोपले रोग ननिम्त्याई प्रतिरक्षा प्रणालीलाई विशिष्ट रोगजनक चिन्न र छिटो प्रतिक्रिया दिन तालिम दिन्छ।"
+    "explanation": "खोपले रोग ननिम्त्याई प्रतिरक्षा प्रणालीलाई विशिष्ट रोगजनक चिन्न र छिटो प्रतिक्रिया दिन तालिम दिन्छ।"
   },
   {
     "id": "st-069",
-    "question: "चिकित्सा निदानमा 'MRI' मा कुन भौतिक सिद्धान्त प्रयोग गरिन्छ?",
+    "question": "चिकित्सा निदानमा 'MRI' मा कुन भौतिक सिद्धान्त प्रयोग गरिन्छ?",
     "options": [
       "एक्स-रे विकिरण मात्र",
       "बलियो चुम्बकीय क्षेत्र र रेडियो-आवृत्ति तरङ्गबाट प्रोटोन वा नाभिकीय चुम्बकीय अनुनाद",
@@ -830,11 +830,11 @@ export const questions = [
       "लेजर ताप"
     ],
     "answerIndex": 1,
-    "explanation: "MRI ले आयनीकरण विकिरण बिना चुम्बकीय क्षेत्र र RF पल्स प्रयोग गरी नरम तन्तुको विस्तृत छवि दिन्छ।"
+    "explanation": "MRI ले आयनीकरण विकिरण बिना चुम्बकीय क्षेत्र र RF पल्स प्रयोग गरी नरम तन्तुको विस्तृत छवि दिन्छ।"
   },
   {
     "id": "st-070",
-    "question: "अल्ट्रासाउन्ड इमेजिङ केमा आधारित हुन्छ?",
+    "question": "अल्ट्रासाउन्ड इमेजिङ केमा आधारित हुन्छ?",
     "options": [
       "गामा किरण",
       "लेजर प्रकाश",
@@ -842,11 +842,11 @@ export const questions = [
       "इलेक्ट्रोन बीम"
     ],
     "answerIndex": 2,
-    "explanation: "Ultrasound मा शरीरभित्र पठाइएका उच्च-आवृत्ति ध्वनि तरङ्ग विभिन्न तन्तुबाट परावर्तित भई छवि बन्दछ।"
+    "explanation": "Ultrasound मा शरीरभित्र पठाइएका उच्च-आवृत्ति ध्वनि तरङ्ग विभिन्न तन्तुबाट परावर्तित भई छवि बन्दछ।"
   },
   {
     "id": "st-071",
-    "question: "नेनोप्रविधिमा सामान्यतः कुन स्केलको पदार्थ र संरचनाको अध्ययन वा निर्माण गरिन्छ?",
+    "question": "नेनोप्रविधिमा सामान्यतः कुन स्केलको पदार्थ र संरचनाको अध्ययन वा निर्माण गरिन्छ?",
     "options": [
       "१ देखि १०० किलोमिटर",
       "१ देखि १०० प्रकाश-वर्ष",
@@ -854,11 +854,11 @@ export const questions = [
       "लगभग १ देखि १०० न्यानोमिटर"
     ],
     "answerIndex": 3,
-    "explanation: "एक न्यानोमिटर १०⁻⁹ मिटर हो; nanoscale मा सतह क्षेत्रफल र क्वान्टम प्रभावका कारण नयाँ गुण देखिन सक्छन्।"
+    "explanation": "एक न्यानोमिटर १०⁻⁹ मिटर हो; nanoscale मा सतह क्षेत्रफल र क्वान्टम प्रभावका कारण नयाँ गुण देखिन सक्छन्।"
   },
   {
     "id": "st-072",
-    "question: "'Graphene' केको दुई-आयामिक रूप हो जुन उच्च शक्ति र चालकताका लागि चिनिन्छ?",
+    "question": "'Graphene' केको दुई-आयामिक रूप हो जुन उच्च शक्ति र चालकताका लागि चिनिन्छ?",
     "options": [
       "कार्बन (एकल परमाणु तहको हेक्सागोनल जाली)",
       "सुन",
@@ -866,11 +866,11 @@ export const questions = [
       "सोडियम क्लोराइड"
     ],
     "answerIndex": 0,
-    "explanation: "Graphene मा sp²-bonded कार्बन परमाणुहरूको एकल पाना हुन्छ, जसमा उच्च तन्यता शक्ति र विद्युतीय तथा तापीय चालकता पाइन्छ।"
+    "explanation": "Graphene मा sp²-bonded कार्बन परमाणुहरूको एकल पाना हुन्छ, जसमा उच्च तन्यता शक्ति र विद्युतीय तथा तापीय चालकता पाइन्छ।"
   },
   {
     "id": "st-073",
-    "question: "थ्री-डी प्रिन्टिङ कसरी काम गर्छ?",
+    "question": "थ्री-डी प्रिन्टिङ कसरी काम गर्छ?",
     "options": [
       "ठूलो ढुङ्गा काटेर मात्र",
       "डिजिटल मोडेलअनुसार तह-तह सामग्री जोडेर वस्तु बनाउँछ",
@@ -878,11 +878,11 @@ export const questions = [
       "चुम्बकले तान्छ"
     ],
     "answerIndex": 1,
-    "explanation: "Additive manufacturing ले डिजिटल CAD डिजाइनअनुसार क्रमिक तहहरू थप्दै जटिल आकृति निर्माण गर्छ।"
+    "explanation": "Additive manufacturing ले डिजिटल CAD डिजाइनअनुसार क्रमिक तहहरू थप्दै जटिल आकृति निर्माण गर्छ।"
   },
   {
     "id": "st-074",
-    "question: "रोबोटिक्समा 'Sensor' र 'Actuator' बीचको मुख्य भिन्नता के हो?",
+    "question": "रोबोटिक्समा 'Sensor' र 'Actuator' बीचको मुख्य भिन्नता के हो?",
     "options": [
       "दुवै एउटै हुन्",
       "Sensor ले गति गर्छ; Actuator ले सुत्छ",
@@ -890,11 +890,11 @@ export const questions = [
       "दुवै सफ्टवेयर मात्र हुन्"
     ],
     "answerIndex": 2,
-    "explanation: "Sensors ले प्रकाश, दूरी, ताप वा बल जस्ता सङ्केत नाप्छन् भने actuators ले यान्त्रिक प्रतिक्रिया दिन्छन्।"
+    "explanation": "Sensors ले प्रकाश, दूरी, ताप वा बल जस्ता सङ्केत नाप्छन् भने actuators ले यान्त्रिक प्रतिक्रिया दिन्छन्।"
   },
   {
     "id": "st-075",
-    "question: "क्वान्टम कम्प्युटिङमा आधारभूत जानकारी एकाइलाई के भनिन्छ?",
+    "question": "क्वान्टम कम्प्युटिङमा आधारभूत जानकारी एकाइलाई के भनिन्छ?",
     "options": [
       "Pixel",
       "Byte मात्र",
@@ -902,11 +902,11 @@ export const questions = [
       "Qubit"
     ],
     "answerIndex": 3,
-    "explanation: "Qubit ले superposition र entanglement जस्ता क्वान्टम गुण प्रयोग गर्न सक्छ।"
+    "explanation": "Qubit ले superposition र entanglement जस्ता क्वान्टम गुण प्रयोग गर्न सक्छ।"
   },
   {
     "id": "st-076",
-    "question: "ब्लकचेन प्रविधिको एक चिनिने विशेषता के हो?",
+    "question": "ब्लकचेन प्रविधिको एक चिनिने विशेषता के हो?",
     "options": [
       "वितरित लेजर र क्रिप्टोग्राफिक लिङ्कबाट छेडछाड पत्ता लगाउन सजिलो",
       "केन्द्रीय सर्भर मात्र",
@@ -914,11 +914,11 @@ export const questions = [
       "सौर्य ताप"
     ],
     "answerIndex": 0,
-    "explanation: "Blockchain मा डेटा ब्लकहरू क्रिप्टोग्राफिक ह्यासले जोडिएका हुन्छन् र धेरै नोडमा वितरित रूपमा राखिन्छन्।"
+    "explanation": "Blockchain मा डेटा ब्लकहरू क्रिप्टोग्राफिक ह्यासले जोडिएका हुन्छन् र धेरै नोडमा वितरित रूपमा राखिन्छन्।"
   },
   {
     "id": "st-077",
-    "question: "आधुनिक सवारीसाधनमा 'ABS' को मुख्य उद्देश्य के हो?",
+    "question": "आधुनिक सवारीसाधनमा 'ABS' को मुख्य उद्देश्य के हो?",
     "options": [
       "इन्धन छर्ने",
       "कडा ब्रेक लगाउँदा पाङ्ग्रा जाम हुन नदिई नियन्त्रण जोगाउने",
@@ -926,11 +926,11 @@ export const questions = [
       "सिसा सफा गर्ने"
     ],
     "answerIndex": 1,
-    "explanation: "ABS ले पाङ्ग्रा पूर्ण रूपमा जाम हुन नदिई चिप्लो सतहमा पनि स्टेयरिङ नियन्त्रण कायम राख्न मद्दत गर्छ।"
+    "explanation": "ABS ले पाङ्ग्रा पूर्ण रूपमा जाम हुन नदिई चिप्लो सतहमा पनि स्टेयरिङ नियन्त्रण कायम राख्न मद्दत गर्छ।"
   },
   {
     "id": "st-078",
-    "question: "नेपालमा जलविद्युत उत्पादनमा 'Run-of-river' परियोजनाको मुख्य विशेषता के हो?",
+    "question": "नेपालमा जलविद्युत उत्पादनमा 'Run-of-river' परियोजनाको मुख्य विशेषता के हो?",
     "options": [
       "समुद्रको पानी तान्ने",
       "कोइला बाल्ने",
@@ -938,11 +938,11 @@ export const questions = [
       "सौर्य ऐना मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "Run-of-river आयोजनाले नदीको प्रवाह प्रयोग गर्छ, जसले जलाशय डुबान कम गर्छ तर सुख्खा याममा प्रवाहअनुसार उत्पादन घट्न सक्छ।"
+    "explanation": "Run-of-river आयोजनाले नदीको प्रवाह प्रयोग गर्छ, जसले जलाशय डुबान कम गर्छ तर सुख्खा याममा प्रवाहअनुसार उत्पादन घट्न सक्छ।"
   },
   {
     "id": "st-079",
-    "question: "भूकम्पको तीव्रता वा जमीनको कम्पन अभिलेख गर्ने यन्त्र कुन हो?",
+    "question": "भूकम्पको तीव्रता वा जमीनको कम्पन अभिलेख गर्ने यन्त्र कुन हो?",
     "options": [
       "हाइग्रोमिटर",
       "ब्यारोमिटर",
@@ -950,11 +950,11 @@ export const questions = [
       "सिस्मोग्राफ"
     ],
     "answerIndex": 3,
-    "explanation: "Seismograph ले भूकम्पीय तरङ्गबाट हुने जमीनको कम्पन रेकर्ड गर्छ।"
+    "explanation": "Seismograph ले भूकम्पीय तरङ्गबाट हुने जमीनको कम्पन रेकर्ड गर्छ।"
   },
   {
     "id": "st-080",
-    "question: "मौसम पूर्वानुमानमा 'Doppler weather radar' ले के पत्ता लगाउन मद्दत गर्छ?",
+    "question": "मौसम पूर्वानुमानमा 'Doppler weather radar' ले के पत्ता लगाउन मद्दत गर्छ?",
     "options": [
       "वर्षा, हिमपात वा आँधीका कणको स्थान र गति",
       "भूमिगत खनिज",
@@ -962,7 +962,7 @@ export const questions = [
       "कम्प्युटर भाइरस"
     ],
     "answerIndex": 0,
-    "explanation: "Weather radar ले वायुमण्डलीय वर्षा वा बादलका कणबाट परावर्तित माइक्रोवेभ सिग्नल र Doppler shift मापेर प्रणाली ट्र्याक गर्छ।"
+    "explanation": "Weather radar ले वायुमण्डलीय वर्षा वा बादलका कणबाट परावर्तित माइक्रोवेभ सिग्नल र Doppler shift मापेर प्रणाली ट्र्याक गर्छ।"
   },
  {
     "id": "st-081",
@@ -990,7 +990,7 @@ export const questions = [
   },
   {
     "id": "st-083",
-    "question: "डिजिटल क्यामेरा वा फोनमा प्रकाशलाई विद्युतीय सङ्केतमा बदल्ने सेन्सर कुन हो?",
+    "question": "डिजिटल क्यामेरा वा फोनमा प्रकाशलाई विद्युतीय सङ्केतमा बदल्ने सेन्सर कुन हो?",
     "options": [
       "Hard disk",
       "Speaker",
@@ -998,11 +998,11 @@ export const questions = [
       "CMOS वा CCD image sensor"
     ],
     "answerIndex": 3,
-    "explanation: "CMOS वा CCD सेन्सरका पिक्सेलहरूले प्रकाश फोटोनलाई विद्युतीय चार्ज वा भोल्टेजमा रूपान्तरण गर्छन्।"
+    "explanation": "CMOS वा CCD सेन्सरका पिक्सेलहरूले प्रकाश फोटोनलाई विद्युतीय चार्ज वा भोल्टेजमा रूपान्तरण गर्छन्।"
   },
   {
     "id": "st-084",
-    "question: "OLED डिस्प्ले र परम्परागत LCD बीचको एक प्रमुख भिन्नता के हो?",
+    "question": "OLED डिस्प्ले र परम्परागत LCD बीचको एक प्रमुख भिन्नता के हो?",
     "options": [
       "OLED मा प्रत्येक पिक्सेल आफैँ प्रकाश उत्सर्जन गर्छ; LCD मा ब्याकलाइट चाहिन्छ",
       "OLED ले ध्वनि निकाल्छ",
@@ -1010,11 +1010,11 @@ export const questions = [
       "दुवै एउटै हुन्"
     ],
     "answerIndex": 0,
-    "explanation: "Organic LED (OLED) मा self-emissive पिक्सेल हुने भएकाले गहिरो कालो र उच्च contrast सम्भव हुन्छ।"
+    "explanation": "Organic LED (OLED) मा self-emissive पिक्सेल हुने भएकाले गहिरो कालो र उच्च contrast सम्भव हुन्छ।"
   },
   {
     "id": "st-085",
-    "question: "नेटवर्कमा डेटा सानो-सानो प्याकेटमा विभाजन गरी पठाउँदा के फाइदा हुन्छ?",
+    "question": "नेटवर्कमा डेटा सानो-सानो प्याकेटमा विभाजन गरी पठाउँदा के फाइदा हुन्छ?",
     "options": [
       "तार काट्न सजिलो",
       "त्रुटि भए पुनः पठाउन र वैकल्पिक मार्गबाट छिटो पुर्‍याउन सजिलो",
@@ -1022,11 +1022,11 @@ export const questions = [
       "ब्याट्री नचाहिने"
     ],
     "answerIndex": 1,
-    "explanation: "Packet switching ले सञ्जाल स्रोतको कुशल बाँडफाँट, मार्ग लचिलोपन र विश्वसनीयता बढाउँछ।"
+    "explanation": "Packet switching ले सञ्जाल स्रोतको कुशल बाँडफाँट, मार्ग लचिलोपन र विश्वसनीयता बढाउँछ।"
   },
   {
     "id": "st-086",
-    "question: "'Firewall' को सञ्जाल सुरक्षामा मुख्य भूमिका के हो?",
+    "question": "'Firewall' को सञ्जाल सुरक्षामा मुख्य भूमिका के हो?",
     "options": [
       "भाइरस सिर्जना गर्ने",
       "स्क्रिन चम्काउने",
@@ -1034,11 +1034,11 @@ export const questions = [
       "कोड कम्पाइल गर्ने"
     ],
     "answerIndex": 2,
-    "explanation: "Firewall ले अवाञ्छित वा असुरक्षित नेटवर्क जडानहरूलाई नियन्त्रण गरी प्रणाली जोगाउन मद्दत गर्छ।"
+    "explanation": "Firewall ले अवाञ्छित वा असुरक्षित नेटवर्क जडानहरूलाई नियन्त्रण गरी प्रणाली जोगाउन मद्दत गर्छ।"
   },
   {
     "id": "st-087",
-    "question: "प्रोग्रामिङमा 'Algorithm' भन्नाले के बुझिन्छ?",
+    "question": "प्रोग्रामिङमा 'Algorithm' भन्नाले के बुझिन्छ?",
     "options": [
       "कम्प्युटरको बाकस",
       "विद्युत प्लग",
@@ -1046,11 +1046,11 @@ export const questions = [
       "कुनै समस्या हल गर्न वा गणना गर्न बनाइएको चरणबद्ध स्पष्ट नियम वा प्रक्रिया"
     ],
     "answerIndex": 3,
-    "explanation: "Algorithm एक परिभाषित इनपुटबाट अपेक्षित आउटपुटमा पुग्ने सटीक र अन्त्य हुने चरणहरूको क्रम हो।"
+    "explanation": "Algorithm एक परिभाषित इनपुटबाट अपेक्षित आउटपुटमा पुग्ने सटीक र अन्त्य हुने चरणहरूको क्रम हो।"
   },
   {
     "id": "st-088",
-    "question: "'Compiler' र 'Interpreter' बीचको आधारभूत भिन्नता के हो?",
+    "question": "'Compiler' र 'Interpreter' बीचको आधारभूत भिन्नता के हो?",
     "options": [
       "Compiler ले पूरै कोडलाई पहिले अनुवाद गर्छ; Interpreter ले लाइन-दर-लाइन चलाउँछ",
       "दुवै एउटै हुन्",
@@ -1058,11 +1058,11 @@ export const questions = [
       "Compiler ले इन्टरनेट दिन्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Compiler ले स्रोत कोडलाई लक्ष्य मेसिन वा बाइटकोडमा रूपान्तरण गर्छ भने interpreter ले क्रमशः पढ्दै कार्यान्वयन गर्छ।"
+    "explanation": "Compiler ले स्रोत कोडलाई लक्ष्य मेसिन वा बाइटकोडमा रूपान्तरण गर्छ भने interpreter ले क्रमशः पढ्दै कार्यान्वयन गर्छ।"
   },
   {
     "id": "st-089",
-    "question: "क्लाउड र सफ्टवेयर प्रणालीमा 'Backup' को मुख्य महत्व के हो?",
+    "question": "क्लाउड र सफ्टवेयर प्रणालीमा 'Backup' को मुख्य महत्व के हो?",
     "options": [
       "इन्टरनेट गति घटाउन",
       "डेटा हराए, बिग्रिए वा साइबर हमला भए पुनःस्थापना गर्न",
@@ -1070,11 +1070,11 @@ export const questions = [
       "फाइल मेटाउन"
     ],
     "answerIndex": 1,
-    "explanation: "नियमित र अफ-साइट वा आइसोलेटेड backup ले डेटा हानिबाट व्यवसाय र प्रणालीलाई जोगाउँछ।"
+    "explanation": "नियमित र अफ-साइट वा आइसोलेटेड backup ले डेटा हानिबाट व्यवसाय र प्रणालीलाई जोगाउँछ।"
   },
   {
     "id": "st-090",
-    "question: "सौर ऊर्जा प्रणालीमा 'Inverter' को मुख्य काम के हो?",
+    "question": "सौर ऊर्जा प्रणालीमा 'Inverter' को मुख्य काम के हो?",
     "options": [
       "घाम बनाउने",
       "पानी तताउने",
@@ -1082,11 +1082,11 @@ export const questions = [
       "ब्याट्री फुटाउने"
     ],
     "answerIndex": 2,
-    "explanation: "सोलार प्यानल वा ब्याट्रीबाट आउने DC विद्युतलाई घर वा ग्रिडका AC उपकरणका लागि inverter ले AC मा बदल्छ।"
+    "explanation": "सोलार प्यानल वा ब्याट्रीबाट आउने DC विद्युतलाई घर वा ग्रिडका AC उपकरणका लागि inverter ले AC मा बदल्छ।"
   },
   {
     "id": "st-091",
-    "question: "वायु ऊर्जामा हावाको गतिज ऊर्जा कसरी विद्युतमा बदलिन्छ?",
+    "question": "वायु ऊर्जामा हावाको गतिज ऊर्जा कसरी विद्युतमा बदलिन्छ?",
     "options": [
       "पानी उमाल्दा",
       "लेजर चम्काउँदा",
@@ -1094,11 +1094,11 @@ export const questions = [
       "ब्लेड घुमेर रोटर वा जेनेरेटर चलाउँदा"
     ],
     "answerIndex": 3,
-    "explanation: "हावाले ब्लेड घुमाउँदा यान्त्रिक घूर्णन ऊर्जा उत्पन्न भई जेनेरेटरमार्फत विद्युत ऊर्जामा रूपान्तरण हुन्छ।"
+    "explanation": "हावाले ब्लेड घुमाउँदा यान्त्रिक घूर्णन ऊर्जा उत्पन्न भई जेनेरेटरमार्फत विद्युत ऊर्जामा रूपान्तरण हुन्छ।"
   },
   {
     "id": "st-092",
-    "question: "विद्युतीय सवारीसाधनमा 'Regenerative braking' ले के गर्छ?",
+    "question": "विद्युतीय सवारीसाधनमा 'Regenerative braking' ले के गर्छ?",
     "options": [
       "ब्रेक गर्दा वा ढिलो गर्दा गतिज ऊर्जाको केही अंश पुनः ब्याट्रीमा फर्काउँछ",
       "इन्धन बाल्छ",
@@ -1106,11 +1106,11 @@ export const questions = [
       "सिसा झार्छ"
     ],
     "answerIndex": 0,
-    "explanation: "Regenerative braking मा मोटरले जेनेरेटरको काम गरी गति घटाउँदा केही ऊर्जा पुनः संकलन गर्छ।"
+    "explanation": "Regenerative braking मा मोटरले जेनेरेटरको काम गरी गति घटाउँदा केही ऊर्जा पुनः संकलन गर्छ।"
   },
   {
     "id": "st-093",
-    "question: "अन्तरिक्ष मिसनमा 'Rocket propulsion' कुन भौतिक नियममा आधारित हुन्छ?",
+    "question": "अन्तरिक्ष मिसनमा 'Rocket propulsion' कुन भौतिक नियममा आधारित हुन्छ?",
     "options": [
       "ओमको नियम",
       "न्युटनको तेस्रो गति नियम र संवेग संरक्षण",
@@ -1118,11 +1118,11 @@ export const questions = [
       "स्नेलको नियम"
     ],
     "answerIndex": 1,
-    "explanation: "ग्यास वा प्रोपेलन्ट उच्च वेगमा पछाडि फ्याँकिँदा रकेटमा अगाडि धकेल्ने प्रतिक्रिया बल उत्पन्न हुन्छ।"
+    "explanation": "ग्यास वा प्रोपेलन्ट उच्च वेगमा पछाडि फ्याँकिँदा रकेटमा अगाडि धकेल्ने प्रतिक्रिया बल उत्पन्न हुन्छ।"
   },
   {
     "id": "st-094",
-    "question: "रेडियो टेलिस्कोपले खगोलीय पिण्डबाट के ग्रहण गर्छ?",
+    "question": "रेडियो टेलिस्कोपले खगोलीय पिण्डबाट के ग्रहण गर्छ?",
     "options": [
       "ध्वनि तरङ्ग मात्र",
       "समुद्री छाल",
@@ -1130,11 +1130,11 @@ export const questions = [
       "गुरुत्व बल"
     ],
     "answerIndex": 2,
-    "explanation: "Radio telescopes ले अन्तरिक्षका तारा, पल्सर, ग्यास बादल र आकाशगङ्गाबाट आउने रेडियो तरङ्ग संकलन गर्छन्।"
+    "explanation": "Radio telescopes ले अन्तरिक्षका तारा, पल्सर, ग्यास बादल र आकाशगङ्गाबाट आउने रेडियो तरङ्ग संकलन गर्छन्।"
   },
   {
     "id": "st-095",
-    "question: "कृत्रिम बुद्धिमत्तामा 'Natural Language Processing (NLP)' केसँग सम्बन्धित छ?",
+    "question": "कृत्रिम बुद्धिमत्तामा 'Natural Language Processing (NLP)' केसँग सम्बन्धित छ?",
     "options": [
       "समुद्र मापन",
       "धातु पगाल्ने",
@@ -1142,11 +1142,11 @@ export const questions = [
       "मानव भाषा बुझ्ने, उत्पादन गर्ने र अनुवाद वा विश्लेषण गर्ने प्रविधि"
     ],
     "answerIndex": 3,
-    "explanation: "NLP ले पाठ वा बोलीको संरचना, अर्थ र सन्दर्भ प्रशोधन गर्न कम्प्युटर प्रणालीलाई सक्षम बनाउँछ।"
+    "explanation": "NLP ले पाठ वा बोलीको संरचना, अर्थ र सन्दर्भ प्रशोधन गर्न कम्प्युटर प्रणालीलाई सक्षम बनाउँछ।"
   },
   {
     "id": "st-096",
-    "question: "कम्प्युटर भिजनमा 'Image segmentation' भन्नाले के बुझिन्छ?",
+    "question": "कम्प्युटर भिजनमा 'Image segmentation' भन्नाले के बुझिन्छ?",
     "options": [
       "छविका भाग वा वस्तुहरूलाई अर्थपूर्ण क्षेत्र वा पिक्सेल समूहमा विभाजन गर्नु",
       "क्यामेरा तोड्नु",
@@ -1154,11 +1154,11 @@ export const questions = [
       "फाइल नाम बदल्नु"
     ],
     "answerIndex": 0,
-    "explanation: "Image segmentation ले छविभित्रका वस्तु, किनारा वा क्षेत्र पहिचान गरी विश्लेषण सहज बनाउँछ।"
+    "explanation": "Image segmentation ले छविभित्रका वस्तु, किनारा वा क्षेत्र पहिचान गरी विश्लेषण सहज बनाउँछ।"
   },
   {
     "id": "st-097",
-    "question: "डिजिटल हस्ताक्षर मुख्यतः के सुनिश्चित गर्न प्रयोग गरिन्छ?",
+    "question": "डिजिटल हस्ताक्षर मुख्यतः के सुनिश्चित गर्न प्रयोग गरिन्छ?",
     "options": [
       "फाइल ठुलो बनाउन",
       "सन्देशको प्रामाणिकता, अखण्डता र अस्वीकार गर्न नसकिने अवस्था",
@@ -1166,11 +1166,11 @@ export const questions = [
       "चार्ज घटाउन"
     ],
     "answerIndex": 1,
-    "explanation: "Public-key cryptography प्रयोग गर्ने digital signature ले डेटा परिवर्तन भए वा नभएको र पठाउनेको पहिचान जाँच्न मद्दत गर्छ।"
+    "explanation": "Public-key cryptography प्रयोग गर्ने digital signature ले डेटा परिवर्तन भए वा नभएको र पठाउनेको पहिचान जाँच्न मद्दत गर्छ।"
   },
   {
     "id": "st-098",
-    "question: "इन्टरनेटमा 'VPN' ले प्रयोगकर्तालाई कस्तो सुविधा दिन्छ?",
+    "question": "इन्टरनेटमा 'VPN' ले प्रयोगकर्तालाई कस्तो सुविधा दिन्छ?",
     "options": [
       "ब्याट्री थप्ने",
       "प्रोसेसर फेर्ने",
@@ -1178,11 +1178,11 @@ export const questions = [
       "मनिटर सफा गर्ने"
     ],
     "answerIndex": 2,
-    "explanation: "VPN ले डेटा इन्क्रिप्ट गरी मध्यवर्ती नेटवर्कमा निगरानी वा छेडछाडको जोखिम कम गर्न मद्दत गर्छ।"
+    "explanation": "VPN ले डेटा इन्क्रिप्ट गरी मध्यवर्ती नेटवर्कमा निगरानी वा छेडछाडको जोखिम कम गर्न मद्दत गर्छ।"
   },
   {
     "id": "st-099",
-    "question: "ऊर्जा भण्डारण प्रणालीमा 'Energy density' ले के जनाउँछ?",
+    "question": "ऊर्जा भण्डारण प्रणालीमा 'Energy density' ले के जनाउँछ?",
     "options": [
       "ब्याट्रीको रङ",
       "तारको लम्बाइ",
@@ -1190,11 +1190,11 @@ export const questions = [
       "प्रति एकाइ पिण्ड वा आयतनमा संचित ऊर्जाको मात्रा"
     ],
     "answerIndex": 3,
-    "explanation: "Gravimetric energy density (Wh/kg) र volumetric energy density (Wh/L) ले कति सानो वा हलुका प्रणालीमा कति ऊर्जा अटाउँछ भन्ने देखाउँछन्।"
+    "explanation": "Gravimetric energy density (Wh/kg) र volumetric energy density (Wh/L) ले कति सानो वा हलुका प्रणालीमा कति ऊर्जा अटाउँछ भन्ने देखाउँछन्।"
   },
   {
     "id": "st-100",
-    "question: "वैज्ञानिक र प्राविधिक नवप्रवर्तनमा 'Peer review' प्रणालीको मुख्य उद्देश्य के हो?",
+    "question": "वैज्ञानिक र प्राविधिक नवप्रवर्तनमा 'Peer review' प्रणालीको मुख्य उद्देश्य के हो?",
     "options": [
       "स्वतन्त्र विज्ञबाट विधि, प्रमाण र निष्कर्षको गुणस्तर तथा विश्वसनीयता जाँच्नु",
       "बिक्री मूल्य बढाउनु",
@@ -1202,11 +1202,11 @@ export const questions = [
       "प्रकाशन रोक्नु मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "Peer review ले प्रकाशित अनुसन्धानको तर्क, विधि र प्रमाणको पारदर्शी तथा आलोचनात्मक मूल्याङ्कन गर्न सघाउँछ।"
+    "explanation": "Peer review ले प्रकाशित अनुसन्धानको तर्क, विधि र प्रमाणको पारदर्शी तथा आलोचनात्मक मूल्याङ्कन गर्न सघाउँछ।"
   },
   {
     "id": "st-101",
-    "question: "कम्प्युटर आर्किटेक्चरमा 'Cache memory' किन राखिन्छ?",
+    "question": "कम्प्युटर आर्किटेक्चरमा 'Cache memory' किन राखिन्छ?",
     "options": [
       "ब्याकअप राख्न मात्र",
       "CPU र मुख्य RAM बीचको गति अन्तर घटाई छिटो डेटा पहुँचका लागि",
@@ -1214,11 +1214,11 @@ export const questions = [
       "ध्वनि निकाल्न"
     ],
     "answerIndex": 1,
-    "explanation: "SRAM-आधारित cache memory मुख्य RAM भन्दा छिटो हुने भएकाले बारम्बार चाहिने निर्देशन वा डेटा छिटो उपलब्ध गराउँछ।"
+    "explanation": "SRAM-आधारित cache memory मुख्य RAM भन्दा छिटो हुने भएकाले बारम्बार चाहिने निर्देशन वा डेटा छिटो उपलब्ध गराउँछ।"
   },
   {
     "id": "st-102",
-    "question: "अपरेटिङ सिस्टममा 'Deadlock' अवस्था कहिले आउन सक्छ?",
+    "question": "अपरेटिङ सिस्टममा 'Deadlock' अवस्था कहिले आउन सक्छ?",
     "options": [
       "कम्प्युटर बन्द हुँदा",
       "इन्टरनेट छिटो चल्दा",
@@ -1226,11 +1226,11 @@ export const questions = [
       "फाइल सेभ हुँदा"
     ],
     "answerIndex": 2,
-    "explanation: "Deadlock मा दुई वा बढी processes एकअर्काको स्रोत रिलिज हुने प्रतीक्षामा अनिश्चितकाल रोकिन सक्छन्।"
+    "explanation": "Deadlock मा दुई वा बढी processes एकअर्काको स्रोत रिलिज हुने प्रतीक्षामा अनिश्चितकाल रोकिन सक्छन्।"
   },
   {
     "id": "st-103",
-    "question: "नेटवर्कमा 'MAC Address' सामान्यतः कुन तह र हार्डवेयरसँग जोडिन्छ?",
+    "question": "नेटवर्कमा 'MAC Address' सामान्यतः कुन तह र हार्डवेयरसँग जोडिन्छ?",
     "options": [
       "सौर्य प्यानल",
       "हावाको चाप",
@@ -1238,11 +1238,11 @@ export const questions = [
       "डेटा लिङ्क तह र Network Interface Card (NIC) को भौतिक ठेगाना"
     ],
     "answerIndex": 3,
-    "explanation: "MAC (Media Access Control) address स्थानीय सञ्जाल फ्रेम डेलिभरीका लागि NIC सँग जोडिएको पहिचान हो।"
+    "explanation": "MAC (Media Access Control) address स्थानीय सञ्जाल फ्रेम डेलिभरीका लागि NIC सँग जोडिएको पहिचान हो।"
   },
   {
     "id": "st-104",
-    "question: "सफ्टवेयर प्रणालीमा 'Containerization' (जस्तै Docker) ले के सहज बनाउँछ?",
+    "question": "सफ्टवेयर प्रणालीमा 'Containerization' (जस्तै Docker) ले के सहज बनाउँछ?",
     "options": [
       "एप्लिकेसन र त्यसका निर्भरतालाई फरक वातावरणमा एकरूप रूपमा चलाउन",
       "हार्डडिस्क मेटाउन",
@@ -1250,11 +1250,11 @@ export const questions = [
       "किबोर्ड बदल्न"
     ],
     "answerIndex": 0,
-    "explanation: "Containers ले OS kernel साझा गर्दै एप्लिकेसन र आवश्यक पुस्तकालय प्याकेज गरी portability बढाउँछन्।"
+    "explanation": "Containers ले OS kernel साझा गर्दै एप्लिकेसन र आवश्यक पुस्तकालय प्याकेज गरी portability बढाउँछन्।"
   },
   {
     "id": "st-105",
-    "question: "डेटा विश्लेषणमा 'Big Data' का सामान्य 'V' विशेषतामध्ये कुन पर्छ?",
+    "question": "डेटा विश्लेषणमा 'Big Data' का सामान्य 'V' विशेषतामध्ये कुन पर्छ?",
     "options": [
       "Voltage, Vacuum र Vector",
       "Volume, Velocity र Variety",
@@ -1262,11 +1262,11 @@ export const questions = [
       "रङ, आकार र वजन"
     ],
     "answerIndex": 1,
-    "explanation: "Big data लाई प्रायः ठुलो परिमाण (Volume), तीव्र गति (Velocity) र विविध प्रकार (Variety) बाट चिनिन्छ।"
+    "explanation": "Big data लाई प्रायः ठुलो परिमाण (Volume), तीव्र गति (Velocity) र विविध प्रकार (Variety) बाट चिनिन्छ।"
   },
   {
     "id": "st-106",
-    "question: "सेमिकन्डक्टर चिप निर्माणमा 'Lithography' प्रविधि केका लागि प्रयोग गरिन्छ?",
+    "question": "सेमिकन्डक्टर चिप निर्माणमा 'Lithography' प्रविधि केका लागि प्रयोग गरिन्छ?",
     "options": [
       "सिलिकन पगाल्न मात्र",
       "तार बुन्न",
@@ -1274,11 +1274,11 @@ export const questions = [
       "ब्याट्री भर्न"
     ],
     "answerIndex": 2,
-    "explanation: "Photolithography वा EUV lithography ले प्रकाशमार्फत photoresist मा सूक्ष्म ट्रान्जिस्टर वा सर्किट ढाँचा स्थानान्तरण गर्छ।"
+    "explanation": "Photolithography वा EUV lithography ले प्रकाशमार्फत photoresist मा सूक्ष्म ट्रान्जिस्टर वा सर्किट ढाँचा स्थानान्तरण गर्छ।"
   },
   {
     "id": "st-107",
-    "question: "वायरलेस सञ्चारमा 'Bluetooth' र 'Wi-Fi' सामान्यतः कुन रेडियो फ्रिक्वेन्सी ब्यान्डमा पनि काम गर्छन्?",
+    "question": "वायरलेस सञ्चारमा 'Bluetooth' र 'Wi-Fi' सामान्यतः कुन रेडियो फ्रिक्वेन्सी ब्यान्डमा पनि काम गर्छन्?",
     "options": [
       "१ Hz मात्र",
       "समुद्री गहिराइमा मात्र",
@@ -1286,11 +1286,11 @@ export const questions = [
       "२.४ GHz (र Wi-Fi मा ५ GHz वा ६ GHz पनि)"
     ],
     "answerIndex": 3,
-    "explanation: "धेरै Bluetooth र Wi-Fi मानकहरूले unlicensed ISM ब्यान्ड (जस्तै २.४ GHz तथा आधुनिक Wi-Fi मा ५ वा ६ GHz) प्रयोग गर्छन्।"
+    "explanation": "धेरै Bluetooth र Wi-Fi मानकहरूले unlicensed ISM ब्यान्ड (जस्तै २.४ GHz तथा आधुनिक Wi-Fi मा ५ वा ६ GHz) प्रयोग गर्छन्।"
   },
   {
     "id": "st-108",
-    "question: "प्रयोगशाला परीक्षणमा 'PCR' मा तापक्रम चक्र किन गरिन्छ?",
+    "question": "प्रयोगशाला परीक्षणमा 'PCR' मा तापक्रम चक्र किन गरिन्छ?",
     "options": [
       "DNA denaturation, annealing र extension चरणहरू दोहोर्‍याउन",
       "पानी उमाल्न मात्र",
@@ -1298,11 +1298,11 @@ export const questions = [
       "रगत जमाउन"
     ],
     "answerIndex": 0,
-    "explanation: "PCR मा फरक तापक्रम चक्रले double-stranded DNA छुट्ट्याउने, primers जोड्ने र polymerase बाट नयाँ strand बनाउने काम गर्छ।"
+    "explanation": "PCR मा फरक तापक्रम चक्रले double-stranded DNA छुट्ट्याउने, primers जोड्ने र polymerase बाट नयाँ strand बनाउने काम गर्छ।"
   },
   {
     "id": "st-109",
-    "question: "चिकित्सा तथा जैविक अनुसन्धानमा 'mRNA vaccine' को कार्यप्रणालीको आधार के हो?",
+    "question": "चिकित्सा तथा जैविक अनुसन्धानमा 'mRNA vaccine' को कार्यप्रणालीको आधार के हो?",
     "options": [
       "जीवित भाइरस छोड्ने",
       "कोषलाई विशिष्ट एन्टिजेन प्रोटिन बनाउन अस्थायी mRNA निर्देशन दिने",
@@ -1310,11 +1310,11 @@ export const questions = [
       "रगत सुकाउने"
     ],
     "answerIndex": 1,
-    "explanation: "mRNA ले कोषका राइबोसोमलाई लक्षित प्रोटिन बनाउन अस्थायी सन्देश दिन्छ र त्यसपछि mRNA विघटित हुन्छ।"
+    "explanation": "mRNA ले कोषका राइबोसोमलाई लक्षित प्रोटिन बनाउन अस्थायी सन्देश दिन्छ र त्यसपछि mRNA विघटित हुन्छ।"
   },
   {
     "id": "st-110",
-    "question: "जलवायु र मौसम अनुगमनमा 'Greenhouse gases' ले वायुमण्डलमा के असर गर्छन्?",
+    "question": "जलवायु र मौसम अनुगमनमा 'Greenhouse gases' ले वायुमण्डलमा के असर गर्छन्?",
     "options": [
       "सौर्य प्रकाश पूर्ण रूपमा रोक्छन्",
       "गुरुत्वाकर्षण हटाउँछन्",
@@ -1322,7 +1322,7 @@ export const questions = [
       "अक्सिजन शून्य पार्छन्"
     ],
     "answerIndex": 2,
-    "explanation: "CO₂, CH₄, N₂O र जलवाष्प जस्ता ग्यासहरूले outgoing infrared radiation सोसी वा पुनः उत्सर्जन गरी greenhouse प्रभाव बढाउँछन्।"
+    "explanation": "CO₂, CH₄, N₂O र जलवाष्प जस्ता ग्यासहरूले outgoing infrared radiation सोसी वा पुनः उत्सर्जन गरी greenhouse प्रभाव बढाउँछन्।"
   },
 
 {
@@ -1339,7 +1339,7 @@ export const questions = [
   },
   {
     "id": "st-112",
-    "question: "पानी शुद्धीकरणमा 'Reverse Osmosis (RO)' प्रविधिमा के प्रयोग गरिन्छ?",
+    "question": "पानी शुद्धीकरणमा 'Reverse Osmosis (RO)' प्रविधिमा के प्रयोग गरिन्छ?",
     "options": [
       "उमाल्ने मात्र",
       "चुम्बक तान्ने",
@@ -1347,11 +1347,11 @@ export const questions = [
       "बालुवा छर्ने"
     ],
     "answerIndex": 2,
-    "explanation: "RO मा osmotic pressure भन्दा बढी बाह्य दाब दिएर पानीलाई membrane पार गराइन्छ र धेरै घुलेका आयन वा अशुद्धता रोकिन्छन्।"
+    "explanation": "RO मा osmotic pressure भन्दा बढी बाह्य दाब दिएर पानीलाई membrane पार गराइन्छ र धेरै घुलेका आयन वा अशुद्धता रोकिन्छन्।"
   },
   {
     "id": "st-113",
-    "question: "अन्तरिक्ष दूरबीन 'James Webb Space Telescope (JWST)' मुख्यतः कुन स्पेक्ट्रममा अवलोकन गर्न बनाइएको हो?",
+    "question": "अन्तरिक्ष दूरबीन 'James Webb Space Telescope (JWST)' मुख्यतः कुन स्पेक्ट्रममा अवलोकन गर्न बनाइएको हो?",
     "options": [
       "रेडियो मात्र",
       "गामा मात्र",
@@ -1359,11 +1359,11 @@ export const questions = [
       "इन्फ्रारेड"
     ],
     "answerIndex": 3,
-    "explanation: "JWST को ठुलो सुनौलो ऐना र उपकरणहरू infrared प्रकाश अवलोकन गर्न अनुकूलित छन्, जसले धुलो छिचोल्न र टाढाका संरचना हेर्न मद्दत गर्छ।"
+    "explanation": "JWST को ठुलो सुनौलो ऐना र उपकरणहरू infrared प्रकाश अवलोकन गर्न अनुकूलित छन्, जसले धुलो छिचोल्न र टाढाका संरचना हेर्न मद्दत गर्छ।"
   },
   {
     "id": "st-114",
-    "question: "भू-उपग्रहको 'Sun-synchronous orbit' को एक फाइदा के हो?",
+    "question": "भू-उपग्रहको 'Sun-synchronous orbit' को एक फाइदा के हो?",
     "options": [
       "सूर्यको प्रकाश कोणअनुसार लगभग उही स्थानीय सौर्य समयमा उही स्थानमाथि गुज्रिने",
       "सधैँ एकै ठाउँमा स्थिर रहने",
@@ -1371,11 +1371,11 @@ export const questions = [
       "सूर्यमा खस्ने"
     ],
     "answerIndex": 0,
-    "explanation: "Sun-synchronous orbit ले समयक्रममा छवि तुलना गर्न प्रकाशको अवस्था तुलनात्मक रूपमा एकरूप राख्न मद्दत गर्छ।"
+    "explanation": "Sun-synchronous orbit ले समयक्रममा छवि तुलना गर्न प्रकाशको अवस्था तुलनात्मक रूपमा एकरूप राख्न मद्दत गर्छ।"
   },
   {
     "id": "st-115",
-    "question: "कम्प्युटर सुरक्षामा 'Zero-day vulnerability' भन्नाले के जनाइन्छ?",
+    "question": "कम्प्युटर सुरक्षामा 'Zero-day vulnerability' भन्नाले के जनाइन्छ?",
     "options": [
       "शून्य दिनको तालिम",
       "सफ्टवेयर विक्रेता वा समुदायलाई थाहा भई प्याच आउनुअगावै पत्ता लागेको वा प्रयोग गरिएको कमजोरी",
@@ -1383,11 +1383,11 @@ export const questions = [
       "खाली फाइल"
     ],
     "answerIndex": 1,
-    "explanation: "Zero-day flaw मा सुधार वा प्याच उपलब्ध नहुँदै कमजोरीको जोखिम रहन्छ।"
+    "explanation": "Zero-day flaw मा सुधार वा प्याच उपलब्ध नहुँदै कमजोरीको जोखिम रहन्छ।"
   },
   {
     "id": "st-116",
-    "question: "एन्टिभाइरस वा सुरक्षा प्रणालीमा 'Sandbox' को प्रयोग किन गरिन्छ?",
+    "question": "एन्टिभाइरस वा सुरक्षा प्रणालीमा 'Sandbox' को प्रयोग किन गरिन्छ?",
     "options": [
       "ब्याट्री सुकाउन",
       "पर्दा चम्काउन",
@@ -1395,11 +1395,11 @@ export const questions = [
       "ध्वनि रेकर्ड गर्न"
     ],
     "answerIndex": 2,
-    "explanation: "Sandboxing ले अज्ञात कोडको व्यवहार मुख्य होस्ट प्रणालीलाई हानि नपुर्‍याई जाँच्न मद्दत गर्छ।"
+    "explanation": "Sandboxing ले अज्ञात कोडको व्यवहार मुख्य होस्ट प्रणालीलाई हानि नपुर्‍याई जाँच्न मद्दत गर्छ।"
   },
   {
     "id": "st-117",
-    "question: "डेटा विज्ञानमा 'Correlation' र 'Causation' बीचको आधारभूत भिन्नता के हो?",
+    "question": "डेटा विज्ञानमा 'Correlation' र 'Causation' बीचको आधारभूत भिन्नता के हो?",
     "options": [
       "दुवै सधैँ एउटै हुन्",
       "Causation केवल चित्र हो",
@@ -1407,11 +1407,11 @@ export const questions = [
       "Correlation ले सँगै परिवर्तन हुने सम्बन्ध देखाउँछ; Causation ले एकले अर्कोलाई निम्त्याउने प्रमाण माग्छ"
     ],
     "answerIndex": 3,
-    "explanation: "दुई चरबीच statistical correlation देखिए पनि तेस्रो कारक वा संयोगले गर्दा ती जोडिएका हुन सक्छन्।"
+    "explanation": "दुई चरबीच statistical correlation देखिए पनि तेस्रो कारक वा संयोगले गर्दा ती जोडिएका हुन सक्छन्।"
   },
   {
     "id": "st-118",
-    "question: "आधुनिक सफ्टवेयर आर्किटेक्चरमा 'Microservices' दृष्टिकोणको एक विशेषता के हो?",
+    "question": "आधुनिक सफ्टवेयर आर्किटेक्चरमा 'Microservices' दृष्टिकोणको एक विशेषता के हो?",
     "options": [
       "ठुलो एप्लिकेसनलाई स्वतन्त्र रूपमा विकास, परीक्षण र स्केल गर्न सकिने साना सेवामा बाँड्ने",
       "सबै कोड एउटै फाइलमा राख्ने",
@@ -1419,11 +1419,11 @@ export const questions = [
       "इन्टरनेट नचलाउने"
     ],
     "answerIndex": 0,
-    "explanation: "Microservices ले प्रत्येक सेवाको छुट्टै तैनाथी, प्रविधि छनोट र दोष पृथकीकरण सहज बनाउन सक्छ।"
+    "explanation": "Microservices ले प्रत्येक सेवाको छुट्टै तैनाथी, प्रविधि छनोट र दोष पृथकीकरण सहज बनाउन सक्छ।"
   },
   {
     "id": "st-119",
-    "question: "भौगोलिक सूचना प्रणालीमा 'Raster' र 'Vector' डेटाको मुख्य भिन्नता के हो?",
+    "question": "भौगोलिक सूचना प्रणालीमा 'Raster' र 'Vector' डेटाको मुख्य भिन्नता के हो?",
     "options": [
       "दुवै एउटै हुन्",
       "Raster पिक्सेल वा ग्रिडमा आधारित हुन्छ; Vector बिन्दु, रेखा र बहुभुजमा आधारित हुन्छ",
@@ -1431,11 +1431,11 @@ export const questions = [
       "Vector केवल तापक्रम हो"
     ],
     "answerIndex": 1,
-    "explanation: "Raster डेटा (जस्तै स्याटेलाइट छवि, DEM) ग्रिड सेलमा हुन्छ भने vector डेटा ज्यामितीय आकृति र एट्रिब्युटमा आधारित हुन्छ।"
+    "explanation": "Raster डेटा (जस्तै स्याटेलाइट छवि, DEM) ग्रिड सेलमा हुन्छ भने vector डेटा ज्यामितीय आकृति र एट्रिब्युटमा आधारित हुन्छ।"
   },
   {
     "id": "st-120",
-    "question: "प्रविधि र विज्ञानको जिम्मेवार प्रयोगमा 'Ethics and Governance' किन आवश्यक मानिन्छ?",
+    "question": "प्रविधि र विज्ञानको जिम्मेवार प्रयोगमा 'Ethics and Governance' किन आवश्यक मानिन्छ?",
     "options": [
       "नवप्रवर्तन रोक्न मात्र",
       "खर्च बढाउन मात्र",
@@ -1443,11 +1443,11 @@ export const questions = [
       "डेटा मेटाउन मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "प्रविधिले समाज, गोपनीयता र वातावरणमा पार्ने प्रभावको मूल्याङ्कन र उत्तरदायित्व सुनिश्चित गर्न सुशासन आवश्यक हुन्छ।"
+    "explanation": "प्रविधिले समाज, गोपनीयता र वातावरणमा पार्ने प्रभावको मूल्याङ्कन र उत्तरदायित्व सुनिश्चित गर्न सुशासन आवश्यक हुन्छ।"
   },
   {
     "id": "st-121",
-    "question: "डेटाबेसमा प्राथमिक कुञ्जीको मुख्य विशेषता के हो?",
+    "question": "डेटाबेसमा प्राथमिक कुञ्जीको मुख्य विशेषता के हो?",
     "options": [
       "तस्बिर मात्र राख्ने",
       "पासवर्ड लुकाउने",
@@ -1455,11 +1455,11 @@ export const questions = [
       "प्रत्येक रेकर्डलाई विशिष्ट रूपमा चिनाउने (unique र non-null)"
     ],
     "answerIndex": 3,
-    "explanation: "Primary key ले तालिकाको प्रत्येक row लाई अद्वितीय रूपमा पहिचान गर्न मद्दत गर्छ र सामान्यतः NULL हुँदैन।"
+    "explanation": "Primary key ले तालिकाको प्रत्येक row लाई अद्वितीय रूपमा पहिचान गर्न मद्दत गर्छ र सामान्यतः NULL हुँदैन।"
   },
   {
     "id": "st-122",
-    "question: "वेब एप्लिकेसनमा 'REST API' मा सामान्यतः कुन HTTP विधिले स्रोत सिर्जना गर्छ?",
+    "question": "वेब एप्लिकेसनमा 'REST API' मा सामान्यतः कुन HTTP विधिले स्रोत सिर्जना गर्छ?",
     "options": [
       "POST",
       "DELETE",
@@ -1467,11 +1467,11 @@ export const questions = [
       "OPTIONS"
     ],
     "answerIndex": 0,
-    "explanation: "RESTful APIs मा GET ले डेटा पढ्छ, POST ले नयाँ स्रोत बनाउँछ, PUT वा PATCH ले अद्यावधिक गर्छ र DELETE ले हटाउँछ।"
+    "explanation": "RESTful APIs मा GET ले डेटा पढ्छ, POST ले नयाँ स्रोत बनाउँछ, PUT वा PATCH ले अद्यावधिक गर्छ र DELETE ले हटाउँछ।"
   },
   {
     "id": "st-123",
-    "question: "सफ्टवेयर विकासमा 'CI/CD' को मुख्य फाइदा के हो?",
+    "question": "सफ्टवेयर विकासमा 'CI/CD' को मुख्य फाइदा के हो?",
     "options": [
       "इन्टरनेट बन्द गर्ने",
       "कोड परिवर्तन स्वचालित परीक्षण र छिटो वा भरपर्दो तैनाथी",
@@ -1479,11 +1479,11 @@ export const questions = [
       "डेटाबेस मेटाउने"
     ],
     "answerIndex": 1,
-    "explanation: "CI/CD pipeline ले कोड एकीकृत गर्दा र तैनाथ गर्दा स्वचालित परीक्षणमार्फत त्रुटि छिटो पत्ता लगाउन र रिलिज गति बढाउन सघाउँछ।"
+    "explanation": "CI/CD pipeline ले कोड एकीकृत गर्दा र तैनाथ गर्दा स्वचालित परीक्षणमार्फत त्रुटि छिटो पत्ता लगाउन र रिलिज गति बढाउन सघाउँछ।"
   },
   {
     "id": "st-124",
-    "question: "डेटा संरचनामा 'FIFO' सिद्धान्तमा कुन संरचना काम गर्छ?",
+    "question": "डेटा संरचनामा 'FIFO' सिद्धान्तमा कुन संरचना काम गर्छ?",
     "options": [
       "Stack",
       "Binary tree",
@@ -1491,11 +1491,11 @@ export const questions = [
       "Graph"
     ],
     "answerIndex": 2,
-    "explanation: "Queue मा पहिले प्रवेश गरेको तत्व पहिले बाहिर निस्कन्छ (FIFO), जबकि stack मा LIFO हुन्छ।"
+    "explanation": "Queue मा पहिले प्रवेश गरेको तत्व पहिले बाहिर निस्कन्छ (FIFO), जबकि stack मा LIFO हुन्छ।"
   },
   {
     "id": "st-125",
-    "question: "खोज एल्गोरिदममा 'Binary Search' प्रयोग गर्न डेटा कस्तो अवस्थामा हुनुपर्छ?",
+    "question": "खोज एल्गोरिदममा 'Binary Search' प्रयोग गर्न डेटा कस्तो अवस्थामा हुनुपर्छ?",
     "options": [
       "अनियमित अव्यवस्थित",
       "रिक्त मात्र",
@@ -1503,11 +1503,11 @@ export const questions = [
       "क्रमबद्ध अवस्थामा"
     ],
     "answerIndex": 3,
-    "explanation: "Binary search ले sorted सूचीलाई हरेक चरणमा आधामा विभाजन गरी O(log n) समयमा तत्व खोज्न सक्छ।"
+    "explanation": "Binary search ले sorted सूचीलाई हरेक चरणमा आधामा विभाजन गरी O(log n) समयमा तत्व खोज्न सक्छ।"
   },
   {
     "id": "st-126",
-    "question: "क्रिप्टोग्राफीमा 'Hashing' (जस्तै SHA-२५६) को एक चिनिने गुण के हो?",
+    "question": "क्रिप्टोग्राफीमा 'Hashing' (जस्तै SHA-२५६) को एक चिनिने गुण के हो?",
     "options": [
       "निश्चित आकारको डाइजेस्ट दिने र सजिलै उल्ट्याउन नसकिने",
       "मूल डेटा सधैँ फिर्ता दिने",
@@ -1515,11 +1515,11 @@ export const questions = [
       "रङ बदल्ने"
     ],
     "answerIndex": 0,
-    "explanation: "Cryptographic hash functions ले जुनसुकै आकारको इनपुटबाट fixed-length आउटपुट दिन्छन् र pre-image उल्ट्याउन कठिन हुन्छ।"
+    "explanation": "Cryptographic hash functions ले जुनसुकै आकारको इनपुटबाट fixed-length आउटपुट दिन्छन् र pre-image उल्ट्याउन कठिन हुन्छ।"
   },
   {
     "id": "st-127",
-    "question: "वेब सुरक्षामा 'SQL Injection' केबाट बच्न रोक्नुपर्छ?",
+    "question": "वेब सुरक्षामा 'SQL Injection' केबाट बच्न रोक्नुपर्छ?",
     "options": [
       "ब्राउजर बन्द गरेर",
       "प्रयोगकर्ता इनपुटलाई सिधै क्वेरी स्ट्रिङमा जोड्ने (Parameterized queries वा prepared statements प्रयोग गरेर)",
@@ -1527,11 +1527,11 @@ export const questions = [
       "इन्टरनेट काटेर"
     ],
     "answerIndex": 1,
-    "explanation: "Parameterized queries ले इनपुटलाई SQL कमाण्डका रूपमा होइन डेटाका रूपमा मात्र प्रशोधन गर्न मद्दत गर्छन्।"
+    "explanation": "Parameterized queries ले इनपुटलाई SQL कमाण्डका रूपमा होइन डेटाका रूपमा मात्र प्रशोधन गर्न मद्दत गर्छन्।"
   },
   {
     "id": "st-128",
-    "question: "आधुनिक सफ्टवेयर सञ्जालमा 'Load Balancer' को मुख्य काम के हो?",
+    "question": "आधुनिक सफ्टवेयर सञ्जालमा 'Load Balancer' को मुख्य काम के हो?",
     "options": [
       "भाइरस लेख्ने",
       "ब्याट्री चार्ज गर्ने",
@@ -1539,11 +1539,11 @@ export const questions = [
       "किबोर्ड टाइप गर्ने"
     ],
     "answerIndex": 2,
-    "explanation: "Load balancer ले कुनै एक सर्भरमा अत्यधिक भार पर्न नदिई उपलब्ध सर्भरहरूमा अनुरोध वितरण गरी availability बढाउँछ।"
+    "explanation": "Load balancer ले कुनै एक सर्भरमा अत्यधिक भार पर्न नदिई उपलब्ध सर्भरहरूमा अनुरोध वितरण गरी availability बढाउँछ।"
   },
   {
     "id": "st-129",
-    "question: "सञ्जालमा 'Latency' र 'Bandwidth' बीचको भिन्नता के हो?",
+    "question": "सञ्जालमा 'Latency' र 'Bandwidth' बीचको भिन्नता के हो?",
     "options": [
       "दुवै एउटै हुन्",
       "Bandwidth केवल तारको लम्बाइ हो",
@@ -1551,11 +1551,11 @@ export const questions = [
       "Latency सङ्केत पुग्न लाग्ने समय हो; Bandwidth प्रति समय डेटा क्षमता हो"
     ],
     "answerIndex": 3,
-    "explanation: "Bandwidth ले channel को अधिकतम डेटा दर (जस्तै Mbps वा Gbps) जनाउँछ भने latency ले राउन्ड-ट्रिप वा प्रसारण ढिलाइ जनाउँछ।"
+    "explanation": "Bandwidth ले channel को अधिकतम डेटा दर (जस्तै Mbps वा Gbps) जनाउँछ भने latency ले राउन्ड-ट्रिप वा प्रसारण ढिलाइ जनाउँछ।"
   },
   {
     "id": "st-130",
-    "question: "अपरेटिङ सिस्टममा 'Virtual Memory' ले के सुविधा दिन्छ?",
+    "question": "अपरेटिङ सिस्टममा 'Virtual Memory' ले के सुविधा दिन्छ?",
     "options": [
       "भौतिक RAM सीमित भए पनि डिस्क वा स्व्याप सहायताले ठेगाना स्थान विस्तार र पृथकीकरण",
       "सौर्य ऊर्जा उत्पादन",
@@ -1563,11 +1563,11 @@ export const questions = [
       "आवाज बढाउने"
     ],
     "answerIndex": 0,
-    "explanation: "Virtual memory ले प्रत्येक प्रक्रियालाई छुट्टै logical address space दिन्छ र कम प्रयोग हुने पेजहरू secondary storage मा राख्न सक्छ।"
+    "explanation": "Virtual memory ले प्रत्येक प्रक्रियालाई छुट्टै logical address space दिन्छ र कम प्रयोग हुने पेजहरू secondary storage मा राख्न सक्छ।"
   },
   {
     "id": "st-131",
-    "question: "कम्प्युटर ग्राफिक्स र गेम वा सिमुलेसनमा 'GPU' किन प्रभावकारी मानिन्छ?",
+    "question": "कम्प्युटर ग्राफिक्स र गेम वा सिमुलेसनमा 'GPU' किन प्रभावकारी मानिन्छ?",
     "options": [
       "कागज प्रिन्ट गर्ने भएकाले",
       "हजारौँ समानान्तर गणना छिटो गर्न सक्ने भएकाले",
@@ -1575,11 +1575,11 @@ export const questions = [
       "तातो पानी तताउने भएकाले"
     ],
     "answerIndex": 1,
-    "explanation: "GPU मा धेरै समानान्तर arithmetic units हुने भएकाले matrix वा vector गणना, rendering र neural network तालिममा छिटो हुन्छ।"
+    "explanation": "GPU मा धेरै समानान्तर arithmetic units हुने भएकाले matrix वा vector गणना, rendering र neural network तालिममा छिटो हुन्छ।"
   },
   {
     "id": "st-132",
-    "question: "अन्तरिक्ष विज्ञानमा 'Geostationary orbit' को उचाइ भूमध्यरेखामाथि लगभग कति हुन्छ?",
+    "question": "अन्तरिक्ष विज्ञानमा 'Geostationary orbit' को उचाइ भूमध्यरेखामाथि लगभग कति हुन्छ?",
     "options": [
       "लगभग १०० मिटर",
       "१,०००,००० किमी",
@@ -1587,11 +1587,11 @@ export const questions = [
       "१ किमी"
     ],
     "answerIndex": 2,
-    "explanation: "पृथ्वीको २४-घण्टे घूर्णन अवधि बराबर कक्षीय अवधि पाउन geostationary कक्ष भूमध्यरेखामाथि करिब ३५,७८६ किमी उचाइमा पर्छ।"
+    "explanation": "पृथ्वीको २४-घण्टे घूर्णन अवधि बराबर कक्षीय अवधि पाउन geostationary कक्ष भूमध्यरेखामाथि करिब ३५,७८६ किमी उचाइमा पर्छ।"
   },
   {
     "id": "st-133",
-    "question: "अन्तरिक्ष कक्षमा उपग्रहलाई खस्न नदिई घुमाइरहने सन्तुलन केसँग जोडिन्छ?",
+    "question": "अन्तरिक्ष कक्षमा उपग्रहलाई खस्न नदिई घुमाइरहने सन्तुलन केसँग जोडिन्छ?",
     "options": [
       "हावाको चाप",
       "चुम्बकीय डोरी",
@@ -1599,11 +1599,11 @@ export const questions = [
       "क्षैतिज कक्षीय गति र पृथ्वीको गुरुत्वाकर्षण बल"
     ],
     "answerIndex": 3,
-    "explanation: "उपग्रहले पर्याप्त tangential velocity पाउँदा खस्दै जाँदा पृथ्वीको वक्रता सँगै परिक्रमा गरिरहन्छ।"
+    "explanation": "उपग्रहले पर्याप्त tangential velocity पाउँदा खस्दै जाँदा पृथ्वीको वक्रता सँगै परिक्रमा गरिरहन्छ।"
   },
   {
     "id": "st-134",
-    "question: "राडार प्रविधिमा दूरी पत्ता लगाउन के मापन गरिन्छ?",
+    "question": "राडार प्रविधिमा दूरी पत्ता लगाउन के मापन गरिन्छ?",
     "options": [
       "विद्युतचुम्बकीय पल्स पठाई फर्केर आउन लाग्ने समय र प्रतिध्वनि",
       "ध्वनि तरङ्गको रङ",
@@ -1611,11 +1611,11 @@ export const questions = [
       "माटोको तापक्रम"
     ],
     "answerIndex": 0,
-    "explanation: "रेडियो वा माइक्रोवेभ पल्स लक्ष्यमा ठोक्किएर फर्किन लाग्ने समय (Δt) बाट दूरी d = c·Δt/२ अनुमान गरिन्छ।"
+    "explanation": "रेडियो वा माइक्रोवेभ पल्स लक्ष्यमा ठोक्किएर फर्किन लाग्ने समय (Δt) बाट दूरी d = c·Δt/२ अनुमान गरिन्छ।"
   },
   {
     "id": "st-135",
-    "question: "समुद्री गहिराइ वा पानीमुनिका वस्तु पत्ता लगाउन 'SONAR' मा कुन तरङ्ग प्रयोग गरिन्छ?",
+    "question": "समुद्री गहिराइ वा पानीमुनिका वस्तु पत्ता लगाउन 'SONAR' मा कुन तरङ्ग प्रयोग गरिन्छ?",
     "options": [
       "एक्स-रे मात्र",
       "ध्वनि तरङ्ग",
@@ -1623,11 +1623,11 @@ export const questions = [
       "लेजर ताप"
     ],
     "answerIndex": 1,
-    "explanation: "पानीमा रेडियो तरङ्ग छिटो क्षीण हुने भएकाले sonar ले acoustic वा sound pulses प्रयोग गर्छ।"
+    "explanation": "पानीमा रेडियो तरङ्ग छिटो क्षीण हुने भएकाले sonar ले acoustic वा sound pulses प्रयोग गर्छ।"
   },
   {
     "id": "st-136",
-    "question: "लेजरमा 'Stimulated emission' को अर्थ के हो?",
+    "question": "लेजरमा 'Stimulated emission' को अर्थ के हो?",
     "options": [
       "प्रकाश पूर्ण रूपमा शोषण हुनु",
       "चिसो पानी जम्नु",
@@ -1635,11 +1635,11 @@ export const questions = [
       "चुम्बक बन्नु"
     ],
     "answerIndex": 2,
-    "explanation: "Stimulated emission बाट coherent र monochromatic प्रकाश प्रवर्द्धन सम्भव हुन्छ।"
+    "explanation": "Stimulated emission बाट coherent र monochromatic प्रकाश प्रवर्द्धन सम्भव हुन्छ।"
   },
   {
     "id": "st-137",
-    "question: "परमाणु ऊर्जा उत्पादनमा 'Control rods' (जस्तै boron वा cadmium) को मुख्य भूमिका के हो?",
+    "question": "परमाणु ऊर्जा उत्पादनमा 'Control rods' (जस्तै boron वा cadmium) को मुख्य भूमिका के हो?",
     "options": [
       "पानी तान्ने",
       "बिजुली बाल्ने",
@@ -1647,11 +1647,11 @@ export const questions = [
       "अतिरिक्त न्युट्रोन सोसेर चेन प्रतिक्रियाको दर नियन्त्रण गर्ने"
     ],
     "answerIndex": 3,
-    "explanation: "Control rods भित्र वा बाहिर सार्दा fission गराउने thermal neutrons को सङ्ख्या नियन्त्रण गरी प्रतिक्रिया स्थिर राखिन्छ।"
+    "explanation": "Control rods भित्र वा बाहिर सार्दा fission गराउने thermal neutrons को सङ्ख्या नियन्त्रण गरी प्रतिक्रिया स्थिर राखिन्छ।"
   },
   {
     "id": "st-138",
-    "question: "परमाणु रिएक्टरमा 'Moderator' (जस्तै साधारण पानी, भारी पानी वा ग्राफाइट) किन प्रयोग गरिन्छ?",
+    "question": "परमाणु रिएक्टरमा 'Moderator' (जस्तै साधारण पानी, भारी पानी वा ग्राफाइट) किन प्रयोग गरिन्छ?",
     "options": [
       "तीव्र न्युट्रोनको गति घटाई विखण्डन सम्भावना बढाउन",
       "फलाम पगाल्न",
@@ -1659,11 +1659,11 @@ export const questions = [
       "हावा छाँट्न"
     ],
     "answerIndex": 0,
-    "explanation: "Moderator ले fast neutrons सँग ठोक्किएर तिनको ऊर्जा घटाउँछ, जसले U-२३५ मा fission दक्षता बढाउन सक्छ।"
+    "explanation": "Moderator ले fast neutrons सँग ठोक्किएर तिनको ऊर्जा घटाउँछ, जसले U-२३५ मा fission दक्षता बढाउन सक्छ।"
   },
   {
     "id": "st-139",
-    "question: "सौर तापीय ऊर्जामा 'Concentrator' ऐना वा लेन्सले के गर्छ?",
+    "question": "सौर तापीय ऊर्जामा 'Concentrator' ऐना वा लेन्सले के गर्छ?",
     "options": [
       "विद्युत सीधै DC बनाउँछ",
       "सौर्य किरण केन्द्रित गरी तरल वा बाष्प उच्च तापक्रममा तताउँछ",
@@ -1671,11 +1671,11 @@ export const questions = [
       "बादल हटाउँछ"
     ],
     "answerIndex": 1,
-    "explanation: "Solar thermal concentrators ले घामको ताप केन्द्रित गरी बाष्प उत्पादन वा औद्योगिक ताप प्रक्रियामा प्रयोग गर्छन्।"
+    "explanation": "Solar thermal concentrators ले घामको ताप केन्द्रित गरी बाष्प उत्पादन वा औद्योगिक ताप प्रक्रियामा प्रयोग गर्छन्।"
   },
   {
     "id": "st-140",
-    "question: "स्मार्ट ग्रिड प्रविधिको एक प्रमुख विशेषता के हो?",
+    "question": "स्मार्ट ग्रिड प्रविधिको एक प्रमुख विशेषता के हो?",
     "options": [
       "केवल एकतर्फी पुरानो तार",
       "बिजुली बन्द गर्ने मात्र",
@@ -1683,11 +1683,11 @@ export const questions = [
       "ब्याट्री नराख्ने"
     ],
     "answerIndex": 2,
-    "explanation: "Smart grids ले वास्तविक-समय डेटा, renewable ऊर्जा एकीकरण र fault detection मार्फत ग्रिड दक्षता र विश्वसनीयता बढाउँछन्।"
+    "explanation": "Smart grids ले वास्तविक-समय डेटा, renewable ऊर्जा एकीकरण र fault detection मार्फत ग्रिड दक्षता र विश्वसनीयता बढाउँछन्।"
   },
   {
     "id": "st-141",
-    "question: "विद्युतीय सवारीसाधनमा 'Lithium Iron Phosphate (LFP)' ब्याट्रीको एक सामान्य फाइदा के हो?",
+    "question": "विद्युतीय सवारीसाधनमा 'Lithium Iron Phosphate (LFP)' ब्याट्रीको एक सामान्य फाइदा के हो?",
     "options": [
       "अत्यन्त भारी मात्र",
       "पानीमा घुल्ने",
@@ -1695,11 +1695,11 @@ export const questions = [
       "राम्रो तापीय स्थिरता र लामो चक्र जीवन"
     ],
     "answerIndex": 3,
-    "explanation: "LFP cathodes सामान्यतः उच्च thermal stability, सुरक्षा र लामो चार्ज-डिस्चार्ज चक्रका लागि चिनिन्छन्।"
+    "explanation": "LFP cathodes सामान्यतः उच्च thermal stability, सुरक्षा र लामो चार्ज-डिस्चार्ज चक्रका लागि चिनिन्छन्।"
   },
   {
     "id": "st-142",
-    "question: "जैव प्रविधिमा 'Polymerase Chain Reaction (PCR)' को प्रयोग मुख्यतः केका लागि गरिन्छ?",
+    "question": "जैव प्रविधिमा 'Polymerase Chain Reaction (PCR)' को प्रयोग मुख्यतः केका लागि गरिन्छ?",
     "options": [
       "डीएनएको विशिष्ट खण्डको लाखौँ प्रतिलिपि छिटो बनाउन",
       "प्रोटिन पगाल्न",
@@ -1707,11 +1707,11 @@ export const questions = [
       "माटो जोत्न"
     ],
     "answerIndex": 0,
-    "explanation: "PCR ले थोरै मात्रामा रहेको लक्षित DNA लाई amplification मार्फत सजिलै पहिचान वा विश्लेषण गर्न मिल्ने बनाउँछ।"
+    "explanation": "PCR ले थोरै मात्रामा रहेको लक्षित DNA लाई amplification मार्फत सजिलै पहिचान वा विश्लेषण गर्न मिल्ने बनाउँछ।"
   },
   {
     "id": "st-143",
-    "question: "चिकित्सा तथा जैविक विज्ञानमा 'Monoclonal antibodies' कसरी उपयोगी हुन्छन्?",
+    "question": "चिकित्सा तथा जैविक विज्ञानमा 'Monoclonal antibodies' कसरी उपयोगी हुन्छन्?",
     "options": [
       "हड्डी काट्न",
       "विशिष्ट एन्टिजेन वा लक्षित अणुमा सटीक रूपमा बाँधिएर निदान वा उपचारमा सघाउन",
@@ -1719,11 +1719,11 @@ export const questions = [
       "ज्वरो नाप्न"
     ],
     "answerIndex": 1,
-    "explanation: "Monoclonal antibodies एकै प्रकारको B-cell क्लोनबाट बनेका एन्टिबडी हुन्, जसले लक्षित पहिचान वा थेरापीमा भूमिका खेल्छन्।"
+    "explanation": "Monoclonal antibodies एकै प्रकारको B-cell क्लोनबाट बनेका एन्टिबडी हुन्, जसले लक्षित पहिचान वा थेरापीमा भूमिका खेल्छन्।"
   },
   {
     "id": "st-144",
-    "question: "चिकित्सा निदानमा 'CT Scan' ले के प्रयोग गर्छ?",
+    "question": "चिकित्सा निदानमा 'CT Scan' ले के प्रयोग गर्छ?",
     "options": [
       "चुम्बकीय तरङ्ग मात्र",
       "ध्वनि प्रतिध्वनि मात्र",
@@ -1731,11 +1731,11 @@ export const questions = [
       "तातो पानी"
     ],
     "answerIndex": 2,
-    "explanation: "CT scan ले rotating X-ray source र detectors बाट प्राप्त डेटा tomographic reconstruction बाट आन्तरिक छवि बनाउँछ।"
+    "explanation": "CT scan ले rotating X-ray source र detectors बाट प्राप्त डेटा tomographic reconstruction बाट आन्तरिक छवि बनाउँछ।"
   },
   {
     "id": "st-145",
-    "question: "चिकित्सा इमेजिङमा 'PET Scan' मुख्यतः के अध्ययन गर्न उपयोगी हुन्छ?",
+    "question": "चिकित्सा इमेजिङमा 'PET Scan' मुख्यतः के अध्ययन गर्न उपयोगी हुन्छ?",
     "options": [
       "बाहिरी छालाको रङ",
       "दाँतको लम्बाइ",
@@ -1743,11 +1743,11 @@ export const questions = [
       "तन्तुको मेटाबोलिक वा जैविक गतिविधि (रेडियोट्रेसरमार्फत)"
     ],
     "answerIndex": 3,
-    "explanation: "PET scan ले पोजिट्रोन उत्सर्जक ट्रेसर प्रयोग गरी कोष वा तन्तुको metabolic activity (जस्तै ग्लुकोज उपभोग) देखाउँछ।"
+    "explanation": "PET scan ले पोजिट्रोन उत्सर्जक ट्रेसर प्रयोग गरी कोष वा तन्तुको metabolic activity (जस्तै ग्लुकोज उपभोग) देखाउँछ।"
   },
   {
     "id": "st-146",
-    "question: "नेनोप्रविधिमा 'Quantum dot' को एक विशिष्ट गुण के हो?",
+    "question": "नेनोप्रविधिमा 'Quantum dot' को एक विशिष्ट गुण के हो?",
     "options": [
       "आकारअनुसार प्रकाश उत्सर्जन वा अवशोषण तरङ्गदैर्ध्य बदलिने",
       "फलामभन्दा भारी हुने",
@@ -1755,11 +1755,11 @@ export const questions = [
       "तरल नहुने"
     ],
     "answerIndex": 0,
-    "explanation: "Quantum dots न्यानो-अर्धचालक क्रिस्टल हुन् जसको optical गुण तिनीहरूको आकारमा निर्भर गर्छ।"
+    "explanation": "Quantum dots न्यानो-अर्धचालक क्रिस्टल हुन् जसको optical गुण तिनीहरूको आकारमा निर्भर गर्छ।"
   },
   {
     "id": "st-147",
-    "question: "सामग्री विज्ञानमा 'Composite material' भन्नाले के बुझिन्छ?",
+    "question": "सामग्री विज्ञानमा 'Composite material' भन्नाले के बुझिन्छ?",
     "options": [
       "शुद्ध तामा मात्र",
       "फरक भौतिक वा रासायनिक गुण भएका दुई वा बढी सामग्री मिलाई बनेको नयाँ संरचना",
@@ -1767,11 +1767,11 @@ export const questions = [
       "प्लास्टिक मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Composite सामग्री (जस्तै fiberglass वा carbon-fiber reinforced polymer) ले matrix र reinforcement को गुण जोडेर उच्च शक्ति वा हल्कापन दिन्छ।"
+    "explanation": "Composite सामग्री (जस्तै fiberglass वा carbon-fiber reinforced polymer) ले matrix र reinforcement को गुण जोडेर उच्च शक्ति वा हल्कापन दिन्छ।"
   },
   {
     "id": "st-148",
-    "question: "सेन्सर प्रविधिमा 'Piezoelectric sensor' कुन सिद्धान्तमा काम गर्छ?",
+    "question": "सेन्सर प्रविधिमा 'Piezoelectric sensor' कुन सिद्धान्तमा काम गर्छ?",
     "options": [
       "सौर्य तापबाट",
       "रेडियो तरङ्गबाट",
@@ -1779,11 +1779,11 @@ export const questions = [
       "चुम्बकीय घर्षणबाट"
     ],
     "answerIndex": 2,
-    "explanation: "Piezoelectric effect ले force, pressure वा vibration लाई विद्युतीय सङ्केतमा बदल्न सेन्सर र एक्चुएटरमा काम गर्छ।"
+    "explanation": "Piezoelectric effect ले force, pressure वा vibration लाई विद्युतीय सङ्केतमा बदल्न सेन्सर र एक्चुएटरमा काम गर्छ।"
   },
   {
     "id": "st-149",
-    "question: "नियन्त्रण प्रणालीमा 'Feedback loop' को मुख्य उद्देश्य के हो?",
+    "question": "नियन्त्रण प्रणालीमा 'Feedback loop' को मुख्य उद्देश्य के हो?",
     "options": [
       "प्रणाली बन्द गर्ने",
       "डेटा हराउने",
@@ -1791,11 +1791,11 @@ export const questions = [
       "आउटपुट मापन गरी लक्ष्यसँग तुलना गर्दै त्रुटि घटाउने"
     ],
     "answerIndex": 3,
-    "explanation: "Closed-loop feedback ले वास्तविक अवस्थाअनुसार नियन्त्रण सङ्केत समायोजन गरी स्थिरता र शुद्धता बढाउँछ।"
+    "explanation": "Closed-loop feedback ले वास्तविक अवस्थाअनुसार नियन्त्रण सङ्केत समायोजन गरी स्थिरता र शुद्धता बढाउँछ।"
   },
   {
     "id": "st-150",
-    "question: "कृत्रिम बुद्धिमत्तामा 'Reinforcement Learning' कसरी सिक्ने विधि हो?",
+    "question": "कृत्रिम बुद्धिमत्तामा 'Reinforcement Learning' कसरी सिक्ने विधि हो?",
     "options": [
       "वातावरणसँग अन्तरक्रिया गर्दै पुरस्कार र दण्ड वा सङ्केतबाट नीति सुधार्ने",
       "कण्ठ पारेर मात्र",
@@ -1803,11 +1803,11 @@ export const questions = [
       "कम्प्युटर निभाएर"
     ],
     "answerIndex": 0,
-    "explanation: "Reinforcement learning मा agent ले कार्य लिन्छ, अवस्था र reward पाउँछ र दीर्घकालीन प्रतिफल बढाउने रणनीति सिक्छ।"
+    "explanation": "Reinforcement learning मा agent ले कार्य लिन्छ, अवस्था र reward पाउँछ र दीर्घकालीन प्रतिफल बढाउने रणनीति सिक्छ।"
   },
   {
     "id": "st-151",
-    "question: "न्युरल नेटवर्कमा 'Activation function' (जस्तै ReLU वा Sigmoid) को भूमिका के हो?",
+    "question": "न्युरल नेटवर्कमा 'Activation function' (जस्तै ReLU वा Sigmoid) को भूमिका के हो?",
     "options": [
       "डेटा मेटाउने",
       "अ-रैखिकता ल्याई जटिल ढाँचा सिक्न सक्षम बनाउने",
@@ -1815,11 +1815,11 @@ export const questions = [
       "इन्टरनेट जोड्ने"
     ],
     "answerIndex": 1,
-    "explanation: "Activation functions बिना धेरै तहका linear रूपान्तरण पनि एकल linear रूपान्तरणसरह हुने भएकाले non-linearity अत्यावश्यक हुन्छ।"
+    "explanation": "Activation functions बिना धेरै तहका linear रूपान्तरण पनि एकल linear रूपान्तरणसरह हुने भएकाले non-linearity अत्यावश्यक हुन्छ।"
   },
   {
     "id": "st-152",
-    "question: "मेसिन लर्निङमा 'Gradient Descent' केका लागि प्रयोग गरिन्छ?",
+    "question": "मेसिन लर्निङमा 'Gradient Descent' केका लागि प्रयोग गरिन्छ?",
     "options": [
       "डेटाबेस सफा गर्न",
       "मोनिटर चम्काउन",
@@ -1827,11 +1827,11 @@ export const questions = [
       "ब्याट्री भर्न"
     ],
     "answerIndex": 2,
-    "explanation: "Gradient descent ले उद्देश्य फलनको gradient को विपरीत दिशामा कदम चाल्दै न्यूनतम मानतर्फ पुग्न मद्दत गर्छ।"
+    "explanation": "Gradient descent ले उद्देश्य फलनको gradient को विपरीत दिशामा कदम चाल्दै न्यूनतम मानतर्फ पुग्न मद्दत गर्छ।"
   },
   {
     "id": "st-153",
-    "question: "डेटा व्यवस्थापनमा 'Data normalization' वा 'scaling' किन गरिन्छ?",
+    "question": "डेटा व्यवस्थापनमा 'Data normalization' वा 'scaling' किन गरिन्छ?",
     "options": [
       "डेटा घटाउन मात्र",
       "फाइल नाम फेर्न",
@@ -1839,11 +1839,11 @@ export const questions = [
       "फरक स्केलका फिचरलाई तुलनायोग्य दायरामा ल्याई मोडेल तालिम स्थिर वा छिटो बनाउन"
     ],
     "answerIndex": 3,
-    "explanation: "Feature scaling ले ठुलो सङ्ख्यात्मक दायरा भएका फिचरको असन्तुलित प्रभाव कम गरी gradient-based तालिमलाई सहज बनाउँछ।"
+    "explanation": "Feature scaling ले ठुलो सङ्ख्यात्मक दायरा भएका फिचरको असन्तुलित प्रभाव कम गरी gradient-based तालिमलाई सहज बनाउँछ।"
   },
   {
     "id": "st-154",
-    "question: "डेटा विज्ञानमा 'Precision' र 'Recall' बीचको सन्तुलन कुन सन्दर्भमा महत्वपूर्ण हुन्छ?",
+    "question": "डेटा विज्ञानमा 'Precision' र 'Recall' बीचको सन्तुलन कुन सन्दर्भमा महत्वपूर्ण हुन्छ?",
     "options": [
       "वर्गीकरणमा false positives र false negatives को लागत मूल्याङ्कन गर्दा",
       "कम्प्युटर किन्दा",
@@ -1851,11 +1851,11 @@ export const questions = [
       "प्रिन्टर चलाउँदा"
     ],
     "answerIndex": 0,
-    "explanation: "Precision ले सकारात्मक भविष्यवाणी कति सही छ भन्ने देखाउँछ भने recall ले वास्तविक सकारात्मकमध्ये कति समातिए भन्ने देखाउँछ।"
+    "explanation": "Precision ले सकारात्मक भविष्यवाणी कति सही छ भन्ने देखाउँछ भने recall ले वास्तविक सकारात्मकमध्ये कति समातिए भन्ने देखाउँछ।"
   },
   {
     "id": "st-155",
-    "question: "सफ्टवेयर गुणस्तर आश्वासनमा 'Unit testing' भन्नाले के बुझिन्छ?",
+    "question": "सफ्टवेयर गुणस्तर आश्वासनमा 'Unit testing' भन्नाले के बुझिन्छ?",
     "options": [
       "प्रयोगकर्ता सर्वेक्षण गर्नु",
       "कोडको सानो एकाइ (जस्तै function वा module) छुट्टै रूपमा अपेक्षाअनुसार काम गरे वा नगरेको जाँच्नु",
@@ -1863,11 +1863,11 @@ export const questions = [
       "बिल बनाउनु"
     ],
     "answerIndex": 1,
-    "explanation: "Unit tests ले साना कोड एकाइहरूमा बग छिटो पत्ता लगाउन र refactoring गर्दा regression रोक्न सघाउँछन्।"
+    "explanation": "Unit tests ले साना कोड एकाइहरूमा बग छिटो पत्ता लगाउन र refactoring गर्दा regression रोक्न सघाउँछन्।"
   },
   {
     "id": "st-156",
-    "question: "नेटवर्क प्रोटोकलमा 'TCP' र 'UDP' बीचको एक प्रमुख भिन्नता के हो?",
+    "question": "नेटवर्क प्रोटोकलमा 'TCP' र 'UDP' बीचको एक प्रमुख भिन्नता के हो?",
     "options": [
       "दुवै एउटै हुन्",
       "UDP केवल तारमा चल्छ",
@@ -1875,11 +1875,11 @@ export const questions = [
       "TCP केवल आवाज हो"
     ],
     "answerIndex": 2,
-    "explanation: "TCP ले reliable ordered delivery सुनिश्चित गर्छ भने UDP ले वास्तविक-समय स्ट्रिमिङ वा गेमिङजस्ता कम ढिलाइ चाहिने काममा प्रयोग हुन्छ।"
+    "explanation": "TCP ले reliable ordered delivery सुनिश्चित गर्छ भने UDP ले वास्तविक-समय स्ट्रिमिङ वा गेमिङजस्ता कम ढिलाइ चाहिने काममा प्रयोग हुन्छ।"
   },
   {
     "id": "st-157",
-    "question: "सञ्जालमा 'Subnetting' को एक व्यावहारिक फाइदा के हो?",
+    "question": "सञ्जालमा 'Subnetting' को एक व्यावहारिक फाइदा के हो?",
     "options": [
       "केबल छोट्याउने",
       "स्क्रिन ठुलो बनाउने",
@@ -1887,11 +1887,11 @@ export const questions = [
       "ठुलो सञ्जाललाई साना तार्किक खण्डमा बाँडी व्यवस्थापन, सुरक्षा र ब्रोडकास्ट नियन्त्रण सुधार"
     ],
     "answerIndex": 3,
-    "explanation: "Subnetting ले IP ठेगाना व्यवस्थित गर्छ, broadcast domain सीमित गर्छ र सञ्जाल सुरक्षा वा दक्षता बढाउँछ।"
+    "explanation": "Subnetting ले IP ठेगाना व्यवस्थित गर्छ, broadcast domain सीमित गर्छ र सञ्जाल सुरक्षा वा दक्षता बढाउँछ।"
   },
   {
     "id": "st-158",
-    "question: "इन्टरनेटमा 'CDN' (Content Delivery Network) ले प्रयोगकर्ताको अनुभव कसरी सुधार्छ?",
+    "question": "इन्टरनेटमा 'CDN' (Content Delivery Network) ले प्रयोगकर्ताको अनुभव कसरी सुधार्छ?",
     "options": [
       "प्रयोगकर्ताको नजिकैका edge सर्भरबाट सामग्री डेलिभर गरी ढिलाइ र मूल सर्भरको भार घटाउँछ",
       "पासवर्ड मेटाउँछ",
@@ -1899,11 +1899,11 @@ export const questions = [
       "भाइरस फैलाउँछ"
     ],
     "answerIndex": 0,
-    "explanation: "CDN ले static वा media सामग्री भौगोलिक रूपमा नजिकका सर्भरमा cache गरेर छिटो लोड हुन मद्दत गर्छ।"
+    "explanation": "CDN ले static वा media सामग्री भौगोलिक रूपमा नजिकका सर्भरमा cache गरेर छिटो लोड हुन मद्दत गर्छ।"
   },
   {
     "id": "st-159",
-    "question: "क्रिप्टोग्राफीमा 'Asymmetric (Public-Key) cryptography' मा के प्रयोग गरिन्छ?",
+    "question": "क्रिप्टोग्राफीमा 'Asymmetric (Public-Key) cryptography' मा के प्रयोग गरिन्छ?",
     "options": [
       "एउटै पासवर्ड मात्र",
       "जोडा कुञ्जी — सार्वजनिक कुञ्जी (public key) र निजी कुञ्जी (private key)",
@@ -1911,11 +1911,11 @@ export const questions = [
       "रङ कोडिङ"
     ],
     "answerIndex": 1,
-    "explanation: "Public key ले इन्क्रिप्ट वा signature प्रमाणित गर्न सकिन्छ भने private key गोप्य राखी decryption वा signing मा प्रयोग हुन्छ।"
+    "explanation": "Public key ले इन्क्रिप्ट वा signature प्रमाणित गर्न सकिन्छ भने private key गोप्य राखी decryption वा signing मा प्रयोग हुन्छ।"
   },
   {
     "id": "st-160",
-    "question: "प्रणाली सुरक्षामा 'Principle of Least Privilege' ले के निर्देश गर्छ?",
+    "question": "प्रणाली सुरक्षामा 'Principle of Least Privilege' ले के निर्देश गर्छ?",
     "options": [
       "सबैलाई सधैँ admin दिने",
       "सबै फाइल खुला राख्ने",
@@ -1923,7 +1923,7 @@ export const questions = [
       "फायरवाल हटाउने"
     ],
     "answerIndex": 2,
-    "explanation: "Least privilege ले खाता वा सेवा सम्झौता भए पनि सम्भावित क्षतिको दायरा सीमित राख्न मद्दत गर्छ।"
+    "explanation": "Least privilege ले खाता वा सेवा सम्झौता भए पनि सम्भावित क्षतिको दायरा सीमित राख्न मद्दत गर्छ।"
   },
  {
     "id": "st-161",
@@ -1935,11 +1935,11 @@ export const questions = [
       "माटो जाँच्ने"
     ],
     "answerIndex": 1,
-    "explanation: "UEFI वा BIOS ले firmware तहमा हार्डवेयर initialisation र bootloader वा OS सुरु गर्ने प्रक्रिया व्यवस्थापन गर्छ।"
+    "explanation": "UEFI वा BIOS ले firmware तहमा हार्डवेयर initialisation र bootloader वा OS सुरु गर्ने प्रक्रिया व्यवस्थापन गर्छ।"
   },
   {
     "id": "st-162",
-    "question: "अपरेटिङ सिस्टममा 'Thread' र 'Process' बीचको एक सामान्य भिन्नता के हो?",
+    "question": "अपरेटिङ सिस्टममा 'Thread' र 'Process' बीचको एक सामान्य भिन्नता के हो?",
     "options": [
       "दुवै सधैँ एउटै हुन्",
       "Thread हार्डवेयर मात्र हो",
@@ -1947,11 +1947,11 @@ export const questions = [
       "Process केवल फाइल हो"
     ],
     "answerIndex": 2,
-    "explanation: "Threads ले एउटै process को address space साझा गर्दा context switching र साझा डेटामा सहकार्य छिटो हुन सक्छ।"
+    "explanation": "Threads ले एउटै process को address space साझा गर्दा context switching र साझा डेटामा सहकार्य छिटो हुन सक्छ।"
   },
   {
     "id": "st-163",
-    "question: "डेटाबेसमा 'Index' बनाउँदा सामान्यतः के फाइदा हुन्छ?",
+    "question": "डेटाबेसमा 'Index' बनाउँदा सामान्यतः के फाइदा हुन्छ?",
     "options": [
       "डेटा स्वतः हराउँछ",
       "सर्भर बन्द हुन्छ",
@@ -1959,11 +1959,11 @@ export const questions = [
       "क्वेरी वा खोजको गति तीव्र हुन्छ (तर लेखन वा अद्यावधिकमा केही अतिरिक्त लागत पर्न सक्छ)"
     ],
     "answerIndex": 3,
-    "explanation: "Index (जस्तै B-tree) ले पूर्ण तालिका स्क्यान नगरी छिटो रेकर्ड खोज्न सघाउँछ तर insert वा update मा index अद्यावधिक गर्नुपर्छ।"
+    "explanation": "Index (जस्तै B-tree) ले पूर्ण तालिका स्क्यान नगरी छिटो रेकर्ड खोज्न सघाउँछ तर insert वा update मा index अद्यावधिक गर्नुपर्छ।"
   },
   {
     "id": "st-164",
-    "question: "डेटाबेसमा 'ACID' गुणमध्ये 'Atomicity' ले के जनाउँछ?",
+    "question": "डेटाबेसमा 'ACID' गुणमध्ये 'Atomicity' ले के जनाउँछ?",
     "options": [
       "लेनदेनका सबै चरण पूर्ण रूपमा सफल हुने वा कुनै पनि लागू नहुने ('all or nothing')",
       "डेटा सधैँ हरियो हुने",
@@ -1971,11 +1971,11 @@ export const questions = [
       "फाइल संकुचित हुने"
     ],
     "answerIndex": 0,
-    "explanation: "Atomicity ले आंशिक रूपमा अद्यावधिक भएको असंगत अवस्था रहन नदिई transaction अखण्डता जोगाउँछ।"
+    "explanation": "Atomicity ले आंशिक रूपमा अद्यावधिक भएको असंगत अवस्था रहन नदिई transaction अखण्डता जोगाउँछ।"
   },
   {
     "id": "st-165",
-    "question: "सफ्टवेयर विकासमा 'Agile' विधिले केलाई प्राथमिकता दिन्छ?",
+    "question": "सफ्टवेयर विकासमा 'Agile' विधिले केलाई प्राथमिकता दिन्छ?",
     "options": [
       "एकैपटक अन्त्यमा मात्र परीक्षण",
       "पुनरावृत्तीय विकास, निरन्तर प्रतिक्रिया र परिवर्तनमा अनुकूलन",
@@ -1983,11 +1983,11 @@ export const questions = [
       "अवश्यकता नबुझी कोडिङ"
     ],
     "answerIndex": 1,
-    "explanation: "Agile ले साना increments मा काम डेलिभर गर्दै प्रयोगकर्ता वा सरोकारवालाको प्रतिक्रियाअनुसार छिटो सुधार गर्न जोड दिन्छ।"
+    "explanation": "Agile ले साना increments मा काम डेलिभर गर्दै प्रयोगकर्ता वा सरोकारवालाको प्रतिक्रियाअनुसार छिटो सुधार गर्न जोड दिन्छ।"
   },
   {
     "id": "st-166",
-    "question: "रिमोट सेन्सिङ र भूगोलमा 'LiDAR' प्रविधिले के प्रयोग गर्छ?",
+    "question": "रिमोट सेन्सिङ र भूगोलमा 'LiDAR' प्रविधिले के प्रयोग गर्छ?",
     "options": [
       "ध्वनि प्रतिध्वनि",
       "चुम्बकीय सुई",
@@ -1995,11 +1995,11 @@ export const questions = [
       "सौर्य ताप"
     ],
     "answerIndex": 2,
-    "explanation: "Light Detection and Ranging (LiDAR) ले लेजर समय मापनबाट terrain, वनस्पति वा शहरी संरचनाको उच्च-विस्तृत नक्सा बनाउन सघाउँछ।"
+    "explanation": "Light Detection and Ranging (LiDAR) ले लेजर समय मापनबाट terrain, वनस्पति वा शहरी संरचनाको उच्च-विस्तृत नक्सा बनाउन सघाउँछ।"
   },
   {
     "id": "st-167",
-    "question: "जलवायु र वातावरण विज्ञानमा 'Carbon sequestration' भन्नाले के बुझिन्छ?",
+    "question": "जलवायु र वातावरण विज्ञानमा 'Carbon sequestration' भन्नाले के बुझिन्छ?",
     "options": [
       "कार्बन बाल्ने",
       "हावा सुकाउने",
@@ -2007,11 +2007,11 @@ export const questions = [
       "वायुमण्डलबाट कार्बन डाइअक्साइड सोसी बोटबिरुवा, माटो, महासागर वा भण्डारणमा दीर्घकालीन राख्ने प्रक्रिया"
     ],
     "answerIndex": 3,
-    "explanation: "Natural र technological carbon sequestration ले वायुमण्डलीय CO₂ घटाउन वा स्थिर राख्न मद्दत गर्छ।"
+    "explanation": "Natural र technological carbon sequestration ले वायुमण्डलीय CO₂ घटाउन वा स्थिर राख्न मद्दत गर्छ।"
   },
   {
     "id": "st-168",
-    "question: "विद्युत उत्पादनमा 'Pumped hydro storage' प्रणालीले कसरी ऊर्जा भण्डारण गर्छ?",
+    "question": "विद्युत उत्पादनमा 'Pumped hydro storage' प्रणालीले कसरी ऊर्जा भण्डारण गर्छ?",
     "options": [
       "अतिरिक्त बिजुली हुँदा तल्लो जलाशयबाट माथिल्लो जलाशयमा पानी तान्ने र चाहिँदा टर्बाइनबाट बिजुली निकाल्ने",
       "ब्याट्री पगालेर",
@@ -2019,11 +2019,11 @@ export const questions = [
       "हावा थुनेर"
     ],
     "answerIndex": 0,
-    "explanation: "Pumped storage hydropower ले सम्भावित ऊर्जाका रूपमा ठुलो परिमाणमा ग्रिड ऊर्जा भण्डारण गर्न सक्छ।"
+    "explanation": "Pumped storage hydropower ले सम्भावित ऊर्जाका रूपमा ठुलो परिमाणमा ग्रिड ऊर्जा भण्डारण गर्न सक्छ।"
   },
   {
     "id": "st-169",
-    "question: "आधुनिक टेलिफोन वा ब्रडब्यान्डमा 'DSL, Fiber र Cable' मध्ये कुनले प्रकाश पल्सबाट उच्च गति दिन्छ?",
+    "question": "आधुनिक टेलिफोन वा ब्रडब्यान्डमा 'DSL, Fiber र Cable' मध्ये कुनले प्रकाश पल्सबाट उच्च गति दिन्छ?",
     "options": [
       "पुरानो तामाको लामो टेलिफोन जोडी मात्र",
       "अप्टिकल फाइबर",
@@ -2031,11 +2031,11 @@ export const questions = [
       "फ्लपी"
     ],
     "answerIndex": 1,
-    "explanation: "Optical fiber ले प्रकाश सङ्केत प्रयोग गर्ने भएकाले लामो दूरीमा कम क्षय र उच्च bandwidth प्रदान गर्छ।"
+    "explanation": "Optical fiber ले प्रकाश सङ्केत प्रयोग गर्ने भएकाले लामो दूरीमा कम क्षय र उच्च bandwidth प्रदान गर्छ।"
   },
   {
     "id": "st-170",
-    "question: "इन्टरनेट प्रोटोकलमा 'IPv6' किन ल्याइएको हो?",
+    "question": "इन्टरनेट प्रोटोकलमा 'IPv6' किन ल्याइएको हो?",
     "options": [
       "इन्टरनेट बन्द गर्न",
       "किबोर्ड फेर्न",
@@ -2043,11 +2043,11 @@ export const questions = [
       "रङ हटाउन"
     ],
     "answerIndex": 2,
-    "explanation: "IPv6 ले १२८-बिट ठेगाना स्पेस प्रयोग गर्ने भएकाले IPv4 (३२-बिट) को ठेगाना अभाव दीर्घकालीन रूपमा समाधान गर्न मद्दत गर्छ।"
+    "explanation": "IPv6 ले १२८-बिट ठेगाना स्पेस प्रयोग गर्ने भएकाले IPv4 (३२-बिट) को ठेगाना अभाव दीर्घकालीन रूपमा समाधान गर्न मद्दत गर्छ।"
   },
   {
     "id": "st-171",
-    "question: "वेबमा 'Cookie' र 'Session' सामान्यतः केका लागि प्रयोग हुन्छन्?",
+    "question": "वेबमा 'Cookie' र 'Session' सामान्यतः केका लागि प्रयोग हुन्छन्?",
     "options": [
       "ब्याट्री चार्ज गर्न",
       "स्क्रिन काट्न",
@@ -2055,11 +2055,11 @@ export const questions = [
       "स्टेटलेस HTTP मा प्रयोगकर्ताको अवस्था, प्राथमिकता वा लगइन सत्र कायम राख्न"
     ],
     "answerIndex": 3,
-    "explanation: "Cookies र server-side sessions ले ब्राउजर अनुरोधहरूबीच निरन्तरता वा पहिचान कायम राख्न मद्दत गर्छन्।"
+    "explanation": "Cookies र server-side sessions ले ब्राउजर अनुरोधहरूबीच निरन्तरता वा पहिचान कायम राख्न मद्दत गर्छन्।"
   },
   {
     "id": "st-172",
-    "question: "प्रोग्रामिङमा 'Recursion' भन्नाले के बुझिन्छ?",
+    "question": "प्रोग्रामिङमा 'Recursion' भन्नाले के बुझिन्छ?",
     "options": [
       "कुनै फंक्सनले सानो उप-समस्यातर्फ जाँदै आफैँलाई कल गर्ने प्रविधि",
       "कम्प्युटर रिस्टार्ट गर्ने",
@@ -2067,11 +2067,11 @@ export const questions = [
       "प्रिन्टर जोड्ने"
     ],
     "answerIndex": 0,
-    "explanation: "Recursion मा base case (रोकिने अवस्था) हुनुपर्छ ताकि अनन्त लुप नबनोस्।"
+    "explanation": "Recursion मा base case (रोकिने अवस्था) हुनुपर्छ ताकि अनन्त लुप नबनोस्।"
   },
   {
     "id": "st-173",
-    "question: "एल्गोरिदम विश्लेषणमा 'Time complexity' के जनाउँछ?",
+    "question": "एल्गोरिदम विश्लेषणमा 'Time complexity' के जनाउँछ?",
     "options": [
       "कम्प्युटरको तौल",
       "इनपुट आकार (n) बढ्दा एल्गोरिदमले लिने चरण वा समयको वृद्धिदर",
@@ -2079,11 +2079,11 @@ export const questions = [
       "बिजुली बिल"
     ],
     "answerIndex": 1,
-    "explanation: "Big-O notation ले इनपुट ठुलो हुँदा समय वा मेमोरी आवश्यकताको asymptotic वृद्धिदर व्यक्त गर्छ।"
+    "explanation": "Big-O notation ले इनपुट ठुलो हुँदा समय वा मेमोरी आवश्यकताको asymptotic वृद्धिदर व्यक्त गर्छ।"
   },
   {
     "id": "st-174",
-    "question: "सफ्टवेयर प्रणालीमा 'Microcontroller' (जस्तै Arduino वा ESP32 सन्दर्भमा) केका लागि उपयुक्त हुन्छ?",
+    "question": "सफ्टवेयर प्रणालीमा 'Microcontroller' (जस्तै Arduino वा ESP32 सन्दर्भमा) केका लागि उपयुक्त हुन्छ?",
     "options": [
       "ठुलो डेटा सेन्टर चलाउन मात्र",
       "मौसम पूर्वानुमान गर्न मात्र",
@@ -2091,11 +2091,11 @@ export const questions = [
       "समुद्र मापन गर्न मात्र"
     ],
     "answerIndex": 2,
-    "explanation: "Microcontroller मा CPU, memory र I/O peripherals एउटै चिपमा एकीकृत हुने भएकाले embedded नियन्त्रणमा उपयोगी हुन्छ।"
+    "explanation": "Microcontroller मा CPU, memory र I/O peripherals एउटै चिपमा एकीकृत हुने भएकाले embedded नियन्त्रणमा उपयोगी हुन्छ।"
   },
   {
     "id": "st-175",
-    "question: "अन्तरिक्षमा 'Solar sail' प्रविधिले कसरी धक्का प्राप्त गर्छ?",
+    "question": "अन्तरिक्षमा 'Solar sail' प्रविधिले कसरी धक्का प्राप्त गर्छ?",
     "options": [
       "पेट्रोल बालेर",
       "हावा तान्ने पङ्खाबाट",
@@ -2103,11 +2103,11 @@ export const questions = [
       "सौर्य प्रकाशका फोटोनले परावर्तक पानामा पार्ने विकिरण दाबबाट"
     ],
     "answerIndex": 3,
-    "explanation: "Photon momentum स्थानान्तरणबाट हल्का परावर्तक sail मा निरन्तर सानो तर दीर्घकालीन acceleration प्राप्त गर्न सकिन्छ।"
+    "explanation": "Photon momentum स्थानान्तरणबाट हल्का परावर्तक sail मा निरन्तर सानो तर दीर्घकालीन acceleration प्राप्त गर्न सकिन्छ।"
   },
   {
     "id": "st-176",
-    "question: "खगोलशास्त्रमा 'Exoplanet' भन्नाले के बुझिन्छ?",
+    "question": "खगोलशास्त्रमा 'Exoplanet' भन्नाले के बुझिन्छ?",
     "options": [
       "हाम्रो सौर्यमण्डल बाहिरको कुनै अन्य तारालाई परिक्रमा गर्ने ग्रह",
       "चन्द्रमाको खाल्डो",
@@ -2115,11 +2115,11 @@ export const questions = [
       "धूमकेतु मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "Exoplanets (extrasolar planets) transit वा radial velocity जस्ता विधिबाट पत्ता लगाइन्छन्।"
+    "explanation": "Exoplanets (extrasolar planets) transit वा radial velocity जस्ता विधिबाट पत्ता लगाइन्छन्।"
   },
   {
     "id": "st-177",
-    "question: "जैव प्रविधिमा 'ELISA' परीक्षण मुख्यतः के पत्ता लगाउन प्रयोग गरिन्छ?",
+    "question": "जैव प्रविधिमा 'ELISA' परीक्षण मुख्यतः के पत्ता लगाउन प्रयोग गरिन्छ?",
     "options": [
       "खनिजको कठोरता",
       "विशिष्ट एन्टिबडी, एन्टिजेन वा प्रोटिनको उपस्थिति वा मात्रा (रङ वा अवशोषण सङ्केतबाट)",
@@ -2127,11 +2127,11 @@ export const questions = [
       "भूकम्पको गहिराइ"
     ],
     "answerIndex": 1,
-    "explanation: "Enzyme-Linked Immunosorbent Assay (ELISA) ले antigen-antibody प्रतिक्रिया र enzyme-substrate रङ परिवर्तनबाट लक्ष्य अणु मापन गर्छ।"
+    "explanation": "Enzyme-Linked Immunosorbent Assay (ELISA) ले antigen-antibody प्रतिक्रिया र enzyme-substrate रङ परिवर्तनबाट लक्ष्य अणु मापन गर्छ।"
   },
   {
     "id": "st-178",
-    "question: "चिकित्सा तथा जैविक विज्ञानमा 'Antibiotic resistance' को एक प्रमुख कारण के हो?",
+    "question": "चिकित्सा तथा जैविक विज्ञानमा 'Antibiotic resistance' को एक प्रमुख कारण के हो?",
     "options": [
       "पानी उमालेर पिउनु",
       "खोप लगाउनु",
@@ -2139,11 +2139,11 @@ export const questions = [
       "व्यायाम गर्नु"
     ],
     "answerIndex": 2,
-    "explanation: "Antibiotics ले संवेदनशील ब्याक्टेरिया मार्दा प्रतिरोधी तनावहरू बाँच्न र फैलिन सक्ने भएकाले antimicrobial resistance बढ्छ।"
+    "explanation": "Antibiotics ले संवेदनशील ब्याक्टेरिया मार्दा प्रतिरोधी तनावहरू बाँच्न र फैलिन सक्ने भएकाले antimicrobial resistance बढ्छ।"
   },
   {
     "id": "st-179",
-    "question: "औद्योगिक उत्पादनमा 'Automation' र 'Digital Twin' ले केमा सहयोग गर्छन्?",
+    "question": "औद्योगिक उत्पादनमा 'Automation' र 'Digital Twin' ले केमा सहयोग गर्छन्?",
     "options": [
       "कच्चा पदार्थ नष्ट गर्न",
       "सुरक्षा हटाउन",
@@ -2151,11 +2151,11 @@ export const questions = [
       "भौतिक प्रणालीको भर्चुअल मोडेलमार्फत अनुगमन, सिमुलेसन र पूर्वानुमानित मर्मत"
     ],
     "answerIndex": 3,
-    "explanation: "Digital twin ले वास्तविक सेन्सर डेटा जोडेर प्रणालीको अवस्था सिमुलेट गर्न र अवरोध आउनुअघि सुधार गर्न सघाउँछ।"
+    "explanation": "Digital twin ले वास्तविक सेन्सर डेटा जोडेर प्रणालीको अवस्था सिमुलेट गर्न र अवरोध आउनुअघि सुधार गर्न सघाउँछ।"
   },
   {
     "id": "st-180",
-    "question: "वैज्ञानिक अनुसन्धानमा 'Reproducibility' किन महत्वपूर्ण मानिन्छ?",
+    "question": "वैज्ञानिक अनुसन्धानमा 'Reproducibility' किन महत्वपूर्ण मानिन्छ?",
     "options": [
       "उही डेटा र विधि प्रयोग गर्दा अर्को पटक वा अर्को शोधकर्ताले उस्तै नतिजा जाँच्न सकून्",
       "नतिजा सधैँ लुकाउन",
@@ -2163,11 +2163,11 @@ export const questions = [
       "खर्च बढाउन मात्र"
     ],
     "answerIndex": 0,
-    "explanation: "Reproducibility र replicability ले वैज्ञानिक निष्कर्षको विश्वसनीयता, पारदर्शिता र आत्म-सुधार प्रक्रिया बलियो बनाउँछन्।"
+    "explanation": "Reproducibility र replicability ले वैज्ञानिक निष्कर्षको विश्वसनीयता, पारदर्शिता र आत्म-सुधार प्रक्रिया बलियो बनाउँछन्।"
   },
   {
     "id": "st-181",
-    "question: "वेब विकासमा 'HTTPS' मा 'TLS' को मुख्य काम के हो?",
+    "question": "वेब विकासमा 'HTTPS' मा 'TLS' को मुख्य काम के हो?",
     "options": [
       "तस्बिरको आकार घटाउने",
       "डेटा इन्क्रिप्ट गर्ने, सर्भर प्रमाणित गर्ने र ट्रान्जिटमा छेडछाड रोक्ने",
@@ -2175,11 +2175,11 @@ export const questions = [
       "किबोर्ड मिलाउने"
     ],
     "answerIndex": 1,
-    "explanation: "Transport Layer Security (TLS) ले क्लाइन्ट र सर्भरबीच सुरक्षित सत्र स्थापना गरी डेटा गोपनीयता र अखण्डता जोगाउँछ।"
+    "explanation": "Transport Layer Security (TLS) ले क्लाइन्ट र सर्भरबीच सुरक्षित सत्र स्थापना गरी डेटा गोपनीयता र अखण्डता जोगाउँछ।"
   },
   {
     "id": "st-182",
-    "question: "कम्प्युटर सुरक्षामा 'Malware' भन्नाले के बुझिन्छ?",
+    "question": "कम्प्युटर सुरक्षामा 'Malware' भन्नाले के बुझिन्छ?",
     "options": [
       "राम्रो एन्टिभाइरस",
       "सौर्य प्यानल",
@@ -2187,11 +2187,11 @@ export const questions = [
       "हावाको चाप"
     ],
     "answerIndex": 2,
-    "explanation: "Ransomware, trojans, spyware र worms जस्ता सफ्टवेयरहरू malware श्रेणीमा पर्छन्।"
+    "explanation": "Ransomware, trojans, spyware र worms जस्ता सफ्टवेयरहरू malware श्रेणीमा पर्छन्।"
   },
   {
     "id": "st-183",
-    "question: "प्रणाली व्यवस्थापनमा 'RAID' (Redundant Array of Independent Disks) को मुख्य उद्देश्य के हो?",
+    "question": "प्रणाली व्यवस्थापनमा 'RAID' (Redundant Array of Independent Disks) को मुख्य उद्देश्य के हो?",
     "options": [
       "स्क्रिन सफा गर्ने",
       "आवाज रेकर्ड गर्ने",
@@ -2199,11 +2199,11 @@ export const questions = [
       "भण्डारण विश्वसनीयता वा कार्यसम्पादन सुधार गर्ने"
     ],
     "answerIndex": 3,
-    "explanation: "RAID स्तरअनुसार striping, mirroring वा parity प्रयोग गरी गति बढाउन वा ड्राइभ बिग्रँदा डेटा जोगाउन सकिन्छ।"
+    "explanation": "RAID स्तरअनुसार striping, mirroring वा parity प्रयोग गरी गति बढाउन वा ड्राइभ बिग्रँदा डेटा जोगाउन सकिन्छ।"
   },
   {
     "id": "st-184",
-    "question: "इमेल प्रमाणीकरणमा 'SPF, DKIM र DMARC' केसँग सम्बन्धित छन्?",
+    "question": "इमेल प्रमाणीकरणमा 'SPF, DKIM र DMARC' केसँग सम्बन्धित छन्?",
     "options": [
       "इमेल स्पुफिङ वा फिसिङ रोक्ने र प्रेषकको प्रामाणिकता जाँच्ने मानक",
       "सौर्य ऊर्जा मानक",
@@ -2211,11 +2211,11 @@ export const questions = [
       "समुद्री नक्सा"
     ],
     "answerIndex": 0,
-    "explanation: "SPF, DKIM र DMARC ले डोमेनको नाममा नक्कली इमेल पठाइने जोखिम घटाउन मद्दत गर्छन्।"
+    "explanation": "SPF, DKIM र DMARC ले डोमेनको नाममा नक्कली इमेल पठाइने जोखिम घटाउन मद्दत गर्छन्।"
   },
   {
     "id": "st-185",
-    "question: "डेटा विज्ञानमा 'Missing values' लाई व्यवहार गर्दा ध्यान दिनुपर्ने कुरा के हो?",
+    "question": "डेटा विज्ञानमा 'Missing values' लाई व्यवहार गर्दा ध्यान दिनुपर्ने कुरा के हो?",
     "options": [
       "जहिले पनि मेटाउने मात्र",
       "हराउने कारण बुझी उपयुक्त imputation वा विश्लेषण विधि छान्ने र पूर्वाग्रह जाँच्ने",
@@ -2223,11 +2223,11 @@ export const questions = [
       "डेटा दोब्बर बनाउने"
     ],
     "answerIndex": 1,
-    "explanation: "Missingness (MCAR, MAR, MNAR) बुझेर उपयुक्त उपचार गर्दा मोडेल वा निष्कर्षको विकृति कम गर्न सकिन्छ।"
+    "explanation": "Missingness (MCAR, MAR, MNAR) बुझेर उपयुक्त उपचार गर्दा मोडेल वा निष्कर्षको विकृति कम गर्न सकिन्छ।"
   },
   {
     "id": "st-186",
-    "question: "मेसिन लर्निङमा 'Cross-validation' (जस्तै k-fold) किन गरिन्छ?",
+    "question": "मेसिन लर्निङमा 'Cross-validation' (जस्तै k-fold) किन गरिन्छ?",
     "options": [
       "तालिका मेटाउन",
       "स्क्रिन चम्काउन",
@@ -2235,11 +2235,11 @@ export const questions = [
       "ब्याट्री बचाउन"
     ],
     "answerIndex": 2,
-    "explanation: "k-fold cross-validation ले एउटै train वा test विभाजनमा निर्भर नपरी मोडेलको कार्यसम्पादनको स्थिर अनुमान दिन्छ।"
+    "explanation": "k-fold cross-validation ले एउटै train वा test विभाजनमा निर्भर नपरी मोडेलको कार्यसम्पादनको स्थिर अनुमान दिन्छ।"
   },
   {
     "id": "st-187",
-    "question: "आधुनिक भाषा मोडेलमा 'Tokenization' भन्नाले के बुझिन्छ?",
+    "question": "आधुनिक भाषा मोडेलमा 'Tokenization' भन्नाले के बुझिन्छ?",
     "options": [
       "तस्बिर छाप्ने",
       "तार काट्ने",
@@ -2247,11 +2247,11 @@ export const questions = [
       "पाठलाई स-साना एकाइ (tokens — शब्द, उप-शब्द वा अक्षर टुक्रा) मा विभाजन गर्ने प्रक्रिया"
     ],
     "answerIndex": 3,
-    "explanation: "Tokenization ले पाठलाई सङ्ख्यात्मक token IDs मा रूपान्तरण गर्छ ताकि मोडेलले अनुक्रम प्रशोधन गर्न सकोस्।"
+    "explanation": "Tokenization ले पाठलाई सङ्ख्यात्मक token IDs मा रूपान्तरण गर्छ ताकि मोडेलले अनुक्रम प्रशोधन गर्न सकोस्।"
   },
   {
     "id": "st-188",
-    "question: "क्लाउड पूर्वाधारमा 'Serverless computing' (जस्तै FaaS) को एक विशेषता के हो?",
+    "question": "क्लाउड पूर्वाधारमा 'Serverless computing' (जस्तै FaaS) को एक विशेषता के हो?",
     "options": [
       "विकासकर्ताले सर्भर OS वा पूर्वाधार व्यवस्थापन नगरी घटनाअनुसार फंक्सन वा कोड चलाउँछन्",
       "कुनै सर्भर नै नहुने",
@@ -2259,11 +2259,11 @@ export const questions = [
       "कोड नलेखिने"
     ],
     "answerIndex": 0,
-    "explanation: "Serverless मा underlying servers को व्यवस्थापन क्लाउड प्रदायकले गर्छ र प्रयोगअनुसार scaling वा billing हुन सक्छ।"
+    "explanation": "Serverless मा underlying servers को व्यवस्थापन क्लाउड प्रदायकले गर्छ र प्रयोगअनुसार scaling वा billing हुन सक्छ।"
   },
   {
     "id": "st-189",
-    "question: "सञ्जालमा 'DNS poisoning वा spoofing' ले कस्तो खतरा निम्त्याउन सक्छ?",
+    "question": "सञ्जालमा 'DNS poisoning वा spoofing' ले कस्तो खतरा निम्त्याउन सक्छ?",
     "options": [
       "ब्याट्री फुटाउने",
       "प्रयोगकर्तालाई गलत वा नक्कली सर्भरको IP ठेगानातर्फ पठाउने",
@@ -2271,11 +2271,11 @@ export const questions = [
       "मोनिटर निभाउने"
     ],
     "answerIndex": 1,
-    "explanation: "DNS spoofing वा cache poisoning भए प्रयोगकर्ता सही डोमेन खोज्दा पनि गलत गन्तव्यमा पुग्न सक्छन्।"
+    "explanation": "DNS spoofing वा cache poisoning भए प्रयोगकर्ता सही डोमेन खोज्दा पनि गलत गन्तव्यमा पुग्न सक्छन्।"
   },
   {
     "id": "st-190",
-    "question: "विद्युतीय परिपथमा 'Oscilloscope' मुख्यतः केका लागि प्रयोग गरिन्छ?",
+    "question": "विद्युतीय परिपथमा 'Oscilloscope' मुख्यतः केका लागि प्रयोग गरिन्छ?",
     "options": [
       "हावाको चाप नाप्न",
       "माटो तौलिन",
@@ -2283,11 +2283,11 @@ export const questions = [
       "पानी तताउन"
     ],
     "answerIndex": 2,
-    "explanation: "Oscilloscope ले AC, DC वा डिजिटल सिग्नलको amplitude, frequency र समय परिवर्तन ग्राफमा देखाउँछ।"
+    "explanation": "Oscilloscope ले AC, DC वा डिजिटल सिग्नलको amplitude, frequency र समय परिवर्तन ग्राफमा देखाउँछ।"
   },
   {
     "id": "st-191",
-    "question: "मेकाट्रोनिक्स र रोबोटिक्समा 'PID controller' को P, I र D ले के जनाउँछन्?",
+    "question": "मेकाट्रोनिक्स र रोबोटिक्समा 'PID controller' को P, I र D ले के जनाउँछन्?",
     "options": [
       "Power, Input, Drain",
       "Phase, Impedance, Duty",
@@ -2295,11 +2295,11 @@ export const questions = [
       "Proportional, Integral र Derivative नियन्त्रण घटक"
     ],
     "answerIndex": 3,
-    "explanation: "PID control ले वर्तमान त्रुटि (P), संचित त्रुटि (I) र त्रुटि परिवर्तन दर (D) मिलाई प्रणाली नियन्त्रण गर्छ।"
+    "explanation": "PID control ले वर्तमान त्रुटि (P), संचित त्रुटि (I) र त्रुटि परिवर्तन दर (D) मिलाई प्रणाली नियन्त्रण गर्छ।"
   },
   {
     "id": "st-192",
-    "question: "पर्यावरण अनुगमनमा 'Eutrophication' सामान्यतः केसँग जोडिन्छ?",
+    "question": "पर्यावरण अनुगमनमा 'Eutrophication' सामान्यतः केसँग जोडिन्छ?",
     "options": [
       "जलाशयमा पोषक तत्व (नाइट्रोजन वा फस्फोरस) को अधिकताले शैवाल वृद्धि र अक्सिजन सन्तुलनमा असर",
       "हिमाली हिमपात",
@@ -2307,11 +2307,11 @@ export const questions = [
       "रेडियो प्रसारण"
     ],
     "answerIndex": 0,
-    "explanation: "अत्यधिक nutrients ले algal bloom निम्त्याई विघटन हुँदा dissolved oxygen घट्न र जलीय जीवमा असर पर्न सक्छ।"
+    "explanation": "अत्यधिक nutrients ले algal bloom निम्त्याई विघटन हुँदा dissolved oxygen घट्न र जलीय जीवमा असर पर्न सक्छ।"
   },
   {
     "id": "st-193",
-    "question: "सौर्य तथा नवीकरणीय ऊर्जामा 'Capacity factor' ले के जनाउँछ?",
+    "question": "सौर्य तथा नवीकरणीय ऊर्जामा 'Capacity factor' ले के जनाउँछ?",
     "options": [
       "सोलार प्यानलको चौडाइ",
       "कुनै अवधिमा वास्तविक ऊर्जा उत्पादन र पूर्ण क्षमतामा लगातार चलेको भए हुने अधिकतम उत्पादनको अनुपात",
@@ -2319,11 +2319,11 @@ export const questions = [
       "भोल्टेज मात्र"
     ],
     "answerIndex": 1,
-    "explanation: "Capacity factor ले स्रोतको उपलब्धता र व्यावहारिक उत्पादन दक्षता बुझ्न मद्दत गर्छ।"
+    "explanation": "Capacity factor ले स्रोतको उपलब्धता र व्यावहारिक उत्पादन दक्षता बुझ्न मद्दत गर्छ।"
   },
   {
     "id": "st-194",
-    "question: "अन्तरिक्ष मिसनमा 'Lagrange points' (जस्तै L१, L२) को एक विशेष महत्व के हो?",
+    "question": "अन्तरिक्ष मिसनमा 'Lagrange points' (जस्तै L१, L२) को एक विशेष महत्व के हो?",
     "options": [
       "ब्ल्याक होल",
       "समुद्री किनार",
@@ -2331,11 +2331,11 @@ export const questions = [
       "हिमाली गुफा"
     ],
     "answerIndex": 2,
-    "explanation: "Lagrange points मा सानो पिण्डले कम इन्धनमा सापेक्षिक स्थान कायम राख्न वा निरन्तर अवलोकन (जस्तै JWST मा L२) गर्न सक्छ।"
+    "explanation": "Lagrange points मा सानो पिण्डले कम इन्धनमा सापेक्षिक स्थान कायम राख्न वा निरन्तर अवलोकन (जस्तै JWST मा L२) गर्न सक्छ।"
   },
   {
     "id": "st-195",
-    "question: "जैव सूचना विज्ञानमा 'DNA sequencing' ले के पत्ता लगाउन मद्दत गर्छ?",
+    "question": "जैव सूचना विज्ञानमा 'DNA sequencing' ले के पत्ता लगाउन मद्दत गर्छ?",
     "options": [
       "रगतको चाप",
       "हड्डीको लम्बाइ",
@@ -2343,11 +2343,11 @@ export const questions = [
       "DNA अणुमा न्युक्लियोटाइड आधार (A, T, C, G) को क्रम"
     ],
     "answerIndex": 3,
-    "explanation: "Sequencing ले आनुवंशिक अनुक्रम पत्ता लगाउन, तुलना गर्न र जैविक वा चिकित्सा अध्ययनमा प्रयोग गर्न सघाउँछ।"
+    "explanation": "Sequencing ले आनुवंशिक अनुक्रम पत्ता लगाउन, तुलना गर्न र जैविक वा चिकित्सा अध्ययनमा प्रयोग गर्न सघाउँछ।"
   },
   {
     "id": "st-196",
-    "question: "औषधि विज्ञानमा 'Clinical trial' को 'Double-blind' डिजाइन किन अपनाइन्छ?",
+    "question": "औषधि विज्ञानमा 'Clinical trial' को 'Double-blind' डिजाइन किन अपनाइन्छ?",
     "options": [
       "सहभागी र अनुसन्धानकर्ता दुवैलाई कसले कुन उपचार वा प्लेसिबो पायो भन्ने थाहा नहुँदा पूर्वाग्रह कम गर्न",
       "खर्च बढाउन मात्र",
@@ -2355,11 +2355,11 @@ export const questions = [
       "डेटा लुकाउन"
     ],
     "answerIndex": 0,
-    "explanation: "Double-blind randomization ले expectation वा observer bias घटाई नतिजाको विश्वसनीयता बढाउँछ।"
+    "explanation": "Double-blind randomization ले expectation वा observer bias घटाई नतिजाको विश्वसनीयता बढाउँछ।"
   },
   {
     "id": "st-197",
-    "question: "सफ्टवेयर प्रणालीमा 'Observability' (Logging, Metrics, Tracing) को मुख्य फाइदा के हो?",
+    "question": "सफ्टवेयर प्रणालीमा 'Observability' (Logging, Metrics, Tracing) को मुख्य फाइदा के हो?",
     "options": [
       "कोड मेटाउन",
       "वितरित प्रणालीमा समस्या कहाँ र किन भयो भनेर छिटो पहिचान र विश्लेषण गर्न",
@@ -2367,11 +2367,11 @@ export const questions = [
       "इन्टरनेट बन्द गर्न"
     ],
     "answerIndex": 1,
-    "explanation: "Logs, metrics र distributed traces ले जटिल प्रणालीको आन्तरिक अवस्था बुझ्न र debugging छिटो बनाउन मद्दत गर्छन्।"
+    "explanation": "Logs, metrics र distributed traces ले जटिल प्रणालीको आन्तरिक अवस्था बुझ्न र debugging छिटो बनाउन मद्दत गर्छन्।"
   },
   {
     "id": "st-198",
-    "question: "प्रविधि र डेटा गोपनीयतामा 'Anonymization' को उद्देश्य के हो?",
+    "question": "प्रविधि र डेटा गोपनीयतामा 'Anonymization' को उद्देश्य के हो?",
     "options": [
       "डेटा सार्वजनिक लिलाम गर्ने",
       "पासवर्ड राख्ने",
@@ -2379,11 +2379,11 @@ export const questions = [
       "फाइल मेटाउने"
     ],
     "answerIndex": 2,
-    "explanation: "Anonymization ले विश्लेषणका लागि डेटा उपयोगी राख्दै व्यक्तिगत पहिचान जोखिम घटाउन खोज्छ।"
+    "explanation": "Anonymization ले विश्लेषणका लागि डेटा उपयोगी राख्दै व्यक्तिगत पहिचान जोखिम घटाउन खोज्छ।"
   },
   {
     "id": "st-199",
-    "question: "दूरसञ्चार तथा डिजिटल सेवा विस्तारमा 'E-governance' को एक प्रमुख लाभ के हो?",
+    "question": "दूरसञ्चार तथा डिजिटल सेवा विस्तारमा 'E-governance' को एक प्रमुख लाभ के हो?",
     "options": [
       "कागजको प्रयोग बढाउने",
       "सेवा बन्द गर्ने",
@@ -2391,11 +2391,11 @@ export const questions = [
       "सार्वजनिक सेवामा पहुँच, पारदर्शिता र प्रक्रियागत छिटोपन सुधार"
     ],
     "answerIndex": 3,
-    "explanation: "डिजिटल प्रणालीले सेवा प्रवाह सहज, ट्र्याक गर्न सकिने र नागरिक-मैत्री बनाउन सघाउँछ।"
+    "explanation": "डिजिटल प्रणालीले सेवा प्रवाह सहज, ट्र्याक गर्न सकिने र नागरिक-मैत्री बनाउन सघाउँछ।"
   },
   {
     "id": "st-200",
-    "question: "विज्ञान र प्रविधिको दिगो विकासमा 'Lifecycle assessment (LCA)' केका लागि गरिन्छ?",
+    "question": "विज्ञान र प्रविधिको दिगो विकासमा 'Lifecycle assessment (LCA)' केका लागि गरिन्छ?",
     "options": [
       "कुनै उत्पादन वा प्रविधिको कच्चा पदार्थदेखि अन्त्यसम्मको वातावरणीय प्रभाव आकलन गर्न",
       "बिक्री मूल्य तोक्न मात्र",
@@ -2403,6 +2403,6 @@ export const questions = [
       "नाम राख्न"
     ],
     "answerIndex": 0,
-    "explanation: "LCA ले extraction, manufacturing, उपयोग र disposal चरणमा ऊर्जा, उत्सर्जन र स्रोतको समग्र प्रभाव मूल्याङ्कन गर्छ।"
+    "explanation": "LCA ले extraction, manufacturing, उपयोग र disposal चरणमा ऊर्जा, उत्सर्जन र स्रोतको समग्र प्रभाव मूल्याङ्कन गर्छ।"
   }
 ];
